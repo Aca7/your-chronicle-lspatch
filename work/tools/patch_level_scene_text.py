@@ -466,6 +466,8 @@ def patch_party_header_layout(environment) -> int:
     # These are the PartyLabelCanvas headers in level1. The row prefab and all
     # other screens are intentionally left untouched.
     header_objects = {
+        1745: "이름",
+        2420: "레벨",
         2639: "체력",
         2827: "물·공",
         2570: "물·방",
@@ -486,6 +488,7 @@ def patch_party_header_layout(environment) -> int:
                 continue
             if data.get("m_text") not in {
                 "HP", "체력",
+                "이름", "레벨",
                 "PATK", "PDEF", "MATK", "MDEF",
                 "물리 공격", "물리 방어", "마법 공격", "마법 방어",
                 "물리\n공격", "물리\n방어", "마법\n공격", "마법\n방어",
@@ -516,15 +519,15 @@ def patch_party_header_positions(environment) -> int:
     # positions, not screenshot pixels.
     mobile_status_headers = {
         7763: -100.0,  # Name
-        8860: 20.0,    # Level, after the virtual Name/Level boundary
+        8860: 25.0,    # Level, slight right correction
         # Mobile status cells are 47 units wide. Use equal 47-unit steps so
         # each header is centered in its cell, rather than following the
         # right-aligned numeric value inside that cell.
-        8364: 66.0,    # HP / 체력
-        9024: 113.0,   # PATK / 물·공
-        7064: 160.0,   # PDEF / 물·방
-        8615: 207.0,   # MATK / 마·공
-        8778: 254.0,   # MDEF / 마·방
+        8364: 61.0,    # HP / 체력
+        9024: 108.0,   # PATK / 물·공
+        7064: 155.0,   # PDEF / 물·방
+        8615: 202.0,   # MATK / 마·공
+        8778: 249.0,   # MDEF / 마·방
     }
     # Skill headers use a separate level1 parent and must not share the
     # general-stat header positions. These mobile values place DefaultSkill
