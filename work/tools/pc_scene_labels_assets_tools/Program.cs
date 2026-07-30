@@ -3,8 +3,8 @@ using System.Text;
 using AssetsTools.NET;
 using AssetsTools.NET.Extra;
 
-if (args.Length != 3)
-    throw new ArgumentException("usage: dotnet run -- <input> <output> <scene>");
+if (args.Length is < 3 or > 4)
+    throw new ArgumentException("usage: dotnet run -- <input> <output> <scene> [manifest]");
 
 var input = args[0];
 var output = args[1];
@@ -178,8 +178,27 @@ var labels = scene switch
     {
         [636] = ("Back", "뒤로"),
     },
-    _ => throw new ArgumentException("scene must be level0, level1, sharedassets0, or sharedassets1"),
+    "manifest" => new Dictionary<long, (string Old, string New)>(),
+    _ => throw new ArgumentException("scene must be level0, level1, sharedassets0, sharedassets1, or manifest"),
 };
+
+if (args.Length == 4)
+{
+    if (scene != "manifest")
+        throw new ArgumentException("a manifest is only valid with scene=manifest");
+    foreach (var line in File.ReadLines(args[3]))
+    {
+        if (string.IsNullOrWhiteSpace(line))
+            continue;
+        var fields = line.Split('\t');
+        if (fields.Length != 3)
+            throw new InvalidDataException($"invalid manifest line: {line}");
+        var pathId = long.Parse(fields[0]);
+        var oldValue = Encoding.UTF8.GetString(Convert.FromBase64String(fields[1]));
+        var newValue = Encoding.UTF8.GetString(Convert.FromBase64String(fields[2]));
+        labels.Add(pathId, (oldValue, newValue));
+    }
+}
 
 var manager = new AssetsManager();
 var instance = manager.LoadAssetsFile(input, false);
