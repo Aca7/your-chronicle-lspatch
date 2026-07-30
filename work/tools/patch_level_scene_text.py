@@ -468,7 +468,7 @@ def patch_party_header_layout(environment) -> int:
     header_objects = {
         1745: "이름",
         2420: "레벨",
-        2639: "체력",
+        2639: "HP",
         2827: "물·공",
         2570: "물·방",
         2630: "마·공",
@@ -497,11 +497,10 @@ def patch_party_header_layout(environment) -> int:
                 continue
             data["m_text"] = header_objects[game_object_id]
             data["m_enableAutoSizing"] = 0
-            # The original header RectTransforms are only 20 units high.
-            # A 12-unit two-line label bleeds into the first data row, so
-            # keep the labels readable but compact and tighten the line gap.
-            data["m_fontSize"] = 10.0
-            data["m_fontSizeBase"] = 10.0
+            # Match the established Name/Level/HP header size across the
+            # complete mobile status-header row.
+            data["m_fontSize"] = 12.0
+            data["m_fontSizeBase"] = 12.0
             data["m_lineSpacing"] = -2.0
             data["m_TextWrappingMode"] = 1
             component.save_typetree(data, nodes=node)
