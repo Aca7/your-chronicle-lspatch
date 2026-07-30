@@ -6,7 +6,8 @@
 
 - 최신 추적 릴리스: `yc-2.7.13-ko-v1.003`
 - 릴리스 입력 APK: `work/translation/releases/yc-2.7.13-ko-v1.003/`
-- 패키지: `com.SamuraiGames.YourChronicle`
+- 기본 패키지: `com.SamuraiGames.YourChronicle`
+- 원본 병행 설치 패키지: `com.SamuraiGames.YourChronicle.ko`
 - 기준판 상태: 패드 설치 및 타이틀·게임 내부 화면 확인 완료
 
 이번 기준판에는 전체 번역 workbook, 판타지 용어 사전·검증 기록, 텍스트/폰트 패치 스크립트, 나눔바른고딕 원본 폰트, 서명된 최종 APK가 포함되어 있습니다.
@@ -23,7 +24,16 @@
 
 ## 설치
 
-분할 APK 두 개를 함께 설치합니다.
+원본 앱을 유지한 채 설치하려면 단일 APK 병행 설치판을 사용합니다.
+
+```sh
+adb install -r \
+  work/translation/releases/yc-2.7.13-ko-v1.003-ko-universal/your-chronicle-2.7.13-ko-universal-signed.apk
+```
+
+패키지명이 다르므로 원본 앱과 별도 앱으로 설치되며, Unity 세이브 경로도 분리됩니다.
+
+분할 APK 기준판을 직접 설치해야 하는 경우에만 아래 명령을 사용합니다.
 
 ```sh
 adb install-multiple \

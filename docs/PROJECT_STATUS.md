@@ -6,8 +6,10 @@
 
 - 최신 추적 릴리스: `yc-2.7.13-ko-v1.003`
 - 게임 버전: Android `2.7.13`
-- 패키지: `com.SamuraiGames.YourChronicle`
+- 기본 패키지: `com.SamuraiGames.YourChronicle`
 - 최신 릴리스 입력 APK: `work/translation/releases/yc-2.7.13-ko-v1.003/`
+- 원본 병행 설치판: `work/translation/releases/yc-2.7.13-ko-v1.003-ko-universal/`
+- 병행 설치 패키지: `com.SamuraiGames.YourChronicle.ko`
 - 상태: 패드 설치 및 타이틀 화면·게임 내부 주요 화면 확인 완료
 
 v1.001에서는 메인 타이틀을 `Your Chronicle`로 되돌리고 모바일 `Sneak` 버튼을 `잠입`으로 변경했습니다. v1.002에서는 파티의 실제 스킬 값 4개를 가로 중앙정렬하고 대기실 스킬 값의 세로 TMP 정렬과 세로 박스를 파티 값 셀 기준으로 보정했습니다. v1.003에서는 모바일 상태 헤더를 `물공·물방·마공·마방`으로 축약하고 `이름` 헤더의 글자 크기·줄간격에 맞췄으며 헤더 위치는 유지했습니다. PC 레이아웃은 건드리지 않았습니다. 이후 작업의 기준은 과거 APK가 아니라 Git의 최신 커밋과 현재 패치 코드다. 릴리스 APK는 입력 재료로만 읽고 수정하지 않으며, 매 빌드마다 새 임시 출력 폴더를 만든다.
@@ -21,8 +23,9 @@ v1.001에서는 메인 타이틀을 `Your Chronicle`로 되돌리고 모바일 `
 - 텍스트는 Unity `TextAsset`을 추출해 영어·중국어·일본어·한국어를 한 행에 둔 CSV workbook으로 관리한다.
 - 번역은 키라우터 초벌 결과, 판타지 용어 사전, 오타·마크업 검토 기록을 거쳐 TextAsset에 주입한다.
 - TMP 폰트와 메뉴·행동 버튼·스킬 UI는 `sharedassets0.assets`, `sharedassets1.assets`, `level0`, `level1`을 대상으로 패치한다.
-- APK는 기본 APK와 `arm64-v8a` split APK로 구성되며 `zipalign`, `apksigner`, `adb install-multiple`로 검증한다.
+- 기준 APK는 기본 APK와 `arm64-v8a` split APK로 구성되며 `zipalign`, `apksigner`, `adb install-multiple`로 검증한다. 원본 병행 설치판은 ARM64 라이브러리를 합친 단일 APK이며 `adb install -r`로 검증한다.
 - 현재 기준판은 LSPatch 모듈이 아니라 직접 수정·재서명한 APK 방식이다.
+- 병행 설치판은 패키지명을 바꿔 원본 앱과 공존시키며, Unity 세이브 경로도 원본과 분리된다.
 
 ## 폰트 기준
 
