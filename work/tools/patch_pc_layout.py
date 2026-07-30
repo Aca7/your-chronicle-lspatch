@@ -15,18 +15,18 @@ TOOLS = Path(__file__).resolve().parent
 ASSET_TOOL = TOOLS / "pc_scene_labels_assets_tools" / "pc_scene_labels_assets_tools.csproj"
 
 # These RectTransform path IDs are from the current PC level1 structure. The
-# skill header cells remain at x=0 and x=141; they must not use the old mobile
-# or mixed-layout offsets from earlier experiments.
+# target values are calculated from the current PC row template: its row
+# parents begin 20 units to the right of the static header parents.
 TARGET_POSITIONS = {
-    7763: -80.0,   # Name
+    7763: 64.0,    # Name: row Name x=82 minus header-parent delta 18
     8860: 20.0,    # Level
     8364: 100.0,   # HP
     9024: 140.0,   # PATK / 물·공
     7064: 180.0,   # PDEF / 물·방
     8615: 220.0,   # MATK / 마·공
     8778: 260.0,   # MDEF / 마·방
-    8832: 0.0,     # Default Skill cell
-    6293: 141.0,   # Preferred Skill cell
+    8832: 20.0,    # Default Skill: row SkillText x=38
+    6293: 161.0,   # Preferred Skill: row SkillText x=38 + 141
 }
 
 

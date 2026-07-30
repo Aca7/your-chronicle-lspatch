@@ -181,10 +181,12 @@ var labels = scene switch
     },
     "manifest" => new Dictionary<long, (string Old, string New)>(),
     "rect-manifest" => new Dictionary<long, (string Old, string New)>(),
-    _ => throw new ArgumentException("scene must be level0, level1, sharedassets0, sharedassets1, manifest, or rect-manifest"),
+    "int-manifest" => new Dictionary<long, (string Old, string New)>(),
+    _ => throw new ArgumentException("scene must be level0, level1, sharedassets0, sharedassets1, manifest, rect-manifest, or int-manifest"),
 };
 
 var rectPositions = new Dictionary<long, (float Old, float New)>();
+var intFields = new Dictionary<long, (int Offset, int Old, int New)>();
 
 if (args.Length == 4)
 {
@@ -203,8 +205,24 @@ if (args.Length == 4)
             rectPositions.Add(pathId, (oldValue, newValue));
         }
     }
+    else if (scene == "int-manifest")
+    {
+        foreach (var line in File.ReadLines(args[3]))
+        {
+            if (string.IsNullOrWhiteSpace(line))
+                continue;
+            var fields = line.Split('\t');
+            if (fields.Length != 4)
+                throw new InvalidDataException($"invalid int manifest line: {line}");
+            var pathId = long.Parse(fields[0], CultureInfo.InvariantCulture);
+            var offset = int.Parse(fields[1], CultureInfo.InvariantCulture);
+            var oldValue = int.Parse(fields[2], CultureInfo.InvariantCulture);
+            var newValue = int.Parse(fields[3], CultureInfo.InvariantCulture);
+            intFields.Add(pathId, (offset, oldValue, newValue));
+        }
+    }
     else if (scene != "manifest")
-        throw new ArgumentException("a manifest is only valid with scene=manifest or scene=rect-manifest");
+        throw new ArgumentException("a manifest is only valid with scene=manifest, scene=rect-manifest, or scene=int-manifest");
     else
     {
         foreach (var line in File.ReadLines(args[3]))
@@ -226,7 +244,32 @@ var manager = new AssetsManager();
 var instance = manager.LoadAssetsFile(input, false);
 var file = instance.file;
 var changed = 0;
-if (scene == "rect-manifest")
+if (scene == "int-manifest")
+{
+    foreach (var info in file.GetAssetsOfType(114))
+    {
+        if (!intFields.TryGetValue(info.PathId, out var field))
+            continue;
+
+        var reader = file.Reader;
+        reader.Position = info.GetAbsoluteByteOffset(file);
+        var raw = reader.ReadBytes(checked((int)info.ByteSize));
+        if (raw.Length < field.Offset + 4)
+            throw new InvalidDataException($"path {info.PathId} is too short for int field at {field.Offset}");
+
+        var oldValue = BinaryPrimitives.ReadInt32LittleEndian(raw.AsSpan(field.Offset, 4));
+        if (oldValue == field.New)
+            continue;
+        if (oldValue != field.Old)
+            throw new InvalidDataException($"path {info.PathId} offset {field.Offset} expected {field.Old}, found {oldValue}");
+
+        BinaryPrimitives.WriteInt32LittleEndian(raw.AsSpan(field.Offset, 4), field.New);
+        info.SetNewData(raw);
+        Console.WriteLine($"path={info.PathId} offset={field.Offset} {oldValue} -> {field.New}");
+        changed++;
+    }
+}
+else if (scene == "rect-manifest")
 {
     foreach (var info in file.GetAssetsOfType(224))
     {
