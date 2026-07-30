@@ -519,15 +519,15 @@ def patch_party_header_positions(environment) -> int:
     # positions, not screenshot pixels.
     mobile_status_headers = {
         7763: -100.0,  # Name
-        8860: 20.0,    # Level, pending measured cell-center correction
+        8860: 28.0,    # Level, measured against the rendered level-value cell
         # Mobile status cells are 47 units wide. Use equal 47-unit steps so
         # each header is centered in its cell, rather than following the
         # right-aligned numeric value inside that cell.
-        8364: 66.0,    # HP / 체력
-        9024: 113.0,   # PATK / 물·공
-        7064: 160.0,   # PDEF / 물·방
-        8615: 207.0,   # MATK / 마·공
-        8778: 254.0,   # MDEF / 마·방
+        8364: 56.0,    # HP / 체력
+        9024: 103.0,   # PATK / 물·공
+        7064: 150.0,   # PDEF / 물·방
+        8615: 197.0,   # MATK / 마·공
+        8778: 244.0,   # MDEF / 마·방
     }
     # Skill headers use a separate level1 parent and must not share the
     # general-stat header positions. These mobile values place DefaultSkill
