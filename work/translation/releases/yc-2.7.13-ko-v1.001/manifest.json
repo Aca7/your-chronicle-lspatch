@@ -1,27 +1,27 @@
 {
-  "release": "yc-2.7.13-ko-v1.001",
-  "status": "built-not-device-installed",
-  "created": "2026-07-30",
-  "package": "com.SamuraiGames.YourChronicle",
-  "base_version": "2.7.13",
-  "title_screen": "Your Chronicle",
-  "mobile_sneak_button": "잠입",
-  "signature": "new_local_test_key",
+  "release": "v1.001",
+  "game_version": "2.7.13",
+  "source_commit": "f21beca825efda4e02b28332dd4487cecd0fd4ab",
+  "source_release": "work/translation/releases/yc-2.7.13-ko-v1",
+  "changes": [
+    "main title: 유어 크로니클 -> Your Chronicle",
+    "mobile dungeon Sneak label: 은신 -> 잠입"
+  ],
+  "excluded": [
+    "party layout changes",
+    "PC layout changes",
+    "other translation changes"
+  ],
   "artifacts": {
-    "base_apk": {
-      "file": "your-chronicle-2.7.13-full-ko-signed.apk",
-      "sha256": "d366fbb93ad18a5b4f3363c97f5a1b2bd3cd8f14ed2fe2bf62962f236562fc59"
-    },
-    "arm64_split": {
-      "file": "split_config.arm64_v8a-ko-signed.apk",
-      "sha256": "c7f5cfcecafeca497cc48ce0b02a8f436dfa8058166439901329697c60de01e1"
-    }
+    "your-chronicle-2.7.13-full-ko-signed.apk": "eda4bf7f970f9e0c5d035921866598eb0bceba64238cf30c5b1e4087352b78aa",
+    "split_config.arm64_v8a-ko-signed.apk": "a2c9ef4d0090ab29aff3c0f1880253243b0cb25ae88ce189314a51c0680573df"
   },
-  "validation": [
-    "apksigner verification passed for base APK",
-    "apksigner verification passed for arm64 split",
-    "level0 contains Your Chronicle",
-    "Sneak workbook entry resolves to 잠입",
-    "adb device installation pending"
-  ]
+  "validation": {
+    "apksigner": true,
+    "adb_install_multiple": true,
+    "runtime_pid": true,
+    "top_resumed_activity": "com.SamuraiGames.YourChronicle/com.unity3d.player.UnityPlayerActivity",
+    "title_label": "Your Chronicle",
+    "sneak_label": "잠입"
+  }
 }
