@@ -1,0 +1,33 @@
+{
+  "release": "v1.002",
+  "game_version": "2.7.13",
+  "source_commit": "78bc7c0",
+  "source_release": "work/translation/releases/yc-2.7.13-ko-v1.001",
+  "changes": [
+    "main title: 유어 크로니클 -> Your Chronicle",
+    "mobile dungeon Sneak label: 은신 -> 잠입",
+    "mobile party DefaultSkill/PreferredSkill value text: horizontal center",
+    "mobile reserve skill values: vertical Middle and party-matched vertical boxes"
+  ],
+  "excluded": [
+    "party headers",
+    "General label",
+    "PC layout",
+    "other translation changes"
+  ],
+  "targets": {
+    "skill_value_components": [16252, 19357, 16255, 19360],
+    "reserve_vertical_rect_pairs": [[8754, 8751], [12961, 12958], [8806, 8803]]
+  },
+  "artifacts": {
+    "your-chronicle-2.7.13-full-ko-signed.apk": "fb25ae9f8bbbff1b3d15174eb7829850f3d4eb250e07aabd7b082e90b962177c",
+    "split_config.arm64_v8a-ko-signed.apk": "a2c9ef4d0090ab29aff3c0f1880253243b0cb25ae88ce189314a51c0680573df"
+  },
+  "validation": {
+    "apksigner_base_v1_v2_v3": true,
+    "adb_install_multiple": true,
+    "unity_runtime_pid": true,
+    "asset_field_verification": true,
+    "final_party_screen_visual_recheck": false
+  }
+}

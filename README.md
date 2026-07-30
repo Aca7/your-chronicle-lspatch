@@ -4,8 +4,8 @@
 
 ## 현재 기준판
 
-- 최신 추적 릴리스: `yc-2.7.13-ko-v1.001`
-- 릴리스 입력 APK: `work/translation/releases/yc-2.7.13-ko-v1.001/`
+- 최신 추적 릴리스: `yc-2.7.13-ko-v1.002`
+- 릴리스 입력 APK: `work/translation/releases/yc-2.7.13-ko-v1.002/`
 - 패키지: `com.SamuraiGames.YourChronicle`
 - 기준판 상태: 패드 설치 및 타이틀·게임 내부 화면 확인 완료
 
@@ -27,8 +27,8 @@
 
 ```sh
 adb install-multiple \
-  work/translation/releases/yc-2.7.13-ko-v1/your-chronicle-2.7.13-full-ko-signed.apk \
-  work/translation/releases/yc-2.7.13-ko-v1/split_config.arm64_v8a-ko-signed.apk
+  work/translation/releases/yc-2.7.13-ko-v1.002/your-chronicle-2.7.13-full-ko-signed.apk \
+  work/translation/releases/yc-2.7.13-ko-v1.002/split_config.arm64_v8a-ko-signed.apk
 ```
 
 기존 공식 앱과 서명이 다르면 기존 앱을 먼저 삭제해야 합니다. 세이브 데이터 보존 여부를 확인한 뒤 진행합니다.
