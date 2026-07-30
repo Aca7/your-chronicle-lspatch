@@ -1,4 +1,5 @@
 using System.Buffers.Binary;
+using System.Globalization;
 using System.Text;
 using AssetsTools.NET;
 using AssetsTools.NET.Extra;
@@ -179,24 +180,45 @@ var labels = scene switch
         [636] = ("Back", "뒤로"),
     },
     "manifest" => new Dictionary<long, (string Old, string New)>(),
-    _ => throw new ArgumentException("scene must be level0, level1, sharedassets0, sharedassets1, or manifest"),
+    "rect-manifest" => new Dictionary<long, (string Old, string New)>(),
+    _ => throw new ArgumentException("scene must be level0, level1, sharedassets0, sharedassets1, manifest, or rect-manifest"),
 };
+
+var rectPositions = new Dictionary<long, (float Old, float New)>();
 
 if (args.Length == 4)
 {
-    if (scene != "manifest")
-        throw new ArgumentException("a manifest is only valid with scene=manifest");
-    foreach (var line in File.ReadLines(args[3]))
+    if (scene == "rect-manifest")
     {
-        if (string.IsNullOrWhiteSpace(line))
-            continue;
-        var fields = line.Split('\t');
-        if (fields.Length != 3)
-            throw new InvalidDataException($"invalid manifest line: {line}");
-        var pathId = long.Parse(fields[0]);
-        var oldValue = Encoding.UTF8.GetString(Convert.FromBase64String(fields[1]));
-        var newValue = Encoding.UTF8.GetString(Convert.FromBase64String(fields[2]));
-        labels.Add(pathId, (oldValue, newValue));
+        foreach (var line in File.ReadLines(args[3]))
+        {
+            if (string.IsNullOrWhiteSpace(line))
+                continue;
+            var fields = line.Split('\t');
+            if (fields.Length != 3)
+                throw new InvalidDataException($"invalid rect manifest line: {line}");
+            var pathId = long.Parse(fields[0], CultureInfo.InvariantCulture);
+            var oldValue = float.Parse(fields[1], CultureInfo.InvariantCulture);
+            var newValue = float.Parse(fields[2], CultureInfo.InvariantCulture);
+            rectPositions.Add(pathId, (oldValue, newValue));
+        }
+    }
+    else if (scene != "manifest")
+        throw new ArgumentException("a manifest is only valid with scene=manifest or scene=rect-manifest");
+    else
+    {
+        foreach (var line in File.ReadLines(args[3]))
+        {
+            if (string.IsNullOrWhiteSpace(line))
+                continue;
+            var fields = line.Split('\t');
+            if (fields.Length != 3)
+                throw new InvalidDataException($"invalid manifest line: {line}");
+            var pathId = long.Parse(fields[0]);
+            var oldValue = Encoding.UTF8.GetString(Convert.FromBase64String(fields[1]));
+            var newValue = Encoding.UTF8.GetString(Convert.FromBase64String(fields[2]));
+            labels.Add(pathId, (oldValue, newValue));
+        }
     }
 }
 
@@ -204,40 +226,69 @@ var manager = new AssetsManager();
 var instance = manager.LoadAssetsFile(input, false);
 var file = instance.file;
 var changed = 0;
-foreach (var info in file.GetAssetsOfType(114))
+if (scene == "rect-manifest")
 {
-    if (!labels.TryGetValue(info.PathId, out var label))
-        continue;
+    foreach (var info in file.GetAssetsOfType(224))
+    {
+        if (!rectPositions.TryGetValue(info.PathId, out var position))
+            continue;
 
-    var reader = file.Reader;
-    reader.Position = info.GetAbsoluteByteOffset(file);
-    var raw = reader.ReadBytes(checked((int)info.ByteSize));
-    if (raw.Length < 92)
-        throw new InvalidDataException($"path {info.PathId} is too short for serialized text");
+        var reader = file.Reader;
+        reader.Position = info.GetAbsoluteByteOffset(file);
+        var raw = reader.ReadBytes(checked((int)info.ByteSize));
+        const int anchoredPositionXOffset = 84;
+        if (raw.Length < anchoredPositionXOffset + 4)
+            throw new InvalidDataException($"path {info.PathId} is too short for RectTransform");
 
-    var fieldOffset = 88;
-    var oldLength = BinaryPrimitives.ReadInt32LittleEndian(raw.AsSpan(fieldOffset, 4));
-    var oldEnd = checked(fieldOffset + 4 + oldLength);
-    if (oldLength < 0 || oldEnd > raw.Length)
-        throw new InvalidDataException($"path {info.PathId} has an invalid serialized string length");
+        var oldValue = BitConverter.Int32BitsToSingle(BinaryPrimitives.ReadInt32LittleEndian(raw.AsSpan(anchoredPositionXOffset, 4)));
+        if (Math.Abs(oldValue - position.New) < 0.0001f)
+            continue;
+        if (Math.Abs(oldValue - position.Old) >= 0.0001f)
+            throw new InvalidDataException($"path {info.PathId} expected x={position.Old.ToString(CultureInfo.InvariantCulture)}, found {oldValue.ToString(CultureInfo.InvariantCulture)}");
 
-    var oldValue = Encoding.UTF8.GetString(raw, fieldOffset + 4, oldLength);
-    if (oldValue == label.New)
-        continue;
-    if (oldValue != label.Old)
-        throw new InvalidDataException($"path {info.PathId} expected {label.Old}, found {oldValue}");
+        BinaryPrimitives.WriteInt32LittleEndian(raw.AsSpan(anchoredPositionXOffset, 4), BitConverter.SingleToInt32Bits(position.New));
+        info.SetNewData(raw);
+        Console.WriteLine($"path={info.PathId} x={oldValue.ToString(CultureInfo.InvariantCulture)} -> {position.New.ToString(CultureInfo.InvariantCulture)}");
+        changed++;
+    }
+}
+else
+{
+    foreach (var info in file.GetAssetsOfType(114))
+    {
+        if (!labels.TryGetValue(info.PathId, out var label))
+            continue;
 
-    var encoded = Encoding.UTF8.GetBytes(label.New);
-    var oldPaddedEnd = checked((oldEnd + 3) & ~3);
-    var newPaddedEnd = checked(((fieldOffset + 4 + encoded.Length) + 3) & ~3);
-    var patched = new byte[raw.Length - (oldPaddedEnd - (fieldOffset + 4)) + (newPaddedEnd - (fieldOffset + 4))];
-    Buffer.BlockCopy(raw, 0, patched, 0, fieldOffset);
-    BinaryPrimitives.WriteInt32LittleEndian(patched.AsSpan(fieldOffset, 4), encoded.Length);
-    Buffer.BlockCopy(encoded, 0, patched, fieldOffset + 4, encoded.Length);
-    Buffer.BlockCopy(raw, oldPaddedEnd, patched, newPaddedEnd, raw.Length - oldPaddedEnd);
-    info.SetNewData(patched);
-    Console.WriteLine($"path={info.PathId} {oldValue} -> {label.New}");
-    changed++;
+        var reader = file.Reader;
+        reader.Position = info.GetAbsoluteByteOffset(file);
+        var raw = reader.ReadBytes(checked((int)info.ByteSize));
+        if (raw.Length < 92)
+            throw new InvalidDataException($"path {info.PathId} is too short for serialized text");
+
+        var fieldOffset = 88;
+        var oldLength = BinaryPrimitives.ReadInt32LittleEndian(raw.AsSpan(fieldOffset, 4));
+        var oldEnd = checked(fieldOffset + 4 + oldLength);
+        if (oldLength < 0 || oldEnd > raw.Length)
+            throw new InvalidDataException($"path {info.PathId} has an invalid serialized string length");
+
+        var oldValue = Encoding.UTF8.GetString(raw, fieldOffset + 4, oldLength);
+        if (oldValue == label.New)
+            continue;
+        if (oldValue != label.Old)
+            throw new InvalidDataException($"path {info.PathId} expected {label.Old}, found {oldValue}");
+
+        var encoded = Encoding.UTF8.GetBytes(label.New);
+        var oldPaddedEnd = checked((oldEnd + 3) & ~3);
+        var newPaddedEnd = checked(((fieldOffset + 4 + encoded.Length) + 3) & ~3);
+        var patched = new byte[raw.Length - (oldPaddedEnd - (fieldOffset + 4)) + (newPaddedEnd - (fieldOffset + 4))];
+        Buffer.BlockCopy(raw, 0, patched, 0, fieldOffset);
+        BinaryPrimitives.WriteInt32LittleEndian(patched.AsSpan(fieldOffset, 4), encoded.Length);
+        Buffer.BlockCopy(encoded, 0, patched, fieldOffset + 4, encoded.Length);
+        Buffer.BlockCopy(raw, oldPaddedEnd, patched, newPaddedEnd, raw.Length - oldPaddedEnd);
+        info.SetNewData(patched);
+        Console.WriteLine($"path={info.PathId} {oldValue} -> {label.New}");
+        changed++;
+    }
 }
 
 if (changed == 0)
