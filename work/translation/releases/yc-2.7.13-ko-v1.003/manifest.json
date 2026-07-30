@@ -1,0 +1,34 @@
+{
+  "release": "v1.003",
+  "game_version": "2.7.13",
+  "source_commit": "16f5fa9",
+  "source_release": "work/translation/releases/yc-2.7.13-ko-v1.002",
+  "changes": [
+    "mobile status header: 물리 공격 -> 물공",
+    "mobile status header: 물리 방어 -> 물방",
+    "mobile status header: 마법 공격 -> 마공",
+    "mobile status header: 마법 방어 -> 마방",
+    "mobile status header TMP font size, base size, and line spacing matched to Name"
+  ],
+  "excluded": [
+    "header positions",
+    "skill value alignment",
+    "PC template",
+    "other UI"
+  ],
+  "targets": {
+    "mobile_header_game_objects": [2827, 2570, 2630, 2916],
+    "name_reference_game_object": 1745
+  },
+  "artifacts": {
+    "your-chronicle-2.7.13-full-ko-signed.apk": "8bcc1eab3eebe689c6637a2ce7a1cada62a68f89a8f809589b0f633aaf86a534",
+    "split_config.arm64_v8a-ko-signed.apk": "a2c9ef4d0090ab29aff3c0f1880253243b0cb25ae88ce189314a51c0680573df"
+  },
+  "validation": {
+    "apksigner_base_v1_v2_v3": true,
+    "adb_install_multiple": true,
+    "unity_runtime_pid": true,
+    "mobile_header_fields_verified": true,
+    "device_screen_confirmed_by_user": true
+  }
+}
