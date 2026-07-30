@@ -39,13 +39,12 @@ def main() -> None:
     )
 
     environment = UnityPy.load(str(SOURCE))
-    # Both the desktop and mobile party prefabs are present. Patch both because
-    # Unity selects between them at runtime depending on the device layout.
-    # These four component IDs were identified from the two AllyParty prefabs;
-    # addressing them directly avoids parsing every MonoBehaviour in the file.
+    # This release targets the mobile layout. Keep the PC/regular prefabs
+    # untouched; these components belong to MobileTemplate AllyParty and
+    # MobileTemplate AllyReserve.
     target_components = [
-        16252, 16253, 19357, 19358,  # AllyParty, mobile and regular
-        16254, 16255, 19359, 19360,  # AllyReserve, regular and mobile
+        16252, 19357,  # MobileTemplate AllyParty
+        16255, 19360,  # MobileTemplate AllyReserve
     ]
     changed = 0
     for path_id in target_components:
@@ -66,9 +65,7 @@ def main() -> None:
     # Copy only the reserve-side fields; do not change text, font references,
     # or any AllyParty object.
     reserve_style_pairs = {
-        16254: 16253,  # regular DefaultSkill
         16255: 16252,  # mobile DefaultSkill
-        19359: 19358,  # regular PreferredSkill
         19360: 19357,  # mobile PreferredSkill
     }
     style_fields_changed = 0

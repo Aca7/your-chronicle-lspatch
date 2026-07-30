@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Freshly rebuild v1.001 from the tracked v1 release APK."""
+"""Freshly rebuild from the latest tracked release using the current code tree."""
 
 from __future__ import annotations
 
@@ -13,14 +13,14 @@ from pathlib import Path
 TOOLS = Path(__file__).resolve().parent
 WORKSPACE = TOOLS.parents[1]
 BASE_APK = Path(os.environ.get(
-    "YC_V1_BASE_APK",
-    str(WORKSPACE / "work/translation/releases/yc-2.7.13-ko-v1/your-chronicle-2.7.13-full-ko-signed.apk"),
+    "YC_CURRENT_BASE_APK",
+    str(WORKSPACE / "work/translation/releases/yc-2.7.13-ko-v1.001/your-chronicle-2.7.13-full-ko-signed.apk"),
 ))
 SPLIT_APK = Path(os.environ.get(
-    "YC_V1_SPLIT_APK",
-    str(WORKSPACE / "work/translation/releases/yc-2.7.13-ko-v1/split_config.arm64_v8a-ko-signed.apk"),
+    "YC_CURRENT_SPLIT_APK",
+    str(WORKSPACE / "work/translation/releases/yc-2.7.13-ko-v1.001/split_config.arm64_v8a-ko-signed.apk"),
 ))
-REBUILD_ROOT = Path(os.environ.get("YC_V1001_REBUILD_ROOT", "/private/tmp/your-chronicle-v1001-fresh"))
+REBUILD_ROOT = Path(os.environ.get("YC_CURRENT_REBUILD_ROOT", "/private/tmp/your-chronicle-current-fresh"))
 BUILD_ROOT = REBUILD_ROOT / "build"
 
 
@@ -46,7 +46,7 @@ def merge_parts(data_root: Path, stem: str, output: Path) -> None:
 def main() -> None:
     for path in (BASE_APK, SPLIT_APK):
         if not path.exists():
-            raise SystemExit(f"missing v1 baseline artifact: {path}")
+            raise SystemExit(f"missing current release artifact: {path}")
     if REBUILD_ROOT.exists():
         raise SystemExit(f"rebuild directory already exists: {REBUILD_ROOT}")
 
@@ -98,7 +98,7 @@ def main() -> None:
         "YC_METADATA_PATH": str(data_root / "Managed/Metadata/global-metadata.dat"),
     })
     run([python, str(TOOLS / "build_full_translation_apk.py")], env=build_env)
-    print(f"fresh v1.001 build root: {BUILD_ROOT}")
+    print(f"fresh current-source build root: {BUILD_ROOT}")
 
 
 if __name__ == "__main__":

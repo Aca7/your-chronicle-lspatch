@@ -454,7 +454,7 @@ def patch_file(environment, output: Path, save: bool = True) -> tuple[int, list[
 
 
 def patch_party_header_layout(environment) -> int:
-    """Keep the four long party stat headers on one line in their narrow cells."""
+    """Keep the mobile party stat headers compact and on one line."""
     generator = TypeTreeGenerator("6000.0.58f2", generator="AssetsTools")
     generator.load_il2cpp(IL2CPP_PATH.read_bytes(), METADATA_PATH.read_bytes())
     nodes = generator.get_nodes("Unity.TextMeshPro", "TMPro.TextMeshProUGUI")
@@ -465,10 +465,11 @@ def patch_party_header_layout(environment) -> int:
     # These are the PartyLabelCanvas headers in level1. The row prefab and all
     # other screens are intentionally left untouched.
     header_objects = {
-        2827: "물리\n공격",
-        2570: "물리\n방어",
-        2630: "마법\n공격",
-        2916: "마법\n방어",
+        2639: "체력",
+        2827: "물·공",
+        2570: "물·방",
+        2630: "마·공",
+        2916: "마·방",
     }
     changed = 0
     objects = {reader.path_id: reader for reader in environment.objects}
@@ -482,7 +483,13 @@ def patch_party_header_layout(environment) -> int:
                 data = component.parse_as_dict(node=node, check_read=False)
             except Exception:
                 continue
-            if data.get("m_text") not in {"PATK", "PDEF", "MATK", "MDEF", "물리 공격", "물리 방어", "마법 공격", "마법 방어", "물리\n공격", "물리\n방어", "마법\n공격", "마법\n방어"}:
+            if data.get("m_text") not in {
+                "HP", "체력",
+                "PATK", "PDEF", "MATK", "MDEF",
+                "물리 공격", "물리 방어", "마법 공격", "마법 방어",
+                "물리\n공격", "물리\n방어", "마법\n공격", "마법\n방어",
+                "물·공", "물·방", "마·공", "마·방",
+            }:
                 continue
             data["m_text"] = header_objects[game_object_id]
             data["m_enableAutoSizing"] = 0
@@ -500,26 +507,33 @@ def patch_party_header_layout(environment) -> int:
 
 
 def patch_party_header_positions(environment) -> int:
-    """Align the static headers with the PC party-row cell centers."""
-    # The PC and mobile rows use different prefabs and different status-cell
-    # widths. These headers belong to the PC party screen: its row status
-    # cells are 40 units wide, with Level starting at 0 and HP at 80. The
-    # header parent is offset by -20 units relative to the row parent, so the
-    # matching status-header positions are 20, 100, 140, ... . The PC
-    # screenshot also needs the Name header nudged right by 20 units. Keep
-    # the equipped-skill header at its currently aligned position; only the
-    # default-skill header is brought back over the PC default-skill column.
-    target_positions = {
-        7763: -80.0,  # Name -> small right shift in the PC header
-        8860: 20.0,   # Level -> PC row Level cell
-        8364: 100.0,  # HP -> PC row HP cell
-        9024: 140.0,  # PATK -> PC row PATK cell
-        7064: 180.0,  # PDEF -> PC row PDEF cell
-        8615: 220.0,  # MATK -> PC row MATK cell
-        8778: 260.0,  # MDEF -> PC row MDEF cell
-        8832: 20.0,   # Default Skill -> PC default-skill cell
-        6293: 214.0,  # Preferred Skill -> party/reserve equipped-skill cell
+    """Align static headers with the mobile party-row cell centers."""
+    # The mobile headers use the current mobile row geometry. Name and Level
+    # share one background, so Level is placed from
+    # the virtual boundary immediately before the rendered level value. The
+    # header parent is offset from the row parent; these are header-local
+    # positions, not screenshot pixels.
+    mobile_status_headers = {
+        7763: -100.0,  # Name
+        8860: 20.0,    # Level, after the virtual Name/Level boundary
+        # Mobile status cells are 47 units wide. Use equal 47-unit steps so
+        # each header is centered in its cell, rather than following the
+        # right-aligned numeric value inside that cell.
+        8364: 66.0,    # HP / 체력
+        9024: 113.0,   # PATK / 물·공
+        7064: 160.0,   # PDEF / 물·방
+        8615: 207.0,   # MATK / 마·공
+        8778: 254.0,   # MDEF / 마·방
     }
+    # Skill headers use a separate level1 parent and must not share the
+    # general-stat header positions. These mobile values place DefaultSkill
+    # and PreferredSkill over the corresponding runtime cells.
+    mobile_skill_headers = {
+        6170: -100.0,  # Name
+        8832: 98.0,    # Default Skill
+        6293: 214.0,   # Preferred Skill
+    }
+    target_positions = {**mobile_status_headers, **mobile_skill_headers}
     objects = {reader.path_id: reader for reader in environment.objects}
     changed = 0
     for path_id, x_position in target_positions.items():

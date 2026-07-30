@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Apply the v1.001 text correction to a freshly extracted v1 baseline."""
+"""Apply current text corrections to a freshly extracted latest release."""
 
 from __future__ import annotations
 
@@ -63,8 +63,9 @@ def main() -> None:
     matches = [row for row in table[1:] if len(row) > id_index and row[id_index] == "Sneak"]
     if len(matches) != 1:
         raise RuntimeError(f"expected one Sneak row, found {len(matches)}")
-    if matches[0][target_index] != "은신":
-        raise RuntimeError(f"unexpected v1 Sneak value: {matches[0][target_index]!r}")
+    if matches[0][target_index] not in {"은신", "잠입"}:
+        raise RuntimeError(f"unexpected current Sneak value: {matches[0][target_index]!r}")
+    previous = matches[0][target_index]
     matches[0][target_index] = "잠입"
 
     buffer = io.StringIO()
@@ -80,7 +81,7 @@ def main() -> None:
             saved.rename(target)
     if not target.exists():
         raise RuntimeError(f"patched asset was not written: {target}")
-    print(f"patched Other_Name Sneak: 은신 -> 잠입 ({target})")
+    print(f"patched Other_Name Sneak: {previous} -> 잠입 ({target})")
 
 
 if __name__ == "__main__":
