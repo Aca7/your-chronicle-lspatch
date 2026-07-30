@@ -30,9 +30,9 @@ TARGET_IDS = {
     9195,  # Picture Menu
     9319,  # Pride Menu
     9414,  # Shop Menu
-    9518,  # Party
+    # 9518,  # Party — preserve final-release left alignment
     9523,  # Skill List
-    9524,  # Party (skill screen)
+    # 9524,  # Party (skill screen) — preserve final-release left alignment
     9528,  # Status Name
     9584,  # Skill
     9602,  # Shop Menu
