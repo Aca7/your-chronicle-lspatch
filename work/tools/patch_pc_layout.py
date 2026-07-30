@@ -25,6 +25,7 @@ TARGET_POSITIONS = {
     7064: 180.0,   # PDEF / 물·방
     8615: 220.0,   # MATK / 마·공
     8778: 260.0,   # MDEF / 마·방
+    6170: -100.0,  # Skill-screen Name
     8832: 20.0,    # Default Skill: row SkillText x=38
     6293: 161.0,   # Preferred Skill: row SkillText x=38 + 141
 }
