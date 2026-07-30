@@ -1,0 +1,176 @@
+#!/usr/bin/env python3
+"""Apply the current Korean workbook to a PC Unity installation's TextAssets.
+
+PC stores the translation tables directly in resources.assets and the two
+sharedassets files. This tool edits those current files in place through a
+fresh output directory; it never copies Android asset payloads or metadata.
+"""
+
+from __future__ import annotations
+
+import argparse
+import base64
+import csv
+import shutil
+from collections import defaultdict
+from pathlib import Path
+
+import UnityPy
+
+TOOLS = Path(__file__).resolve().parent
+WORKSPACE = TOOLS.parents[1]
+DEFAULT_WORKBOOK = WORKSPACE / "work/translation/translation_workbook.apply-ko.csv"
+ASSET_NAMES = ("resources.assets", "sharedassets0.assets", "sharedassets1.assets")
+# The release workbook predates the final terminology decision for this UI
+# action. Keep the explicit current patch here so PC builds receive the same
+# approved label as the latest mobile release.
+SPECIAL_OVERRIDES = {
+    ("[Translation]Other_Name", "Sneak", "name"): "잠입",
+}
+
+import sys
+
+sys.path.insert(0, str(TOOLS))
+from build_multilang_translation_csv import language_groups  # noqa: E402
+from translate_csv_keyrouter import MARKUP_PATTERN  # noqa: E402
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("input_root", type=Path, help="current PC *_Data directory")
+    parser.add_argument("output_root", type=Path, help="fresh output directory")
+    parser.add_argument("--workbook", type=Path, default=DEFAULT_WORKBOOK)
+    return parser.parse_args()
+
+
+def target_name(source_file: str) -> str:
+    stem = Path(source_file).stem
+    if source_file.startswith("translation/"):
+        return "[Translation]" + (stem.removeprefix("Translation_") if stem.startswith("Translation_") else stem)
+    return stem
+
+
+def decode_text_asset(name: str, script: str) -> tuple[str, bytes | None]:
+    if not name.startswith("[Translation]"):
+        return script, None
+    encoded = base64.b64decode(script.encode("ascii"), validate=True)
+    header = b"id,US na"
+    if len(encoded) < len(header):
+        raise RuntimeError(f"encoded TextAsset is too short: {name}")
+    key = bytes(encoded[index] ^ value for index, value in enumerate(header))
+    plain = bytes(value ^ key[index % len(key)] for index, value in enumerate(encoded))
+    return plain.decode("utf-8-sig"), key
+
+
+def encode_text_asset(plain: str, key: bytes | None, name: str) -> str:
+    if key is None:
+        return plain
+    raw = plain.encode("utf-8")
+    encoded = bytes(value ^ key[index % len(key)] for index, value in enumerate(raw))
+    return base64.b64encode(encoded).decode("ascii")
+
+
+def rewrite_csv(text: str, edits: list[dict[str, str]], source_file: str) -> tuple[str, int]:
+    table = list(csv.reader(text.splitlines()))
+    if not table:
+        raise RuntimeError(f"empty TextAsset for {source_file}")
+    headers = table[0]
+    groups, _ = language_groups(headers)
+    changed = 0
+    for edit in edits:
+        value = edit.get("ko", "")
+        if not value.strip():
+            continue
+        row_index = int(edit["row_number"]) - 1
+        if row_index < 0 or row_index >= len(table):
+            raise RuntimeError(f"row outside PC TextAsset: {source_file}:{edit['row_number']}")
+        group = groups.get(edit["field"])
+        if not group:
+            raise RuntimeError(f"field not found in PC TextAsset: {source_file}:{edit['field']}")
+        target_header = next((group[language] for language in ("zh", "en", "ja") if language in group), None)
+        if target_header is None or target_header not in headers:
+            raise RuntimeError(f"no usable target language column: {source_file}:{edit['field']}")
+        target_index = headers.index(target_header)
+        original = table[row_index][target_index] if target_index < len(table[row_index]) else ""
+        if MARKUP_PATTERN.search(original) and not MARKUP_PATTERN.search(value):
+            raise RuntimeError(f"markup would be dropped: {source_file}:{edit['row_number']}:{edit['field']}")
+        while len(table[row_index]) <= target_index:
+            table[row_index].append("")
+        override = SPECIAL_OVERRIDES.get((target_name(source_file), edit.get("key", ""), edit["field"]))
+        table[row_index][target_index] = override if override is not None else value
+        changed += 1
+
+    from io import StringIO
+
+    output = StringIO()
+    csv.writer(output, lineterminator="\n").writerows(table)
+    return output.getvalue(), changed
+
+
+def main() -> None:
+    args = parse_args()
+    if not args.input_root.is_dir():
+        raise SystemExit(f"PC data directory not found: {args.input_root}")
+    if not args.workbook.is_file():
+        raise SystemExit(f"workbook not found: {args.workbook}")
+    if args.output_root.exists():
+        raise SystemExit(f"refusing to overwrite output: {args.output_root}")
+
+    edits_by_source: dict[str, list[dict[str, str]]] = defaultdict(list)
+    with args.workbook.open(encoding="utf-8-sig", newline="") as handle:
+        for row in csv.DictReader(handle):
+            edits_by_source[row["source_file"]].append(row)
+
+    environments: dict[str, UnityPy.Environment] = {}
+    readers: dict[str, dict[str, object]] = {}
+    source_text: dict[str, tuple[str, str, bytes | None, object]] = {}
+    for asset_name in ASSET_NAMES:
+        source = args.input_root / asset_name
+        if not source.is_file():
+            raise SystemExit(f"required PC asset not found: {source}")
+        environment = UnityPy.load(str(source))
+        environments[asset_name] = environment
+        readers[asset_name] = {}
+        for reader in environment.objects:
+            if reader.type.name != "TextAsset":
+                continue
+            name = str(reader.peek_name())
+            asset = reader.read()
+            text, key = decode_text_asset(name, str(asset.m_Script))
+            source_text[name] = (asset_name, text, key, reader)
+            readers[asset_name][name] = reader
+
+    changed_by_asset: dict[str, int] = defaultdict(int)
+    for source_file, edits in sorted(edits_by_source.items()):
+        name = target_name(source_file)
+        if name not in source_text:
+            raise RuntimeError(f"workbook source has no matching PC TextAsset: {source_file} -> {name}")
+        asset_name, text, key, reader = source_text[name]
+        rewritten, changed = rewrite_csv(text, edits, source_file)
+        if changed == 0:
+            continue
+        asset = reader.read()
+        asset.m_Script = encode_text_asset(rewritten, key, name)
+        asset.save()
+        changed_by_asset[asset_name] += changed
+
+    args.output_root.mkdir(parents=True)
+    for asset_name, environment in environments.items():
+        environment.save(out_path=str(args.output_root))
+        generated = args.output_root / asset_name
+        if not generated.exists():
+            candidates = list(args.output_root.glob(f"{asset_name}*"))
+            if len(candidates) != 1:
+                raise RuntimeError(f"could not locate generated {asset_name}: {candidates}")
+            candidates[0].rename(generated)
+
+        for sidecar in args.input_root.glob(f"{asset_name}.resS"):
+            shutil.copy2(sidecar, args.output_root / sidecar.name)
+
+    for asset_name in ASSET_NAMES:
+        print(f"patched {asset_name}: {changed_by_asset.get(asset_name, 0)} fields")
+    print(f"output: {args.output_root}")
+
+
+if __name__ == "__main__":
+    main()
