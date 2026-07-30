@@ -30,9 +30,9 @@
 
 ## 설치
 
-### PC판
+### Steam PC판
 
-PC판은 GitHub Release의 `your-chronicle-pc-ko-final-20260730.zip`을 내려받아 Steam 게임 설치 폴더에 그대로 압축 해제합니다. 압축파일 안의 `YourChronicle_Data/level1`이 기존 파일을 교체하면 설치가 끝납니다. 자세한 내용은 [PC 배포 안내](docs/PC_RELEASE.md)를 참고합니다.
+Steam PC 한패는 GitHub Release의 `your-chronicle-pc-ko-final-20260730.zip`을 내려받아 게임 설치 폴더에 그대로 압축 해제합니다. 자세한 내용은 [PC 배포 안내](docs/PC_RELEASE.md)를 참고합니다.
 
 원본 앱을 유지한 채 설치하려면 단일 APK 병행 설치판을 사용합니다.
 
