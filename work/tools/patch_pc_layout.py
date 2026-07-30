@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Restore the committed PC party header positions in the current level1."""
+"""Apply the verified current PC party header positions to level1."""
 
 from __future__ import annotations
 
@@ -14,8 +14,9 @@ import UnityPy
 TOOLS = Path(__file__).resolve().parent
 ASSET_TOOL = TOOLS / "pc_scene_labels_assets_tools" / "pc_scene_labels_assets_tools.csproj"
 
-# Values restored from commit 260c899, the last committed PC layout before
-# the later mobile-layout work. These are RectTransform path IDs in level1.
+# These RectTransform path IDs are from the current PC level1 structure. The
+# skill header cells remain at x=0 and x=141; they must not use the old mobile
+# or mixed-layout offsets from earlier experiments.
 TARGET_POSITIONS = {
     7763: -80.0,   # Name
     8860: 20.0,    # Level
@@ -24,8 +25,8 @@ TARGET_POSITIONS = {
     7064: 180.0,   # PDEF / 물·방
     8615: 220.0,   # MATK / 마·공
     8778: 260.0,   # MDEF / 마·방
-    8832: 20.0,    # Default Skill
-    6293: 214.0,   # Preferred Skill
+    8832: 0.0,     # Default Skill cell
+    6293: 141.0,   # Preferred Skill cell
 }
 
 
