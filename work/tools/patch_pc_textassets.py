@@ -28,6 +28,13 @@ ASSET_NAMES = ("resources.assets", "sharedassets0.assets", "sharedassets1.assets
 # approved label as the latest mobile release.
 SPECIAL_OVERRIDES = {
     ("[Translation]Other_Name", "Sneak", "name"): "잠입",
+    # Party/status headers are populated from this runtime table after the
+    # prefab TextMeshPro labels are instantiated.
+    ("[Translation]Status_Name", "maxHp", "name"): "HP",
+    ("[Translation]Status_Name", "attack", "name"): "물·공",
+    ("[Translation]Status_Name", "m_attack", "name"): "마·공",
+    ("[Translation]Status_Name", "defense", "name"): "물·방",
+    ("[Translation]Status_Name", "m_defense", "name"): "마·방",
 }
 
 import sys
