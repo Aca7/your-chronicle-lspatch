@@ -18,7 +18,7 @@ ASSET_TOOL = TOOLS / "pc_scene_labels_assets_tools" / "pc_scene_labels_assets_to
 # target values are calculated from the current PC row template: its row
 # parents begin 20 units to the right of the static header parents.
 TARGET_POSITIONS = {
-    7763: 64.0,    # Name: row Name x=82 minus header-parent delta 18
+    7763: -100.0,  # Name: preserve the final-release PC column order
     8860: 20.0,    # Level
     8364: 100.0,   # HP
     9024: 140.0,   # PATK / 물·공
