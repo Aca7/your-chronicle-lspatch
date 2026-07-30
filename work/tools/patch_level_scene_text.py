@@ -13,14 +13,26 @@ from UnityPy.helpers.TypeTreeNode import TypeTreeNode
 
 
 WORKSPACE = Path(__file__).resolve().parents[2]
-DATA_ROOT = WORKSPACE / "work/your-chronicle-apk/base-extracted/assets/bin/Data"
-ANALYSIS_ROOT = WORKSPACE / "work/your-chronicle-analysis"
+DATA_ROOT = Path(os.environ.get(
+    "YC_DATA_ROOT",
+    str(WORKSPACE / "work/your-chronicle-apk/base-extracted/assets/bin/Data"),
+))
+ANALYSIS_ROOT = Path(os.environ.get(
+    "YC_ANALYSIS_ROOT",
+    str(WORKSPACE / "work/your-chronicle-analysis"),
+))
 OUTPUT_ROOT = Path(os.environ.get(
     "YC_LEVEL_SCENE_OUTPUT_ROOT",
     str(WORKSPACE / "work/translation/level-scene-patched/data"),
 ))
-IL2CPP_PATH = WORKSPACE / "work/your-chronicle-apk/split-extracted/lib/arm64-v8a/libil2cpp.so"
-METADATA_PATH = WORKSPACE / "work/your-chronicle-apk/base-extracted/assets/bin/Data/Managed/Metadata/global-metadata.dat"
+IL2CPP_PATH = Path(os.environ.get(
+    "YC_IL2CPP_PATH",
+    str(WORKSPACE / "work/your-chronicle-apk/split-extracted/lib/arm64-v8a/libil2cpp.so"),
+))
+METADATA_PATH = Path(os.environ.get(
+    "YC_METADATA_PATH",
+    str(WORKSPACE / "work/your-chronicle-apk/base-extracted/assets/bin/Data/Managed/Metadata/global-metadata.dat"),
+))
 
 
 # These are fixed UI labels in the scenes. Text populated from the translation
@@ -38,6 +50,7 @@ KO = {
     "click (tap) to start": "클릭(탭)하여 시작",
     # Keep the game title in its original English on the main title screen.
     "Your Chronicle": "Your Chronicle",
+    "유어 크로니클": "Your Chronicle",
     '<link="https://discord.gg/wkD59z4">Discord link</link>': '<link="https://discord.gg/wkD59z4">디스코드 링크</link>',
     "Beta": "베타",
     "Layout": "레이아웃",

@@ -20,8 +20,14 @@ OUTPUT = Path(os.environ.get(
     "YC_SHARED1_OUTPUT",
     str(WORKSPACE / "work/translation/sharedassets1-skill-centered/sharedassets1.assets"),
 ))
-IL2CPP_PATH = WORKSPACE / "work/your-chronicle-apk/split-extracted/lib/arm64-v8a/libil2cpp.so"
-METADATA_PATH = WORKSPACE / "work/your-chronicle-apk/base-extracted/assets/bin/Data/Managed/Metadata/global-metadata.dat"
+IL2CPP_PATH = Path(os.environ.get(
+    "YC_IL2CPP_PATH",
+    str(WORKSPACE / "work/your-chronicle-apk/split-extracted/lib/arm64-v8a/libil2cpp.so"),
+))
+METADATA_PATH = Path(os.environ.get(
+    "YC_METADATA_PATH",
+    str(WORKSPACE / "work/your-chronicle-apk/base-extracted/assets/bin/Data/Managed/Metadata/global-metadata.dat"),
+))
 
 
 def main() -> None:
@@ -81,6 +87,17 @@ def main() -> None:
         reserve_reader.save_typetree(reserve, nodes=node)
         style_fields_changed += 1
 
+    # The General skill tab is instantiated from this shared template.  The
+    # translation table already contains "일반", but this template's default
+    # TMP text was still the placeholder "Tab" and the runtime exposed it as
+    # General on the party skill screen.
+    general_label_reader = next(item for item in environment.objects if item.path_id == 18723)
+    general_label = general_label_reader.parse_as_dict(node=node, check_read=True)
+    if general_label.get("m_text") not in {"Tab", "General", "일반"}:
+        raise RuntimeError(f"unexpected General label template text: {general_label.get('m_text')!r}")
+    general_label["m_text"] = "일반"
+    general_label_reader.save_typetree(general_label, nodes=node)
+
     objects = {reader.path_id: reader for reader in environment.objects}
     # AllyReserve's mobile text hierarchy has a compressed vertical box.  Copy
     # only the vertical RectTransform fields from the matching AllyParty
@@ -109,6 +126,7 @@ def main() -> None:
         generated.replace(OUTPUT)
     print(f"centered skill text components: {changed}")
     print(f"matched reserve TMP style fields: {style_fields_changed}")
+    print("patched General skill tab text: 일반")
     print(f"matched reserve vertical rects: {vertical_rects_changed}")
     print(f"output: {OUTPUT}")
 
