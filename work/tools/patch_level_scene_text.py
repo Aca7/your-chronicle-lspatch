@@ -487,18 +487,24 @@ def patch_party_header_layout(environment) -> int:
 
 
 def patch_party_header_positions(environment) -> int:
-    """Align header columns with the dynamically-instantiated party rows."""
-    # These values are calibrated against the rendered party-row cell centers,
-    # not the prefab's local coordinates. The runtime layout expands the row
-    # cells, so a uniform offset is insufficient here. Name is unchanged.
+    """Align the static headers with the PC party-row cell centers."""
+    # The PC and mobile rows use different prefabs and different status-cell
+    # widths. These headers belong to the PC party screen: its row status
+    # cells are 40 units wide, with Level starting at 0 and HP at 80. The
+    # header parent is offset by -20 units relative to the row parent, so the
+    # matching status-header positions are 20, 100, 140, ... . The PC
+    # screenshot also needs the Name header nudged right by 20 units. Keep
+    # the equipped-skill header at its currently aligned position; only the
+    # default-skill header is brought back over the PC default-skill column.
     target_positions = {
-        8860: 29.0,   # Level -> Lv19/19
-        8364: 66.0,   # HP -> 32.2
-        9024: 115.0,  # PATK -> 55.2
-        7064: 163.0,  # PDEF -> 46.6
-        8615: 215.0,  # MATK -> 33.0
-        8778: 256.0,  # MDEF -> 34.2
-        8832: 98.0,   # Default Skill -> party/reserve default-skill cell
+        7763: -80.0,  # Name -> small right shift in the PC header
+        8860: 20.0,   # Level -> PC row Level cell
+        8364: 100.0,  # HP -> PC row HP cell
+        9024: 140.0,  # PATK -> PC row PATK cell
+        7064: 180.0,  # PDEF -> PC row PDEF cell
+        8615: 220.0,  # MATK -> PC row MATK cell
+        8778: 260.0,  # MDEF -> PC row MDEF cell
+        8832: 20.0,   # Default Skill -> PC default-skill cell
         6293: 214.0,  # Preferred Skill -> party/reserve equipped-skill cell
     }
     objects = {reader.path_id: reader for reader in environment.objects}
