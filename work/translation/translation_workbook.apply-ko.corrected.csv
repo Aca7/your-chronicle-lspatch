@@ -10216,7 +10216,7 @@ translation/Translation_Other_Name.csv,translation,360,LanguageSetting,name,Lang
 translation/Translation_Other_Name.csv,translation,361,Cloud_Save,name,Cloud Save,クラウドセーブ,云存档,클라우드 저장,"{""id"":""Cloud_Save""}"
 translation/Translation_Other_Name.csv,translation,362,MobileModeSetting,name,Layout,レイアウト,界面,레이아웃,"{""id"":""MobileModeSetting""}"
 translation/Translation_Other_Name.csv,translation,363,UseAll,name,Use All,全て使う,全部使用,모두 사용,"{""id"":""UseAll""}"
-translation/Translation_Other_Name.csv,translation,364,Sneak,name,Sneak,潜入,渗透,은신,"{""id"":""Sneak""}"
+translation/Translation_Other_Name.csv,translation,364,Sneak,name,Sneak,潜入,渗透,잠입,"{""id"":""Sneak""}"
 translation/Translation_Other_Name.csv,translation,365,Log,name,Log,ログ,日志,로그,"{""id"":""Log""}"
 translation/Translation_Other_Name.csv,translation,366,ObtainedAllyNpcA2,name,Norn joins your party.,ノルンを仲間にする,诺恩加入了你的队伍。,노른이 파티에 합류합니다.,"{""id"":""ObtainedAllyNpcA2""}"
 translation/Translation_Other_Name.csv,translation,367,assign_to_other_queue_always,name,Other Queue,その他キュー,总是分配到其他队列,기타 대기열,"{""id"":""assign_to_other_queue_always""}"

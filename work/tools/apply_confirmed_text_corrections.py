@@ -18,6 +18,7 @@ LOG = ROOT / "work/translation/confirmed_text_corrections.csv"
 # from being replaced globally.
 TARGETS = [
     ("other/YC_HelpSection.csv", "7", "dungeon", "Explanation", "아동료", "동료", "명백한 오탈자"),
+    ("translation/Translation_Other_Name.csv", "364", "Sneak", "name", "은신", "잠입", "원문의 잠입 기능을 살린 모바일 던전 진입 버튼"),
     ("translation/Translation_Upgrade_Action_Name.csv", "3774", "talkNornC7", "name", "노르n과 대화 1/3", "노른과 대화하기 1/3", "혼합 문자 오염 및 액션명 표기 보정"),
     ("translation/Translation_Upgrade_Action_Name.csv", "3218", "A13AfterCompetition_GB1", "name", "와이즈그ローブ와 대화하기", "와이즈그로브와 대화하기", "일본어 문자 잔류"),
     ("translation/Translation_Upgrade_Action_Name.csv", "3228", "A13ThankYou_T", "name", "와이즈그ローブ와 대화하기 1/2", "와이즈그로브와 대화하기 1/2", "일본어 문자 잔류"),

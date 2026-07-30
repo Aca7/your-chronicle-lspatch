@@ -22,6 +22,7 @@ other/YC_HelpSection.csv,7,dungeon,Explanation,명백한 오탈자,아동료,동
 
             던전을 바로 가기 슬롯에 설정하려면 PC에서는 [Shift] + [숫자]를 누르거나, 아무 바로 가기를 탭하고 ""선택""을 눌러 원하는 행동을 고르세요.
 "
+translation/Translation_Other_Name.csv,364,Sneak,name,원문의 잠입 기능을 살린 모바일 던전 진입 버튼,은신,잠입,은신,잠입
 translation/Translation_Upgrade_Action_Name.csv,3774,talkNornC7,name,혼합 문자 오염 및 액션명 표기 보정,노르n과 대화 1/3,노른과 대화하기 1/3,노르n과 대화 1/3,노른과 대화하기 1/3
 translation/Translation_Upgrade_Action_Name.csv,3218,A13AfterCompetition_GB1,name,일본어 문자 잔류,와이즈그ローブ와 대화하기,와이즈그로브와 대화하기,와이즈그ローブ와 대화하기,와이즈그로브와 대화하기
 translation/Translation_Upgrade_Action_Name.csv,3228,A13ThankYou_T,name,일본어 문자 잔류,와이즈그ローブ와 대화하기 1/2,와이즈그로브와 대화하기 1/2,와이즈그ローブ와 대화하기 1/2,와이즈그로브와 대화하기 1/2

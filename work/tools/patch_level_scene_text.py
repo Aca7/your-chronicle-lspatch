@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import struct
+import os
 from pathlib import Path
 
 import UnityPy
@@ -14,7 +15,10 @@ from UnityPy.helpers.TypeTreeNode import TypeTreeNode
 WORKSPACE = Path(__file__).resolve().parents[2]
 DATA_ROOT = WORKSPACE / "work/your-chronicle-apk/base-extracted/assets/bin/Data"
 ANALYSIS_ROOT = WORKSPACE / "work/your-chronicle-analysis"
-OUTPUT_ROOT = WORKSPACE / "work/translation/level-scene-patched/data"
+OUTPUT_ROOT = Path(os.environ.get(
+    "YC_LEVEL_SCENE_OUTPUT_ROOT",
+    str(WORKSPACE / "work/translation/level-scene-patched/data"),
+))
 IL2CPP_PATH = WORKSPACE / "work/your-chronicle-apk/split-extracted/lib/arm64-v8a/libil2cpp.so"
 METADATA_PATH = WORKSPACE / "work/your-chronicle-apk/base-extracted/assets/bin/Data/Managed/Metadata/global-metadata.dat"
 
@@ -32,7 +36,8 @@ KO = {
     "New backup": "새 백업",
     "Longest": "최장 기록",
     "click (tap) to start": "클릭(탭)하여 시작",
-    "Your Chronicle": "유어 크로니클",
+    # Keep the game title in its original English on the main title screen.
+    "Your Chronicle": "Your Chronicle",
     '<link="https://discord.gg/wkD59z4">Discord link</link>': '<link="https://discord.gg/wkD59z4">디스코드 링크</link>',
     "Beta": "베타",
     "Layout": "레이아웃",

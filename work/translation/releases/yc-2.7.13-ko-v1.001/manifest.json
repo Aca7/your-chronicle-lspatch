@@ -1,0 +1,27 @@
+{
+  "release": "yc-2.7.13-ko-v1.001",
+  "status": "built-not-device-installed",
+  "created": "2026-07-30",
+  "package": "com.SamuraiGames.YourChronicle",
+  "base_version": "2.7.13",
+  "title_screen": "Your Chronicle",
+  "mobile_sneak_button": "잠입",
+  "signature": "new_local_test_key",
+  "artifacts": {
+    "base_apk": {
+      "file": "your-chronicle-2.7.13-full-ko-signed.apk",
+      "sha256": "d366fbb93ad18a5b4f3363c97f5a1b2bd3cd8f14ed2fe2bf62962f236562fc59"
+    },
+    "arm64_split": {
+      "file": "split_config.arm64_v8a-ko-signed.apk",
+      "sha256": "c7f5cfcecafeca497cc48ce0b02a8f436dfa8058166439901329697c60de01e1"
+    }
+  },
+  "validation": [
+    "apksigner verification passed for base APK",
+    "apksigner verification passed for arm64 split",
+    "level0 contains Your Chronicle",
+    "Sneak workbook entry resolves to 잠입",
+    "adb device installation pending"
+  ]
+}

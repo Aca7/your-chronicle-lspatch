@@ -6,6 +6,7 @@
 
 - 릴리스: `yc-2.7.13-ko-v1`
 - 검증 APK: `work/translation/releases/yc-2.7.13-ko-v1/`
+- 최신 후속 릴리스: `yc-2.7.13-ko-v1.001` (`Your Chronicle`, 모바일 버튼 `잠입`)
 - 패키지: `com.SamuraiGames.YourChronicle`
 - 기준판 상태: 패드 설치 및 타이틀·게임 내부 화면 확인 완료
 
