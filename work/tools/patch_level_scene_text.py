@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import struct
 import os
+import shutil
 from pathlib import Path
 
 import UnityPy
@@ -548,7 +549,14 @@ def patch_party_header_positions(environment) -> int:
 def main() -> None:
     OUTPUT_ROOT.mkdir(parents=True, exist_ok=True)
     level0_env = UnityPy.load(str(DATA_ROOT / "level0"))
-    count0, _ = patch_file(level0_env, OUTPUT_ROOT / "level0")
+    level0_source = DATA_ROOT / "level0"
+    level0_output = OUTPUT_ROOT / "level0"
+    count0, _ = patch_file(level0_env, level0_output)
+    # The latest release may already contain the fixed level0 strings. UnityPy
+    # does not emit an output file when no object changed, but the assembler
+    # still needs level0 in the fresh scene-patch directory.
+    if not level0_output.exists():
+        shutil.copy2(level0_source, level0_output)
 
     level1_env = UnityPy.load(str(ANALYSIS_ROOT / "level1.assets"))
     level1_full = OUTPUT_ROOT / "level1.assets"
