@@ -1,0 +1,272 @@
+candidate_id,verdict,confidence,source_file,row_number,key,field,token,reason,en,ja,zh,ko,corrected_ko,rationale
+UP-001,valid-expression,0.98,other/YC_AnnounceSection.csv,2,welcome,Explanation,(),괄호 짝이 맞지 않음,"""You have lived your whole life in this small village with your father.
+Will anything ever change?
+Let's start off by talking to your father.""
+
+Use the ""Get Motivated!"" Instant Action to gain ""Destiny"" a single time.
+Use the ""Rest"" Loop Action to recover ""Action"" points continuously.
+
+There are several options to learn more details:
+1) Hover the mouse over various areas and read the tooltips that appear.
+2) Click the [?] button next to ""Main Menu"" in the top left of the screen to open the full Help section.
+3) Use one of these external resources:
+
+a) Official Discord
+b) Community driven Wiki
+c) A detailed guide for new players by the player IV(Pear)
+
+This game features 3 types of the save functions:
+
+1) Cloud Save (Steam only)
+The game will automatically save your data once every 5 minutes and just before the game is closed. It will be submitted to the server once you exit the game. You can save manually in the ""Other"" tab.
+2) Save
+The game automatically saves your data locally once every minute. You can also manually save on the ""Other"" tab. There is an option to turn off the auto-save function in ""Option"" tab.
+3) Export Save
+Your save file is exported as a .txt file. You can find this option on ""Other"" tab. When you use Export Save, you will get a free ""bronze chest"" (Limited to once every 20 hours) With exported saves, you can keep multiple versions of your save file.
+
+Normally, Cloud save will be the most recent save. It is recommend that you use all the save options available to you to ensure that you don't lose your data.",,,"<b>""당신은 평생을 아버지와 함께 이 작은 마을에서 살아왔습니다.
+언젠가 변화가 찾아올까요?
+먼저 아버지와 대화를 나눠봅시다.""</b>
+
+'의욕 내기!' 즉시 행동을 사용하여 '운명'을 단 한 번 획득하세요.
+'휴식' 루프 행동을 사용하여 '행동' 포인트를 지속적으로 회복하세요.
+
+자세한 내용을 알아보는 방법은 다음과 같습니다:
+1) 다양한 영역에 마우스를 올려 나타나는 툴팁을 읽어보세요.
+2) 화면 좌측 상단의 '메인 메뉴' 옆에 있는 [?] 버튼을 클릭하여 전체 도움말 섹션을 여세요.
+3) 다음 외부 리소스 중 하나를 활용하세요:
+
+a) <u><i><link=""https://discord.gg/FVmvGSFjDG"">공식 디스코드</link></i></u>
+b) <u><i><link=""https://anotherchronicle.fandom.com/wiki/Another_Chronicle_Wiki"">커뮤니티 위키</link></i></u>
+c) <u><i><link=""https://steamcommunity.com/profiles/76561198083514395/myworkshopfiles/?section=guides&appid=1546320"">플레이어 IV(Pear)가 작성한 상세한 뉴비 가이드</link></i></u>
+
+이 게임은 3가지 종류의 저장 기능을 지원합니다:
+
+1) 클라우드 저장 (스팀 전용)
+게임이 5분마다 그리고 종료 직전에 데이터를 자동으로 저장합니다. 게임을 종료하면 서버에 데이터가 전송됩니다. '기타' 탭에서 수동으로 저장할 수도 있습니다.
+2) 저장
+게임이 1분마다 로컬에 데이터를 자동으로 저장합니다. '기타' 탭에서 수동으로 저장할 수도 있습니다. '옵션' 탭에서 자동 저장 기능을 끌 수 있는 옵션이 있습니다.
+3) 저장 내보내기
+저장 파일이 .txt 파일로 내보내기 됩니다. 이 옵션은 '기타' 탭에서 확인할 수 있습니다. 저장 내보내기를 사용하면 무료 '청동 상자'를 획득할 수 있습니다 (20시간마다 1회 제한). 내보낸 저장을 통해 여러 버전의 저장 파일을 보관할 수 있습니다.
+
+일반적으로 클라우드 저장이 가장 최근의 저장 파일입니다. 데이터 손실을 방지하기 위해 가능한 모든 저장 옵션을 활용하는 것을 권장합니다.",,"`기존)`·`현재)`·`i.e)`는 공지문/예시의 서식 표기이며, 한국어 오탈자가 아니다."
+UP-002,valid-expression,0.98,other/YC_AnnounceSection.csv,3,equipment_feature,Explanation,(),괄호 짝이 맞지 않음,"We have changed the specification of equipping function of Equipment.
+This is not a change that will affect the balance of the game, but rather a specification change related to operability.
+We apologize for any inconvenience this may cause, and thank you for your understanding.
+
+Previously)
+Select equipment by pressing the Equip button of your allies in the party tab.
+Current)
+When the screen mode is set to Equipment in the Party tab, the reserve list will switch to the equipment list.
+You can change equipment by clicking ""Add, Remove, Move Up, Move Down"" in the same way as when organizing a party.
+
+* The previous auto equipping function will be discontinued.",,,"장비의 착용 방식 관련 사양이 변경되었습니다.
+이는 게임 밸런스에 영향을 미치는 변경이 아니라, 조작성과 관련된 사양 변경입니다.
+이로 인해 불편을 드려 죄송하며, 너른 양해 부탁드립니다.
+
+기존)
+파티 탭에서 동료의 장비 버튼을 눌러 장비를 선택
+현재)
+파티 탭에서 화면 모드를 장비로 설정하면, 예비 목록이 장비 목록으로 전환됩니다.
+파티 편성 시와 마찬가지로 ""추가, 해제, 위로 이동, 아래로 이동""을 클릭하여 장비를 변경할 수 있습니다.
+
+* 기존의 자동 장착 기능은 폐지됩니다.",,`기존)`/`현재)`는 변경 공지의 항목 라벨로 쓰인 서식 표기다.
+UP-003,valid-expression,0.98,other/YC_AnnounceSection.csv,4,onMemory,Explanation,(),괄호 짝이 맞지 않음,"Modified the way the in-game stats in the statistics section are calculated.
+Previously, upgrade actions, chronicles, etc. were added to the base value, but now they will be calculated separately.
+
+i.e)
+(Previous)
+Base : x4
+(Current)
+Base : x2
+Upgrade Action : x2
+Chronicle : x2
+
+In the past, just the total rewards earned from upgrade actions were saved.
+But from now on, the calculation to confirm total rewards will be performed each time that the game starts.
+Therefore, if you have accidentally obtained a different value from what was intended, a different value may be displayed when you start the game now.
+
+With this fix, we believe that we will be able to fix bugs and adjust balance more quickly from now on.
+We apologize for any inconvenience this change in specifications may cause, and we appreciate your understanding.",,,"통계 섹션의 인게임 스탯 계산 방식이 수정되었습니다.
+이전에는 업그레이드 액션, 크로니클 등이 기본값에 합산되었으나, 이제부터는 별도로 계산됩니다.
+
+예)
+(기존)
+기본 : x4
+(현재)
+기본 : x2
+업그레이드 액션 : x2
+크로니클 : x2
+
+과거에는 업그레이드 액션 등으로 획득한 총 보상만 저장되었습니다.
+하지만 앞으로는 총 보상을 확정하기 위한 계산이 게임이 시작될 때마다 수행됩니다.
+따라서 의도한 것과 다른 값이 실수로 적용되었던 경우, 게임을 시작할 때 다른 값이 표시될 수 있습니다.
+
+이번 수정으로 향후 버그 수정 및 밸런스 조정을 더 신속하게 진행할 수 있을 것으로 기대합니다.
+사양 변경으로 인해 불편을 드려 죄송하며, 양해를 부탁드립니다.",,`예)`와 `(기존)`·`(현재)` 구조가 수식 설명의 표기 방식으로 자연스럽다.
+UP-004,context-review,0.78,other/YC_HelpSection.csv,49,envy_formula,Explanation,(),괄호 짝이 맞지 않음,"[ Sin drop chance multiplier ]
+
+
+(Exp factor) * (Time factor)
+
+
+[ Exp factor ]
+
+Log[(total exp / 10000000), 2]
+
+
+[ Time factor ]
+10 * (second_from_last_reincarnation) / 864000) (second_from_last_reincarnation = 864000)
+
+[ Envy level up cost ]
+Complaints = 1, 1.1, 1.2, 1.3 ....
+(2nd or later routines requires 10 complaints at first)
+
+[ Envy level multiplier for speed ]
+210%, 441%, 926.1%, 1944.81% ....
+
+[ Strategy speed multiplier ]
+(Speed multiplier) = 
+1 + (second_from_last_dark_ritual / 3600) (second_from_last_dark_ritual  36000)
+",,,"[ 죄악 드랍 확률 배율 ]
+
+
+(경험치 계수) * (시간 계수)
+
+
+[ 경험치 계수 ]
+
+Log[(총 경험치 / 10000000), 2]
+
+
+[ 시간 계수 ]
+10 * (마지막 환생 이후 경과 시간(초)) / 864000) (마지막 환생 이후 경과 시간(초) < 864000)
+10 + Log(마지막 환생 이후 경과 시간(초) / 864000, 3) (마지막 환생 이후 경과 시간(초) >= 864000)
+
+[ 질투 레벨 업 비용 ]
+불만 = 1, 1.1, 1.2, 1.3 ....
+(2회차 이후 루틴은 처음에 불만 10이 필요합니다)
+
+[ 속도에 대한 질투 레벨 배율 ]
+210%, 441%, 926.1%, 1944.81% ....
+
+[ 전략 속도 배율 ]
+(속도 배율) = 
+1 + (마지막 어둠의 의식 이후 경과 시간(초) / 3600) (마지막 어둠의 의식 이후 경과 시간(초) <= 36000)
+10 + (((마지막 어둠의 의식 이후 경과 시간(초) - 32400) / 3600)^0.4) (마지막 어둠의 의식 이후 경과 시간(초) > 36000)",,"원문/번역 모두 수식 표기가 어색하고, 번역 오타라기보다 원문 수식/서식 자체를 함께 확인해야 한다."
+UP-005,valid-expression,0.97,other/yc_version_list.csv,112,1.4.2,name,(),괄호 짝이 맞지 않음,"I regret to announce that the calculation method of reincarnation will be modified in ver1.5.0;(
+
+- Fixed some bugs and typo.
+- Added substring filter of passive skill.
+- Modified the dungeon offline bonus condition.
+- Added the function to change the template name.
+- Added some statistics.
+- Made routine to stop if the effects is capped.
+- Added \""Add all\"" in squad.
+- Made the resource name bold when it's full.
+- Added confirmation screen before dark ritual.",,,"ver1.5.0부터 환생 계산 방식이 수정될 예정임을 알려드립니다;(
+
+- 일부 버그 및 오탈자가 수정되었습니다.
+- 패시브 스킬 문자열 검색 기능이 추가되었습니다.
+- 던전 오프라인 보상 조건이 수정되었습니다.
+- 템플릿 이름을 변경하는 기능이 추가되었습니다.
+- 통계 항목이 추가되었습니다.
+- 효과가 최대치에 도달하면 루틴이 중단되도록 수정되었습니다.
+- 부대에 ""모두 추가"" 기능이 추가되었습니다.
+- 자원이 가득 찼을 때 자원 이름이 굵게 표시되도록 수정되었습니다.
+- 어둠의 의식 전 확인 화면이 추가되었습니다.",,`;(`는 슬픈 표정 이모티콘으로 쓰인 것으로 보이며 의도된 표현이다.
+UP-006,valid-expression,0.99,translation/Translation_Other_Name.csv,144,InPreparetion,name,(),괄호 짝이 맞지 않음,In preparation:),,,준비 중입니다:),,제목 뒤 `:)`는 안내문 톤의 감정표현으로 자연스럽다.
+UP-007,valid-expression,0.99,translation/Translation_Other_Name.csv,279,Premium_Contents_Announce_1,name,(),괄호 짝이 맞지 않음,Purchase completed. I recommend you to save the game now:),,,구매가 완료되었습니다. 지금 게임을 저장하는 것을 추천합니다 :),,문장 끝 `:)`는 구매 완료 안내의 친근한 표현이다.
+UP-008,valid-expression,0.99,translation/Translation_Permanent_Resource_Name.csv,18,thankForSteam,description,(),괄호 짝이 맞지 않음,"Hi,
+
+This game has been published on Steam thanks to your support!
+We're glad that we can continue developing it and that more players play it :)
+Please accept this small token of our appreciation.
+We will continue to do our best on the development!
+
+Enjoy!
+Samurai Games",,,"안녕하세요,
+
+여러분의 성원 덕분에 이 게임을 스팀에 출시할 수 있었습니다!
+계속해서 개발을 이어 나갈 수 있고, 더 많은 플레이어분들께서 즐겨주셔서 기쁩니다 :)
+감사의 뜻으로 이 작은 선물을 받아주세요.
+앞으로도 최고의 개발을 위해 최선을 다하겠습니다!
+
+즐겁게 플레이해 주세요!
+Samurai Games 드림",,감사 인사 끝의 `:)`는 의도된 이모티콘이다.
+UP-009,valid-expression,0.99,translation/Translation_Permanent_Resource_Name.csv,19,thankForMobile,description,(),괄호 짝이 맞지 않음,"Hi,
+
+Thanks to your support, we were able to release the newest version of this game!
+Version 2.0.0 is now available on all current platforms, a well as the App Store and the Google Play Store!
+Please accept this small token of our appreciation. :)
+We will continue to do our best with development!
+
+Enjoy!
+Samurai Games",,,"안녕하세요,
+
+여러분의 성원 덕분에 게임의 최신 버전을 출시할 수 있었습니다!
+이제 버전 2.0.0을 App Store와 Google Play Store를 포함한 모든 현재 플랫폼에서 만나보실 수 있습니다!
+감사의 뜻으로 이 작은 선물을 받아주세요. :)
+앞으로도 개발에 최선을 다하겠습니다!
+
+즐겁게 플레이해 주세요!
+Samurai Games 드림",,감사 문구 끝의 `:)`는 자연스러운 감정표현이다.
+UP-010,valid-expression,0.98,translation/Translation_Ruby_Item_Name.csv,41,slothQueueSlot,description,(),괄호 짝이 맞지 않음,"Increases the number of slots available in the sloth queue. The number of slots used is calculated as the sum of the dungeon, loop action, and other queues.
+
+e.g.) If you are using 1 slot in the dungeon queue, 2 slots in the loop action queue, and 3 slots in the other queue, the total queue will be calculated as 6.",,,"나태 대기열에서 사용할 수 있는 슬롯 수를 늘립니다. 사용 중인 슬롯 수는 던전, 루프 액션, 기타 대기열의 합산으로 계산됩니다.
+
+예) 던전 대기열에서 1슬롯, 루프 액션 대기열에서 2슬롯, 기타 대기열에서 3슬롯을 사용 중인 경우, 총 대기열은 6으로 계산됩니다.",,"`e.g.)`는 예시 표기이며, 불균형 괄호처럼 보여도 정상적인 서식이다."
+UP-011,valid-expression,0.98,translation/Translation_Tooltip_Name.csv,7,auto_equipping,description,(),괄호 짝이 맞지 않음,"Check to edit auto equipping.
+
+Check each toggle to enable auto equipping for the given equipment type.
+
+[When the auto equipping function is enabled]
+1) An unequipped ally will equip the equipment when joining the party.
+2) An ally removes the equipment when they leave the party.
+3) If another ally in the party is unequipped at that time, they will equip the item.",,,"체크하면 자동 장착 기능을 편집할 수 있습니다.
+
+각 토글을 체크하여 해당 장비 유형의 자동 장착을 활성화하세요.
+
+[자동 장착 기능이 활성화된 경우]
+1) 장착이 없는 동료가 파티에 합류할 때 장비를 자동으로 착용합니다.
+2) 동료가 파티를 떠날 때 장비를 해제합니다.
+3) 그때 파티 내 다른 동료가 장비를 장착하지 않았다면, 그 아이템을 착용하게 됩니다.",,대괄호 섹션 헤더와 번호 목록은 기능 설명 서식이다.
+UP-012,valid-expression,0.99,translation/Translation_Tooltip_Name.csv,19,discord_click,description,(),괄호 짝이 맞지 않음,Click to open our Discord server :),,,클릭하여 디스코드 서버 열기 :),,`:)`는 서버 안내의 감정표현으로 자연스럽다.
+UP-013,valid-expression,0.99,translation/Translation_Tooltip_Name.csv,20,wiki_click,description,(),괄호 짝이 맞지 않음,"Click to open the community driven wiki page :)
+
+It has a different name because this game was renamed.",,,"클릭하여 커뮤니티 위키 페이지 열기 :)
+
+게임 이름이 변경되었기 때문에 타이틀명이 다릅니다.",,설명 끝의 `:)`는 의도된 이모티콘이다.
+UP-014,valid-expression,0.98,translation/Translation_Tooltip_Name.csv,24,core_stats,description,(),괄호 짝이 맞지 않음,"Core stats are shared stats with all allies.
+
+Each allies have own factor to Core stats.
+
+i.e)
+Core Stats 100 * Factor 80% = Final Stats 80.
+
+[Core Stats]*[Core stats factor]=[Final stats]
+
+Ally tooltip shows ""Final stats(factor(%))"".",,,"코어 스탯은 모든 아군이 공유하는 스탯입니다.
+
+각 아군은 코어 스탯에 대한 고유 배율을 가지고 있습니다.
+
+예)
+코어 스탯 100 * 배율 80% = 최종 스탯 80
+
+[코어 스탯] * [코어 스탯 배율] = [최종 스탯]
+
+아군 툴팁에는 ""최종 스탯(배율(%))"" 형태로 표시됩니다.",,수식 예시와 `i.e)` 표기는 문서 서식이며 번역 오타가 아니다.
+UP-015,context-review,0.93,translation/Translation_Upgrade_Action_Name.csv,4082,greedC8_locked,name,(),괄호 짝이 맞지 않음,_-(+!,,,_-(+!,,"랜덤 기호열과 잠금 표기(`1/2`, `2/2`, `3/3`)가 섞여 있어 한국어 오타인지 여부를 문맥만으로 확정하기 어렵다. 원본 정의 또는 의도된 마스킹인지 확인이 필요하다."
+UP-016,context-review,0.93,translation/Translation_Upgrade_Action_Name.csv,4083,slothC8_locked,description,(),괄호 짝이 맞지 않음,$(#,,,$(#,,"랜덤 기호열과 잠금 표기(`1/2`, `2/2`, `3/3`)가 섞여 있어 한국어 오타인지 여부를 문맥만으로 확정하기 어렵다. 원본 정의 또는 의도된 마스킹인지 확인이 필요하다."
+UP-017,context-review,0.93,translation/Translation_Upgrade_Action_Name.csv,4085,wrathC8_locked,description,(),괄호 짝이 맞지 않음,"#!_~*&)&_#-%|%,_.*!.+#*(#&,*%$./$($",,,"#!_~*&)&_#-%|%,_.*!.+#*(#&,*%$./$($",,"랜덤 기호열과 잠금 표기(`1/2`, `2/2`, `3/3`)가 섞여 있어 한국어 오타인지 여부를 문맥만으로 확정하기 어렵다. 원본 정의 또는 의도된 마스킹인지 확인이 필요하다."
+UP-018,context-review,0.93,translation/Translation_Upgrade_Action_Name.csv,4086,prideC8_locked,name,(),괄호 짝이 맞지 않음,)/$*&,,,)/$*&,,"랜덤 기호열과 잠금 표기(`1/2`, `2/2`, `3/3`)가 섞여 있어 한국어 오타인지 여부를 문맥만으로 확정하기 어렵다. 원본 정의 또는 의도된 마스킹인지 확인이 필요하다."
+UP-019,context-review,0.93,translation/Translation_Upgrade_Action_Name.csv,4087,slothC8B_locked,name,(),괄호 짝이 맞지 않음,!-+(~,,,!-+(~,,"랜덤 기호열과 잠금 표기(`1/2`, `2/2`, `3/3`)가 섞여 있어 한국어 오타인지 여부를 문맥만으로 확정하기 어렵다. 원본 정의 또는 의도된 마스킹인지 확인이 필요하다."
+UP-020,context-review,0.93,translation/Translation_Upgrade_Action_Name.csv,4088,lustC8_locked,description,(),괄호 짝이 맞지 않음,"_%-#(/$-&!(*,|(+_%+_!-).&~~,.,,|~%**#*,|+.#-$.(~.|$",,,"_%-#(/$-&!(*,|(+_%+_!-).&~~,.,,|~%**#*,|+.#-$.(~.|$",,"랜덤 기호열과 잠금 표기(`1/2`, `2/2`, `3/3`)가 섞여 있어 한국어 오타인지 여부를 문맥만으로 확정하기 어렵다. 원본 정의 또는 의도된 마스킹인지 확인이 필요하다."
+UP-021,context-review,0.93,translation/Translation_Upgrade_Action_Name.csv,4089,envyC8B_locked,name,(),괄호 짝이 맞지 않음,~|.) 1/2,,,~|.) 1/2,,"랜덤 기호열과 잠금 표기(`1/2`, `2/2`, `3/3`)가 섞여 있어 한국어 오타인지 여부를 문맥만으로 확정하기 어렵다. 원본 정의 또는 의도된 마스킹인지 확인이 필요하다."
+UP-022,context-review,0.93,translation/Translation_Upgrade_Action_Name.csv,4090,envyC8B_locked,description,(),괄호 짝이 맞지 않음,")_!#.&%$!$+(&-&&!$$)$+_&!$~#!(_,.!&|+)~%!_~+%)-)+)-&%)_&%#&&*|+/%..*++%_&,",,,")_!#.&%$!$+(&-&&!$$)$+_&!$~#!(_,.!&|+)~%!_~+%)-)+)-&%)_&%#&&*|+/%..*++%_&,",,"랜덤 기호열과 잠금 표기(`1/2`, `2/2`, `3/3`)가 섞여 있어 한국어 오타인지 여부를 문맥만으로 확정하기 어렵다. 원본 정의 또는 의도된 마스킹인지 확인이 필요하다."
+UP-023,context-review,0.93,translation/Translation_Upgrade_Action_Name.csv,4091,greedC8B_locked,name,(),괄호 짝이 맞지 않음,_&)-#,,,_&)-#,,"랜덤 기호열과 잠금 표기(`1/2`, `2/2`, `3/3`)가 섞여 있어 한국어 오타인지 여부를 문맥만으로 확정하기 어렵다. 원본 정의 또는 의도된 마스킹인지 확인이 필요하다."
+UP-024,context-review,0.93,translation/Translation_Upgrade_Action_Name.csv,4092,envyC8C_locked,description,(),괄호 짝이 맞지 않음,"&/*.&~_*#,%-~,/,!+*.*~$,-.!|/&#+*~!_(+~&||,/!_,$#~.~!_!*_+$,%+!~(/~",,,"&/*.&~_*#,%-~,/,!+*.*~$,-.!|/&#+*~!_(+~&||,/!_,$#~.~!_!*_+$,%+!~(/~",,"랜덤 기호열과 잠금 표기(`1/2`, `2/2`, `3/3`)가 섞여 있어 한국어 오타인지 여부를 문맥만으로 확정하기 어렵다. 원본 정의 또는 의도된 마스킹인지 확인이 필요하다."
+UP-025,context-review,0.93,translation/Translation_Upgrade_Action_Name.csv,4093,gluttonyC8B_locked,description,(),괄호 짝이 맞지 않음,"#%!/#*$-||.#/(&&!-)$#~**)%#(*~.%%*!+&#%/$_#|&%$|%/$$|-,!*()((",,,"#%!/#*$-||.#/(&&!-)$#~**)%#(*~.%%*!+&#%/$_#|&%$|%/$$|-,!*()((",,"랜덤 기호열과 잠금 표기(`1/2`, `2/2`, `3/3`)가 섞여 있어 한국어 오타인지 여부를 문맥만으로 확정하기 어렵다. 원본 정의 또는 의도된 마스킹인지 확인이 필요하다."
+UP-026,context-review,0.93,translation/Translation_Upgrade_Action_Name.csv,4094,gluttonyC8B_locked,description,(),괄호 짝이 맞지 않음,"/~%!/+$+)$%)&/_%**~.%|||#~($_#+.##+|&!_&%-.!,",,,"/~%!/+$+)$%)&/_%**~.%|||#~($_#+.##+|&!_&%-.!,",,"랜덤 기호열과 잠금 표기(`1/2`, `2/2`, `3/3`)가 섞여 있어 한국어 오타인지 여부를 문맥만으로 확정하기 어렵다. 원본 정의 또는 의도된 마스킹인지 확인이 필요하다."
+UP-027,context-review,0.93,translation/Translation_Upgrade_Action_Name.csv,4095,gluttonyC8B_locked,description,(),괄호 짝이 맞지 않음,"%,)$,_*)($+(/$$.).!+_&,$!",,,"%,)$,_*)($+(/$$.).!+_&,$!",,"랜덤 기호열과 잠금 표기(`1/2`, `2/2`, `3/3`)가 섞여 있어 한국어 오타인지 여부를 문맥만으로 확정하기 어렵다. 원본 정의 또는 의도된 마스킹인지 확인이 필요하다."
+UP-028,context-review,0.93,translation/Translation_Upgrade_Action_Name.csv,4096,envyC8D_locked,name,(),괄호 짝이 맞지 않음,_.(! 1/2,,,_.(! 1/2,,"랜덤 기호열과 잠금 표기(`1/2`, `2/2`, `3/3`)가 섞여 있어 한국어 오타인지 여부를 문맥만으로 확정하기 어렵다. 원본 정의 또는 의도된 마스킹인지 확인이 필요하다."

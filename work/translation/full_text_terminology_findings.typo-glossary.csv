@@ -1,0 +1,4 @@
+kind,pattern,suggestion,note,occurrences_in_row,source_file,row_number,key,field,en,ko
+context,구슬,보주,문맥 검토: 일반 구슬과 구분,1,translation/Translation_Resource_Name.csv,167,blueberry,description,Small sweet spheres filled with potential!,가능성으로 가득 찬 작고 달콤한 구슬!
+context,구슬,보주,문맥 검토: 일반 구슬과 구분,1,translation/Translation_Upgrade_Action_Name.csv,1211,familyPhotos,description,"On the left is a woman who looks exactly like Fenia, with a little baby in her arms. To the right stands a younger Mayor of Academic City.","왼쪽에는 페니아와 쏙 빼닮은 여성과 구슬 같은 아기가 안겨 있고, 오른쪽에는 젊은 날의 학원 도시 시장으로 보이는 모습이 찍혀 있다."
+context,오브,보주,문맥 검토: 마법 물체명,1,translation/Translation_Upgrade_Action_Name.csv,3250,A13CreatePlate6,description,"Now that we've used the OOPArts brought in by the three schools, the question is how to manage them.","세 학파가 가져온 아웃 오브 아츠를 사용한 이상, 이제 이걸 어떻게 관리할지가 문제군요."

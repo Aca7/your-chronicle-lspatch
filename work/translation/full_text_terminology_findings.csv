@@ -1,0 +1,1127 @@
+kind,pattern,suggestion,note,occurrences_in_row,source_file,row_number,key,field,en,ko
+variant,성스러운 의식,신성한 의식,핵심 시스템 용어 통일 후보,1,other/YC_AnnounceSection.csv,7,version2_1_0,Explanation,"Thank you for playing Your Chronicle, we are Samurai Games!
+
+It's taken longer than we anticipated, but we are very happy to announce that we have updated the offline bonus!
+
+This change is intended to improve the playability of the mobile version of the game and to improve the balance between online and offline play. In the original offline bonus, you would manually choose which Loop Action and Dungeon to work offline. However, in the new Offline Bonus, the most recently selected Loop Action and Dungeon will automatically the ones that generate offline resources, etc.
+
+As part of this change, the ""Sloth"" feature has been overhauled:
+
+1. The old offline bonuses for ""loop"" and ""dungeon"" have been removed.
+
+2. The new offline bonus loop is automatically unlocked, so ""Upgrade doppleganger"" has been removed. ""Summon doppleganger"" will continue to function as before.
+
+3. The offline bonus now reflects your sloth settings to more faithfully reproduce your online progress. This should work for most actions, with some exceptions for things such as event dungeons.
+
+4. Part of reproducing progress more faithfully means the new offline bonus for dungeons will grant experience to equipment.
+
+5. Sloth is no longer linked to shortcut slots. Instead, it uses independent sloth queues for Dungeon, Loop, and Other. The hotkey ""Q"" can be used to add actions to these queues.
+
+6. A new overlay feature has been added to make simple adjustments to sloth. You can open and close it with the hotkey ""O"".
+
+
+Solved problems with skill timing:
+
+In the process of introducing offline bonuses to dungeons, we have eliminated the issues that arise when allies and enemies use their skills at the same time.
+
+This fixed the problem of skills doing zero damage, but also affected the technique with Brain Domination that has been used for so long.
+
+After careful consideration, we decided to replicate the technique. From now on, after defeating the boss, it will summon allies to the back instead of the front. When the boss dies, all of the summoned allies will also die. Any skill should work for this, as long as the interval is slower than summon.
+
+
+Elimination of dungeon interval skipping due to sloth:
+
+Previously, sloth was implemented as feature to automate shortcut clicks.
+
+As a result, operations that could be performed manually by the player could be automated and dungeon intervals could be skipped.
+
+The remade sloth is implemented as a feature to automatically process content.
+
+As a result, queue separation and offline bonuses are now possible, but dungeon intervals are not ignored.
+
+Due to this change, the base dungeon interval with sloth has been reduced from 3 seconds to 1 second.
+
+
+Offline Bonus:
+
+""Offline Enemy Number"" in previous versions has been changed to reflect the remake of the offline bonus.
+
+The value gained from Offline Bonus will decay over time.
+
+The base value of Offline Bonus is reduced to 50% for the first day offline, 40% for the second day, 30% for the third day, 20% the fourth day, and 10% for 5 days or longer.
+
+Additive modification will make it take longer for the value to diminish to the minimum value. For example, ""+1"" means it will take +1 hour longer.
+
+Multiplicative modification increases the maximum value obtained from offline bonus (50% by default).
+
+Further details can be found in the help section.
+
+
+Shortcut Slots:
+
+Shortcut slots are no longer used for Sloth or sloth templates. Instead, they will now function as actual shortcuts!
+
+Because the limited number of shortcut slots was one of the reasons for purchasing a sloth template slot in previous versions, we are resetting sloth template slots to their initial state and refunding rubies. If you wish to repurchase them, you can.
+
+In a future update, we plan to allow shortcuts to perform sacred and dark rituals with shortcuts. We also plan to implement a shortcut template.
+
+
+Restrictions on Quest Multiplier for Rubies:
+
+When quest reward multipliers are increased, rubies rewarded are also multiplied. With high multipliers, it was possible to obtain a large number of rubies.
+
+Your Chronicle was designed so that, by playing the game longer, you can obtain rubies without having to pay for them. One of the ways to get rubies is by doing quests, but we did not anticipate that the multiplier for quests would affect the amount of rubies you could get. If the balance of rubies earned is disrupted, it could affect the operation of the game itself.
+
+We are very sorry, but we will limit the quest multiplier for ruby rewards.
+
+Specifically, the game will continue to function as before until the multiplier reaches 5x, after which it will be capped at 5x.
+
+In addition, the ""Quest Reward Bonus"" in Shop will be returned to its original state, and you will receive ruby tickets for the full amount. (You can repurchase it if you choose)
+
+We apologize for any inconvenience caused by our lack of foresight. We hope you will understand.
+
+
+Although the update was much later than we had anticipated, we are happy to have successfully released v2.1.0!
+
+We would like to thank everyone who played the test version, made suggestions and bug reports, kept the Discord community going, and all Your Chronicle players!
+
+We will continue to do our best to make Your Chronicle interesting, and we look forward to working with you!","Your Chronicle을 플레이해 주셔서 감사합니다. 저희는 사무라이 게임즈입니다!
+
+<b>예상보다 시간이 더 걸렸지만, 오프라인 보상 시스템을 업데이트하게 되었다는 기쁜 소식을 전해드립니다!</b>
+
+이번 변경은 게임의 모바일 버전 플레이 가시성을 높이고 온라인과 오프라인 플레이 간의 균형을 개선하기 위한 것입니다. 기존 오프라인 보상에서는 오프라인 상태에서 진행할 루프 행동과 던전을 수동으로 선택해야 했습니다. 하지만 새로운 오프라인 보상에서는 가장 최근에 선택한 루프 행동과 던전이 자동으로 오프라인 리소스 등을 생성하는 역할을 하게 됩니다.
+
+<b>이 변경 사항의 일환으로 '나태' 기능이 개편되었습니다:</b>
+
+1. '루프'와 '던전'의 기존 오프라인 보상이 제거되었습니다.
+
+2. 새로운 오프라인 보상 루프가 자동으로 해제되므로 '도플갱어 업그레이드'가 제거되었습니다. '도플갱어 소환'은 이전과 같이 계속 작동합니다.
+
+3. 이제 오프라인 보상에 나태 설정이 반영되어 온라인 진행도를 더욱 충실하게 재현합니다. 이벤트 던전 등 일부 예외를 제외한 대부분의 행동에 적용됩니다.
+
+4. 진행도를 더 충실하게 재현한다는 것의 일환으로, 새로운 던전 오프라인 보상은 장비에 경험치를 부여합니다.
+
+5. 나태가 더 이상 단축키 슬롯과 연동되지 않습니다. 대신 던전, 루프, 기타를 위한 독립적인 나태 대기열을 사용합니다. 'Q' 단축키를 사용하여 이 대기열에 행동을 추가할 수 있습니다.
+
+6. 나태를 간단하게 조정할 수 있는 새로운 오버레이 기능이 추가되었습니다. 'O' 단축키로 열고 닫을 수 있습니다.
+
+
+<b>스킬 타이밍 문제 해결:</b>
+
+던전에 오프라인 보상을 도입하는 과정에서 아들과 적이 동시에 스킬을 사용할 때 발생하는 문제를 해결했습니다.
+
+이로 인해 스킬이 0의 데미지를 주던 문제가 해결되었지만, 오랫동안 사용되어 온 정신 지배 기술에도 영향을 미쳤습니다.
+
+신중한 검토 끝에 해당 기술을 재현하기로 결정했습니다. 이제부터 보스를 처치한 후, 보스는 앞쪽이 아닌 뒤쪽에 아들을 소환하게 됩니다. 보스가 죽으면 소환된 모든 아들도 함께 사망합니다. 소환 주기보다 간격이 느리기만 하다면 어떤 스킬이든 작동할 것입니다.
+
+
+<b>나태로 인한 던전 간격 건너뛰기 제거:</b>
+
+기존에 나태는 단축키 클릭을 자동화하는 기능으로 구현되었습니다.
+
+그 결과 플레이어가 수동으로 수행할 수 있는 작업이 자동화되어 던전 간격을 건너뛸 수 있었습니다.
+
+새롭게 제작된 나태는 콘텐츠를 자동으로 처리하는 기능으로 구현되었습니다.
+
+그 결과 대기열 분리와 오프라인 보상이 가능해졌지만, 던전 간격은 무시되지 않습니다.
+
+이 변경으로 인해 나태 사용 시 기본 던전 간격이 3초에서 1초로 단축되었습니다.
+
+
+<b>오프라인 보상:</b>
+
+오프라인 보상 개편을 반영하여 이전 버전의 '오프라인 적 수'가 변경되었습니다.
+
+오프라인 보상에서 얻는 값은 시간이 지남에 따라 감소합니다.
+
+오프라인 보상의 기본값은 첫째 날 오프라인 시 50%, 둘째 날 40%, 셋째 날 30%, 넷째 날 20%, 5일 이상은 10%로 감소합니다.
+
+가산 수정자를 사용하면 값이 최소값으로 줄어드는 데 걸리는 시간이 늘어납니다. 예를 들어 '+1'은 +1시간이 더 걸린다는 의미입니다.
+
+곱셈 수정자는 오프라인 보상에서 얻는 최대값(기본 50%)을 증가시킵니다.
+
+자세한 내용은 도움말 섹션에서 확인할 수 있습니다.
+
+
+<b>단축키 슬롯:</b>
+
+단축키 슬롯이 더 이상 나태나 나태 템플릿에 사용되지 않습니다. 대신 이제 실제 단축키로 작동합니다!
+
+이전 버전에서는 제한된 단축키 슬롯 수가 나태 템플릿 슬롯을 구매하는 이유 중 하나였기 때문에, 나태 템플릿 슬롯을 초기 상태로 재설정하고 루비를 환불해 드립니다. 원하시는 경우 다시 구매하실 수 있습니다.
+
+향후 업데이트에서는 단축키를 통해 성스러운 의식과 어둠의 의식을 수행할 수 있도록 지원할 계획입니다. 또한 단축키 템플릿도 구현할 계획입니다.
+
+
+<b>루비의 퀘스트 배율 제한:</b>
+
+퀘스트 보상 배율이 증가하면 보상으로 주어지는 루비도 함께 곱해집니다. 높은 배율을 사용하면 다량의 루비를 획득할 수 있었습니다.
+
+Your Chronicle은 게임을 더 오래 플레이함으로써 과금 없이도 루비를 얻을 수 있도록 설계되었습니다. 루비를 얻는 방법 중 하나는 퀘스트를 수행하는 것이지만, 퀘스트 배율이 획득 가능한 루비 양에 영향을 미칠 것으로는 예상하지 못했습니다. 획득하는 루비의 균형이 무너지면 게임 운영 자체에 영향을 미칠 수 있습니다.
+
+대단히 죄송하지만, 루비 보상에 대한 퀘스트 배율을 제한하고자 합니다.
+
+구체적으로는 배율이 5배에 도달할 때까지는 이전과 같이 작동하며, 그 이후에는 5배로 상한이 적용됩니다.
+
+또한 상점의 '퀘스트 보상 보너스'가 원래 상태로 되돌아치며, 전체 금액에 해당하는 루비 티켓을 받게 됩니다. (원하시는 경우 다시 구매하실 수 있습니다)
+
+저희의 선견지명 부족으로 인해 불편을 끼쳐드려 진심으로 사과드립니다. 너른 양해 부탁드립니다.
+
+
+<B>예상보다 훨씬 늦은 업데이트였지만, 성공적으로 v2.1.0을 출시하게 되어 기쁩니다!</B>
+
+테스트 버전을 플레이해주시고, 제안과 버그 제보를 보내주시며, 디스코드 커뮤니티를 지켜주신 모든 Your Chronicle 플레이어 여러분께 감사드립니다!
+
+앞으로도 Your Chronicle을 흥미진진하게 만들기 위해 최선을 다할 것이며, 여러분과 함께해 나아가기를 기대합니다!"
+context,오브,보주,문맥 검토: 마법 물체명,22,other/YC_AnnounceSection.csv,10,version2_5_6,Explanation,"Several adjustments have been made in version 2.5.6.
+Among them, we have summarized below the changes made to ""Fate"" and ""Alchemy,"" which involve modifications to existing mechanics.
+We apologize for any inconvenience caused by these changes and appreciate your understanding.
+
+[ About Fate ]
+Previously, Fate Conversion (Loop Action) was used to convert 300,000 Destiny into 1 Fate.
+In version 2.5.6, this loop action has been removed, and the system now automatically converts Destiny into Fate when it exceeds the cap.
+Considering that no multipliers such as loop action effects are applied, the conversion rate is balanced so that 1 Fate is generated from 70,000 Destiny.
+The automatic conversion will only occur after the Fate Conversion (Upgrade Action) has been completed.
+The Fate Conversion will appear at the same time when some actions that use Fate appear.
+
+[ About Alchemy ]
+The following changes have been made to the alchemy system:
+- Adjustment to the Mix Score calculation formula
+- Changes to set bonuses
+- Integration of some orb effects
+- Changes to the calculation formula for Tarot tiers
+- Changes to orb template specifications
+
+[ Mix Score ]
+(v2.5.5 and earlier) Minimum required Mix Score: 4.3B
+(v2.5.6 and later) Minimum required Mix Score: 5M
+*There is no major change to the Mix Score required to create the highest-ranked orbs.
+
+[ Set Bonuses ]
+(v2.5.5 and earlier) → (v2.5.6 and later)
+Crimson Orb
+1. Status: +20% → +50%
+3. Status: +60% → +100%
+5. Status: +100% → +200%
+
+Cerulean Orb
+1. Instant Action, Loop Action, Dungeon Effect: +2% → +5%
+2. Instant Action, Loop Action, Dungeon Effect: +4% → +10%
+3. Instant Action, Loop Action, Dungeon Effect: +6% → +15%
+
+Golden Orb
+1. Status: +10% → +30%
+3. Status: +70% → +120%
+
+Emerald Orb
+1. Drop Rate: +10% → +20%
+
+[ Integration of Some Orb Effects ]
+The max of the 3 types of Seeds has been unified into a single type.
+The duration of the 3 types of Formations has also been unified into a single type.
+These changes apply only to newly generated orbs; existing orbs are unaffected.
+
+[ Tarot Tier Calculation Formula ]
+(v2.5.5 and earlier)
+Tier1 Effect x1, Cost x1
+Tier2 Effect x2, Cost x10 (Efficiency 2/10)
+
+(v2.5.6 and later)
+Tier1 Effect x1, Cost x1
+Tier2 Effect x2, Cost x2.22 (Efficiency 9/10)
+Tier3 Effect x3, Cost x3.75 (Efficiency 8/10)
+Tier4 Effect x4, Cost x5.71 (Efficiency 7/10)
+Tier5 Effect x5, Cost x8.33 (Efficiency 6/10)
+Tier6 Effect x6, Cost x12.00 (Efficiency 5/10)
+Tier7 Effect x7, Cost x17.50 (Efficiency 4/10)
+Tier8 Effect x8, Cost x26.67 (Efficiency 3/10)
+Tier9 Effect x9, Cost x45.00 (Efficiency 2/10)
+Tier10 Effect x10, Cost x100.00 (Efficiency 1/10)
+
+When you purchase 10 or more cards of the same tier, the next tier will be unlocked.
+
+[ Orb Template ]
+(v2.5.5 and earlier)
+Orb Template allows you to save a copy of the current Orbs in your Tablet. By selecting a template, you can make the saved orb take effect instead of the current orb.
+However, the template orbs cannot be edited by transmutation; it is only a function that allows you to save and load a copy of the current Orbs.
+
+(v2.5.6 and later)
+When you transmute an orb, you can choose which orb template to set the orb to.
+You can only set the orb you have transmuted to one of the orb templates.","버전 2.5.6에서 여러 가지 조정이 이루어졌습니다.
+그중에서도 기존 메커니즘이 수정된 '숙명'과 '연금술'의 변경 사항을 아래와 같이 요약해 드립니다.
+이번 변경으로 불편을 드려 죄송하며, 너른 양해를 부탁드립니다.
+
+[ 숙명 정보 ]
+기존에는 '숙명 전환(루프 액션)'을 통해 운명 300,000을 숙명 1개로 변환했습니다.
+버전 2.5.6에서는 이 루프 액션이 삭제되었으며, 이제 운명이 상한을 초과할 경우 시스템이 자동으로 운명을 숙명으로 변환합니다.
+루프 액션 효과 같은 배율 보정이 적용되지 않는 점을 고려하여, 운명 70,000당 숙명 1이 생성되도록 변환율이 조정되었습니다.
+자동 변환은 '숙명 전환(업그레이드 액션)'을 완료한 이후부터 활성화됩니다.
+숙명 전환은 숙명을 사용하는 일부 액션이 등장할 때 함께 나타납니다.
+
+[ 연금술 정보 ]
+연금술 시스템에 다음과 같은 변경 사항이 적용되었습니다:
+- 믹스 점수 계산 공식 조정
+- 세트 효과 변경
+- 일부 오브 효과 통합
+- 타롯 등급(Tier) 계산 공식 변경
+- 오브 템플릿 사양 변경
+
+[ 믹스 점수 ]
+(v2.5.5 이전) 최소 필요 믹스 점수: 4.3B
+(v2.5.6 이후) 최소 필요 믹스 점수: 5M
+*가장 등급이 높은 오브를 제작하는 데 필요한 믹스 점수에는 큰 변화가 없습니다.
+
+[ 세트 효과 ]
+(v2.5.5 이전) → (v2.5.6 이후)
+홍련의 오브
+1. 능력치: +20% → +50%
+3. 능력치: +60% → +100%
+5. 능력치: +100% → +200%
+
+군청의 오브
+1. 즉시 액션, 루프 액션, 던전 효과: +2% → +5%
+2. 즉시 액션, 루프 액션, 던전 효과: +4% → +10%
+3. 즉시 액션, 루프 액션, 던전 효과: +6% → +15%
+
+황금의 오브
+1. 능력치: +10% → +30%
+3. 능력치: +70% → +120%
+
+심록의 오브
+1. 드롭률: +10% → +20%
+
+[ 일부 오브 효과 통합 ]
+3종류의 씨앗 최대치가 하나로 통합되었습니다.
+3종류의 진형 지속 시간도 하나로 통합되었습니다.
+이 변경 사항은 새로 생성되는 오브에만 적용되며, 기존 오브에는 영향을 미치지 않습니다.
+
+[ 타롯 등급 계산 공식 ]
+(v2.5.5 이전)
+Tier1 효과 x1, 비용 x1
+Tier2 효과 x2, 비용 x10 (효율 2/10)
+
+(v2.5.6 이후)
+Tier1 효과 x1, 비용 x1
+Tier2 효과 x2, 비용 x2.22 (효율 9/10)
+Tier3 효과 x3, 비용 x3.75 (효율 8/10)
+Tier4 효과 x4, 비용 x5.71 (효율 7/10)
+Tier5 효과 x5, 비용 x8.33 (효율 6/10)
+Tier6 효과 x6, 비용 x12.00 (효율 5/10)
+Tier7 효과 x7, 비용 x17.50 (효율 4/10)
+Tier8 효과 x8, 비용 x26.67 (효율 3/10)
+Tier9 효과 x9, 비용 x45.00 (효율 2/10)
+Tier10 효과 x10, 비용 x100.00 (효율 1/10)
+
+동일 등급의 카드를 10장 이상 구매하면 다음 등급이 해제됩니다.
+
+[ 오브 템플릿 ]
+(v2.5.5 이전)
+오브 템플릿을 사용하면 태블릿에 있는 현재 오브의 복사본을 저장할 수 있습니다. 템플릿을 선택하면 현재 오브 대신 저장된 오브의 효과가 적용되도록 할 수 있습니다.
+단, 템플릿 오브는 연성을 통해 편집할 수 없으며, 현재 오브의 복사본을 저장하고 불러오는 기능으로만 작동합니다.
+
+(v2.5.6 이후)
+오브를 연성할 때, 해당 오브를 어떤 오브 템플릿에 설정할지 선택할 수 있습니다.
+연성한 오브는 오브 템플릿 중 단 한 곳에만 설정할 수 있습니다."
+typo,아동료,동료,명백한 오탈자,1,other/YC_HelpSection.csv,7,dungeon,Explanation,"Click to enter a dungeon and fight to get rewards.
+
+            Enemies can drop research, seeds, and other items. Use dropped research to summon an ally and dropped seeds to power them up.
+
+            A Dungeon is composed of a number of floors with 1 to 5 enemies on them, there’s a delay when changing floors called “Floor Change Timer”. After you beat a Dungeon it will automatically be re-entered when the “Dungeon Reset Timer” finishes. If you fail to clear a dungeon, there is a longer delay before you re-enter.
+
+            To enter a Dungeon without opening the battle screen, press [Shift] + click on PC or tap ""Sneak"" on mobile.
+
+To exit a Dungeon, press the [D] key on PC or tap ""Stop"" on mobile.
+
+            To set a Dungeon to a Shortcut Slot press [Shift] + [Number] on Pc or tap any shortcut and “Select “ to choose your desired action. 
+","클릭하여 던전에 입장하고 전투를 벌여 보상을 획득하세요.
+
+            적은 연구 자료, 씨앗 및 기타 아이템을 드롭할 수 있습니다. 드롭된 연구 자료를 사용하여 아동료를 소환하고, 드롭된 씨앗으로 강화하세요.
+
+            던전은 1~5마리의 적이 배치된 여러 층으로 구성되어 있으며, 층이 바뀔 때 “층 변경 타이머”라는 지연 시간이 존재합니다. 던전을 클리어한 후에는 “던전 재시작 타이머”가 끝나면 자동으로 다시 입장합니다. 던전 클리어에 실패하면 재입장까지 더 긴 지연 시간이 발생합니다.
+
+            전투 화면을 열지 않고 던전에 입장하려면 PC에서는 [Shift] + 클릭을 하거나 모바일에서 ""잠입""을 탭하세요.
+
+던전을 나가려면 PC에서는 [D] 키를 누르거나 모바일에서 ""중지""를 탭하세요.
+
+            던전을 바로 가기 슬롯에 설정하려면 PC에서는 [Shift] + [숫자]를 누르거나, 아무 바로 가기를 탭하고 ""선택""을 눌러 원하는 행동을 고르세요.
+"
+variant,드랍,드롭,표기 통일 후보,1,other/YC_HelpSection.csv,17,wrath_additional_effect,Explanation,"[Etc]
+ Reinforce-Physical ...
+When included in the party, increases the effect of Physical formation by 5%. (Such as Physical Attack +20%, Physical Defense +20%, etc.)
+If two are active, the effect increases by 10%. When increased by 10%, +20% * 1.1 = +22%.
+
+ Reinforce-Magical ...
+When included in the party, increases the effect of Magical formation by 5%. (Such as Magical Attack +20%, Magical Defense +20%, etc.)
+If two are active, the effect increases by 10%. When increased by 10%, +20% * 1.1 = +22%.
+
+ Reinforce-Friendly ...
+When included in the party, increases the effect of Friendly formation by 5%. (Such as Research Drop Chance +10%, etc.)
+If two are active, the effect increases by 10%. When increased by 10%, +10% * 1.1 = +11%.
+
+ Echo-Physical ...
+When included in the party, increases the multiplier of AdditionalEffects that activate only when Physical formation is active by 1%.
+For example, if there are 3 Echo-Physical in the party and the attacking ally has 5 Penetrate, the attack multiplier becomes (1.5 * 1.03) ^ 5 = 8.8.
+
+ Echo-Magical ...
+When included in the party, increases the multiplier of AdditionalEffects that activate only when Magical formation is active by 1%.
+For example, if there are 3 Echo-Magical in the party and the attacking ally has 5 AoE, the attack multiplier becomes (1.5 * 1.03) ^ 5 = 8.8.
+
+ Echo-Friendly ...
+When included in the party, increases the multiplier of AdditionalEffects that activate only when Friendly formation is active by 1%.
+For example, if there are 3 Echo-Friendly in the party and the attacking ally has 5 Atk-Attachment, the attack multiplier becomes (1.5 * 1.03) ^ 5 = 8.8.","[Etc]
+<size=19><sprite=""AdditionalEffects"" name=""formation_effect_p""></size> 강화-물리 ...
+파티에 편성 시, 물리 진형의 효과가 5% 증가합니다. (물리 공격력 +20%, 물리 방어력 +20% 등)
+2개가 발휘될 경우 효과가 10% 증가합니다. 10% 증가 시, +20% * 1.1 = +22%가 됩니다.
+
+<size=19><sprite=""AdditionalEffects"" name=""formation_effect_m""></size> 강화-마법 ...
+파티에 편성 시, 마법 진형의 효과가 5% 증가합니다. (마법 공격력 +20%, 마법 방어력 +20% 등)
+2개가 발휘될 경우 효과가 10% 증가합니다. 10% 증가 시, +20% * 1.1 = +22%가 됩니다.
+
+<size=19><sprite=""AdditionalEffects"" name=""formation_effect_f""></size> 강화-우애 ...
+파티에 편성 시, 우애 진형의 효과가 5% 증가합니다. (연구 드랍률 +10% 등)
+2개가 발휘될 경우 효과가 10% 증가합니다. 10% 증가 시, +10% * 1.1 = +11%가 됩니다.
+
+<size=19><sprite=""AdditionalEffects"" name=""additional_effect_p""></size> 메아리-물리 ...
+파티에 편성 시, 물리 진형이 활성화되었을 때만 발휘되는 부가 효과의 배율이 1% 증가합니다.
+예를 들어 파티에 메아리-물리가 3개 있고 공격 중인 아군이 관통을 5개 보유한 경우, 공격 배율은 (1.5 * 1.03) ^ 5 = 8.8이 됩니다.
+
+<size=19><sprite=""AdditionalEffects"" name=""additional_effect_m""></size> 메아리-마법 ...
+파티에 편성 시, 마법 진형이 활성화되었을 때만 발휘되는 부가 효과의 배율이 1% 증가합니다.
+예를 들어 파티에 메아리-마법이 3개 있고 공격 중인 아군이 광역을 5개 보유한 경우, 공격 배율은 (1.5 * 1.03) ^ 5 = 8.8이 됩니다.
+
+<size=19><sprite=""AdditionalEffects"" name=""additional_effect_f""></size> 메아리-우애 ...
+파티에 편성 시, 우애 진형이 활성화되었을 때만 발휘되는 부가 효과의 배율이 1% 증가합니다.
+예를 들어 파티에 메아리-우애가 3개 있고 공격 중인 아군이 공격 부착을 5개 보유한 경우, 공격 배율은 (1.5 * 1.03) ^ 5 = 8.8이 됩니다."
+variant,드랍,드롭,표기 통일 후보,4,other/YC_HelpSection.csv,19,bestiary,Explanation,"Knowledge is power!
+
+            You can see information from the monsters you've encountered and defeated. This information shows all possible drops and their chances of any monster, updating dynamically depending on your stats. Until you get the first drop of research from a monster you’ll get a multiplicative bonus to Research Drop Chance that grows, with every kill, until you get it. You can see the buff effect besides [Total defeats].
+","아는 것이 힘!
+
+            조우하고 처치한 몬스터의 정보를 확인할 수 있습니다. 이 정보는 모든 몬스터의 가능한 드랍 아이템과 드랍 확률을 보여주며, 능력치에 따라 동적으로 업데이트됩니다. 몬스터로부터 첫 번째 연구 드랍을 얻을 때까지는 얻을 때까지 처치할 때마다 증가하는 연구 드랍 확률 곱셈 보너스를 받게 됩니다. [총 처치 횟수] 옆에서 버프 효과를 확인할 수 있습니다.
+"
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,3,other/YC_HelpSection.csv,19,bestiary,Explanation,"Knowledge is power!
+
+            You can see information from the monsters you've encountered and defeated. This information shows all possible drops and their chances of any monster, updating dynamically depending on your stats. Until you get the first drop of research from a monster you’ll get a multiplicative bonus to Research Drop Chance that grows, with every kill, until you get it. You can see the buff effect besides [Total defeats].
+","아는 것이 힘!
+
+            조우하고 처치한 몬스터의 정보를 확인할 수 있습니다. 이 정보는 모든 몬스터의 가능한 드랍 아이템과 드랍 확률을 보여주며, 능력치에 따라 동적으로 업데이트됩니다. 몬스터로부터 첫 번째 연구 드랍을 얻을 때까지는 얻을 때까지 처치할 때마다 증가하는 연구 드랍 확률 곱셈 보너스를 받게 됩니다. [총 처치 횟수] 옆에서 버프 효과를 확인할 수 있습니다.
+"
+variant,암흑 의식,어둠의 의식,핵심 시스템 용어 통일 후보,1,other/YC_HelpSection.csv,20,equipment,Explanation,"Forge your own equipment!
+
+            You can equip a piece of Equipment on every ally in your party. An Equipment’s passive skills boosts all allies in your party and can grant additional effects to the ally it’s equiped on.
+
+            To be able to use equipment you need to forge it first, Forging equipment requires various items. Press the [Add] button to put the items in for Forging. Check the automation toggle to [Add] once every 10 seconds. Press [Forge] to make the equipment after all of the items have been added. After forging equipment, you can equip allies from the party menu. 
+
+            Equipment has an exp level and a bonus level. All equipment on party members (active or passive party slots) will gain 1 exp for each defeated enemy. Equipment exp level will increase when the required amount of experience points are accumulated. Equipment with an active automation toggle will gain 1 exp every 10 seconds. (Even if not equipped to a party member)
+
+            You can raise the bonus level with mana crystals by pressing the ""Level up"" button. Mana shards and crystals are obtained from the crystal converter when you perform the Dark Ritual or Reincarnate. Read subcategory for more information on the crystal converter. Raising the bonus level can unlock new additional effects and new passive skills.
+
+            Additional effects at +20 and +50 bonus levels are randomly assigned, you can see the possible effects you can roll in the equipment’s description on [random additional effects (###)]. After bonus level +50, press the [Reroll] button to use mana crystals to reroll your random additional effects.
+
+            Passive skill effects decay after Lv 100. Passive skill levels are the sum of exp level and bonus level.
+","나만의 장비를 제작하세요!
+
+            파티의 모든 아군에게 장비를 하나씩 장착할 수 있습니다. 장비의 패시브 스킬은 파티의 모든 아군을 강화하고 장착한 아군에게 추가 효과를 부여할 수 있습니다.
+
+            장비를 사용하려면 먼저 단조해야 하며, 장비 단조에는 다양한 아이템이 필요합니다. [추가] 버튼을 눌러 단조에 필요한 아이템을 넣으세요. 자동화 토글을 체크하면 10초마다 한 번씩 자동으로 [추가]됩니다. 모든 아이템이 추가된 후 [단조]를 눌러 장비를 만드세요. 장비를 단조한 후에는 파티 메뉴에서 아군에게 장착할 수 있습니다.
+
+            장비에는 경험치 레벨과 보너스 레벨이 있습니다. 파티원(활성 및 패시브 파티 슬롯 포함)이 장착한 모든 장비는 적을 처치할 때마다 1의 경험치를 얻습니다. 필요한 양의 경험치가 쌓이면 장비 경험치 레벨이 상승합니다. 자동화 토글이 켜진 장비는 10초마다 1의 경험치를 얻습니다. (파티원에게 장착되지 않은 경우에도 마찬가지입니다)
+
+            ""레벨업"" 버튼을 눌러 마나 크리스탈로 보너스 레벨을 올릴 수 있습니다. 마나 조각과 크리스탈은 암흑 의식이나 환생을 수행할 때 크리스탈 변환기에서 얻을 수 있습니다. 크리스탈 변환기에 대한 자세한 내용은 하위 카테고리를 읽어보세요. 보너스 레벨을 올리면 새로운 추가 효과와 새로운 패시브 스킬이 해제될 수 있습니다.
+
+            보너스 레벨 +20 및 +50에서의 추가 효과는 무작위로 할당되며, [무작위 추가 효과 (###)]에서 장비 설명에 획득 가능한 효과가 표시됩니다. 보너스 레벨 +50 이후에는 [재조율] 버튼을 눌러 마나 크리스탈을 사용하여 무작위 추가 효과를 다시 무작위화할 수 있습니다.
+
+            패시브 스킬 효과는 100레벨 이후 감소합니다. 패시브 스킬 레벨은 경험치 레벨과 보너스 레벨의 합입니다.
+"
+variant,암흑 의식,어둠의 의식,핵심 시스템 용어 통일 후보,2,other/YC_HelpSection.csv,21,crystal_convertor,Explanation,"            Use the power of the Dark Ritual or Reincarnation to convert gold into Mana Shards and Mana Crystals. 100 Mana Shards can create one Mana Crystal with the [Crystallization] Instant Action. Mana Crystals can be used to raise the Bonus Level of Equipment.
+
+            Press ""Put in"" to put all of your gold into the convertor. Check the toggle next to ""Put in"" to automatically ""Put in"" once every 10 seconds. An unlimited amount of gold can be ""Put in"" to the Crystal Converter. The gold will be converted when you perform the Dark Ritual (or Reincarnate). 
+
+            Depending on the amount of gold you put in you’ll get some amount of “Bonus”. The “Bonus” you accumulated will be consumed at the moment of conversion and will be turned randomly into Mana Shards (90% chance) or Mana Crystals (10% chance)
+
+[ Conversion Rate ]
+100,000 gold = 1 mana shard
+10 mana shards at DR Conversion = 1 bonus
+
+[Bonus]
+90% = 1 mana shard
+10% = 1 mana crystal
+","            암흑 의식 또는 환생의 힘을 사용하여 골드를 마나 조각과 마나 크리스탈로 변환하세요. [결정화] 즉시 행동을 통해 100개의 마나 조각으로 마나 크리스탈 1개를 만들 수 있습니다. 마나 크리스탈은 장비의 보너스 레벨을 올리는 데 사용할 수 있습니다.
+
+            ""넣기""를 눌러 모든 골드를 변환기에 넣으세요. ""넣기"" 옆의 토글을 체크하면 10초마다 자동으로 ""넣기""가 수행됩니다. 크리스탈 변환기에는 제한 없이 골드를 ""넣을"" 수 있습니다. 암흑 의식을 수행할 때(또는 환생 시) 골드가 변환됩니다.
+
+            넣은 골드의 양에 따라 일정량의 ""보너스""를 받게 됩니다. 누적된 ""보너스""는 변환 순간에 소모되며 무작위로 마나 조각(90% 확률) 또는 마나 크리스탈(10% 확률)로 변환됩니다.
+
+[ 변환율 ]
+100,000 골드 = 마나 조각 1개
+DR 변환 시 마나 조각 10개 = 보너스 1개
+
+[보너스]
+90% = 마나 조각 1개
+10% = 마나 크리스탈 1개
+"
+variant,드랍,드롭,표기 통일 후보,3,other/YC_HelpSection.csv,22,second_equipment,Explanation,"            When Secondary Equipment is unlocked, any monster that you kill in a Dungeon will now drop “Glowing Mana Shards” at a low rate. Once you have 1000 Glowing mana Shards, they will automatically be converted into new Secondary Equipment. (they are not listed as a drop in the Bestiary because they drop from all monsters).
+
+            Each Secondary Equipment has a random set of effects. They can be equipped to your allies at the same time as normal Equipment. Secondary Equipments generated through the Glowing Converter have random passive effects and Additional Effects. A Secondary Equipments’s Grade (D to S) determines the amount of different passive skills it has and if it has a “+” it means their passive skills are enhanced.
+
+            As with normal equipment, the Exp level of Secondary Equipment being used will increase when you kill monsters. This level increases the effectiveness of it’s Passive Skills and has diminishing returns after level 100.
+
+            Be aware that the maximum inventory for Secondary Equipment is 100, and if you exceed that, you will not be able to obtain any more. Destroying a Secondary Equipment will give you a ""powder"" of every passive skill that the Equipment had. Powders can be used to increase the level of the passive skills of other Secondary Equipment with the same type of passive skill.This will be different form an Equipment’s “Exp Level” but also have diminishing returns after level 100. The amount of powder gained can be doubled by using one of the Powder+ items available from the shop.
+
+            Press the [Shift] key to check the default passive skill values. (These are the values when both the experience level and passive skill level are 0.)
+","            보조 장비가 해제되면 던전에서 처치하는 모든 몬스터가 낮은 확률로 “빛나는 마나 조각”을 드랍하게 됩니다. 빛나는 마나 조각이 1000개가 되면 자동으로 새로운 보조 장비로 변환됩니다. (모든 몬스터에게서 드랍되기 때문에 도감의 드랍 목록에는 표시되지 않습니다).
+
+            각 보조 장비에는 무작위 효과 세트가 있습니다. 일반 장비와 동시에 아군에게 장착할 수 있습니다. 빛나는 변환기를 통해 생성된 보조 장비는 무작위 패시브 효과와 추가 효과를 가집니다. 보조 장비의 등급(D~S)은 보유한 서로 다른 패시브 스킬의 양을 결정하며, “+”가 붙어 있으면 패시브 스킬이 강화되었음을 의미합니다.
+
+            일반 장비와 마찬가지로, 사용 중인 보조 장비의 경험치 레벨은 몬스터를 처치할 때 증가합니다. 이 레벨은 패시브 스킬의 효과를 증가시키며 100레벨 이후에는 수치가 점차 감소합니다.
+
+            보조 장비의 최대 인벤토리는 100개이므로 초과할 경우 더 이상 획득할 수 없으니 주의하세요. 보조 장비를 파괴하면 해당 장비가 가졌던 모든 패시브 스킬의 ""가루""를 얻을 수 있습니다. 가루는 동일한 유형의 패시브 스킬을 가진 다른 보조 장비의 패시브 스킬 레벨을 올리는 데 사용할 수 있습니다. 이는 장비의 “경험치 레벨”과는 다르지만 100레벨 이후에는 마찬가지로 수치가 점차 감소합니다. 획득하는 가루의 양은 상점에서 판매하는 가루+ 아이템 중 하나를 사용하여 두 배로 늘릴 수 있습니다.
+
+            [Shift] 키를 눌러 기본 패시브 스킬 수치를 확인하세요. (경험치 레벨과 패시브 스킬 레벨이 모두 0일 때의 수치입니다.)
+"
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,3,other/YC_HelpSection.csv,22,second_equipment,Explanation,"            When Secondary Equipment is unlocked, any monster that you kill in a Dungeon will now drop “Glowing Mana Shards” at a low rate. Once you have 1000 Glowing mana Shards, they will automatically be converted into new Secondary Equipment. (they are not listed as a drop in the Bestiary because they drop from all monsters).
+
+            Each Secondary Equipment has a random set of effects. They can be equipped to your allies at the same time as normal Equipment. Secondary Equipments generated through the Glowing Converter have random passive effects and Additional Effects. A Secondary Equipments’s Grade (D to S) determines the amount of different passive skills it has and if it has a “+” it means their passive skills are enhanced.
+
+            As with normal equipment, the Exp level of Secondary Equipment being used will increase when you kill monsters. This level increases the effectiveness of it’s Passive Skills and has diminishing returns after level 100.
+
+            Be aware that the maximum inventory for Secondary Equipment is 100, and if you exceed that, you will not be able to obtain any more. Destroying a Secondary Equipment will give you a ""powder"" of every passive skill that the Equipment had. Powders can be used to increase the level of the passive skills of other Secondary Equipment with the same type of passive skill.This will be different form an Equipment’s “Exp Level” but also have diminishing returns after level 100. The amount of powder gained can be doubled by using one of the Powder+ items available from the shop.
+
+            Press the [Shift] key to check the default passive skill values. (These are the values when both the experience level and passive skill level are 0.)
+","            보조 장비가 해제되면 던전에서 처치하는 모든 몬스터가 낮은 확률로 “빛나는 마나 조각”을 드랍하게 됩니다. 빛나는 마나 조각이 1000개가 되면 자동으로 새로운 보조 장비로 변환됩니다. (모든 몬스터에게서 드랍되기 때문에 도감의 드랍 목록에는 표시되지 않습니다).
+
+            각 보조 장비에는 무작위 효과 세트가 있습니다. 일반 장비와 동시에 아군에게 장착할 수 있습니다. 빛나는 변환기를 통해 생성된 보조 장비는 무작위 패시브 효과와 추가 효과를 가집니다. 보조 장비의 등급(D~S)은 보유한 서로 다른 패시브 스킬의 양을 결정하며, “+”가 붙어 있으면 패시브 스킬이 강화되었음을 의미합니다.
+
+            일반 장비와 마찬가지로, 사용 중인 보조 장비의 경험치 레벨은 몬스터를 처치할 때 증가합니다. 이 레벨은 패시브 스킬의 효과를 증가시키며 100레벨 이후에는 수치가 점차 감소합니다.
+
+            보조 장비의 최대 인벤토리는 100개이므로 초과할 경우 더 이상 획득할 수 없으니 주의하세요. 보조 장비를 파괴하면 해당 장비가 가졌던 모든 패시브 스킬의 ""가루""를 얻을 수 있습니다. 가루는 동일한 유형의 패시브 스킬을 가진 다른 보조 장비의 패시브 스킬 레벨을 올리는 데 사용할 수 있습니다. 이는 장비의 “경험치 레벨”과는 다르지만 100레벨 이후에는 마찬가지로 수치가 점차 감소합니다. 획득하는 가루의 양은 상점에서 판매하는 가루+ 아이템 중 하나를 사용하여 두 배로 늘릴 수 있습니다.
+
+            [Shift] 키를 눌러 기본 패시브 스킬 수치를 확인하세요. (경험치 레벨과 패시브 스킬 레벨이 모두 0일 때의 수치입니다.)
+"
+variant,암흑 의식,어둠의 의식,핵심 시스템 용어 통일 후보,1,other/YC_HelpSection.csv,25,dark_ritual,Title,Dark Ritual,암흑 의식
+variant,암흑 의식,어둠의 의식,핵심 시스템 용어 통일 후보,3,other/YC_HelpSection.csv,25,dark_ritual,Explanation,"           Performing a Dark Ritual will reset your Rank to 0 and Levels in all basic Routines, except for Energy, to 0. As you progress you’ll accumulate “Next Talent” depending on your “Dark Ritual Multiplier”, doing a Dark Ritual will also change (not add) your “Current Talent” to your “Next Talent”. Your “Current Talent” directly multiplies your Exp amount of Sacred Ritual, Effectively making you be able to reach higher Ranks.
+","           암흑 의식을 수행하면 에너지를 제외한 모든 기본 루틴의 레벨과 랭크가 0으로 초기화됩니다. 게임을 진행함에 따라 ""암흑 의식 배율""에 따라 ""다음 재능""이 누적되며, 암흑 의식을 수행하면 ""현재 재능""이 ""다음 재능""으로 변경(추가가 아님)됩니다. ""현재 재능""은 신성한 의식의 경험치 양에 직접 곱해져 더 높은 랭크에 도달할 수 있게 만들어 줍니다.
+"
+variant,암흑 의식,어둠의 의식,핵심 시스템 용어 통일 후보,1,other/YC_HelpSection.csv,26,reincarnation,Explanation,"           When you perform a  Reincarnation Ritual, you’ll reset most areas to the state from before you left your house in the Village. This also resets all actions and rewards from actions completed outside of The Astral World and The Akashic Records, Rank, Talent, Routine levels, Temporary Quest effects and all resources except for Inspiration and Sin, anything else not listed here generally will be kept. Reincarnation doesn't interrupt any active Quests.
+           The process of Reincarnation gives you Sin based on your exp sum across all reincarnations, Sin is used to buy upgrades in The Akashic Records and gives a multiplier to Inspiration and Dark Ritual when held.","           환생 의식을 수행하면 대부분의 지역이 마을의 집을 떠나기 전 상태로 초기화됩니다. 이는 또한 아스트랄 세계와 아카식 기록 외에서 완료된 모든 행동 및 행동 보상, 랭크, 재능, 루틴 레벨, 임시 퀘스트 효과, 그리고 영감과 죄악을 제외한 모든 자원을 초기화하며 여기에 나열되지 않은 다른 항목은 일반적으로 유지됩니다. 환생은 진행 중인 퀘스트를 중단시키지 않습니다.
+           환생 과정을 거치면 모든 환생에 걸친 총 경험치를 기준으로 죄악을 획득하게 됩니다. 죄악은 아카식 기록에서 업그레이드를 구매하는 데 사용되며, 보유 시 영감과 암흑 의식에 배율을 부여합니다."
+variant,성스러운 의식,신성한 의식,핵심 시스템 용어 통일 후보,1,other/YC_HelpSection.csv,39,wrath,Explanation,"Wrath is an ability that allows you to spend Wrath Points obtained by defeating enemies to gain various benefits, such as increasing the stats of your Allies and unlocking new passive skills.
+
+[ Wrath Points and Wrath EXP ]
+When you defeat an enemy, you obtain that enemy's Wrath EXP.
+You also obtain the Wrath EXP of the Ally who defeated the enemy.
+Every time 1000 Wrath EXP is accumulated, it is converted into Wrath Points.
+
+[ Using Wrath Points ]
+When you open the Wrath enhancement screen, a total of nine Personalities will be displayed.
+Each Personality has a level, and you can increase its level by spending Wrath Points.
+
+The cost required to increase a level rises each time the level increases.
+Since this cost is shared across all Personalities, increasing the level of any one Personality will also increase the cost of the others.
+
+If you reset all levels, you can regain half of the Wrath Points you have spent so far.
+By using Wrath Point+, you can regain all of the Wrath Points you have spent so far.
+
+Additionally, by using an Auto Wrath Slot, acquired Wrath Points can be automatically allocated to the Personality you have set.
+
+[ Personalities and Abilities ]
+There are nine types of Personalities.
+Their abilities differ depending on whether the Ally is:
+- Player
+- An Ally obtained from a regular dungeon
+- An Ally obtained from a Guardian
+Here we introduce the abilities of Allies obtained from regular dungeons.
+The abilities of the Player and Guardian Allies are also based on these.
+Please check the Wrath enhancement page in-game for more details.
+
+Affection
+Increases the multiplier of passive skills that Allies originally have.
+Passive skills added by Equipment or Wrath are not included.
+
+Devotion
+Increases the multiplier at which passive skills take effect even when the Ally is not in the party.
+After reaching 100%, the multiplier to passive skills increases instead.
+
+Idealism
+When assigned to a quest squad, increases the multiplier of the quest complete effect.
+
+Principle
+When assigned to a quest squad, increases the multiplier of quest speed.
+
+Righteousness
+Increases the damage multiplier during battle.
+An additional effect can also be obtained at Lv100.
+
+Integrity
+Increases damage reduction during battle.
+An additional effect can also be obtained at Lv100.
+
+Passion
+Increases action speed during battle.
+However, the damage multiplier and damage reduction will decrease.
+
+Expectation
+Unlocks a new passive skill.
+Its values change depending on the level of this Personality.
+
+Hope
+Unlocks a new passive skill.
+Its values change depending on the level of this Personality.
+
+The effects of Personalities increase more slowly after Lv100. However, Passion always increases more slowly regardless of level.
+
+[ Stress ]
+Stress accumulates automatically depending on the Personality levels of your Allies.
+
+Before reaching the limit, multipliers such as Sacred Ritual will increase.
+After reaching the limit, multipliers such as Inspiration Gain will increase.
+
+Immediately after Wrath is unlocked, these are the only two Stress effects available.
+However, additional Stress effects can be unlocked through other content such as Pride.
+
+The amount of Stress gained per second is the sum of the square roots of the total levels of each Personality across all Allies.
+Therefore, rather than specializing all Allies into a single Personality, strengthening multiple Personalities evenly will result in a greater increase in Stress.
+
+The maximum amount of Stress is 10,000,000.","분노는 적을 처치하여 얻는 <b>분노 포인트</b>를 소모하여 아군의 능력치를 높이고 새로운 패시브 스킬을 해제할 수 있는 능력입니다.
+
+[ 분노 포인트와 분노 EXP ]
+적을 처치하면 해당 적의 <b>분노 EXP</b>를 획득합니다.
+또한 적을 처치한 아군의 <b>분노 EXP</b>도 획득합니다.
+분노 EXP가 1000 쌓일 때마다 <b>분노 포인트</b>로 변환됩니다.
+
+[ 분노 포인트 사용하기 ]
+분노 강화 화면을 열면 총 9개의 <b>성격</b>이 표시됩니다.
+각 성격에는 레벨이 있으며, 분노 포인트를 소모하여 레벨을 올릴 수 있습니다.
+
+레벨을 올리는 데 필요한 비용은 레벨이 오를 때마다 증가합니다.
+이 비용은 모든 성격에 공유되므로, 어느 한 성격의 레벨을 올리면 다른 성격의 비용도 함께 증가합니다.
+
+모든 레벨을 초기화하면 지금까지 사용한 분노 포인트의 절반을 돌려받을 수 있습니다.
+<b>분노 포인트+</b>를 사용하면 지금까지 사용한 분노 포인트를 전부 돌려받을 수 있습니다.
+
+또한 <b>오토 분노 슬롯</b>을 사용하면 획득한 분노 포인트가 설정한 성격에 자동으로 할당됩니다.
+
+[ 성격과 능력 ]
+성격에는 9종류가 있습니다.
+그 능력은 아군이 다음 중 어디에 해당하는지에 따라 달라집니다.
+- 플레이어
+- 일반 던전에서 획득한 아군
+- 수호자에게서 획득한 아군
+
+여기서는 일반 던전에서 획득한 아군의 능력을 소개합니다.
+주인공과 수호자 아군의 능력도 이를 바탕으로 설정되어 있습니다.
+자세한 내용은 게임 내 분노 강화 페이지를 확인해 주세요.
+
+<b>애정</b>
+아군이 원래 가지고 있는 패시브 스킬의 배율이 증가합니다.
+장비나 분노로 추가된 패시브 스킬은 포함되지 않습니다.
+
+<b>헌신</b>
+파티에 편성되어 있지 않아도 패시브 스킬이 발휘되는 배율이 증가합니다.
+100%에 도달한 후에는 대신 패시브 스킬 자체의 배율이 증가합니다.
+
+<b>이상주의</b>
+퀘스트 부대에 편성 시, 퀘스트 완료 효과의 배율이 증가합니다.
+
+<b>원칙</b>
+퀘스트 부대에 편성 시, 퀘스트 속도의 배율이 증가합니다.
+
+<b>정의</b>
+전투 중 피해 배율이 증가합니다.
+Lv100에 도달하면 추가 효과를 얻을 수 있습니다.
+
+<b>청렴</b>
+전투 중 피해 감소량이 증가합니다.
+Lv100에 도달하면 추가 효과를 얻을 수 있습니다.
+
+<b>열정</b>
+전투 중 행동 속도가 증가합니다.
+단, 피해 배율과 피해 감소량은 감소합니다.
+
+<b>기대</b>
+새로운 패시브 스킬을 해제합니다.
+능력치 수치는 이 성격의 레벨에 따라 변화합니다.
+
+<b>희망</b>
+새로운 패시브 스킬을 해제합니다.
+능력치 수치는 이 성격의 레벨에 따라 변화합니다.
+
+성격의 효과는 Lv100을 넘으면 증가 폭이 완만해집니다. 단, 열정은 레벨에 상관없이 항상 증가 폭이 완만해집니다.
+
+[ 스트레스 ]
+아군의 성격 레벨에 따라 <b>스트레스</b>가 자동으로 축적됩니다.
+
+한계에 도달하기 전에는 <b>성스러운 의식</b> 등의 배율이 증가합니다.
+한계에 도달한 후에는 <b>영감 획득량</b> 등의 배율이 증가합니다.
+
+분노가 해제된 직후에는 이 두 가지 스트레스 효과만 사용할 수 있습니다.
+하지만 오만 등의 다른 콘텐츠를 통해 추가 스트레스 효과를 해제할 수 있습니다.
+
+초당 증가하는 스트레스량은 모든 아군의 각 성격 레벨 합계의 제곱근을 모두 더한 값입니다.
+따라서 모든 아군을 하나의 성격에 몰아주기보다, 여러 성격을 골고루 강화하는 것이 스트레스 증가량에 더 유리합니다.
+
+스트레스의 최댓값은 10,000,000입니다."
+variant,드랍,드롭,표기 통일 후보,1,other/YC_HelpSection.csv,49,envy_formula,Explanation,"[ Sin drop chance multiplier ]
+
+
+(Exp factor) * (Time factor)
+
+
+[ Exp factor ]
+
+Log[(total exp / 10000000), 2]
+
+
+[ Time factor ]
+10 * (second_from_last_reincarnation) / 864000) (second_from_last_reincarnation = 864000)
+
+[ Envy level up cost ]
+Complaints = 1, 1.1, 1.2, 1.3 ....
+(2nd or later routines requires 10 complaints at first)
+
+[ Envy level multiplier for speed ]
+210%, 441%, 926.1%, 1944.81% ....
+
+[ Strategy speed multiplier ]
+(Speed multiplier) = 
+1 + (second_from_last_dark_ritual / 3600) (second_from_last_dark_ritual  36000)
+","[ 죄악 드랍 확률 배율 ]
+
+
+(경험치 계수) * (시간 계수)
+
+
+[ 경험치 계수 ]
+
+Log[(총 경험치 / 10000000), 2]
+
+
+[ 시간 계수 ]
+10 * (마지막 환생 이후 경과 시간(초)) / 864000) (마지막 환생 이후 경과 시간(초) < 864000)
+10 + Log(마지막 환생 이후 경과 시간(초) / 864000, 3) (마지막 환생 이후 경과 시간(초) >= 864000)
+
+[ 질투 레벨 업 비용 ]
+불만 = 1, 1.1, 1.2, 1.3 ....
+(2회차 이후 루틴은 처음에 불만 10이 필요합니다)
+
+[ 속도에 대한 질투 레벨 배율 ]
+210%, 441%, 926.1%, 1944.81% ....
+
+[ 전략 속도 배율 ]
+(속도 배율) = 
+1 + (마지막 어둠의 의식 이후 경과 시간(초) / 3600) (마지막 어둠의 의식 이후 경과 시간(초) <= 36000)
+10 + (((마지막 어둠의 의식 이후 경과 시간(초) - 32400) / 3600)^0.4) (마지막 어둠의 의식 이후 경과 시간(초) > 36000)"
+variant,트런트,트렌트,종족명 음역 통일 후보,1,other/backers.csv,13,Tumbler Eater,SecondaryEquipmentName,Treant-sized Tumbler,트런트 크기의 텀블러
+context,오브,보주,문맥 검토: 마법 물체명,2,other/yc_version_list.csv,24,2.5.6,name,"- [ Add ] Option to disable the Space shortcut key for Sloth.
+- [ Add ] Option to add a limit to rare enemy appearance rate.
+- [ Add ] Added information to kill all.
+- [ Add ] Added a second equipment inventory in the shop.
+- [ Modify ] How to get fate.
+- [ Modify ] Specification of the orb template.
+- [ Modify ] Mix score formula.
+- [ Modify ] Alchemy set bonus.
+- [ Modify ] Tarot tier cost formula.
+- [ Modify ] Orb effects of seeds/formations.
+- [ Modify ] Envy x10/10 button limit.
+- [ Modify ] Modified to show the total cost of Greed.
+- [ Modify ] Modified to show the value at lvl 0 when Shift is pressed on the 2nd Equipment page.
+- [ Modify ] Quests are now displayed in interval order when refreshing quests.","- [ Add ] 나태의 Space 단축키를 비활성화하는 옵션 추가
+- [ Add ] 희귀 적 출현율에 제한을 두는 옵션 추가
+- [ Add ] 모두 처치 정보 추가
+- [ Add ] 상점에 두 번째 장비 인벤토리 추가
+- [ Modify ] 숙명 획득 방식 변경
+- [ Modify ] 오브 템플릿 사양 변경
+- [ Modify ] 조합 점수 공식 변경
+- [ Modify ] 연금술 세트 보너스 변경
+- [ Modify ] 타로 티어 비용 공식 변경
+- [ Modify ] 씨앗/진형의 오브 효과 변경
+- [ Modify ] 질투 x10/10 버튼 한도 수정
+- [ Modify ] 탐욕의 총비용이 표시되도록 수정
+- [ Modify ] 2번째 장비 페이지에서 Shift를 누르면 0레벨일 때의 값이 표시되도록 수정
+- [ Modify ] 퀘스트 새로고침 시 간격 순으로 정렬되어 표시되도록 수정"
+variant,드랍,드롭,표기 통일 후보,1,other/yc_version_list.csv,29,2.5.1,name,- [ Fix ] Amount of Tomato dropped in Gourmet Town.,- [ Fix ] 미식의 도시에서 드랍되는 토마토 수량 수정
+context,오브,보주,문맥 검토: 마법 물체명,2,other/yc_version_list.csv,35,2.4.0,name,"- [ Add ] New Area
+- [ Modify ] Brief offline bonus when reincarnating.
+- [ Fix ] The bug where unreleased cooks can be used by pressing the A button in Gluttony.
+- [ Fix ] Bug where the orb template is deselected when loading.
+- [ Fix ] The bug that Sloth stops when the orb template is added to Sloth.","- [ Add ] 신규 지역 추가
+- [ Modify ] 환생 시 아주 짧은 오프라인 보상 지급
+- [ Fix ] 폭식에서 A 버튼을 눌러 미구현 요리를 사용할 수 있던 버그 수정
+- [ Fix ] 로드 시 오브 템플릿 선택이 해제되던 버그 수정
+- [ Fix ] 나태에 오브 템플릿을 추가하면 나태가 멈추던 버그 수정"
+variant,드랍,드롭,표기 통일 후보,2,other/yc_version_list.csv,74,2.1.3,name,"- [ Add ] Function to unlock Dungeon automatically on Sloth
+- [ Fix ] Sliders of Routine (Visual Bug)
+- [ Fix ] Description of Shortcut of Sloth Template
+- [ Fix ] Bug where total research drops shows the wrong number after offline bonus
+- [ Fix ] Visual bug of Mimic's research drop chance on Bestiary. (It didn't affect the game in the previous patch, too)
+- [ Modify ] Offline Bonus of Energy Routine
+- [ Modify ] Some sentences","- [ 추가 ] 나태 이용 시 던전이 자동으로 해제되는 기능
+- [ 수정 ] 루틴 슬라이더 (시각적 버그)
+- [ 수정 ] 나태 템플릿 단축키 설명
+- [ 수정 ] 오프라인 보너스 후 도감의 총 연구 드랍 횟수가 잘못 표시되던 버그
+- [ 수정 ] 도감에서 미믹의 연구 드랍 확률이 잘못 표시되던 시각적 버그 (이전 패치에서도 게임 플레이에는 영향이 없었습니다)
+- [ 수정 ] 에너지 루틴의 오프라인 보너스
+- [ 수정 ] 일부 문구 수정"
+context,오브,보주,문맥 검토: 마법 물체명,1,translation/Translation_Achievement_Sentence.csv,16,OrbTransmutationNumber,name,Orb Transmutated : {0},오브 변환 횟수 : {0}
+context,오브,보주,문맥 검토: 마법 물체명,1,translation/Translation_Alchemy_Sentence.csv,3,OrbName,name,{0} Orb,{0} 오브
+context,오브,보주,문맥 검토: 마법 물체명,1,translation/Translation_Alchemy_Sentence.csv,5,transmutationAvailable,name,You can transmute an orb now!,오브를 연성할 수 있습니다!
+context,오브,보주,문맥 검토: 마법 물체명,1,translation/Translation_Alchemy_Sentence.csv,9,BeforeOrbSelection,name,"Set the orb.
+You can also smash the orb without setting it.","오브를 장착하세요.
+장착하지 않고 부수는 것도 가능합니다."
+context,오브,보주,문맥 검토: 마법 물체명,1,translation/Translation_Alchemy_Sentence.csv,11,BeforePutOrb,name,Set the orb on an empty tablet.,빈 석판에 오브를 장착하세요.
+context,오브,보주,문맥 검토: 마법 물체명,1,translation/Translation_Alchemy_Sentence.csv,16,rankExpectation,name,"Mix Score : {0}
+A rank {1} ~ {2} orb is going to be transmuted...!","믹스 점수: {0}
+랭크 {1} ~ {2}의 오브가 연성됩니다...!"
+context,오브,보주,문맥 검토: 마법 물체명,1,translation/Translation_Alchemy_Sentence.csv,18,physicalOrbsName,name,Current orbs,현재 오브
+context,오브,보주,문맥 검토: 마법 물체명,7,translation/Translation_Alchemy_Sentence.csv,19,physicalOrbsDescription,name,"Click or tap this to select current orbs.
+
+Orb Template allows you to save a copy of your current orb list in Alchemy.
+By selecting a template, you can make the saved orb take effect instead of the current orb.
+However, the template orbs cannot be edited by transmutation; it is only a function that allows you to save and load a copy of the current orb.","클릭 또는 탭하여 현재 오브를 선택합니다.
+
+오브 템플릿은 연금술에서 현재 오브 목록의 복사본을 저장할 수 있는 기능입니다.
+템플릿을 선택하면 현재 오브 대신 저장된 오브의 효과가 적용됩니다.
+단, 템플릿 오브는 연성을 통해 편집할 수 없으며, 현재 오브의 복사본을 저장하고 불러오는 용도로만 사용됩니다."
+context,오브,보주,문맥 검토: 마법 물체명,1,translation/Translation_Alchemy_Sentence.csv,20,orbTemplateDescription,name,"Click or tap this to select this template.
+Shift + Click or tap to save orbs to this template.
+Ctrl + Click or tap to change name of this template","클릭 또는 탭하여 이 템플릿을 선택합니다.
+Shift + 클릭 또는 탭으로 현재 오브를 이 템플릿에 저장합니다.
+Ctrl + 클릭 또는 탭으로 이 템플릿의 이름을 변경합니다."
+context,오브,보주,문맥 검토: 마법 물체명,2,translation/Translation_Alchemy_Sentence.csv,21,orbTemplateConfirmation,name,"Overwrite orb template ""{0}"" with current orbs.
+Are you sure you want to overwrite it?","현재 오브로 오브 템플릿 ""{0}""을(를) 덮어씁니다.
+정말로 덮어쓰시겠습니까?"
+variant,성스러운 의식,신성한 의식,핵심 시스템 용어 통일 후보,1,translation/Translation_Announcement_All.csv,6,fatherB,name,"Earn ""EXP"" and perform the ""Sacred Ritual"" to increase your ""Rank"". As your ""Rank"" increases, you earn more ""Habits"" to use for various routines.","""경험치""를 획득하고 ""성스러운 의식""을 거행하여 ""랭크""를 올리세요. ""랭크""가 높아지면 다양한 루틴에 사용할 수 있는 ""습관""이 늘어납니다."
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,2,translation/Translation_Announcement_All.csv,7,fatherC1,name,"When you defeat monsters, you sometimes obtain ""Research"". Using their research, you can ""Summon"" them.","몬스터를 처치하면 일정 확률로 ""연구""를 획득할 수 있습니다. 획득한 연구를 통해 해당 몬스터를 ""소환""할 수 있습니다."
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Announcement_All.csv,8,fatherC2,name,"After you ""Summon"" a monster, it can join your party as an ally.","몬스터를 ""소환""한 후에는 동료로 파티에 합류시킬 수 있습니다."
+variant,아스트랄계,아스트랄 세계,세계명 통일 후보,1,translation/Translation_Area_Name.csv,19,akashicRecord,name,Astral World,아스트랄계
+variant,아스트랄계,아스트랄 세계,세계명 통일 후보,1,translation/Translation_Area_Name.csv,19,akashicRecord,description,You can use the inspiration gained from sacred rituals to learn abilities from the Astral World.,신성한 의식을 통해 얻은 영감을 소모하여 아스트랄계에서 능력을 습득할 수 있다.
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Dungeon_AllyName.csv,46,brownSlime,description,"Due to the soil present in its liquid body, it became irresistible to plant-based monsters.",액체로 된 몸에 흙의 기운이 깃든 덕분에 식물계 몬스터들에게 엄청난 인기를 끌게 되었다.
+variant,울프,늑대,종족명 통일 후보,1,translation/Translation_Dungeon_AllyName.csv,50,whiteWolf,name,White Wolf,화이트 울프
+variant,화이트 울프,흰 늑대,종족명 통일 후보,1,translation/Translation_Dungeon_AllyName.csv,50,whiteWolf,name,White Wolf,화이트 울프
+variant,트런트,트렌트,종족명 음역 통일 후보,1,translation/Translation_Dungeon_AllyName.csv,53,elderTreant,name,Elder Treant,엘더 트런트
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Dungeon_AllyName.csv,55,ogre,description,A humanoid monster. Its muscular body is respected by both goblins and orcs.,인간형 몬스터. 탄탄한 근육질의 몸은 고블린과 오크 모두에게 존경을 받고 있다.
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Dungeon_AllyName.csv,57,dragonBaby,name,Dragon Baby,드래곤 베이비
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Dungeon_AllyName.csv,57,dragonBaby,description,"As dragon kin, it is smart and strong. It understands the importance of territory and marks it with confidence.","드래곤의 혈통답게 영리하고 강하다. 영역의 중요성을 잘 알고 있으며, 자신 있게 영역 표시를 한다."
+variant,와이버른,와이번,종족명 음역 통일 후보,1,translation/Translation_Dungeon_AllyName.csv,58,wyvern,name,Wyvern,와이버른
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Dungeon_AllyName.csv,58,wyvern,description,"Its wings are more developed than most dragon species, but its ability to walk has deteriorated.","대부분의 드래곤 종족보다 날개가 잘 발달해 있지만, 걷는 능력은 퇴화했다."
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Dungeon_AllyName.csv,59,scarletDragon,name,Scarlet Dragon,스칼렛 드래곤
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Dungeon_AllyName.csv,59,scarletDragon,description,"""I heard that young people who yearned for the title of 'Dragon Slayer' were coming one after another to challenge me, even though I had gone through so much trouble to live in a deserted place.""","""일부러 사람이 없는 곳에 터를 잡았건만, '드래곤 슬레이어'라는 칭호에 눈이 먼 젊은이들이 끊임없이 찾아와 도전하더군."""
+variant,레서 와이번,하급 와이번,수식어 번역 통일 후보,1,translation/Translation_Dungeon_AllyName.csv,64,lesserWyvern,name,Lesser Wyvern,레서 와이번
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Dungeon_AllyName.csv,69,mimic,description,"According to the World Monster Organization, no mimic has been observed to be friendly towards humans.","세계 몬스터 협회에 따르면, 인간에게 우호적인 미믹은 지금까지 단 한 마리도 발견된 적이 없다고 한다."
+variant,트런트,트렌트,종족명 음역 통일 후보,1,translation/Translation_Dungeon_AllyName.csv,93,treeGolem,description,"The monsters that live near the Griffon's home seem to be good at mimicry. ...look at a Tree Golem, a Treant, and an ordinary tree side by side. I have no idea which one is which!","그리폰의 서식지 근처에 사는 마물들은 왠지 의상(擬態)에 능숙한 것 같다. 거목 골렘과 트런트, 그리고 평범한 나무를 나란히 두고 봐도... 도무지 어느 게 뭔지 알 수가 없다!"
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Dungeon_AllyName.csv,96,griffon,description,"""'Summon' is a technology that calls monsters to be used as tactical weapons from the Akashic Records. The individual you defeated and I are separate. However, the essence is connected through the Akashic records.""","""소환이란 아카식 레코드에서 전술 병기로 사용할 몬스터를 불러내는 기술입니다. 당신이 쓰러뜨린 개체와 저는 별개의 존재지요. 하지만 본질은 아카식 레코드로 이어져 있습니다."""
+context,프리스트,사제,문맥 검토: 종교 직업명 체계,1,translation/Translation_Dungeon_AllyName.csv,101,undeadPriest,name,Undead Priest,언데드 프리스트
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Dungeon_AllyName.csv,102,titan,description,"A top humanoid monster that surpasses goblins, orcs, ogres, and trolls. So big! So strong!","고블린, 오크, 오거, 트롤을 뛰어넘는 최상위 휴머노이드 몬스터. 정말 크고! 정말 강하다!"
+variant,울프,늑대,종족명 통일 후보,1,translation/Translation_Dungeon_AllyName.csv,111,mudWolf,name,Mud Wolf,머드 울프
+variant,머드 울프,진흙 늑대,종족명 통일 후보,1,translation/Translation_Dungeon_AllyName.csv,111,mudWolf,name,Mud Wolf,머드 울프
+variant,리저드,리자드,종족명 음역 통일 후보,1,translation/Translation_Dungeon_AllyName.csv,112,overdoseLizard,name,Overdose Lizard,오버도즈 리저드
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Dungeon_AllyName.csv,124,smashDragoon,name,Smash Dragon,스매시 드래곤
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,3,translation/Translation_Dungeon_AllyName.csv,124,smashDragoon,description,"Dragons fly in the sky, manipulate the wind, and unleash magical attributes with their breath. It seems that, in searching for individuality in the dragon world, one dragon came to the conclusion that physical attacks are the best. The rest...is as you might expect.","하늘을 날며 바람을 다루고 브레스에 마법의 속성을 깃들게 하는 드래곤들. 그 드래곤 사회에서 개성을 추구한 나머지, 물리 공격이야말로 최고라는 결론에 도달한 드래곤이 있었다. 그 후의 일은... 훗, 짐작하는 그대로다."
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,2,translation/Translation_Dungeon_AllyName.csv,127,fireDrake,description,"It is the master of Mt. Dragon, a great dragon enveloped in flames. Since becoming consumed by dark magic, it can no longer make contracts with people who do not have an aptitude for dark magic. Perhaps it has an insatiable thirst, but it drinks Dragon's Liquor as if it were water.","용의 산의 주인이자 화염에 둘러싸인 위대한 드래곤. 어둠의 마력에 잠식된 이후, 어둠 마력에 적성이 없는 인간과는 계약할 수 없게 되었다. 채워지지 않는 갈증이라도 있는 것인지, 드래곤의 술을 물 마시듯 들이켠다."
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Dungeon_AllyName.csv,128,fairyDragon,name,Fairy Dragon,페어리 드래곤
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Dungeon_AllyName.csv,128,fairyDragon,description,A rare monster that is as mysterious as a fairy and has as much potential as a dragon. It is said that they are moody and that there is a fifty-fifty chance of whether it will bring good or bad luck to those who encounter it...,요정처럼 신비롭고 드래곤만큼의 잠재력을 품은 희귀한 마물. 변덕스럽기가 그지없어 그를 마주한 이에게 행운과 불행 중 무엇을 가져다줄지는 반반 확률이라고 한다...
+variant,리저드,리자드,종족명 음역 통일 후보,1,translation/Translation_Dungeon_AllyName.csv,133,A13_5_RuneLizard,name,Rune Lizard,룬 리저드
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Dungeon_AllyName.csv,151,A15_4_MineralSlime,description,"Even though it was born as a normal slime, after consuming many ores, its soft body has turned surprisingly solid. Maybe the World Monster Organization wouldn't actually consider it a slime.","평범한 슬라임으로 태어났으나, 수많은 광석을 섭취한 끝에 말랑하던 몸이 놀라울 정도로 단단해졌다. 어쩌면 세계 몬스터 협회에서는 더 이상 이 녀석을 슬라임으로 취급하지 않을지도 모른다."
+variant,섀도 비스트,그림자 야수,종족명 번역 통일 후보,1,translation/Translation_Dungeon_AllyName.csv,152,A15_5_ShadowBeast,name,Shadow Beast,섀도 비스트
+variant,성스러운 의식,신성한 의식,핵심 시스템 용어 통일 후보,1,translation/Translation_Dungeon_BattleLog.csv,5,FatherB_sen,name,"Earn ""EXP"" and perform the ""Sacred Ritual"" to increase your ""Rank"". As your ""Rank"" increases, you earn more ""Habits"" to use for various routines.","""EXP""를 획득하고 ""성스러운 의식""을 거행하여 ""랭크""를 높이세요. ""랭크""가 높아질수록 다양한 루틴에 사용할 수 있는 ""습관""이 늘어납니다."
+variant,성스러운 의식,신성한 의식,핵심 시스템 용어 통일 후보,1,translation/Translation_Dungeon_BattleLog.csv,6,FatherB_unlock,name,"Okay, let me teach you the ""Sacred Ritual"".","좋아, ""성스러운 의식""에 대해 알려주지."
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,2,translation/Translation_Dungeon_BattleLog.csv,7,FatherC_senA,name,"When you defeat monsters, you sometimes obtain ""Research"". Using their research, you can ""Summon"" them.","몬스터를 처치하면 간혹 ""연구""를 획득할 수 있습니다. 그 연구를 사용해 몬스터를 ""소환""할 수 있지요."
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Dungeon_BattleLog.csv,8,FatherC_senB,name,"After you ""Summon"" a monster, it can join your party as an ally.","몬스터를 ""소환""한 이후에는 동료로서 파티에 합류시킬 수 있습니다."
+variant,성스러운 의식,신성한 의식,핵심 시스템 용어 통일 후보,1,translation/Translation_Dungeon_BattleLog.csv,15,FatherB_dunA,name,"Earn ""EXP"" and perform the ""Sacred Ritual"" to increase your ""Rank"".","""EXP""를 획득하고 ""성스러운 의식""을 거행하여 ""랭크""를 높이세요."
+variant,리서치,연구,게임 자원명 통일 후보,1,translation/Translation_Dungeon_BattleLog.csv,17,FatherC_dunA,name,"When you defeat monsters, you sometimes obtain ""Research"".","몬스터를 처치하면 일정 확률로 ""리서치""를 획득할 수 있습니다."
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Dungeon_BattleLog.csv,17,FatherC_dunA,name,"When you defeat monsters, you sometimes obtain ""Research"".","몬스터를 처치하면 일정 확률로 ""리서치""를 획득할 수 있습니다."
+variant,리서치,연구,게임 자원명 통일 후보,1,translation/Translation_Dungeon_BattleLog.csv,18,FatherC_dunB,name,"Using their research, you can ""Summon"" them.","리서치를 사용하여 해당 몬스터를 ""소환""할 수 있습니다."
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Dungeon_BattleLog.csv,18,FatherC_dunB,name,"Using their research, you can ""Summon"" them.","리서치를 사용하여 해당 몬스터를 ""소환""할 수 있습니다."
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Dungeon_BattleLog.csv,19,FatherC_dunC,name,"After you ""Summon"" a monster, it can join your party as an ally.","몬스터를 ""소환""한 후에는 동료로 파티에 합류시킬 수 있습니다."
+variant,트랜트,트렌트,종족명 음역 통일 후보,1,translation/Translation_Dungeon_BattleLog.csv,37,GetTrentFailed_sen,name,"The enemy tried to take control of your Treant, but failed.",적이 당신의 트랜트를 조종하려 했으나 실패했습니다.
+variant,트랜트,트렌트,종족명 음역 통일 후보,1,translation/Translation_Dungeon_BattleLog.csv,38,AlcoholicFaild_sen,name,"The Elder Treant used Alcoholic Fruit Blast, but no one got drunk.","엘더 트랜트가 과일주 폭발을 사용했지만, 아무도 취하지 않았습니다."
+variant,트랜트,트렌트,종족명 음역 통일 후보,1,translation/Translation_Dungeon_BattleLog.csv,39,AbundantFailed_sen,name,"The Elder Treant used Abundant Wine Splash, but no one got drunk.","엘더 트랜트가 진한 와인 흩뿌리기를 사용했지만, 아무도 취하지 않았습니다."
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Dungeon_BattleLog.csv,44,ScarletDragonFlying_sen,name,The Scarlet Dragon flapped its wings.,스칼렛 드래곤이 날개를 퍼덕였습니다.
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Dungeon_BattleLog.csv,45,ScarletDragonFlinched_sen,name,The Scarlet Dragon was frightened by the wind attack.,스칼렛 드래곤이 바람 속성 공격에 겁을 먹었습니다.
+residue,瘴氣,마기,한자 잔류·용어 검토,1,translation/Translation_Dungeon_BattleLog.csv,55,BreakMiasmaWall_sentence,name,The Miasma Wall dissipates due to the holy attack!,성스러운 공격으로 인해 瘴氣(장기)의 벽이 흩어졌습니다!
+residue,瘴氣(장기),마기,한자 잔류·용어 검토,1,translation/Translation_Dungeon_BattleLog.csv,55,BreakMiasmaWall_sentence,name,The Miasma Wall dissipates due to the holy attack!,성스러운 공격으로 인해 瘴氣(장기)의 벽이 흩어졌습니다!
+residue,瘴氣,마기,한자 잔류·용어 검토,1,translation/Translation_Dungeon_BattleLog.csv,56,DoomCount3_sentence,name,A vortex of miasma gathered around the Corrupted Great Bird...,타락한 거대 새의 주위로 瘴氣의 소용돌이가 모여들기 시작했다...
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Dungeon_BattleLog.csv,72,A2Dungeon3_unlockedAnnounce,name,You have stepped into the abyss. There are signs of strong monsters from deep in the forest...,당신은 심연으로 발을 들였다. 숲 깊은 곳에서 강력한 몬스터의 기운이 느껴진다...
+variant,트런트,트렌트,종족명 음역 통일 후보,1,translation/Translation_Dungeon_DungeonName.csv,17,A5Dungeon3,description,"The spring is overgrown, vines of an Elder Treant have taken over it.","샘은 잡초로 뒤덮여 있고, 고대 트런트의 덩굴이 그곳을 장악하고 있다."
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Dungeon_DungeonName.csv,20,A6Dungeon3,name,Dragon's Nest,드래곤의 둥지
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Dungeon_DungeonName.csv,20,A6Dungeon3,description,"The spiritual resonance in the part of the ruins is astonishingly high, this is the telltale sign of a dragon.","유적 이 구역의 영적 공명은 놀라울 정도로 높으며, 이는 드래곤이 있음을 알리는 명백한 징조이다."
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Dungeon_DungeonName.csv,22,A8Dungeon2,description,Luckly flying on a dragon means you wont wander lost in the dunes.,다행히 드래곤을 타고 비행하는 덕분에 모래언덕에서 길을 잃을 염려는 없다.
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Dungeon_DungeonName.csv,50,training_roomC,description,"When you defeat the monsters outside, it's time to learn about summoning.","바깥의 몬스터들을 물리쳤다면, 이제 소환에 대해 배울 차례다."
+variant,정령의 신전,정령의 사당,시설명 통일 후보,1,translation/Translation_Dungeon_DungeonName.csv,85,avatarStrife_Chronicle8,name,Spirit Shrine,정령의 신전
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Dungeon_DungeonName.csv,115,waterMagicClassAdvanced,description,"Most monsters are water based liforms, in desperate situations, a water mage will leverage that for their survival.",대부분의 몬스터는 물 기반의 생명체입니다. 절체절명의 순간에 물의 마법사는 이 점을 이용해 살아남습니다.
+context,테이머,조련사,문맥 검토: 직업명 체계,1,translation/Translation_Dungeon_DungeonName.csv,122,tamerClassBeginner,name,Tamer Class - Primary,테이머 수업 - 초급
+context,테이머,조련사,문맥 검토: 직업명 체계,1,translation/Translation_Dungeon_DungeonName.csv,123,tamerClassIntermediate,name,Tamer Class - Intermediate,테이머 수업 - 중급
+context,테이머,조련사,문맥 검토: 직업명 체계,1,translation/Translation_Dungeon_DungeonName.csv,124,tamerClassAdvanced,name,Tamer Class - Advanced,테이머 수업 - 상급
+context,테이머,조련사,문맥 검토: 직업명 체계,1,translation/Translation_Dungeon_DungeonName.csv,125,tacticalClassBeginner,description,Tamer and their beast need to synchronize with each other and fight together.,테이머와 야수는 서로 동기화하여 함께 싸워야 합니다.
+context,테이머,조련사,문맥 검토: 직업명 체계,1,translation/Translation_Dungeon_DungeonName.csv,126,tacticalClassIntermediate,description,"Some courageous tamers go on paths similar to knights, using their bonded beasts as mounts.",용감한 테이머 중에는 기사처럼 계약한 야수를 탈것으로 삼아 싸우는 이들도 있습니다.
+context,테이머,조련사,문맥 검토: 직업명 체계,1,translation/Translation_Dungeon_DungeonName.csv,127,tacticalClassAdvanced,description,Learning how to command dangerous beasts shows a master tamer's skill set to the point that most veteran adventuring parties want one as their strategist.,"위험한 야수를 지휘하는 법을 아는 것은 숙련된 테이머의 증거이며, 대다수의 역전의 모험가 파티가 그들을 전략가로 영입하고 싶어 합니다."
+context,테이머,조련사,문맥 검토: 직업명 체계,1,translation/Translation_Dungeon_DungeonName.csv,128,hunterClassBeginner,description,Hunting is a vital skill for any aspiring tamer. Being able to survive is the first step to taming a wild beast.,사냥은 테이머 지망생에게 필수적인 기술입니다. 살아남는 법을 아는 것이 야수를 길들이는 첫걸음이기 때문입니다.
+variant,울프,늑대,종족명 통일 후보,1,translation/Translation_Dungeon_EnemyName.csv,19,wolf,name,Wolf,울프
+variant,리저드,리자드,종족명 음역 통일 후보,1,translation/Translation_Dungeon_EnemyName.csv,25,lizard_man,name,Lizard Man,리저드맨
+variant,리저드맨,리자드맨,종족명 음역 통일 후보,1,translation/Translation_Dungeon_EnemyName.csv,25,lizard_man,name,Lizard Man,리저드맨
+variant,트런트,트렌트,종족명 음역 통일 후보,1,translation/Translation_Dungeon_EnemyName.csv,26,treant,name,Treant,트런트
+variant,울프,늑대,종족명 통일 후보,1,translation/Translation_Dungeon_EnemyName.csv,41,whiteWolf,name,White Wolf,화이트 울프
+variant,화이트 울프,흰 늑대,종족명 통일 후보,1,translation/Translation_Dungeon_EnemyName.csv,41,whiteWolf,name,White Wolf,화이트 울프
+variant,트런트,트렌트,종족명 음역 통일 후보,1,translation/Translation_Dungeon_EnemyName.csv,44,elderTreant,name,Elder Treant,엘더 트런트
+variant,트런트,트렌트,종족명 음역 통일 후보,1,translation/Translation_Dungeon_EnemyName.csv,44,elderTreant,description,It manipulates Treants to obstruct the movement of its opponents as well as spray overripe fruit juice to confuse them.,"트런트들을 조종해 적의 이동을 방해하고, 잘 익은 과일즙을 뿌려 혼란에 빠뜨린다."
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Dungeon_EnemyName.csv,48,dragonBaby,name,Dragon Baby,드래곤 베이비
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Dungeon_EnemyName.csv,48,dragonBaby,description,Even baby dragons can burn buildings down. Never underestimate it.,새끼 드래곤조차 건물을 통째로 불태울 수 있습니다. 절대 방심해서는 안 됩니다.
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Dungeon_EnemyName.csv,50,scarletDragon,name,Scarlet Dragon,스칼렛 드래곤
+context,테이머,조련사,문맥 검토: 직업명 체계,1,translation/Translation_Dungeon_EnemyName.csv,82,tamerTeacher1,name,Tamer Teacher,테이머 교사
+context,테이머,조련사,문맥 검토: 직업명 체계,1,translation/Translation_Dungeon_EnemyName.csv,83,tamerTeacher2,name,Tamer Teacher,테이머 교사
+context,테이머,조련사,문맥 검토: 직업명 체계,1,translation/Translation_Dungeon_EnemyName.csv,84,tamerTeacher3,name,Tamer Teacher,테이머 교사
+variant,트런트,트렌트,종족명 음역 통일 후보,1,translation/Translation_Dungeon_EnemyName.csv,127,elderTreantB,name,Elder Treant,엘더 트런트
+variant,트런트,트렌트,종족명 음역 통일 후보,1,translation/Translation_Dungeon_EnemyName.csv,127,elderTreantB,description,It manipulates Treants of liquid to obstruct the movement of its opponents as well as spray aged juice to confuse them.,"액체로 된 트런트를 조종해 적의 이동을 방해하고, 숙성된 수액을 뿌려 혼란스럽게 만듭니다."
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Dungeon_EnemyName.csv,128,scarletDragonB,name,Scarlet Dragon,스칼렛 드래곤
+variant,트런트,트렌트,종족명 음역 통일 후보,2,translation/Translation_Dungeon_EnemyName.csv,153,treeGolem,description,"How is it different from treants? A Treant mimics a tree in order to hunt safely, but the Tree Golem... destroys all creatures in sight.","트런트와 무엇이 다르냐고? 트런트는 안전하게 사냥하려고 나무인 척 위장하지만, 거목 골렘은... 시야에 들어오는 모든 생명체를 말살하거든."
+context,프리스트,사제,문맥 검토: 종교 직업명 체계,1,translation/Translation_Dungeon_EnemyName.csv,163,undeadPriest,name,Undead Priest,언데드 프리스트
+variant,울프,늑대,종족명 통일 후보,1,translation/Translation_Dungeon_EnemyName.csv,170,mudWolf,name,Mud Wolf,머드 울프
+variant,머드 울프,진흙 늑대,종족명 통일 후보,1,translation/Translation_Dungeon_EnemyName.csv,170,mudWolf,name,Mud Wolf,머드 울프
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Dungeon_EnemyName.csv,176,sacredBirdChicks,description,"""Cheep! Cheep! This is a harsh land to live in. Whenever I get close, the other monsters run away. They must hate me.""","""삐약! 삐약! 이 땅은 살아가기 너무 험난하다삐. 내가 가까이 가기만 해도 다른 몬스터들이 도망친다삐. 다들 날 싫어하는 게 분명하다삐요."""
+variant,레이지 고블린,분노의 고블린,종족명 번역 통일 후보,1,translation/Translation_Dungeon_EnemyName.csv,178,rageGoblin,name,Rage Goblin,레이지 고블린
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Dungeon_EnemyName.csv,180,smashDragoon,name,Smash Dragon,스매시 드래곤
+variant,그리디 비스트,탐욕의 야수,종족명 번역 통일 후보,1,translation/Translation_Dungeon_EnemyName.csv,182,greedyBeast,name,Greedy Beast,그리디 비스트
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Dungeon_EnemyName.csv,185,fairyDragon,name,Fairy Dragon,페어리 드래곤
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Dungeon_EnemyName.csv,204,A14_2_HoneyPotBear,description,A bear monster always clutching a honey pot. It becomes enraged if the pot is broken.,항상 꿀 단지를 품에 안고 다니는 곰 몬스터. 단지가 깨지면 몹시 분노한다.
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,2,translation/Translation_Dungeon_EnemyName.csv,215,WaterMonster,description,"A huge octopus monster that lives in deep abyssal waters. According to the World Monster Organization, it has a danger class of S+, it should not be engaged in open waters.","심해에 서식하는 거대한 문어 몬스터. 세계 몬스터 협회에 따르면 위험도 S+ 등급이며, 외해에서의 교전은 금지되어 있다."
+variant,섀도우 비스트,그림자 야수,종족명 번역 통일 후보,1,translation/Translation_Dungeon_EnemyName.csv,224,A15_5_ShadowBeast,name,Shadow Beast,섀도우 비스트
+variant,울프,늑대,종족명 통일 후보,1,translation/Translation_Dungeon_EnemySkillName.csv,10,WolfClaw,name,Wolf Claw,울프 클로
+variant,울프 클로,늑대의 발톱,종족명 통일 후보,1,translation/Translation_Dungeon_EnemySkillName.csv,10,WolfClaw,name,Wolf Claw,울프 클로
+variant,울프,늑대,종족명 통일 후보,1,translation/Translation_Dungeon_EnemySkillName.csv,11,WolfBite,name,Wolf Bite,울프 바이트
+variant,울프 바이트,늑대의 물기,종족명 통일 후보,1,translation/Translation_Dungeon_EnemySkillName.csv,11,WolfBite,name,Wolf Bite,울프 바이트
+variant,트랜트,트렌트,종족명 음역 통일 후보,1,translation/Translation_Dungeon_EnemySkillName.csv,76,TryToGetTrent,name,Trying to control your treant,트랜트를 조종하려 시도
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Dungeon_EnemySkillName.csv,86,DragonClaw,name,Dragon Claw,드래곤 클로
+context,오브,보주,문맥 검토: 마법 물체명,2,translation/Translation_Dungeon_SentenceOnUnlock.csv,20,challengeTheTrial,description,It seems that orbs are sealed in the temples in various places. Collecting orbs will open the way.,곳곳의 신전에는 오브가 봉인되어 있는 것 같다. 오브를 모으면 길이 열릴 것이다.
+variant,성스러운 의식,신성한 의식,핵심 시스템 용어 통일 후보,1,translation/Translation_Element_Name.csv,31,sacredRitual,name,Sacred Ritual,성스러운 의식
+context,오브,보주,문맥 검토: 마법 물체명,1,translation/Translation_Element_Name.csv,54,alchemy,description,Transmute orbs from resources.,자원을 소모하여 오브를 연금합니다.
+context,오브,보주,문맥 검토: 마법 물체명,1,translation/Translation_Equipment_Name.csv,12,spiritOrb,name,Spirit Orb,정령의 오브
+context,오브,보주,문맥 검토: 마법 물체명,1,translation/Translation_Equipment_Name.csv,12,spiritOrb,description,An orb blessed by the spirits with their power. The spirits will help you.,정령의 힘이 깃든 오브. 정령들이 힘을 빌려줄 것이다.
+variant,오리할콘,오리하르콘,판타지 금속명 통일 후보,1,translation/Translation_Equipment_Name.csv,36,orichalcumShield,name,Orichalcum Shield,오리할콘 방패
+variant,오리할콘,오리하르콘,판타지 금속명 통일 후보,1,translation/Translation_Equipment_Name.csv,36,orichalcumShield,description,"A shield made of orichalcum, a rare ore found in the mountain town. Having a great defense will save your life.",산악 도시에서 채굴되는 희귀 광석 '오리할콘'으로 만든 방패. 높은 방어력이 목숨을 구해줄 것이다.
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Folder_Dungeon.csv,14,dragonsMountain,name,Mt. Dragon,드래곤 산
+variant,정령 신전,정령의 사당,시설명 통일 후보,1,translation/Translation_Folder_Dungeon.csv,24,spirit_shrine,name,Spirit Shrine,정령 신전
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_History_Name.csv,11,monsters,name,Monster's Laboratory,몬스터 연구소
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Instant_Action_Name.csv,67,mandragora,name,Mandragora Max+,맨드드래곤 최대치+
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Instant_Action_Name.csv,190,makeDragonNoodles,name,Make Dragon Noodles,드래곤 누들 만들기
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Instant_Action_Name.csv,196,max_dragonNoodles,name,Dragon Noodles Max+,드래곤 누들 최대 보유량+
+context,테이머,조련사,문맥 검토: 직업명 체계,1,translation/Translation_Other_Name.csv,22,tamer,name,Tamer,테이머
+variant,드랍,드롭,표기 통일 후보,1,translation/Translation_Other_Name.csv,93,Drop,name,Drop,드랍
+variant,드랍,드롭,표기 통일 후보,1,translation/Translation_Other_Name.csv,95,Drop_chance,name,Drop chance,드랍 확률
+context,소서러,마법사,문맥 검토: 직업명 체계,1,translation/Translation_Other_Name.csv,111,Sorcerer_routine_speed_colon,name,Sorcerer routine speed:,소서러 루틴 속도:
+context,테이머,조련사,문맥 검토: 직업명 체계,1,translation/Translation_Other_Name.csv,112,Tamer_routine_speed_colon,name,Tamer routine speed:,테이머 루틴 속도:
+variant,성스러운 의식,신성한 의식,핵심 시스템 용어 통일 후보,1,translation/Translation_Other_Name.csv,202,Sacred_Ritual,name,Sacred Ritual,성스러운 의식
+variant,성스러운 의식,신성한 의식,핵심 시스템 용어 통일 후보,1,translation/Translation_Other_Name.csv,206,Sacred_Ritual_Description,name,"
+
+The Exp you have acquired can be used to raise your Rank in the Sacred Ritual.
+Higher Ranks will give you Inspiration to spend on new skills in Astral World, and extra Habit to raise skills in Routine.
+The exp may be negative temporarily.","
+
+획득한 경험치를 사용해 성스러운 의식의 랭크를 올릴 수 있습니다.
+랭크가 높아지면 아스트럴 세계의 새로운 스킬에 사용할 수 있는 '영감'과, 루틴의 스킬을 올리는 데 필요한 '습관'을 얻게 됩니다.
+경험치가 일시적으로 마이너스가 될 수도 있습니다."
+variant,성스러운 의식,신성한 의식,핵심 시스템 용어 통일 후보,1,translation/Translation_Pride_Name.csv,67,basicA,description,"Stats, Habit Efficiency, Instant Action Effect, Loop Action Effect, Dungeon Reward, Sacred Ritual Effect, Dark Ritual Effect ​are weakened.
+It is recommended that you clear ED2 before attempting this challenge.","스탯, 습관 효율, 즉발 행동 효과, 루프 행동 효과, 던전 보상, 성스러운 의식 효과, 어둠의 의식 효과가 약화됩니다.
+이 도전을 시작하기 전에 ED2를 클리어하는 것을 권장합니다."
+variant,성스러운 의식,신성한 의식,핵심 시스템 용어 통일 후보,1,translation/Translation_Pride_Name.csv,68,basicB,description,"Stats, Habit Efficiency, Instant Action Effect, Loop Action Effect, Dungeon Reward, Sacred Ritual Effect, Dark Ritual Effect ​are weakened.","스탯, 습관 효율, 즉발 행동 효과, 루프 행동 효과, 던전 보상, 성스러운 의식 효과, 어둠의 의식 효과가 약화됩니다."
+variant,성스러운 의식,신성한 의식,핵심 시스템 용어 통일 후보,1,translation/Translation_Pride_Name.csv,69,basicC,description,"Stats, Habit Efficiency, Instant Action Effect, Loop Action Effect, Dungeon Reward, Sacred Ritual Effect, Dark Ritual Effect ​are weakened.","스탯, 습관 효율, 즉발 행동 효과, 루프 행동 효과, 던전 보상, 성스러운 의식 효과, 어둠의 의식 효과가 약화됩니다."
+variant,성스러운 의식,신성한 의식,핵심 시스템 용어 통일 후보,1,translation/Translation_Pride_Name.csv,70,basicD,description,"Stats, Habit Efficiency, Instant Action Effect, Loop Action Effect, Dungeon Reward, Sacred Ritual Effect, Dark Ritual Effect ​are weakened.","스탯, 습관 효율, 즉발 행동 효과, 루프 행동 효과, 던전 보상, 성스러운 의식 효과, 어둠의 의식 효과가 약화됩니다."
+variant,성스러운 의식,신성한 의식,핵심 시스템 용어 통일 후보,1,translation/Translation_Pride_Name.csv,71,basicE,description,"Stats, Habit Efficiency, Instant Action Effect, Loop Action Effect, Dungeon Reward, Sacred Ritual Effect, Dark Ritual Effect ​are weakened.","스탯, 습관 효율, 즉발 행동 효과, 루프 행동 효과, 던전 보상, 성스러운 의식 효과, 어둠의 의식 효과가 약화됩니다."
+variant,성스러운 의식,신성한 의식,핵심 시스템 용어 통일 후보,1,translation/Translation_Pride_Name.csv,72,basicF,description,"Stats, Habit Efficiency, Instant Action Effect, Loop Action Effect, Dungeon Reward, Sacred Ritual Effect, Dark Ritual Effect ​are weakened.","스탯, 습관 효율, 즉발 행동 효과, 루프 행동 효과, 던전 보상, 성스러운 의식 효과, 어둠의 의식 효과가 약화됩니다."
+variant,성스러운 의식,신성한 의식,핵심 시스템 용어 통일 후보,1,translation/Translation_Pride_Name.csv,73,basicG,description,"Stats, Habit Efficiency, Instant Action Effect, Loop Action Effect, Dungeon Reward, Sacred Ritual Effect, Dark Ritual Effect ​are weakened.","스탯, 습관 효율, 즉발 행동 효과, 루프 행동 효과, 던전 보상, 성스러운 의식 효과, 어둠의 의식 효과가 약화됩니다."
+variant,성스러운 의식,신성한 의식,핵심 시스템 용어 통일 후보,1,translation/Translation_Pride_Name.csv,74,basicH,description,"Stats, Habit Efficiency, Instant Action Effect, Loop Action Effect, Dungeon Reward, Sacred Ritual Effect, Dark Ritual Effect ​are weakened.","스탯, 습관 효율, 즉발 행동 효과, 루프 행동 효과, 던전 보상, 성스러운 의식 효과, 어둠의 의식 효과가 약화됩니다."
+variant,성스러운 의식,신성한 의식,핵심 시스템 용어 통일 후보,1,translation/Translation_Quest_CompleteEffectTitle.csv,10,sacred_ritual,name,T. Sacred Ritual,임시 성스러운 의식
+variant,성스러운 의식,신성한 의식,핵심 시스템 용어 통일 후보,1,translation/Translation_Quest_CompleteEffectTitle.csv,12,sacred_ritual_permanent,name,P. Sacred Ritual,영구 성스러운 의식
+context,구슬,보주,문맥 검토: 일반 구슬과 구분,1,translation/Translation_Resource_Name.csv,167,blueberry,description,Small sweet spheres filled with potential!,가능성으로 가득 찬 작고 달콤한 구슬!
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Resource_Name.csv,173,dragonNoodles,name,Dragon Noodles,드래곤 누들
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Resource_Name.csv,173,dragonNoodles,description,Spicy noodles inspired by the flames of a dragon. You might breathe fire after eating them!,드래곤의 불꽃에서 영감을 받은 매운 국수. 먹고 나면 입에서 불을 뿜을지도 모릅니다!
+variant,오리할콘,오리하르콘,판타지 금속명 통일 후보,1,translation/Translation_Resource_Name.csv,189,orichalcum,name,Orichalcum Ore,오리할콘 원석
+variant,오리할콘,오리하르콘,판타지 금속명 통일 후보,1,translation/Translation_Resource_Name.csv,191,orichalcumB,name,Orichalcum,오리할콘
+variant,드랍,드롭,표기 통일 후보,1,translation/Translation_Rewarded_Video_Name.csv,7,dropProbabilityUp,name,Drop Chance+,드랍 확률 +
+variant,성스러운 의식,신성한 의식,핵심 시스템 용어 통일 후보,1,translation/Translation_Routine_Name.csv,189,sacredRitual_envy,name,Sacred ritual,성스러운 의식
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Ruby_Item_Name.csv,10,boostAmountUp,description,"Double the amount of seeds dropped from monsters for one hour, level up to infinity and beyond!
+
+Read item menu for detail.","1시간 동안 몬스터가 드롭하는 씨앗의 양이 2배가 됩니다. 한계 돌파를 향해 레벨을 올려보세요!
+
+자세한 내용은 아이템 메뉴를 참조하세요."
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Ruby_Item_Name.csv,11,expAmountUp,description,"Double exp gained from monsters for one hour, make sacred rituals faster and increase end run bonuses from experience !
+
+Read item menu for detail.","1시간 동안 몬스터에게서 얻는 경험치가 2배가 되어, 신성 의식을 더 빠르게 진행하고 경험치로 인한 런 종료 보너스를 증가시킵니다!
+
+자세한 내용은 아이템 메뉴를 참조하세요."
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Ruby_Item_Name.csv,12,researchAmountUp,description,"Double research gained from monsters for one hour, perfect for leveling up your summons quicker and for getting greed leveled faster !
+
+Read item menu for detail.","1시간 동안 몬스터에게서 얻는 연구 점수가 2배가 됩니다. 소환수를 더 빠르게 성장시키고 탐욕 레벨을 올리는 데 완벽합니다!
+
+자세한 내용은 아이템 메뉴를 참조하세요."
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Ruby_Item_Name.csv,13,dropProbabilityUp,description,"+50% chance to drop item, research and seeds from monster for one hour. More, More, MORE!
+i.e) 10% with this item would be 15%
+
+Read item menu for detail.","1시간 동안 몬스터로부터 아이템, 연구, 씨앗을 드롭할 확률이 50% 증가합니다. 다다익선!
+예: 기존 10% 확률이 15%로 증가
+
+자세한 내용은 아이템 메뉴를 참조하세요."
+variant,드랍,드롭,표기 통일 후보,1,translation/Translation_Ruby_Item_Name.csv,39,ePoint3DropChancePlus,description,Increases the drop chance of Glowing Mana Shard by 20%. (x1.2),빛나는 마나 조각의 드랍률을 20% 증가시킵니다. (x1.2)
+variant,드랍,드롭,표기 통일 후보,1,translation/Translation_Sentence_All.csv,34,XXX_drop_amount,name,{0} drop amount,{0} 드랍량
+variant,드랍,드롭,표기 통일 후보,1,translation/Translation_Sentence_All.csv,35,XXX_drop_chance,name,{0} drop chance,{0} 드랍 확률
+variant,성스러운 의식,신성한 의식,핵심 시스템 용어 통일 후보,1,translation/Translation_Sentence_All.csv,104,SacredRitualAnnounce,name,{0} performed Sacred Ritual.,{0}이(가) 성스러운 의식을 거행했습니다.
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Sentence_All.csv,231,Fly_Away_AllyMember_Restriction,name,Adding Scarlet Dragon to your party,파티에 스칼렛 드래곤 추가 중
+variant,큐 슬롯,대기열 슬롯,UI 용어 통일 후보,1,translation/Translation_Sentence_All.csv,265,OnQueueSlotNumberChanged,name,The number of the queue slots will be updated after you edit the cells in Sloth.,큐 슬롯 수는 나태에서 칸을 편집한 후에 업데이트됩니다.
+variant,큐 슬롯,대기열 슬롯,UI 용어 통일 후보,1,translation/Translation_Sentence_All.csv,270,AddSlothFailureMessageFull_Sloth,name,Couldn't add to Sloth because Queue Slot is full: {0},큐 슬롯이 가득 차서 나태에 추가할 수 없습니다: {0}
+context,오브,보주,문맥 검토: 마법 물체명,1,translation/Translation_Sentence_All.csv,293,OrbTransmutatedNum_Achi,name,Orb Transmutated : {0},오브 연성 횟수: {0}
+variant,큐 슬롯,대기열 슬롯,UI 용어 통일 후보,1,translation/Translation_Slot_Name.csv,13,slothQueueSlot,name,Queue Slot,큐 슬롯
+context,오브,보주,문맥 검토: 마법 물체명,1,translation/Translation_Slot_Name.csv,16,orbTemplate,name,Orb Template,오브 템플릿
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Title_Name.csv,9,dragonSlayer,name,Dragon Slayer,드래곤 슬레이어
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Title_Name.csv,9,dragonSlayer,description,The title given to the strong man who defeated the dragon.,드래곤을 쓰러뜨린 강자에게 주어지는 칭호.
+residue,守護者,수호자,한자 잔류,1,translation/Translation_Title_Name.csv,10,desertGuardian,name,Desert Guardian,사막의 守護者
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Title_Name.csv,14,blessingOfTheFlame,description,The blessing of a drake of a far away land.,저 멀리 낯선 땅의 드래곤에게 받은 가호.
+context,테이머,조련사,문맥 검토: 직업명 체계,1,translation/Translation_Title_Name.csv,20,apprenticeTamer,name,Apprentice Tamer,수련생 테이머
+context,테이머,조련사,문맥 검토: 직업명 체계,1,translation/Translation_Title_Name.csv,23,tamer,name,Tamer,테이머
+context,테이머,조련사,문맥 검토: 직업명 체계,1,translation/Translation_Title_Name.csv,23,tamer,description,I'm now a true tamer.,난 이제 진정한 테이머다.
+context,테이머,조련사,문맥 검토: 직업명 체계,1,translation/Translation_Title_Name.csv,28,beastTamer,name,Beast Tamer,비스트 테이머
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,2,translation/Translation_Tooltip_Name.csv,29,converter2,description,"            When Secondary Equipment is unlocked, any monster that you kill in a Dungeon will now drop “Glowing Mana Shards” at a low rate. Once you have 1000 Glowing mana Shards, they will automatically be converted into new Secondary Equipment. (they are not listed as a drop in the Bestiary because they drop from all monsters).","보조 장비가 해제되면 던전에서 처치하는 모든 몬스터가 낮은 확률로 ""빛나는 마나 파편""을 드롭합니다. 빛나는 마나 파편이 1000개가 되면 자동으로 새로운 보조 장비로 변환됩니다. (모든 몬스터에게서 드롭되므로 도감의 드롭 목록에는 표시되지 않습니다)."
+context,테이머,조련사,문맥 검토: 직업명 체계,1,translation/Translation_Upgrade_Action_Name.csv,25,tamer_school,name,Tamer School,테이머 학교
+context,테이머,조련사,문맥 검토: 직업명 체계,1,translation/Translation_Upgrade_Action_Name.csv,25,tamer_school,description,"Decide to enter Tamer school. There's no turning back, so think carefully about this decision.
+[[Slowest speed]]","테이머 학교에 입학하기로 결심한다. 한 번 정하면 되돌릴 수 없으니 신중하게 고민하자.
+[[가장 느린 속도]]"
+variant,울프,늑대,종족명 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,254,delivery_of_fur,description,"Deliver some pelts, such as the ones you get from Wolves. Since they will be placed on display for sale, keep the scratches to a minimum.",울프 같은 녀석들에게서 얻을 수 있는 모피를 납품해 줘. 상품으로 진열될 거니까 흠집은 가능한 적게 내달라고.
+variant,트런트,트렌트,종족명 음역 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,262,subdueTheTrent,name,Defeat the Elder Treant,엘더 트런트 토벌
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Upgrade_Action_Name.csv,265,subdueTheDragon,name,Defeat the Dragon,드래곤 토벌
+variant,트런트,트렌트,종족명 음역 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,278,talkReceptionistsC1,description,It seems that an Elder Treant has settled in the depths of the Moon Forest. It must have previously been a comfortable place to live because there's a Spirit Spring nearby.,달빛 숲 깊은 곳에 엘더 트런트가 자리 잡은 모양입니다. 근처에 정령의 샘이 있어서 살기 아주 좋은 곳이었나 봐요.
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Upgrade_Action_Name.csv,282,talkReceptionistsD1,description,"""A dragon has settled in the Ancient Ruins, and it's dangerous, so please defeat it""
+What kind of a request is that? The client's name is... What? Strange, I can't find the info...","""고대 유적에 드래곤이 살고 있으니 위험해서 토벌해 줬으면 한다""
+이게 무슨 의뢰래요? 의뢰인 이름이… 어? 이상하네, 자료를 찾을 수가 없어요…"
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,438,historyBook4,description,"Everyone's hope lay with the five heroes; the Muscular Swordsman, the Swift Spearman, the Archbishop, the Archwizard of Ice, and the Elemental Master.","모든 이들이 다섯 용사 — 강완의 검사, 신속의 창술사, 대주교, 얼음의 마제, 엘리멘탈 마스터에게 기대를 걸었다."
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,443,historyBook9,description,"Loved by the four Greater Spirits, the Elemental Master was able to control the four main attributes of fire, water, wind, and earth to use the world's one and only unique form of compound magic.","4대 정령의 사랑을 받은 엘리멘탈 마스터는 불, 물, 바람, 땅의 4대 속성을 다루며 세상에 단 하나뿐인 극대 복합 마법을 구사했다고 한다."
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,447,historyBook13,description,"A tremendous amount of force was required in order to destroy the huge bridge. Everyone was exhausted, but the Elemental Master was able to borrow the power of the Greater Spirits.","거대한 다리를 끊기 위해서는 엄청난 힘이 필요했다. 모두가 지쳐 있었지만, 엘리멘탈 마스터는 정령의 힘을 빌릴 수 있었다."
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,448,historyBook14,description,"The Elemental Master stayed behind to let the other heroes escape. After the other heroes crossed the bridge, she unleashed an extraordinary spell and destroyed it.","엘리멘탈 마스터는 다른 용사들을 대피시켰다. 다른 용사들이 다리를 건넌 후, 그녀는 극대 마법을 영창하여 다리를 파괴하는 데 성공했다."
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,449,historyBook15,description,"However, after barely managing to do so, the Elemental Master was unable to escape the pursuit of the Demon King. Thus, only four of the heroes returned.","하지만 그것은 아슬아슬한 작전이었고, 엘리멘탈 마스터는 마왕의 추격을 뿌리치지 못했다. 그리하여 네 명의 용사만이 살아 돌아올 수 있었다."
+variant,트런트,트렌트,종족명 음역 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,468,monsterEventB1,description,"If we're talking about monsters, the topic of Treants is essential. The biology of a plant-type monster is very interesting to investigate.",마물을 논할 때 트런트 이야기는 빠질 수 없지. 식물형 마물은 생체가 아주 흥미진진하단 말이야.
+variant,트런트,트렌트,종족명 음역 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,476,monsterEventD1,description,You challenged the Elder Treant? What a reckless thing to do. But seeing as you've survived...you must be very capable?,엘더 트런트에 도전했다고? 정말이지 무모한 짓을 다 하는군. 하지만 이렇게 무사히 돌아온 걸 보니 그대는 실로 유능한가...?
+variant,트런트,트렌트,종족명 음역 통일 후보,2,translation/Translation_Upgrade_Action_Name.csv,477,monsterEventD2,description,"It's said that Treants evolve into Elder Treants by living for many years, but I think the key point is that it was originally a plant.","트런트가 오랜 세월을 살아가면 엘더 트런트로 진화한다고 하지만, 역시 본래 식물이었다는 점이 핵심이라고 생각해."
+variant,트런트,트렌트,종족명 음역 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,478,monsterEventD3,description,"Plants grow by absorbing magical power from the soil. Treants probably started out with an abundance of earth magic, but it's likely a finite amount.",식물은 흙의 마력을 흡수해 성장한다. 트런트도 처음에는 흙의 마력을 풍부하게 품고 있었겠지. 그 양은 유한하지 않을까 싶어서 말이야.
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,2,translation/Translation_Upgrade_Action_Name.csv,480,monsterEventE1,description,"Ah, look who's here, the famous Dragon Slayer! I can't believe that you made it back in one piece after facing a dragon. Maybe you should be the exclusive hunter for the Laboratory? Ha, just kidding.","오오, 왔는가. 화제의 드래곤 슬레이어. 드래곤을 상대로 멀쩡히 돌아오다니, 연구소의 전속 헌터라도 해보지 않겠나? 농담이네."
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Upgrade_Action_Name.csv,481,monsterEventE2,description,The dragon is a living creature that is said to have lived since ancient times. It's very closely linked to the spirits. The reason lies in its wings.,드래곤은 고대부터 살아왔다고 전해지는 생물이지. 정령들과 아주 밀접하게 연결되어 있어. 그 이유는 바로 날개에 있지.
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Upgrade_Action_Name.csv,482,monsterEventE3,description,It would be impossible for a dragon to float with the size of its wings. They must have borrowed some power from the spirits.,드래곤 정도의 거대한 덩치가 그 정도 크기의 날개로 공중에 떠 있는 건 불가능해. 정령들의 힘을 조금 빌리고 있는 게 분명해.
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Upgrade_Action_Name.csv,483,monsterEventE4,description,"I'd say it's the monster that's closest to the spirits. When I say that, I feel that there is a fundamental difference between ""monsters"" and ""dragons"". It's like they have entirely different origins.",정령에게 가장 가까운 마물이라고 할 수 있겠군. 그렇게 생각하니 '마물'과 '드래곤' 사이에는 근본적인 차이가 있는 것 같아. 애초에 기원 자체가 완전히 다른 것처럼 말이야.
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,682,A5EventC5,description,But the humans can't see us. That's why we have the Elemental Master talk to us!,하지만 인간들은 우리를 볼 수 없어. 그래서 엘리멘탈 마스터가 우리와 대화해 주는 거라고!
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,689,A5EventE2,description,"Only Elemental Masters can communicate with us spirits, but she is in danger.","우리 정령들과 소통할 수 있는 것은 오직 엘리멘탈 마스터뿐, 하지만 지금 그녀가 위기에 처해 있습니다."
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,690,A5EventE3,description,The Elemental Master is being held captive in the Demon Kingdom. I ask that you please rescue her.,엘리멘탈 마스터는 현재 마제국에 사로잡혀 있습니다. 부디 그녀를 구해 주십시오.
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,2,translation/Translation_Upgrade_Action_Name.csv,693,A5EventE6,description,A dragon lives in the Ancient Ruins. You might be able to tame it.,고대 유적에는 드래곤 한 마리가 살아가고 있습니다. 당신이라면 그 드래곤을 길들이는 것도 가능할 것입니다.
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Upgrade_Action_Name.csv,694,A5EventE7,description,"If so, you could mount the dragon and enter the Demon Kingdom from the sky. I pray for your success.",그렇다면 드래곤을 타고 하늘을 통해 마제국으로 향할 수 있겠지요. 당신의 무운을 빕니다.
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Upgrade_Action_Name.csv,695,A5EventK1,description,"Are you going to fight the dragon? If so, make sure you bring plenty of Spirit Water!",드래곤과 싸우러 가는 거야? 그렇다면 정령의 물을 듬뿍 챙겨두라고!
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Upgrade_Action_Name.csv,696,A5EventK2,description,"The dragon's flame breath is tremendously powerful, but Spirit Water reduces its power.",드래곤의 화염 브레스는 엄청난 위력을 자랑하지. 하지만 정령의 물이 그 위력을 줄여줄 거야.
+variant,트런트,트렌트,종족명 음역 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,707,A5EventJ2,description,I remember now! The Elder Treant! I ran into it and I got drunk from its attack!,"아, 기억났다! 고대 트런트야! 그 녀석을 만났다가 공격받고 꽐라가 되어버렸던 거야!"
+variant,트런트,트렌트,종족명 음역 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,740,gourmetHoney2,description,"I've heard that Elder Treant has settled in there. I suppose it's the job of an adventurer to go there, isn't it?",들었어요. 엘더 트런트가 그곳에 터를 잡았다고 하더군요. 그런 곳으로 향하다니 역시 모험가다운 일이군요.
+variant,트런트,트렌트,종족명 음역 통일 후보,2,translation/Translation_Upgrade_Action_Name.csv,741,gourmetHoney3,description,I hear it is a superior species of Treant that has lived a long time. It's a very troublesome monster that can transform nearby trees into Treants.,오랜 세월을 살아온 상위종 트런트라고 들었습니다. 주변의 나무들을 트런트로 변주시킬 수 있는 아주 성가신 마물이지요.
+variant,트런트,트렌트,종족명 음역 통일 후보,2,translation/Translation_Upgrade_Action_Name.csv,742,gourmetHoney4,description,"Can you tame monsters? If so, summon a Treant to distract the Elder Treant, creating an opening in its defense.",혹시 마물을 부릴 줄 아십니까? 그렇다면 트런트를 대동하고 가보세요. 엘더 트런트가 당황하여 틈을 보일지도 모릅니다.
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,2,translation/Translation_Upgrade_Action_Name.csv,749,gourmetEgg2,description,Dragon eggs! For real!? Did you invade a dragon's nest?,드래곤의 알이라니!? 정말입니까! 설마 드래곤의 둥지에 쳐들어간 겁니까?
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Upgrade_Action_Name.csv,751,gourmetEgg4,description,It has been such a pleasure knowing you! Today we're having dragon eggs! This is the best day of my life!,당신과 알게 되어서 정말 다행입니다! 오늘은 드래곤 알 요리다! 내 인생 최고의 날이야!
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,2,translation/Translation_Upgrade_Action_Name.csv,754,A6EventA3,description,You're here for...the dragon? I'm amazed that you would have the courage to fight a dragon.,"여기에 온 목적이 설마… 드래곤인가? 설마 드래곤을 쓰러뜨릴 생각이라니, 꽤 담이 크군그래."
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Upgrade_Action_Name.csv,755,A6EventA4,description,"Let's work together. After all, it would be easier for me to investigate the ruins, if there wasn't a dragon around.",서로 정보나 좀 나누세. 나 역시 유적을 조사하는 입장에서 드래곤이 없는 편이 훨씬 도움이 되니까 말이야.
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Upgrade_Action_Name.csv,760,A6EventB4,description,The dragon has a powerful breath attack. You better find some way to prevent it.,드래곤은 강력한 브레스 공격을 날려오지. 어떻게든 그걸 막을 방법을 찾는 게 좋을 걸.
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Upgrade_Action_Name.csv,862,A8EventN2,description,"Thank you for defeating the monsters. Many thanks to you. We, the desert people, welcome you as our family.",몬스터를 물리쳐 주셔서 감사합니다. 정말 큰 은혜를 입었군요. 우리 사막의 민족은 당신을 가족처럼 환영합니다.
+context,소서러,마법사,문맥 검토: 직업명 체계,1,translation/Translation_Upgrade_Action_Name.csv,889,sorcerer,name,Sorcerer,소서러
+context,소서러,마법사,문맥 검토: 직업명 체계,1,translation/Translation_Upgrade_Action_Name.csv,892,high_sorcerer,name,High Sorcerer,하이 소서러
+context,프리스트,사제,문맥 검토: 종교 직업명 체계,1,translation/Translation_Upgrade_Action_Name.csv,893,priest,name,Priest,프리스트
+context,테이머,조련사,문맥 검토: 직업명 체계,1,translation/Translation_Upgrade_Action_Name.csv,898,beast_tamer,name,Beast Tamer,비스트 테이머
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Upgrade_Action_Name.csv,900,monster_tamer,name,Monster Tamer,몬스터 테이머
+context,테이머,조련사,문맥 검토: 직업명 체계,1,translation/Translation_Upgrade_Action_Name.csv,900,monster_tamer,name,Monster Tamer,몬스터 테이머
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,902,elementalMaster,name,Elemental Master,엘리멘탈 마스터
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,940,demonKingsNote3,description,"With this, I should pay attention to two things, the ""Elemental Master"" and the ""Holy Sword"". If I remove them from this equation, then I will win.","이제 내가 주의해야 할 것은 두 가지, ""엘리멘탈 마스터""와 ""성검""이다. 이것들만 봉인한다면 나의 승리다."
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,941,demonKingsNote4,description,Success!!! I caught an inexperienced Elemental Master. This woman doesn't know the truth. She doesn't understand how to use her power.,성공이다!!! 미숙한 엘리멘탈 마스터를 붙잡았다. 이 여자는 진실을 모른다. 자신의 힘을 사용하는 법조차 이해하지 못하고 있다.
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,974,A7EventC2,description,"I see! You are the son of the Elemental Master and the Muscular Swordsman! Oh, you were born with a difficult destiny.",그렇군! 네가 바로 엘리멘탈 마스터와 강완의 검사의 아들이었구나! 참으로 험난한 운명을 타고났군그래.
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,976,A7EventC4,description,"I'm sorry, but the Elemental Master will not return with you. I'll be keeping her here, alive, for the rest of her life.","미안하지만 엘리멘탈 마스터는 돌려줄 수 없어. 죽지도 살지도 못한 채, 평생 이곳에 가두어 둘 테니까 안심하라고."
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,1011,A7EventJ3,description,"There can be only one Elemental Master in the world at a time, and I was the one of this generation.","세상에는 동시에 단 한 명의 엘리멘탈 마스터만 존재할 수 있고, 이번 세대의 마스터는 바로 나였으니까."
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,2,translation/Translation_Upgrade_Action_Name.csv,1012,A7EventJ4,description,"When I, the Elemental Master, die, the next Elemental Master will be born.","엘리멘탈 마스터인 내가 죽으면, 어딘가에서 새로운 엘리멘탈 마스터가 태어나게 된다더구나."
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,1013,A7EventJ5,description,"The spirits taught me the meaning of that power. Elemental Masters can use ""root magic"" that can interfere with the world's reasoning only once in their lifetime.","정령님들로부터 그 힘의 의미를 배웠단다. 엘리멘탈 마스터는 일생에 단 한 번, 세상의 이치에 간섭할 수 있는 '근원 마법'을 행사할 수 있다고 해."
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,1016,A7EventJ8,description,Perhaps an Elemental Master can counter that ability with root magic.,아마도 엘리멘탈 마스터의 근원 마법이라면 그 능력에 대항할 수 있을 거라고 생각했던 거겠지.
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,1017,A7EventJ9,description,"Therefore, the Demon King wanted to have the Elemental Master always at hand.",그렇기에 마왕은 엘리멘탈 마스터를 항상 곁에 두고 싶어 했던 거야.
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,1018,A7EventJ10,description,"I told him, ''If you kill me, a new Elemental Master will be reborn somewhere else.""","내가 말했거든. ""나를 죽이면, 또 다른 어딘가에서 새로운 엘리멘탈 마스터가 태어날 것이다""라고."
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,1021,A7EventJ13,description,"Being the Elemental Master, I had the power to challenge the Demon King. I was captured by the Demon King, and I didn't die.","엘리멘탈 마스터였기에 마왕에게 맞설 힘이 있었고, 마왕에게 붙잡혔으면서도 죽지 않고 살아남을 수 있었지."
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,1022,A7EventJ14,description,But I was able to help a lot of people by being an Elemental Master. You should never regret the gifts of the spirits.,하지만 엘리멘탈 마스터였기에 도움을 준 사람들도 많단다. 결코 정령님들을 원망해서는 안 된다.
+residue,エギルと話す,에길과 대화,일본어 문장 잔류,1,translation/Translation_Upgrade_Action_Name.csv,1026,tournament1win4,name,Talk with Egil 4/4,エギルと話す 4/4
+variant,암흑 의식,어둠의 의식,핵심 시스템 용어 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,1075,darkRitual1_ar,name,Dark Ritual+,암흑 의식+
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Upgrade_Action_Name.csv,1104,awakenGreed_sin,description,You can use monster research for various bonuses.,몬스터 연구를 통해 다양한 보너스를 얻을 수 있습니다.
+variant,아스트랄계,아스트랄 세계,세계명 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,1112,alter_introduction,description,"Guardians are special enemies that appear in the Astral World. You need a unique resource called a key to enter, and clearing the dungeon consumes one key. Keys are restored once an hour. The cap of keys is equal to your rank. Each time you clear an Upgrade Action, the Guardian's Bane is increased.","가디언은 아스트랄계에 나타나는 특별한 적입니다. 입장하려면 열쇠라는 고유 자원이 필요하며, 던전을 클리어하면 열쇠 1개가 소모됩니다. 열쇠는 1시간마다 회복됩니다. 열쇠의 최대 보유량은 랭크와 같습니다. 업그레이드 액션을 클리어할 때마다 가디언의 재앙이 증가합니다."
+context,구슬,보주,문맥 검토: 일반 구슬과 구분,1,translation/Translation_Upgrade_Action_Name.csv,1211,familyPhotos,description,"On the left is a woman who looks exactly like Fenia, with a little baby in her arms. To the right stands a younger Mayor of Academic City.","왼쪽에는 페니아와 쏙 빼닮은 여성과 구슬 같은 아기가 안겨 있고, 오른쪽에는 젊은 날의 학원 도시 시장으로 보이는 모습이 찍혀 있다."
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,1213,meniasDiary1,description,"A long time ago, the original Elemental Master manipulated the root magic with the four magical elements of fire, water, wind, and earth.","아득한 옛날, 원초의 엘리멘탈 마스터는 불, 물, 바람, 흙이라는 4대 원소의 강력한 마력으로 근원 마법을 다루었다고 한다."
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,1215,meniasDiary3,description,"However, the Elemental Master, essential to our victory, has been taken away by the Demon King. It's ironic. The only power that could stop the Demon King was already in his hands.","하지만 승리에 반드시 필요한 엘리멘탈 마스터는 마왕에게 납치당하고 말았다. 아이러니한 일이다. 마왕에게 유일하게 가닿을 수 있는 힘은, 그 당시 이미 마왕의 손에 넘어가 있었던 것이다."
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,1241,talkFeniaD,description,Wait a minute. Maybe this is the crimson ruby created by the Elemental Master.,"잠깐만. 어쩌면 이거, 엘리멘탈 마스터가 만들어낸 붉은 루비일지도 몰라."
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,1273,talkDemonKingE,description,...that power! How? ...it shouldn't work...the Elemental Master's power....at the same time?,...그 힘은! 어째서? ...작동하지 않을 텐데... 엘리멘탈 마스터의 힘이... 동시에?
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,1277,talkDemonKing1,description,...that power! How? ...can't it only be used by the Elemental Master!?,...그 힘은! 어째서? ...엘리멘탈 마스터만이 사용할 수 있는 게 아니었단 말인가!?
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,1278,talkDemonKing2,description,Did the Elemental Master convert her magical power into gems and entrust it to humans? Did she expect herself to get captured!?,엘리멘탈 마스터가 자신의 마력을 보석으로 변환해 인간계에 맡겼단 말인가? 자신이 붙잡힐 것을 예상하기라도 한 것처럼!?
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,1289,rootsMagicA,description,Release the magic from Elemental Master's gems and perform root magic!,엘리멘탈 마스터의 보석에서 마력을 해방하여 근원 마법을 행사하라!
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,1299,ancientSteleB,description,"The four major elements are the Truth of all things. The original Elemental Master, who once freely manipulated the four major elements, practiced root magic. That is the magic that creates the Truth.",4대 원소는 만물의 이치다. 과거 4대 원소를 자유자재로 다루던 원초의 엘리멘탈 마스터는 근원 마법을 구사했다. 그것은 이치를 창조하는 마법이다.
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,1300,ancientSteleC,description,The original Elemental Master wished for a world full of spirits. A world where spirits can live and people and nature are in harmony.,원초의 엘리멘탈 마스터는 소망했다. 정령이 가득한 세계를. 정령들이 살기 편하고 인간과 자연이 조화롭게 어우러지는 세계를.
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,1372,researchersNoteC42,description,"We sent in monsters to reduce the power of the spirits, but it seems that someone stopped them. As a result, the spirits have been interfering with the magical power of the Elemental Master.","정령의 힘을 약화시키기 위해 마물을 보냈으나, 누군가 저지한 모양이다. 그 여파로 정령들이 엘리멘탈 마스터의 마력에 간섭하기 시작한 것으로 보인다."
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,1373,researchersNoteC43,description,They cannot be allowed to influence the spirit world. That could affect all the experiments that used the Elemental Master's magical power.,그들이 정령계에 영향을 미치도록 내버려둘 수는 없다. 이대로라면 엘리멘탈 마스터의 마력을 이용하는 모든 실험에 차질이 생길 것이다.
+context,구슬,보주,문맥 검토: 일반 구슬과 구분,1,translation/Translation_Upgrade_Action_Name.csv,1385,spiritOrbRecipe,name,Spirit Orb Recipe,정령의 구슬 레시피
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Upgrade_Action_Name.csv,1520,A9key1,name,Fly on Dragon,드래곤을 타고 비행하기
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Upgrade_Action_Name.csv,1726,easy_fly_away_AW,description,"You can ""Fly away"" without adding Scarlet Dragon to your party.","스칼렛 드래곤을 파티에 넣지 않고도 ""날아오르기""를 실행할 수 있게 됩니다."
+variant,성스러운 의식,신성한 의식,핵심 시스템 용어 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,1804,A10EventJ5,description,"But the gods did not abandon us. One of the gods gave humans a ""Sacred Ritual"" as a means of countering overwhelmingly powerful monsters.","하지만 신은 우리를 저버리지 않으셨다. 압도적인 힘을 가진 마물에 대항할 수 있는 수단으로서, 신은 인간에게 ""성스러운 의식""을 내려주셨다."
+variant,성스러운 의식,신성한 의식,핵심 시스템 용어 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,1805,A10EventJ6,description,Digest various experiences and sublimate the soul into a higher being. This is the benefit we have received from the sacred ritual.,"다양한 경험을 거름 삼아 소화하고, 영혼을 더욱 고차원의 존재로 승화시킨다. 이것이 성스러운 의식을 통해 우리가 받은 은혜이다."
+context,테이머,조련사,문맥 검토: 직업명 체계,1,translation/Translation_Upgrade_Action_Name.csv,1844,A10EventL_Normal4,description,"No problem! Do you think tamer is a great profession? Oh, they're fueled by your love for them, to tackle!","전혀 그렇지 않아! 테이머가 대단한 직업이라고 생각하지 않나? 오, 그들 역시 너의 사랑으로 움직이는 법, 즉 태클이다!"
+variant,드랍,드롭,표기 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,1983,kindWomanLuck3,description,The amount of research drops will increase by the total number of Luck in your party. But research can also be used to raise Luck!,연구 드랍량은 파티의 총 행운 수치만큼 증가해요. 하지만 연구는 행운을 올리는 데도 사용될 수 있답니다!
+variant,드랍,드롭,표기 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,2021,A11EventCommonA1,description,"Yeah, the entrance tax is 700 gold. Be aware that a guy like you can easily get fooled and lose everything. I wish you good luck.","아 맞다, 입시세는 700 골드랍니다. 당신처럼 마음 좋은 사람은 호구 잡혀서 손해를 볼 수도 있으니 조심하세요. 행운을 빌어요."
+variant,드랍,드롭,표기 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,2174,seedAmount1_sin,name,Seeds Drop Amount+,씨앗 드랍량 +
+variant,드랍,드롭,표기 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,2174,seedAmount1_sin,description,Increase the amount of seeds dropped.,씨앗 드랍량을 증가시킵니다.
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,2296,talkArmorsmithA7,description,"Wait, woah, hold on! You have all of the attributes! That's just like the Elemental Master!","잠깐, 으와, 잠깐만! 모든 속성을 다 쓸 수 있다고? 마치 엘리멘탈 마스터 같잖아!"
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,2,translation/Translation_Upgrade_Action_Name.csv,2460,A12Crater,description,I arrived at the crater of the Mt. Dragon. There was a dragon cloaked in a Dark Aura.,드래곤 마운틴의 화산구에 도착했다. 그곳에는 사악한 오라를 휘감은 드래곤이 있었다.
+variant,드랍,드롭,표기 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,2486,seedAmount3_ar,name,Seeds Drop Amount+,씨앗 드랍량+
+variant,드랍,드롭,표기 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,2486,seedAmount3_ar,description,Increase the amount of seeds dropped.,드랍되는 씨앗의 양을 증가시킵니다.
+variant,드랍,드롭,표기 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,2487,seedAmount4_ar,name,Seeds Drop Amount+,씨앗 드랍량+
+variant,드랍,드롭,표기 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,2487,seedAmount4_ar,description,Increase the amount of seeds dropped.,드랍되는 씨앗의 양을 증가시킵니다.
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Upgrade_Action_Name.csv,2501,A12TalkCheerfulMerchant,description,"I heard that Hot Stones can be found at Mt. Dragon, but you need to search near the Crater for the best quality.","핫 스톤은 드래곤 산에서 구할 수 있다던데, 최고 품질을 얻으려면 분화구 근처를 찾아봐야 한다더라고."
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Upgrade_Action_Name.csv,2506,A12FairyLover,description,"What's that? It's not quite a fairy, but a Fairy Dragon? Oh, wow! I didn't even see what it looked like because it was so fast...","뭐라고? 요정이 아니라 페어리 드래곤이라고? 오, 이런! 너무 순식간에 지나가서 어떻게 생겼는지 제대로 보지도 못했는데..."
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Upgrade_Action_Name.csv,2507,A12FairyLover,description,"But Fairy Dragons are also fairies, aren't they? I suppose I'll have to research them more. Thanks for the info!",하지만 페어리 드래곤도 요정의 일종 아닐까? 더 깊이 연구해 봐야겠어. 정보 고마워!
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,2613,C6TalkSpearmanB1,description,"I'm counting on you, okay? The son of the ""Muscular Swordsman"" and the ""Elemental Master"", you will be the Strongest Hero of your generation.","너에게 기대를 걸고 있다고? ""강완의 검사""와 ""엘리멘탈 마스터""의 아들, 이 시대의 최강의 용사로서 말이야."
+residue,シグルズと話す,시구르드와 대화,일본어 문장 잔류,1,translation/Translation_Upgrade_Action_Name.csv,2630,C6TalkSigurdB5,name,Talk with Sigurd 2/6,シグルズと話す 2/6
+residue,シグルズと話す,시구르드와 대화,일본어 문장 잔류,1,translation/Translation_Upgrade_Action_Name.csv,2631,C6TalkSigurdB5,name,Talk with Sigurd 3/6,シグルズと話す 3/6
+residue,シグルズと話す,시구르드와 대화,일본어 문장 잔류,1,translation/Translation_Upgrade_Action_Name.csv,2632,C6TalkSigurdB5,name,Talk with Sigurd 4/6,シグルズと話す 4/6
+residue,シグルズと話す,시구르드와 대화,일본어 문장 잔류,1,translation/Translation_Upgrade_Action_Name.csv,2633,C6TalkSigurdB5,name,Talk with Sigurd 5/6,シグルズと話す 5/6
+residue,シグルズと話す,시구르드와 대화,일본어 문장 잔류,1,translation/Translation_Upgrade_Action_Name.csv,2634,C6TalkSigurdB5,name,Talk with Sigurd 6/6,シグルズと話す 6/6
+context,구슬,보주,문맥 검토: 일반 구슬과 구분,1,translation/Translation_Upgrade_Action_Name.csv,2666,C6DemonKingIsDead,description,The dark glow fades from the Revival Orb and the Demon King stops moving.,부활의 구슬에서 어둠의 빛이 사라지고 마왕이 움직임을 멈춘다.
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,2806,A13Chore_T1,description,"However, people who have no aptitude for magic from the start cannot use it. It is a different story if you are a master of attributes who can use all attributes.",물론 애초에 마법 적성이 없는 자들은 사용할 수 없겠지만 말이야. 모든 속성을 다루는 엘리멘탈 마스터라면 이야기가 다르겠지만.
+variant,리서치,연구,게임 자원명 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,2983,A13Competition_T2,description,"It can dramatically increase the user's magical defense. We researched monsters to create this wand. We have also tested it ourselves many times, and it is now ready to use.","사용자의 마법 방어를 비약적으로 높여줍니다. 제작을 위해 마물 리서치를 진행했습니다. 또한 저희 스스로 실증 실험도 수없이 거쳤으며, 지금 당장 사용할 수 있을 만큼 높은 완성도를 자랑합니다."
+variant,리서치,연구,게임 자원명 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,2988,A13Competition_T4,description,"We have created a wand called ""Harvest Wand,"" which makes research on monsters more efficient. When we defeat monsters equipped with this wand, somehow we can understand their nature better than usual.","와타시들이 만든 건 「풍요의 지팡이」라는, 마물 리서치를 효율화하는 지팡이야. 이 지팡이를 장비하고 마물을 쓰러뜨리면 왠지 평소보다 마물의 성질이 더 잘 파악되더라고."
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,3016,A13Competition_T13,description,"Six attributes!? Four attributes, maybe, but six? Even ice and thunder? How could anyone do such a thing? I wonder if such a thing is even possible for an elemental master...",6속성이라구요!? 4속성이라면 또 몰라도 6속성이요? 얼음이나 번개까지? 그런 걸 할 수 있는 사람이 있을 리가 없잖아요! 엘리멘탈 마스터조차 그런 게 가능할지….
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,3059,A13Competition_P13,description,"Six attributes!? Four attributes, maybe, but six? Even ice and thunder? How could anyone do such a thing? I wonder if such a thing is even possible for an elemental master...",6속성이라니!? 4속성도 아니고 6속성이요? 얼음과 번개까지? 그런 걸 할 수 있는 사람이 있을 리가 없잖아! 엘리멘탈 마스터라도 그런 게 가능할지...
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,3102,A13Competition_C13,description,"Six attributes!? Four attributes, maybe, but six? Even ice and thunder? How could anyone do such a thing? I wonder if such a thing is even possible for an elemental master...",6속성이라니!? 4속성이라면 몰라도 6속성이라니? 얼음이랑 번개까지? 그런 짓을 할 수 있는 사람이 있을 리가 없잖아! 엘리멘탈 마스터조차 그런 게 가능할지...
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,3154,A13Competition_GA13,description,"Six attributes!? Four attributes, maybe, but six? Even ice and thunder? How could anyone do such a thing? I wonder if such a thing is even possible for an elemental master...",6속성이라니!? 4속성이라면 또 몰라도 6속성이라니? 얼음이나 번개까지? 그런 짓을 할 수 있는 사람이 있을 리 없잖아! 엘리멘탈 마스터라 한들 그런 게 가능할지 원….
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,3209,A13Competition_GB13,description,"Six attributes!? Four attributes, maybe, but six? Even ice and thunder? How could anyone do such a thing? I wonder if such a thing is even possible for an elemental master...",여섯 가지 속성이오!? 네 가지 속성도 힘든데 여섯 가지라니요? 얼음과 번개까지? 그런 짓을 할 수 있는 사람이 있을 리가 없잖습니까! 엘리멘탈 마스터라 할지라도 그런 게 가능할지...
+residue,와이즈그ローブ,와이즈그로브,일본어 문자 잔류,1,translation/Translation_Upgrade_Action_Name.csv,3218,A13AfterCompetition_GB1,name,Speak with Wisegrove,와이즈그ローブ와 대화하기
+residue,와이즈그ローブ,와이즈그로브,일본어 문자 잔류,1,translation/Translation_Upgrade_Action_Name.csv,3228,A13ThankYou_T,name,Talk with Wisegrove 1/2,와이즈그ローブ와 대화하기 1/2
+residue,와이즈그ローブ,와이즈그로브,일본어 문자 잔류,1,translation/Translation_Upgrade_Action_Name.csv,3229,A13ThankYou_T,name,Talk with Wisegrove 2/2,와이즈그ローブ와 대화하기 2/2
+residue,와이즈그ローブ,와이즈그로브,일본어 문자 잔류,1,translation/Translation_Upgrade_Action_Name.csv,3235,A13CreatePlate2,name,Wisegrove,와이즈그ローブ
+residue,와이즈그ローブ,와이즈그로브,일본어 문자 잔류,1,translation/Translation_Upgrade_Action_Name.csv,3239,A13CreatePlate4,name,Wisegrove,와이즈그ローブ
+context,오브,보주,문맥 검토: 마법 물체명,1,translation/Translation_Upgrade_Action_Name.csv,3250,A13CreatePlate6,description,"Now that we've used the OOPArts brought in by the three schools, the question is how to manage them.","세 학파가 가져온 아웃 오브 아츠를 사용한 이상, 이제 이걸 어떻게 관리할지가 문제군요."
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Upgrade_Action_Name.csv,3688,A14NoodleMaster1,description,Our specialty is noodles made with dragon liver in the broth!,우리 가게의 자랑은 육수에 드래곤의 간을 넣은 국수라고!
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Upgrade_Action_Name.csv,3689,A14CookNoodle,name,Supply Dragon Noodles,드래곤 국수 납품하기
+typo,노르n,노른,혼합 문자 오염,1,translation/Translation_Upgrade_Action_Name.csv,3774,talkNornC7,name,Talk with Norn 1/3,노르n과 대화 1/3
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,3782,talkNarviF,description,"You're the son of the Muscular Swordsman and the Elemental Master, right? Huh, I can see how you're this strong then.","너, 근육질 검사와 엘리멘탈 마스터의 아들이지? 훗, 그러니 그렇게 강할 수밖에."
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,2,translation/Translation_Upgrade_Action_Name.csv,3791,talkNarviG,description,"This... I can't believe I'm flying atop a Silver dragon, Much less a summoned one.....","이럴 수가... 내가 은빛 드래곤의 등에 타서 날고 있다니, 하물며 소환된 드래곤이라니..."
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Upgrade_Action_Name.csv,3835,collectorRewardB,name,Records of monsters' creation,몬스터 창조 기록
+residue,來世,다음 생,한자 잔류,1,translation/Translation_Upgrade_Action_Name.csv,3837,collectorRewardD,name,Train so Hard You'll Remember it in Your Next Life,來世でも覚えていられるほど頑張って訓練しろ
+context,테이머,조련사,문맥 검토: 직업명 체계,1,translation/Translation_Upgrade_Action_Name.csv,3889,getOldBestiary,description,"What? Don't look at me like that! When I was your age I had already become the greatest tamer of my generation!!! I'll part ways with some of my notes, for a price.",뭐야? 그런 눈으로 보지 마! 내가 네 나이였을 때는 이미 이 세대 최고의 테이머였다고!!! 대가를 치른다면 내 메모 중 일부를 공유해 주지.
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Upgrade_Action_Name.csv,3930,youC7,description,"Magic, monsters and demons didn't exist?","마법과 몬스터, 마족이 존재하지 않던 시대가 있었다면 믿겠나?"
+context,구슬,보주,문맥 검토: 일반 구슬과 구분,1,translation/Translation_Upgrade_Action_Name.csv,3947,goddessC7B,name,The orb of revival is destroyed,부활의 구슬이 파괴되었습니다
+context,구슬,보주,문맥 검토: 일반 구슬과 구분,1,translation/Translation_Upgrade_Action_Name.csv,3947,goddessC7B,description,The Avatar of the Goddess targeted the orb of revival with a beam of searing light.,여신의 화신이 작렬하는 빛줄기로 부활의 구슬을 겨누었습니다.
+context,구슬,보주,문맥 검토: 일반 구슬과 구분,1,translation/Translation_Upgrade_Action_Name.csv,3948,goddessC7B,description,The destruction of the orb was catastrophic.,구슬의 파괴는 참혹한 결과를 낳았습니다.
+context,구슬,보주,문맥 검토: 일반 구슬과 구분,1,translation/Translation_Upgrade_Action_Name.csv,3953,youC7B,description,The Goddess did something before destroying the orb of ressurection. There's some kind of brand on your back.,여신은 부활의 구슬을 파괴하기 전에 무언가를 했습니다. 당신의 등에 묘한 낙인이 찍혀 있습니다.
+variant,정령 신전,정령의 사당,시설명 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,4021,goToShrineC8,name,Find the way to the Spirit Shirine,정령 신전으로 가는 길 찾기
+variant,정령 신전,정령의 사당,시설명 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,4021,goToShrineC8,description,We'll look for the stronger spirits that live close to the spirit shirine.,정령 신전 근처에 사는 더 강력한 정령들을 찾아보자.
+variant,정령 신전,정령의 사당,시설명 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,4022,arrivedC8,name,Spirit Shrine,정령 신전
+variant,엘리멘탈 마스터,정령술의 대가,칭호 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,4024,calloutC8,description,"I'm the son of the Elemental Master, she has been captured by the Demon King. I'm trying to save her, but I've been wounded. Will you help me?","저는 엘리멘탈 마스터의 아들이며, 어머니는 마왕에게 붙잡히셨습니다. 어머니를 구하려다 부상을 입었는데, 저를 도와주시겠습니까?"
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Upgrade_Action_Name.csv,4100,drinkFatherB,description,"Hm... Yes, the Ruins. I recall that place being the territory of dragons even back in my early days.","음... 그래, 유적 말이지. 내 젊은 시절에도 그곳은 드래곤들의 영역이었던 걸로 기억한다만."
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Upgrade_Action_Name.csv,4109,drinkFatherC,description,It's called dragon liquor? I wonder if actual dragons drink these... Hahaha!,용의 술이라고 불린다고? 진짜 드래곤들도 이런 걸 마시나... 하하하!
+variant,오리할콘,오리하르콘,판타지 금속명 통일 후보,1,translation/Translation_Upgrade_Action_Name.csv,4148,talkWharehouseC,description,What? You managed to find some bits of orichalcum?,뭐라고? 오리할콘 조각을 찾아냈다고?
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Upgrade_Action_Name.csv,4165,talkSurveyor,description,"Since I'm still a new recruit, the World Monster Organization sent me here alone.","난 아직 신병이라서, 세계 몬스터 협회에서 혼자 이곳으로 보냈어."
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Upgrade_Action_Name.csv,4166,talkSurveyor,description,"But NO ONE helped me. I'm too weak to go see the monsters myself, so I need some help!",하지만 아무도 도와주지 않았어. 직접 몬스터를 보러 갈 만큼 강하지도 않으니 도움이 필요하다고!
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Upgrade_Action_Name.csv,4167,talkSurveyor,description,"Hmph, it's almost like they don't care to further the world's knowledge about monsters.","원참, 마치 세상의 몬스터 지식을 발전시키는 데는 관심조차 없는 것 같잖아."
+context,몬스터,마물,문맥 검토: 튜토리얼 기술 용어 예외 가능,1,translation/Translation_Upgrade_Action_Name.csv,4177,A15talkMiningCaptainA,description,"The way up was closed, so we needed to go deeper and deeper to evade the monsters.","위로 향하는 길이 막혀서, 몬스터들을 피해 점점 더 깊은 곳으로 들어갈 수밖에 없었습니다."
+context,드래곤,용,문맥 검토: 고유명은 별도 결정,1,translation/Translation_Upgrade_Action_Name.csv,4275,monsterEventG,description,"After slaying a dragon, now you went and saved the people from the desert. You really don't stop, do you?","드래곤을 토벌했나 싶었더니, 이번엔 사막의 사람들을 구했다고? 정말 가만히 있질 못하는 녀석이군."
+context,테이머,조련사,문맥 검토: 직업명 체계,1,translation/Translation_Upgrade_Action_Name.csv,4280,monsterEventH,description,You really have been thorough with your research! It's really astonishing that the son of the Muscular Swordsman has such a talent for being a tamer.,"조사를 아주 꼼꼼하게 마쳤더군요! 근육질 검사의 아들이 이토록 뛰어난 테이머의 재능을 가졌을 줄이야, 정말 놀랍습니다."
+variant,성스러운 의식,신성한 의식,핵심 시스템 용어 통일 후보,1,translation/Translation_Wrath_Sentence.csv,32,StressDescription,name,"Stress accumulates automatically based on your allies' current Wrath levels.
+Before reaching the cap, multipliers for ""Sacred Ritual"" and similar abilities increase. After reaching the cap, multipliers for ""Inspiration Gain"" and similar abilities increase.
+When Wrath is first unlocked, stress only has those two effects. However, additional stress effects can be unlocked from other content, such as Pride.","아군의 현재 분노 레벨에 따라 스트레스가 자동으로 누적됩니다.
+상한에 도달하기 전에는 '성스러운 의식' 등의 배율이 증가하며, 상한에 도달한 후에는 '영감 획득량' 등의 배율이 증가합니다.
+분노가 처음 해제되었을 때는 스트레스가 이 두 가지 효과만 가지지만, 오만 등 다른 콘텐츠를 통해 추가 스트레스 효과를 해제할 수 있습니다."

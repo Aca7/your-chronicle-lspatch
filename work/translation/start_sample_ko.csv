@@ -1,0 +1,419 @@
+source_file,source_category,row_number,key,field,en,ja,zh,ko,context_json
+other/YC_AnnounceSection.csv,other,2,welcome,Title,Welcome!,ようこそ！,欢迎！,환영합니다!,"{""ID(Don't change the order)"":""welcome""}"
+other/YC_AnnounceSection.csv,other,2,welcome,Explanation,"<b>""You have lived your whole life in this small village with your father.
+Will anything ever change?
+Let's start off by talking to your father.""</b>
+
+Use the ""Get Motivated!"" Instant Action to gain ""Destiny"" a single time.
+Use the ""Rest"" Loop Action to recover ""Action"" points continuously.
+
+There are several options to learn more details:
+1) Hover the mouse over various areas and read the tooltips that appear.
+2) Click the [?] button next to ""Main Menu"" in the top left of the screen to open the full Help section.
+3) Use one of these external resources:
+
+a) <u><i><link=""https://discord.gg/FVmvGSFjDG"">Official Discord</link></i></u>
+b) <u><i><link=""https://anotherchronicle.fandom.com/wiki/Another_Chronicle_Wiki"">Community driven Wiki</link></i></u>
+c) <u><i><link=""https://steamcommunity.com/profiles/76561198083514395/myworkshopfiles/?section=guides&appid=1546320"">A detailed guide for new players by the player IV(Pear)</link></i></u>
+
+This game features 3 types of the save functions:
+
+1) Cloud Save (Steam only)
+The game will automatically save your data once every 5 minutes and just before the game is closed. It will be submitted to the server once you exit the game. You can save manually in the ""Other"" tab.
+2) Save
+The game automatically saves your data locally once every minute. You can also manually save on the ""Other"" tab. There is an option to turn off the auto-save function in ""Option"" tab.
+3) Export Save
+Your save file is exported as a .txt file. You can find this option on ""Other"" tab. When you use Export Save, you will get a free ""bronze chest"" (Limited to once every 20 hours) With exported saves, you can keep multiple versions of your save file.
+
+Normally, Cloud save will be the most recent save. It is recommend that you use all the save options available to you to ensure that you don't lose your data.","<b>""小さな村で、これまでずっと父親と暮らしていた。
+これから何かが変わるのだろうか？
+まずは父親に話を聞いてみよう。""</b>
+
+
+「やる気を出す」ことで「運命」を得られます。
+その際消費した「アクション」は「休憩」することで回復できます。
+
+ゲーム内でヒントを見ることができます。
+詳しい説明はヘルプセクションにあります。
+(メインメニューの横の[?]マークをクリック)
+
+<u><i><link=""https://discord.gg/FVmvGSFjDG"">Official Discord</link></i></u>
+<u><i><link=""https://anotherchronicle.fandom.com/wiki/Another_Chronicle_Wiki"">Community driven Wiki</link></i></u>
+<u><i><link=""https://steamcommunity.com/profiles/76561198083514395/myworkshopfiles/?section=guides&appid=1546320"">Very good steam guide by the player pear / IV</link></i></u>
+
+このゲームには3種類のセーブ方法があります。
+1) クラウドセーブ
+ゲームを閉じる直前と、5分間に1度自動的にセーブされます。そして、ゲームを終了した後にサーバーに送信されます。「その他」タブから手動でセーブを行うこともできます。
+2) セーブ
+5分間に1度自動的にセーブされます。「オプション」タブで自動保存の機能をオフにできます。「その他」タブから手動でセーブを行うこともできます。
+3) ファイルにセーブ
+「その他」タブからセーブデータをテキストファイルに出力できます。セーブを行うと20時間に1回アイテム「ブロンズチェスト」を入手できます。
+
+通常、クラウドセーブが最新のものとなります。クラウドセーブとファイルにセーブを併用することを推奨します。","<b>“您和父亲一起生活在这个小村庄里。
+有什么会改变吗？
+让我们从与父亲交谈开始。” </b>
+
+使用“动力！”即时行动一次获得“命运”。
+使用“休息”循环操作连续恢复“动作”点。
+
+有几种选择更多详细信息的选项：
+1）将鼠标悬停在各个区域上，并读取出现的工具提示。
+2）单击屏幕左上角的“主菜单”旁边的[？]按钮以打开完整的帮助部分。
+3）使用以下外部资源之一：
+
+a）<u> <i> <link =“ https://discord.gg/fvmvgsfjdg”>官方Discord </link> </i> </u>
+b）<u> <i> <link =“ https://anotherchronicle.fandom.com/wiki/wiki/another_chronicle_wiki”>社区驱动的wiki wiki </link> </i> </i> </u>
+c）<u> <i> <link =“ https://steamcommunity.com/profiles/76561198083514395/myworkshopfiles/?section = Guide = guide＆appid = 1546320”> players players the New Players of the New Players the New Players a players players iv（Pear（Pear）iv（Pear）</link（Pear）</link（Pear）</ > </i> </u>
+
+该游戏具有三种类型的保存功能：
+
+1）云保存（仅蒸汽）
+游戏将每5分钟以及游戏关闭之前自动保存一次数据。退出游戏后，它将提交给服务器。您可以在“其他”选项卡中手动保存。
+2）保存
+该游戏每分钟自动在本地保存您的数据。您也可以手动保存在“其他”选项卡上。可以在“选项”选项卡中关闭自动保存功能的选项。
+3）出口保存
+您的保存文件被导出为.txt文件。您可以在“其他”选项卡上找到此选项。当您使用导出保存时，您将获得一个免费的“青铜箱”（每20小时一次限制每20小时一次），可以保存保存的多个版本。
+
+通常，云保存将是最新的保存。建议您使用所有可用的保存选项，以确保您不会丢失数据。","<b>""당신은 아버지와 함께 이 작은 마을에서 평생을 살아왔다.
+앞으로 무언가 달라질까?
+우선 아버지와 이야기를 나눠 보자.""</b>
+
+""의욕을 내자!"" 즉시 행동을 한 번 사용해 ""운명""을 획득하세요.
+""휴식"" 루프 행동을 사용해 ""행동력""을 계속 회복하세요.
+
+더 자세한 정보를 확인하는 방법은 다음과 같습니다:
+1) 여러 영역에 마우스를 올려 나타나는 툴팁을 읽으세요. (모바일에서는 탭하세요.)
+2) 화면 왼쪽 위 ""메인 메뉴"" 옆의 [?] 버튼을 눌러 전체 도움말을 여세요.
+3) 다음 외부 자료를 이용하세요:
+
+a) <u><i><link=""https://discord.gg/FVmvGSFjDG"">공식 디스코드</link></i></u>
+b) <u><i><link=""https://anotherchronicle.fandom.com/wiki/Another_Chronicle_Wiki"">커뮤니티 위키</link></i></u>
+c) <u><i><link=""https://steamcommunity.com/profiles/76561198083514395/myworkshopfiles/?section=guides&appid=1546320"">플레이어 IV(Pear)가 작성한 초보자용 상세 가이드</link></i></u>
+
+이 게임에는 세 가지 저장 기능이 있습니다:
+
+1) 클라우드 저장 (Steam 전용)
+게임은 5분마다 한 번씩, 그리고 게임을 종료하기 직전에 데이터를 자동으로 저장합니다. 게임을 종료하면 서버에 제출됩니다. ""기타"" 탭에서 수동으로 저장할 수도 있습니다.
+2) 저장
+게임은 1분마다 데이터를 기기에 자동으로 저장합니다. ""기타"" 탭에서 수동으로 저장할 수도 있습니다. ""옵션"" 탭에서 자동 저장 기능을 끌 수 있습니다.
+3) 저장 내보내기
+저장 데이터가 .txt 파일로 내보내집니다. 이 기능은 ""기타"" 탭에서 찾을 수 있습니다. 저장 데이터를 내보내면 무료 ""청동 상자""를 받을 수 있습니다. (20시간에 한 번만 받을 수 있습니다.) 내보낸 저장 데이터를 이용하면 여러 버전의 저장 파일을 보관할 수 있습니다.
+
+일반적으로 클라우드 저장이 가장 최신 데이터입니다. 데이터를 잃지 않도록 이용 가능한 모든 저장 기능을 함께 사용하는 것을 권장합니다.","{""ID(Don't change the order)"":""welcome""}"
+other/yc_version_list.csv,other,2,2.7.13,name,"- [ Modify ] Quest UI
+- [ Add ] Information of supporters (The Bunny)","- [ Modify ] クエストのUIの修正
+- [ Add ] 支援者の方の情報を追加 (The Bunny)","- [ Modify ] 调整任务界面
+- [ Add ] 增加了支持者信息 (The Bunny)","- [ 수정 ] 퀘스트 UI
+- [ 추가 ] 후원자 정보 (The Bunny)","{""version"":""2.7.13"",""date"":""2026-7-21""}"
+other/yc_version_list.csv,other,3,2.7.12,name,"- [ Add ] Sort function of the 2nd Equipment
+- [ Add ] Recover picked tarot number when orbs are transmuted
+- [ Add ] Auto Deal option for Tarot Cards
+- [ Add ] Information of supporters (LuckyNut, Shade Monarch, Nariiez)
+- [ Modify ] Quest UI","- [ Add ] 第二装備のソート機能の追加
+- [ Add ] 錬成時にショップ購入分のタロットピック回数を回復する機能の追加
+- [ Add ] タロットカードを自動で配るオプションの追加
+- [ Add ] 支援者の方の情報を追加 (LuckyNut, Shade Monarch, Nariiez)
+- [ Modify ] クエストのUIの修正","- [ Add ] 添加第二装备的排序功能
+- [ Add ] 炼金术炼成时恢复商店购买的塔罗牌抽取次数
+- [ Add ] 添加塔罗牌自动发牌选项
+- [ Add ] 增加了支持者信息 (LuckyNut, Shade Monarch, Nariiez)
+- [ Modify ] 调整任务界面","- [ 추가 ] 2차 장비 정렬 기능
+- [ 추가 ] 오브를 변환할 때 상점에서 구매한 타로 카드 뽑기 횟수 회복
+- [ 추가 ] 타로 카드 자동 배분 옵션
+- [ 추가 ] 후원자 정보 (LuckyNut, Shade Monarch, Nariiez)
+- [ 수정 ] 퀘스트 UI","{""version"":""2.7.12"",""date"":""2026-7-5""}"
+other/yc_version_list.csv,other,4,2.7.11,name,"- [ Modify ] Auto Wrath behavior
+- [ Modify ] Auto Wrath is now turned off when resetting Wrath Level
+- [ Modify ] Save the checkmark state of Wrath Points+
+- [ Modify ] Size of the Reincarnation confirmation window","- [ Modify ] オート憤怒の仕様変更
+- [ Modify ] 憤怒レベルリセット時にオート憤怒の設定をオフに変更するように修正
+- [ Modify ] 憤怒ポイント+のチェックマークを保存するように修正
+- [ Modify ] 転生の確認画面のUIのサイズの変更","- [ Modify ] 自动愤怒的机制
+- [ Modify ] 重置愤怒等级时，自动关闭自动愤怒
+- [ Modify ] 保存愤怒点数+的勾选状态
+- [ Modify ] 转生确认窗口的大小","- [ 수정 ] 자동 분노 동작
+- [ 수정 ] 분노 레벨 초기화 시 자동 분노가 꺼지도록 변경
+- [ 수정 ] 분노 포인트+ 체크 상태 저장
+- [ 수정 ] 환생 확인 창 크기","{""version"":""2.7.11"",""date"":""2026-6-18""}"
+other/yc_version_list.csv,other,5,2.7.10,name,"- [ Modify ] Display the current Dust amount in Tarot tooltips
+- [ Modify ] Reflect x10 /10 settings in some routine tooltips
+- [ Modify ] Display the amount of Research consumed in Greed tooltips","- [ Modify ] タロットのポップアップに現在の所持ダスト量を表示
+- [ Modify ] 一部ルーティンのポップアップにx10, /10の状況を反映
+- [ Modify ] 強欲のポップアップで消費されるリサーチの量が表示されるように修正
+- [ Modify ] 日本語の表記ゆれの修正","- [ Modify ] 在塔罗牌弹窗中显示当前持有的 Dust 数量
+- [ Modify ] 在部分例程弹窗中反映 x10 /10 设置
+- [ Modify ] 在贪婪弹窗中显示消耗的研究数量","- [ 수정 ] 타로 툴팁에 현재 가루 수량 표시
+- [ 수정 ] 일부 루틴 툴팁에 x10 /10 설정 반영
+- [ 수정 ] 탐욕 툴팁에 소모되는 연구량 표시","{""version"":""2.7.10"",""date"":""2026-6-10""}"
+other/yc_version_list.csv,other,6,2.7.9,name,"- [ Add ] Effect Summary of Achievement
+- [ Add ] Manual filtering for Titles
+- [ Add ] A button to reset the keyword filter for Titles
+- [ Add ] An option to display Illustration DLC content
+- [ Add ] Information of supporters (Bjarke)
+- [ Modify ] Lizard Man's passive skill","- [ Add ] アチーブメントの効果一覧を追加
+- [ Add ] 称号にマニュアルフィルターを追加
+- [ Add ] 称号のキーワードフィルターをリセットするボタンを追加
+- [ Add ] イラストDLCを表示するためのオプションを追加
+- [ Add ] 支援者の方の情報を追加 (Bjarke)
+- [ Modify ] リザードマンのパッシブスキルの修正","- [ Add ] 添加成就效果摘要
+- [ Add ] 为称号添加手动过滤功能
+- [ Add ] 添加重置称号关键词过滤的按钮
+- [ Add ] 添加显示插图 DLC 的选项
+- [ Add ] 增加了支持者信息 (Bjarke)
+- [ Modify ] 蜥蜴人的被动技能","- [ 추가 ] 업적 효과 요약
+- [ 추가 ] 칭호 수동 필터
+- [ 추가 ] 칭호 키워드 필터 초기화 버튼
+- [ 추가 ] 일러스트 DLC 콘텐츠 표시 옵션
+- [ 추가 ] 후원자 정보 (Bjarke)
+- [ 수정 ] 리자드맨 패시브 스킬","{""version"":""2.7.9"",""date"":""2026-6-6""}"
+translation/Translation_Area_Name.csv,translation,3,_event,name,Event,イベント,活动,이벤트,"{""id"":""_event""}"
+translation/Translation_Area_Name.csv,translation,4,firstTown,name,Village,村,村庄,마을,"{""id"":""firstTown""}"
+translation/Translation_Area_Name.csv,translation,4,firstTown,description,A small village. The people live on farming and logging.,小さい村。民は農作業や木こりなどをして生活している。,一座小村庄，村民们耕樵为生。,작은 마을입니다. 주민들은 농사를 짓고 나무를 하며 살아갑니다.,"{""id"":""firstTown""}"
+translation/Translation_Area_Name.csv,translation,5,forest,name,Forest,森,森林,숲,"{""id"":""forest""}"
+translation/Translation_Area_Name.csv,translation,6,academicCity,name,Academic City,学園都市,学园都市,학원 도시,"{""id"":""academicCity""}"
+translation/Translation_Area_Name.csv,translation,7,coastalCity,name,Coastal City,海岸の街,沿海城镇,해안 도시,"{""id"":""coastalCity""}"
+translation/Translation_Area_Name.csv,translation,8,spiritSpring,name,Spirit Spring,精霊の泉,精灵之泉,정령의 샘,"{""id"":""spiritSpring""}"
+translation/Translation_Area_Name.csv,translation,9,plainRanch,name,Plain Ranch,平原の牧場,平原牧场,평원 목장,"{""id"":""plainRanch""}"
+translation/Translation_Area_Name.csv,translation,10,ancientRuins,name,Ancient Ruins,古代遺跡,古代遗迹,고대 유적,"{""id"":""ancientRuins""}"
+translation/Translation_Area_Name.csv,translation,11,desertLodging,name,Desert Lodging,砂漠の宿町,沙漠小镇,사막 숙소,"{""id"":""desertLodging""}"
+translation/Translation_Area_Name.csv,translation,12,smithTown,name,Smith's Village,スミスの村,铁匠之村,대장장이의 마을,"{""id"":""smithTown""}"
+translation/Translation_Area_Name.csv,translation,13,lakesideRuins,name,Lakeside Ruins,湖畔の廃墟,湖畔废墟,호숫가 폐허,"{""id"":""lakesideRuins""}"
+translation/Translation_Area_Name.csv,translation,14,valleyVillage,name,Valley Village,渓谷の集落,峡谷村落,계곡 마을,"{""id"":""valleyVillage""}"
+translation/Translation_Area_Name.csv,translation,15,religiousCountry,name,Holy City,聖都,圣城,성도,"{""id"":""religiousCountry""}"
+translation/Translation_Area_Name.csv,translation,16,demonEmpire,name,Demon Kingdom,魔帝国,魔帝国,마왕국,"{""id"":""demonEmpire""}"
+translation/Translation_Area_Name.csv,translation,17,collapsedTown,name,Razed Village,焼け滅びた村,烧毁的村庄,불타버린 마을,"{""id"":""collapsedTown""}"
+translation/Translation_Area_Name.csv,translation,18,frozenLake,name,Frozen Lake,氷漬けの湖,冰湖,얼어붙은 호수,"{""id"":""frozenLake""}"
+translation/Translation_Area_Name.csv,translation,19,akashicRecord,name,Astral World,アストラル界,精神世界,아스트랄계,"{""id"":""akashicRecord""}"
+translation/Translation_Area_Name.csv,translation,20,akashicRecord2,name,Akashic Records,世界の記憶,灵魂档案,아카식 레코드,"{""id"":""akashicRecord2""}"
+translation/Translation_Area_Name.csv,translation,21,evilCity,name,Evil City,悪者の都市,罪都,악의 도시,"{""id"":""evilCity""}"
+translation/Translation_Area_Name.csv,translation,22,dragonsVillage,name,Dragon Village,竜の里,龙之村,용의 마을,"{""id"":""dragonsVillage""}"
+translation/Translation_Area_Name.csv,translation,23,magicCity,name,Magic City,魔法都市,魔法都市,마법 도시,"{""id"":""magicCity""}"
+translation/Translation_Area_Name.csv,translation,24,gourmetTown,name,Gourmet Town,グルメの町,美食镇,미식 마을,"{""id"":""gourmetTown""}"
+translation/Translation_Area_Name.csv,translation,25,mountainTown,name,Mountain Town,山岳都市,山之城镇,산악 도시,"{""id"":""mountainTown""}"
+translation/Translation_Area_Name.csv,translation,26,hiddenIsland,name,Hidden Island,隠された島,隐秘小岛,숨겨진 섬,"{""id"":""hiddenIsland""}"
+translation/Translation_Element_Name.csv,translation,3,main,name,Main,メイン,主界面,메인,"{""id"":""main""}"
+translation/Translation_Element_Name.csv,translation,4,routine,name,Routine,ルーティン,例程,루틴,"{""id"":""routine""}"
+translation/Translation_Element_Name.csv,translation,5,party,name,Party,パーティー,队伍,파티,"{""id"":""party""}"
+translation/Translation_Element_Name.csv,translation,6,ritual,name,Ritual,儀式,仪式,의식,"{""id"":""ritual""}"
+translation/Translation_Element_Name.csv,translation,7,energy_routine,name,Energy,エナジー,能量,에너지,"{""id"":""energy_routine""}"
+translation/Translation_Element_Name.csv,translation,8,sacredRitual_routine,name,Sacred Ritual,聖なる儀式,神圣仪式,성스러운 의식,"{""id"":""sacredRitual_routine""}"
+translation/Translation_Element_Name.csv,translation,9,will_routine,name,Will,やる気,意志,의지,"{""id"":""will_routine""}"
+translation/Translation_Element_Name.csv,translation,10,greed_routine,name,Greed,強欲,贪婪,탐욕,"{""id"":""greed_routine""}"
+translation/Translation_Element_Name.csv,translation,11,gluttony_routine,name,Gluttony,暴食,暴食,폭식,"{""id"":""gluttony_routine""}"
+translation/Translation_Element_Name.csv,translation,12,parent_sloth,name,Sloth,怠惰,怠惰,게으름,"{""id"":""parent_sloth""}"
+translation/Translation_Element_Name.csv,translation,13,sloth_action,name,Sloth,怠惰,怠惰,게으름,"{""id"":""sloth_action""}"
+translation/Translation_Element_Name.csv,translation,14,autoHabitAllocation,name,Auto habit allocation,AHA,自动分配习惯,자동 습관 배정,"{""id"":""autoHabitAllocation""}"
+translation/Translation_Element_Name.csv,translation,15,familiar_routine,name,Familiar,使い魔,使魔,사역마,"{""id"":""familiar_routine""}"
+translation/Translation_Element_Name.csv,translation,16,warrior_routine,name,Warrior,戦士,战士,전사,"{""id"":""warrior_routine""}"
+translation/Translation_Element_Name.csv,translation,17,sorcerer_routine,name,Sorcerer,魔法使い,法师,마법사,"{""id"":""sorcerer_routine""}"
+translation/Translation_Element_Name.csv,translation,18,tamer_routine,name,Tamer,テイマー,驯兽师,조련사,"{""id"":""tamer_routine""}"
+translation/Translation_Element_Name.csv,translation,19,main_party,name,Main,メイン,队伍,파티,"{""id"":""main_party""}"
+translation/Translation_Element_Name.csv,translation,20,levelUp_party,name,Level Up,レベルアップ,提升等级,레벨업,"{""id"":""levelUp_party""}"
+translation/Translation_Element_Name.csv,translation,21,skill_party,name,Skill,スキル,技能,스킬,"{""id"":""skill_party""}"
+translation/Translation_Element_Name.csv,translation,22,story_parent,name,Story,ストーリー,故事,스토리,"{""id"":""story_parent""}"
+translation/Translation_Element_Name.csv,translation,23,history_story,name,History,ヒストリー,历史,기록,"{""id"":""history_story""}"
+translation/Translation_Element_Name.csv,translation,24,flow_story,name,Story Flow,物語派生図,剧情分支,스토리 흐름,"{""id"":""flow_story""}"
+translation/Translation_Element_Name.csv,translation,25,chronicle_story,name,Chronicle,クロニクル,编年史,연대기,"{""id"":""chronicle_story""}"
+translation/Translation_Element_Name.csv,translation,26,shop_parent,name,Shop,ショップ,商店,상점,"{""id"":""shop_parent""}"
+translation/Translation_Element_Name.csv,translation,27,kreds_shop,name,Ruby Shop,ルビーショップ,红宝石商店,루비 상점,"{""id"":""kreds_shop""}"
+translation/Translation_Element_Name.csv,translation,28,ruby_shop,name,Shop,ショップ,商店,상점,"{""id"":""ruby_shop""}"
+translation/Translation_Element_Name.csv,translation,29,consumeItem_shop,name,Item,アイテム,物品,아이템,"{""id"":""consumeItem_shop""}"
+translation/Translation_Element_Name.csv,translation,30,ads_shop,name,Ads,広告,广告,광고,"{""id"":""ads_shop""}"
+translation/Translation_Element_Name.csv,translation,31,sacredRitual,name,Sacred Ritual,聖なる儀式,神圣仪式,성스러운 의식,"{""id"":""sacredRitual""}"
+translation/Translation_Element_Name.csv,translation,32,darkRitual,name,Dark Ritual,闇の儀式,黑暗仪式,어둠의 의식,"{""id"":""darkRitual""}"
+translation/Translation_Element_Name.csv,translation,33,reincarnation,name,Reincarnation Ritual,転生の儀式,转生仪式,환생 의식,"{""id"":""reincarnation""}"
+translation/Translation_Element_Name.csv,translation,34,title_party,name,Title,称号,称号,칭호,"{""id"":""title_party""}"
+translation/Translation_Element_Name.csv,translation,35,option,name,Options,オプション,选项,옵션,"{""id"":""option""}"
+translation/Translation_Element_Name.csv,translation,36,achievement,name,Achievements,アチーブメント,成就,업적,"{""id"":""achievement""}"
+translation/Translation_Element_Name.csv,translation,37,quest_party,name,Quest,クエスト,任务,퀘스트,"{""id"":""quest_party""}"
+translation/Translation_Element_Name.csv,translation,38,bestiary_party,name,Bestiary,図鑑,图鉴,도감,"{""id"":""bestiary_party""}"
+translation/Translation_Element_Name.csv,translation,39,formation,name,Formation,陣形,阵型,진형,"{""id"":""formation""}"
+translation/Translation_Element_Name.csv,translation,41,loopAction,name,Loop Action,ループアクション,循环行动,루프 행동,"{""id"":""loopAction""}"
+translation/Translation_Element_Name.csv,translation,42,upgradeAction,name,Upgrade Action,アップグレードアクション,升级行动,업그레이드 행동,"{""id"":""upgradeAction""}"
+translation/Translation_Element_Name.csv,translation,43,dungeon,name,Dungeon,ダンジョン,冒险,던전,"{""id"":""dungeon""}"
+translation/Translation_Element_Name.csv,translation,44,other,name,Other,その他,其他,기타,"{""id"":""other""}"
+translation/Translation_Folder_Instant.csv,translation,3,common_action,name,Common Action,共通,通用行动,공통 행동,"{""id"":""common_action""}"
+translation/Translation_Folder_Instant.csv,translation,4,donate,name,Donate,寄付,捐赠,기부,"{""id"":""donate""}"
+translation/Translation_Folder_Instant.csv,translation,5,sell,name,Sell,売却,出售,판매,"{""id"":""sell""}"
+translation/Translation_Folder_Instant.csv,translation,6,area_action,name,Area Action,エリア固有,区域行动,지역 행동,"{""id"":""area_action""}"
+translation/Translation_Folder_Instant.csv,translation,7,cook,name,Cook,料理,烹饪,요리,"{""id"":""cook""}"
+translation/Translation_Folder_Instant.csv,translation,8,making,name,Making,作成,制造,제작,"{""id"":""making""}"
+translation/Translation_Folder_Instant.csv,translation,9,upgrade,name,Upgrade,アップグレード,升级,강화,"{""id"":""upgrade""}"
+translation/Translation_Folder_Instant.csv,translation,11,utility,name,Utility,ユーティリティ,杂项,기타,"{""id"":""utility""}"
+translation/Translation_Folder_Loop.csv,translation,3,common_action,name,Common Action,共通,通用行动,공통 행동,"{""id"":""common_action""}"
+translation/Translation_Folder_Loop.csv,translation,4,making,name,Making,作成,制造,제작,"{""id"":""making""}"
+translation/Translation_Folder_Loop.csv,translation,5,area_action,name,Area Action,エリア固有,区域行动,지역 행동,"{""id"":""area_action""}"
+translation/Translation_Folder_Loop.csv,translation,6,destiny,name,Destiny,運命,命运,운명,"{""id"":""destiny""}"
+translation/Translation_Folder_Resource.csv,translation,3,inspiration,name,Inspiration,天啓,天启,영감,"{""id"":""inspiration""}"
+translation/Translation_Folder_Resource.csv,translation,4,amulet,name,Accessories,アミュレット,配饰,장신구,"{""id"":""amulet""}"
+translation/Translation_Folder_Resource.csv,translation,5,plant,name,Plants,植物,植物,식물,"{""id"":""plant""}"
+translation/Translation_Folder_Resource.csv,translation,6,medicine,name,Medicine,薬品,药物,약품,"{""id"":""medicine""}"
+translation/Translation_Folder_Resource.csv,translation,7,spiritual,name,Spiritual,霊的,灵物,영물,"{""id"":""spiritual""}"
+translation/Translation_Folder_Resource.csv,translation,8,wood,name,Wood,木材,木材,목재,"{""id"":""wood""}"
+translation/Translation_Folder_Resource.csv,translation,9,mineral,name,Minerals,鋼材,矿物,광물,"{""id"":""mineral""}"
+translation/Translation_Folder_Resource.csv,translation,10,material,name,Materials,素材,素材,재료,"{""id"":""material""}"
+translation/Translation_Folder_Resource.csv,translation,11,seed,name,Seeds,種,种子,씨앗,"{""id"":""seed""}"
+translation/Translation_Folder_Resource.csv,translation,12,food,name,Food,食物,食物,식품,"{""id"":""food""}"
+translation/Translation_Folder_Resource.csv,translation,13,cuisine,name,Cuisine,料理,料理,요리,"{""id"":""cuisine""}"
+translation/Translation_Folder_Resource.csv,translation,14,key_item,name,Key Items,キーアイテム,关键道具,핵심 아이템,"{""id"":""key_item""}"
+translation/Translation_Folder_Resource.csv,translation,15,energy,name,Energy,エナジー,能量,에너지,"{""id"":""energy""}"
+translation/Translation_Folder_Resource.csv,translation,16,destiny,name,Destiny,運命,命运,운명,"{""id"":""destiny""}"
+translation/Translation_Folder_Resource.csv,translation,17,scribe,name,Scribe,筆記,笔记,기록,"{""id"":""scribe""}"
+translation/Translation_Folder_Resource.csv,translation,18,etc,name,Etc.,Etc,其他,기타,"{""id"":""etc""}"
+translation/Translation_Folder_Resource.csv,translation,19,magicStone,name,Magic Stone,魔石,魔石,마석,"{""id"":""magicStone""}"
+translation/Translation_Folder_Resource.csv,translation,20,artifact,name,Artifact,アーティファクト,神器,유물,"{""id"":""artifact""}"
+translation/Translation_Folder_Upgrade.csv,translation,3,select_school,name,Select School,進路選択,选择学校,진로 선택,"{""id"":""select_school""}"
+translation/Translation_Folder_Upgrade.csv,translation,4,next_area,name,Next Area,ネクストエリア,下个区域,다음 지역,"{""id"":""next_area""}"
+translation/Translation_Folder_Upgrade.csv,translation,9,home,name,Home,家,家,집,"{""id"":""home""}"
+translation/Translation_Folder_Upgrade.csv,translation,10,town,name,Village,村,小镇,마을,"{""id"":""town""}"
+translation/Translation_Instant_Action_Name.csv,translation,3,weeding,name,Pick Weeds,草むしり,除草,잡초 뽑기,"{""id"":""weeding""}"
+translation/Translation_Instant_Action_Name.csv,translation,3,weeding,description,Part-time job. Some of these Weeds might be Herbs.,アルバイト。たまにハーブが生えている。,兼职工作。 有时会找到一些草药。,아르바이트입니다. 가끔 약초가 섞여 있습니다.,"{""id"":""weeding""}"
+translation/Translation_Instant_Action_Name.csv,translation,4,get_motivated,name,Get Motivated!,やる気を出す,获得动力！,의욕을 내자!,"{""id"":""get_motivated""}"
+translation/Translation_Instant_Action_Name.csv,translation,4,get_motivated,description,Gain the power to shape your Destiny by pushing the limits of your body.,体を酷使することで運命力を得る。,挑战身体的极限，获得塑造命运的力量。,몸을 혹사해 운명을 개척할 힘을 얻습니다.,"{""id"":""get_motivated""}"
+translation/Translation_Instant_Action_Name.csv,translation,5,eat_anchovy_sandwich,name,Eat Anchovy Sandwich,アンチョビサンドを食べる,食用鳀鱼三明治,엔초비 샌드위치 먹기,"{""id"":""eat_anchovy_sandwich""}"
+translation/Translation_Instant_Action_Name.csv,translation,5,eat_anchovy_sandwich,description,The salty flavor of the dish soothes your weary body.,塩味が効いていて、疲れた体に旨みが染み渡る。,咸鲜可口，让疲惫的身体吸收养分。,짭짤한 맛이 지친 몸을 달래 줍니다.,"{""id"":""eat_anchovy_sandwich""}"
+translation/Translation_Instant_Action_Name.csv,translation,6,drink_herb_tea,name,Drink Herb Tea,ハーブティーを飲む,饮用香草茶,허브차 마시기,"{""id"":""drink_herb_tea""}"
+translation/Translation_Instant_Action_Name.csv,translation,6,drink_herb_tea,description,The taste is divine.,神聖な味がする。,神圣的味道,신성한 맛이 느껴집니다.,"{""id"":""drink_herb_tea""}"
+translation/Translation_Instant_Action_Name.csv,translation,7,split_firewood,name,Make Firewood,薪割り,劈柴,장작 패기,"{""id"":""split_firewood""}"
+translation/Translation_Instant_Action_Name.csv,translation,7,split_firewood,description,How do you split Wood? It's just you and the Wood. Don't think about anything else. Feel it.,上手に薪を割る方法？己と、薪。それ以外何も考えるな。感じろ。,如何劈好柴？ 这里只有你和木头，别想那些乱七八糟的，去感受它！,"장작을 어떻게 패야 할까? 너와 장작만 있을 뿐이다. 다른 생각은 버리고, 느껴라.","{""id"":""split_firewood""}"
+translation/Translation_Loop_Action_Name.csv,translation,3,rest,name,Rest,休憩,休息,휴식,"{""id"":""rest""}"
+translation/Translation_Loop_Action_Name.csv,translation,4,energyRecovery,name,Recover Stamina,気力回復,恢复耐力,기력 회복,"{""id"":""energyRecovery""}"
+translation/Translation_Loop_Action_Name.csv,translation,5,concentration,name,Concentrate,精神集中,集中精神,정신 집중,"{""id"":""concentration""}"
+translation/Translation_Loop_Action_Name.csv,translation,6,pray,name,Pray,祈る,祈祷,기도,"{""id"":""pray""}"
+translation/Translation_Loop_Action_Name.csv,translation,7,farmwork,name,Farmwork,農作業,耕作,농사일,"{""id"":""farmwork""}"
+translation/Translation_Loop_Action_Name.csv,translation,7,farmwork,description,"You help out on the farm and get paid for it. And you get an extra sandwich.
+This cannot be done after you leave the village.","農作業のお手伝いをして報酬を貰う。しかも昼食付きだ。
+これは村を出た後は実行できなくなる。","帮忙干农活就能获得报酬。而且还包午餐。
+离开村子后，可就不能这么做了。","농사일을 돕고 보수를 받습니다. 게다가 샌드위치도 하나 받을 수 있습니다.
+마을을 떠난 뒤에는 할 수 없습니다.","{""id"":""farmwork""}"
+translation/Translation_Other_Name.csv,translation,107,Action,name,Action,アクション,行动,행동력,"{""id"":""Action""}"
+translation/Translation_Other_Name.csv,translation,145,New_Game,name,New game,ニューゲーム,新游戏,새 게임,"{""id"":""New_Game""}"
+translation/Translation_Other_Name.csv,translation,147,Load_from_online,name,Cloud Load,クラウドロード,加载云存档,클라우드,"{""id"":""Load_from_online""}"
+translation/Translation_Other_Name.csv,translation,148,Load_from_file,name,Import Save,ファイルからロード,导入存档,저장 불러오기,"{""id"":""Load_from_file""}"
+translation/Translation_Other_Name.csv,translation,150,Update_log,name,Update log,Update log,更新日志,업데이트 기록,"{""id"":""Update_log""}"
+translation/Translation_Other_Name.csv,translation,151,Main_menu,name,Main menu,メインメニュー,主菜单,메인 메뉴,"{""id"":""Main_menu""}"
+translation/Translation_Other_Name.csv,translation,181,Yes,name,Yes,はい,是,예,"{""id"":""Yes""}"
+translation/Translation_Other_Name.csv,translation,217,Tips,name,Tips,ヒント,提示,팁,"{""id"":""Tips""}"
+translation/Translation_Other_Name.csv,translation,223,Loop_Label,name,Loop,ループ,循环,루프,"{""id"":""Loop_Label""}"
+translation/Translation_Other_Name.csv,translation,310,Announce_section,name,Announcements,お知らせ,通知。,공지사항,"{""id"":""Announce_section""}"
+translation/Translation_Other_Name.csv,translation,358,Other,name,Other,その他,其他,기타,"{""id"":""Other""}"
+translation/Translation_Other_Name.csv,translation,360,LanguageSetting,name,Language,言語,语言,언어,"{""id"":""LanguageSetting""}"
+translation/Translation_Other_Name.csv,translation,362,MobileModeSetting,name,Layout,レイアウト,界面,레이아웃,"{""id"":""MobileModeSetting""}"
+translation/Translation_Resource_Name.csv,translation,3,exp,name,Exp,経験値,经验值,경험치,"{""id"":""exp""}"
+translation/Translation_Resource_Name.csv,translation,4,action,name,Action,アクション,行动,행동력,"{""id"":""action""}"
+translation/Translation_Resource_Name.csv,translation,5,stamina,name,Stamina,スタミナ,耐力,체력,"{""id"":""stamina""}"
+translation/Translation_Resource_Name.csv,translation,6,mp,name,MP,MP,魔力,마력,"{""id"":""mp""}"
+translation/Translation_Resource_Name.csv,translation,7,fire,name,Fire,火,火,불,"{""id"":""fire""}"
+translation/Translation_Resource_Name.csv,translation,8,water,name,Water,水,水,물,"{""id"":""water""}"
+translation/Translation_Resource_Name.csv,translation,9,wind,name,Wind,風,风,바람,"{""id"":""wind""}"
+translation/Translation_Resource_Name.csv,translation,10,earth,name,Earth,土,土,땅,"{""id"":""earth""}"
+translation/Translation_Resource_Name.csv,translation,11,thunder,name,Thunder,雷,雷,번개,"{""id"":""thunder""}"
+translation/Translation_Resource_Name.csv,translation,12,ice,name,Ice,氷,冰,얼음,"{""id"":""ice""}"
+translation/Translation_Resource_Name.csv,translation,13,light,name,Light,光,光,빛,"{""id"":""light""}"
+translation/Translation_Resource_Name.csv,translation,14,dark,name,Dark,闇,暗,어둠,"{""id"":""dark""}"
+translation/Translation_Resource_Name.csv,translation,15,inspiration,name,Inspiration,ひらめき,灵感,영감,"{""id"":""inspiration""}"
+translation/Translation_Resource_Name.csv,translation,16,movement,name,Movement,ムーブメント,移动力,이동력,"{""id"":""movement""}"
+translation/Translation_Resource_Name.csv,translation,17,habit,name,Habit,習慣,习惯,습관,"{""id"":""habit""}"
+translation/Translation_Resource_Name.csv,translation,18,will,name,Will,やる気,意志,의지,"{""id"":""will""}"
+translation/Translation_Resource_Name.csv,translation,19,gold,name,Gold,Gold,金币,골드,"{""id"":""gold""}"
+translation/Translation_Resource_Name.csv,translation,20,destiny,name,Destiny,運命,命运,운명,"{""id"":""destiny""}"
+translation/Translation_Sentence_All.csv,translation,154,AutoLoadConfirmation_Save,name,Do you want to load the game?,ロードしますか？,你确定要读取吗？,게임을 불러올까요?,"{""id"":""AutoLoadConfirmation_Save"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,155,OtherLoadConfirmation_Save,name,"Do you want to load the game?
+<color=#FF4646>* Auto Save will be overwritten.</color>","ロードしますか？
+<color=#FF4646>※オートセーブは上書きされます。</color>","你确定要读取吗？
+<color=#ff4646> *自动保存被覆盖。 </color>","게임을 불러올까요?
+<color=#FF4646>* 자동 저장 데이터가 덮어써집니다.</color>","{""id"":""OtherLoadConfirmation_Save"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,228,Start_Announce,name,<b><i>Start training. And listen to your father.</i></b>,<b><i>トレーニングを始めよう。まずは、父の言うことを聞いてみよう。</i></b>,<b> <i>让我们开始培训。首先，让我们问我父亲怎么说。 </i> </b>,<b><i>훈련을 시작하자. 우선 아버지의 말을 들어 보자.</i></b>,"{""id"":""Start_Announce"",""Notes"":""""}"
+translation/Translation_Statistics_Label.csv,translation,2,resource,name,Resource,リソース,资源,자원,"{""id"":""resource""}"
+translation/Translation_Statistics_Label.csv,translation,3,resource_max,name,Max,最大値,资源上限,최대 자원,"{""id"":""resource_max""}"
+translation/Translation_Statistics_Label.csv,translation,4,resource_regen,name,Regen,自動回復,资源回复,자원 회복,"{""id"":""resource_regen""}"
+translation/Translation_Statistics_Label.csv,translation,5,action,name,Action,アクション,行动,행동력,"{""id"":""action""}"
+translation/Translation_Statistics_Label.csv,translation,6,instant_action,name,Instant Action,インスタントアクション,即时行动,즉시 행동,"{""id"":""instant_action""}"
+translation/Translation_Statistics_Label.csv,translation,7,loop_action,name,Loop Action,ループアクション,循环行动,루프 행동,"{""id"":""loop_action""}"
+translation/Translation_Statistics_Label.csv,translation,8,dungeon,name,Dungeon,ダンジョン,冒险,던전,"{""id"":""dungeon""}"
+translation/Translation_Statistics_Label.csv,translation,9,dungeon_general,name,General,一般,通用,일반,"{""id"":""dungeon_general""}"
+translation/Translation_Statistics_Label.csv,translation,10,drop,name,Drop,ドロップ,掉落,드롭,"{""id"":""drop""}"
+translation/Translation_Statistics_Label.csv,translation,11,drop_resource,name,Resource,リソース,资源,자원,"{""id"":""drop_resource""}"
+translation/Translation_Statistics_Label.csv,translation,12,drop_research,name,Research,リサーチ,研究,연구,"{""id"":""drop_research""}"
+translation/Translation_Statistics_Label.csv,translation,13,drop_seeds,name,Seeds,種,种子,씨앗,"{""id"":""drop_seeds""}"
+translation/Translation_Statistics_Label.csv,translation,14,formation,name,Formation,陣形,阵型,진형,"{""id"":""formation""}"
+translation/Translation_Statistics_Label.csv,translation,15,party,name,Party,パーティ,队伍,파티,"{""id"":""party""}"
+translation/Translation_Statistics_Label.csv,translation,16,party_stats,name,Stats,ステータス,属性,능력치,"{""id"":""party_stats""}"
+translation/Translation_Statistics_Label.csv,translation,17,party_automation,name,Automation,オートメーション,自动化,자동화,"{""id"":""party_automation""}"
+translation/Translation_Statistics_Label.csv,translation,18,party_quest,name,Quest,クエスト,任务,퀘스트,"{""id"":""party_quest""}"
+translation/Translation_Statistics_Label.csv,translation,19,routine_equipment,name,Equipment,装備,装备,장비,"{""id"":""routine_equipment""}"
+translation/Translation_Statistics_Label.csv,translation,20,routine,name,Routine,ルーティン,例程,루틴,"{""id"":""routine""}"
+translation/Translation_Statistics_Label.csv,translation,21,routine_effect,name,Routine effect,ルーティンの効果,例程效果,루틴 효과,"{""id"":""routine_effect""}"
+translation/Translation_Statistics_Label.csv,translation,22,routine_speed,name,Routine speed,ルーティンのスピード,例程速度,루틴 속도,"{""id"":""routine_speed""}"
+translation/Translation_Statistics_Label.csv,translation,23,routine_gluttony,name,Gluttony,暴食,暴食,폭식,"{""id"":""routine_gluttony""}"
+translation/Translation_Statistics_Label.csv,translation,24,routine_greed,name,Greed,強欲,贪婪,탐욕,"{""id"":""routine_greed""}"
+translation/Translation_Statistics_Label.csv,translation,25,alchemy,name,Alchemy,錬金術,炼金术,연금술,"{""id"":""alchemy""}"
+translation/Translation_Statistics_Label.csv,translation,26,ritual,name,Ritual,儀式,仪式,의식,"{""id"":""ritual""}"
+translation/Translation_Statistics_Label.csv,translation,27,sacred_ritual,name,Sacred Ritual,聖なる儀式,神圣仪式,성스러운 의식,"{""id"":""sacred_ritual""}"
+translation/Translation_Statistics_Label.csv,translation,28,dark_ritual,name,Dark Ritual,闇の儀式,黑暗仪式,어둠의 의식,"{""id"":""dark_ritual""}"
+translation/Translation_Statistics_Label.csv,translation,29,reincarnation,name,Reincarnation,転生,转生,환생,"{""id"":""reincarnation""}"
+translation/Translation_Statistics_Label.csv,translation,30,other,name,Other,その他,其他,기타,"{""id"":""other""}"
+translation/Translation_Statistics_Label.csv,translation,31,slot,name,Slot,スロット,槽位,슬롯,"{""id"":""slot""}"
+translation/Translation_Statistics_Label.csv,translation,32,offlineBonus,name,Offline Bonus,オフラインボーナス,离线奖励,오프라인 보너스,"{""id"":""offlineBonus""}"
+translation/Translation_Statistics_Label.csv,translation,33,conversion,name,Conversion,変換,转换,변환,"{""id"":""conversion""}"
+translation/Translation_Statistics_Label.csv,translation,34,wrath,name,Wrath,憤怒,愤怒,분노,"{""id"":""wrath""}"
+translation/Translation_Statistics_Label.csv,translation,35,guardian,name,Guardian,守護者,守护者,수호자,"{""id"":""guardian""}"
+translation/Translation_Tutorial_Name.csv,translation,2,introduction_story1,name,You have lived your whole life in this small village with your father.,小さな村で、これまでずっと父親と暮らしていた。,你一直和你父亲住在这个小村子里。,당신은 아버지와 함께 이 작은 마을에서 평생을 살아왔다.,"{""id"":""introduction_story1""}"
+translation/Translation_Tutorial_Name.csv,translation,3,introduction_story2,name,Will anything ever change?,これから何かが変わるのだろうか？,未来会发生变化吗？,앞으로 무언가 달라질까?,"{""id"":""introduction_story2""}"
+translation/Translation_Tutorial_Name.csv,translation,4,introduction_story3,name,Let's start off by talking to your father.,まずは父親に話を聞いてみよう。,让我们先和父亲谈谈。,우선 아버지와 이야기를 나눠 보자.,"{""id"":""introduction_story3""}"
+translation/Translation_Tutorial_Name.csv,translation,5,introduction_instant,name,"Click (or tap) ""Get Motivated!"" in the ""Instant Action"" column to gain ""Destiny"" by using your ""Action"" points.","""Instant Action""の中にある""やる気を出す""をクリック(またはタップ)して""運命""を獲得しましょう。(""アクション""を消費します)",点击 <i>即时行动</i> 列表中的 <i>获得动力！</i>，消耗<i>行动</i>获得<i>命运</i>。,"""즉시 행동"" 목록에서 ""의욕을 내자!""를 클릭(또는 탭)해 ""행동력""을 사용하고 ""운명""을 획득하세요.","{""id"":""introduction_instant""}"
+translation/Translation_Tutorial_Name.csv,translation,6,introduction_loop,name,"Click (or tap) ""Rest"" in the ""Loop Action"" column to continually restore action points. ""Rest"" will stay selected when you click ""Get Motivated!"" again.","""休憩""をして常にアクションを回復させましょう。""休憩""は""やる気を出す""を実行した後も継続します。",点击 <i>循环行动</i> 列表的 <i>休息</i> 以恢复行动点。当您单击 <i>获得动力！</i> 时，<i>休息</i>将维持被选中的状态。,"""루프 행동"" 목록에서 ""휴식""을 클릭(또는 탭)해 행동력을 계속 회복하세요. ""의욕을 내자!""를 다시 눌러도 ""휴식""은 선택된 상태로 유지됩니다.","{""id"":""introduction_loop""}"
+translation/Translation_Tutorial_Name.csv,translation,7,introduction_instant2,name,"Great! Let's keep using ""Get Motivated"".","いいですね！このまま”やる気を出す""を続けましょう。",很好！让我们继续使用 <i>获得动力！</i>。,"좋아! ""의욕을 내자!""를 계속 사용하자.","{""id"":""introduction_instant2""}"
+translation/Translation_Tutorial_Name.csv,translation,8,introduction_upgrade,name,"Select ""Talk with Father"" in the ""Upgrade Action"" column.
+
+Upgrade Actions are the key to progressing through the story.","""Upgrade Action""の中にある""父と話す""を選択しましょう。
+Upgrade Actionがストーリーを進める鍵となります。","在 <i>升级行动</i> 列表选择 <i>与父亲交谈</i> 吧。
+
+升级行动是推进故事的关键。","""업그레이드 행동"" 목록에서 ""아버지와 대화하기""를 선택하세요.
+
+업그레이드 행동은 이야기를 진행하는 핵심입니다.","{""id"":""introduction_upgrade""}"
+translation/Translation_Tutorial_Name.csv,translation,9,introduction_next,name,"""Next Action"" is a kind of Upgrade Action that has a particularly large impact on the storyline.
+
+If you're stuck, check to see if there are any ""Upgrade Actions"" or ""Next Actions"" that have not been cleared.","""Next Action""は、特にストーリーに大きな影響を与えるアップグレードアクションです。
+迷ったらUpgrade/Next Actionの中にクリアしていないものがないか確認してみましょう。","<i>下一步行动</i> 是一类对故事影响特别大的升级行动。
+
+如果卡关了，请检查是否有未完成的 <i>升级行动</i> 或 <i>下一步行动</i>。","""다음 행동""은 이야기에 특히 큰 영향을 주는 업그레이드 행동의 한 종류입니다.
+
+막혔다면 아직 완료하지 않은 ""업그레이드 행동""이나 ""다음 행동""이 있는지 확인하세요.","{""id"":""introduction_next""}"
+translation/Translation_Tutorial_Name.csv,translation,10,introduction_end,name,"This is the end of the tutorial! If you need more information, you can look in the following places:
+
+1. Hover the mouse over everything you see and look for the tooltips that appear.
+2. Click the [?] button next to ""Main Menu"" in the top left of the screen to open the full Help section.
+3. Hover over the [Tips] button that sometimes appears in the top right of the screen or click it to open the full Help section.
+4. Click one of the external resources on the ""Other"" tab.","これでチュートリアルは終了です! より詳しく知りたい方は以下を参照してください。
+1. 気になる項目にマウスを合わせて説明を読むことができます。(モバイル版の場合はタップします)
+2. ""Main Menu""の横にある[?]ボタンからヘルプセクションを読むことができます。
+3. [Tips]ボタンを持つページは、選択することで該当するヘルプセクションのページを開けます。
+4. ヘルプセクションの外部リンクからWikiを読むことができます。","本教程到此结束！如果你需要更多信息，可在以下位置查看：
+
+1.将鼠标悬停在你想查看的内容上，会弹出提示框。
+2.点击屏幕左上角的 “主菜单” 旁边的[?]按钮以打开完整的帮助界面。
+3.点击屏幕右上角的 [提示] 按钮上以打开完整的帮助部分。
+4.点击 “其他” 选项卡查看外部资源（Wiki、Discord ）。","튜토리얼은 여기까지입니다! 더 자세한 정보가 필요하다면 다음을 확인하세요:
+
+1. 화면에 보이는 항목에 마우스를 올려 나타나는 툴팁을 확인하세요. (모바일에서는 탭하세요.)
+2. 화면 왼쪽 위의 ""메인 메뉴"" 옆에 있는 [?] 버튼을 눌러 전체 도움말을 여세요.
+3. 화면 오른쪽 위에 가끔 나타나는 [팁] 버튼에 마우스를 올리거나 눌러 전체 도움말을 여세요.
+4. ""기타"" 탭에서 외부 자료 중 하나를 선택하세요.","{""id"":""introduction_end""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3,talk_fatherA,name,Talk with Father,父の話を聞く,与父亲交谈,아버지와 대화하기,"{""id"":""talk_fatherA"",""cost"":""Destiny : -4 (0 / 10)"",""effect"":""Destiny max : +5.0"","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3,talk_fatherA,description,"My son, you must be strong.",息子よ、強くなるのだ。,儿子啊，你必须要变强。,"아들아, 강해져야 한다.","{""id"":""talk_fatherA"",""cost"":""Destiny : -4 (0 / 10)"",""effect"":""Destiny max : +5.0"","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,4,talk_fatherB,name,Talk with Father,父の話を聞く,与父亲交谈,아버지와 대화하기,"{""id"":""talk_fatherB"",""cost"":""Destiny : -8 (0 / 10)"",""effect"":""Destiny max : +5.0"","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,4,talk_fatherB,description,Your mother was taken away by the Demon King. I want you to rescue her.,お前の母は魔王に連れ去られた。助け出して欲しい。,几年前，你的母亲被魔王抓走了。我希望你去救她。,네 어머니는 마왕에게 끌려갔다. 네가 구해주었으면 한다.,"{""id"":""talk_fatherB"",""cost"":""Destiny : -8 (0 / 10)"",""effect"":""Destiny max : +5.0"","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,5,talk_fatherC,name,Talk with Father,父の話を聞く,与父亲交谈,아버지와 대화하기,"{""id"":""talk_fatherC"",""cost"":""Destiny : -12 (0 / 10)"",""effect"":""Destiny max : +5.0"","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,5,talk_fatherC,description,"I tried to resist him, but I failed to protect her...and lost my right arm.",私は抵抗したが力及ばず、右腕を失ってしまった。,我曾奋力抵抗，但还是没能保护她……还失去了右臂。,나는 마왕에게 맞섰지만 그녀를 지키지 못했고… 오른팔까지 잃었다.,"{""id"":""talk_fatherC"",""cost"":""Destiny : -12 (0 / 10)"",""effect"":""Destiny max : +5.0"","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,6,talk_fatherD,name,Talk with Father,父の話を聞く,与父亲交谈,아버지와 대화하기,"{""id"":""talk_fatherD"",""cost"":""Destiny : -16 (0 / 10)"",""effect"":""Destiny max : +5.0"","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,6,talk_fatherD,description,You need to go to school to learn what I can't teach you.,学校に行くと良い。私では教えられないことを学べる。,你应该去学校，在那里能学到许多我教不到的知识。,내가 가르쳐줄 수 없는 것을 배우려면 학교에 가야 한다.,"{""id"":""talk_fatherD"",""cost"":""Destiny : -16 (0 / 10)"",""effect"":""Destiny max : +5.0"","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,7,mothers_den,name,Mother's Library,母の書斎,母亲的书房,어머니의 서재,"{""id"":""mothers_den"",""cost"":""Destiny : -45 (0 / 10)"",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,7,mothers_den,description,Read magic books in her library and practice elementary magic. It takes a lot of inspiration to learn.,母の書斎で魔導書を読み、初級魔法を練習する。習得までに多くのひらめきが必要そうだ。,在母亲的书房里阅读魔导书，练习初级魔法。看来我需要很多灵感才能掌握它。,서재에서 마법서를 읽고 기초 마법을 연습합니다. 배우려면 많은 영감이 필요합니다.,"{""id"":""mothers_den"",""cost"":""Destiny : -45 (0 / 10)"",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,12,go_to_the_town,name,Go to the Village,村へ行く,前往村庄,마을로 가기,"{""id"":""go_to_the_town"",""cost"":""Destiny : -15 (0 / 10)"",""effect"":""Gold max : +10.0"","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,12,go_to_the_town,description,Let's go outside. You shouldn't stay home forever.,いつまでも家にいないで、外に出よう。,你不能永远待在家里，出去走走吧。,밖으로 나가자. 언제까지나 집에만 있을 수는 없다.,"{""id"":""go_to_the_town"",""cost"":""Destiny : -15 (0 / 10)"",""effect"":""Gold max : +10.0"","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,13,buy_wallet,name,Buy Purse,財布を買う,购买钱袋,지갑 사기,"{""id"":""buy_wallet"",""cost"":""Gold : -15 (0 / 10)"",""effect"":""Gold max : +20.0"","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,14,study_in_church,name,Study in Church,教会で勉強,在教堂里学习,교회에서 공부하기,"{""id"":""study_in_church"",""cost"":""Gold : -30 (0 / 10) \nDestiny : -20 (0 / 10) "",""effect"":""Destiny max : +10.0"","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,14,study_in_church,description,Study and gain knowledge in the village church.,村の教会で勉強し知識を得る。,在村庄的教堂里学习和获取知识。,마을 교회에서 공부해 지식을 얻습니다.,"{""id"":""study_in_church"",""cost"":""Gold : -30 (0 / 10) \nDestiny : -20 (0 / 10) "",""effect"":""Destiny max : +10.0"","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,15,permissionToGoOut,name,Permission to go out,外出許可,外出许可,외출 허가,"{""id"":""permissionToGoOut"",""cost"":""Destiny : -20 (0 / 10)"",""effect"":""Dungeon : Riverbank"","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,15,permissionToGoOut,description,"You're old enough now. I can let you explore the Village's outskirts, but don't wander too far.",そろそろ村の外に出ても良いぞ。ただし、そう遠くに行かないように。,你已经长大了，我允许你探索郊外，但别走太远。,이제 충분히 컸구나. 마을 외곽을 돌아다녀도 좋지만 너무 멀리 가지는 마라.,"{""id"":""permissionToGoOut"",""cost"":""Destiny : -20 (0 / 10)"",""effect"":""Dungeon : Riverbank"","""":"""",""Notes"":""""}"

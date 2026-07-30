@@ -1,0 +1,2473 @@
+candidate_id,verdict,confidence,source_file,row_number,key,field,token,reason,en,ja,zh,ko,corrected_ko,rationale
+other/YC_AnnounceSection.csv:7:version2_1_0:Explanation:Chronicle은,valid-expression,0.95,other/YC_AnnounceSection.csv,7,version2_1_0,Explanation,Chronicle은,한국어 단어 안에 다른 문자 체계가 섞임,"Thank you for playing Your Chronicle, we are Samurai Games!
+
+It's taken longer than we anticipated, but we are very happy to announce that we have updated the offline bonus!
+
+This change is intended to improve the playability of the mobile version of the game and to improve the balance between online and offline play. In the original offline bonus, you would manually choose which Loop Action and Dungeon to work offline. However, in the new Offline Bonus, the most recently selected Loop Action and Dungeon will automatically the ones that generate offline resources, etc.
+
+As part of this change, the ""Sloth"" feature has been overhauled:
+
+1. The old offline bonuses for ""loop"" and ""dungeon"" have been removed.
+
+2. The new offline bonus loop is automatically unlocked, so ""Upgrade doppleganger"" has been removed. ""Summon doppleganger"" will continue to function as before.
+
+3. The offline bonus now reflects your sloth settings to more faithfully reproduce your online progress. This should work for most actions, with some exceptions for things such as event dungeons.
+
+4. Part of reproducing progress more faithfully means the new offline bonus for dungeons will grant experience to equipment.
+
+5. Sloth is no longer linked to shortcut slots. Instead, it uses independent sloth queues for Dungeon, Loop, and Other. The hotkey ""Q"" can be used to add actions to these queues.
+
+6. A new overlay feature has been added to make simple adjustments to sloth. You can open and close it with the hotkey ""O"".
+
+
+Solved problems with skill timing:
+
+In the process of introducing offline bonuses to dungeons, we have eliminated the issues that arise when allies and enemies use their skills at the same time.
+
+This fixed the problem of skills doing zero damage, but also affected the technique with Brain Domination that has been used for so long.
+
+After careful consideration, we decided to replicate the technique. From now on, after defeating the boss, it will summon allies to the back instead of the front. When the boss dies, all of the summoned allies will also die. Any skill should work for this, as long as the interval is slower than summon.
+
+
+Elimination of dungeon interval skipping due to sloth:
+
+Previously, sloth was implemented as feature to automate shortcut clicks.
+
+As a result, operations that could be performed manually by the player could be automated and dungeon intervals could be skipped.
+
+The remade sloth is implemented as a feature to automatically process content.
+
+As a result, queue separation and offline bonuses are now possible, but dungeon intervals are not ignored.
+
+Due to this change, the base dungeon interval with sloth has been reduced from 3 seconds to 1 second.
+
+
+Offline Bonus:
+
+""Offline Enemy Number"" in previous versions has been changed to reflect the remake of the offline bonus.
+
+The value gained from Offline Bonus will decay over time.
+
+The base value of Offline Bonus is reduced to 50% for the first day offline, 40% for the second day, 30% for the third day, 20% the fourth day, and 10% for 5 days or longer.
+
+Additive modification will make it take longer for the value to diminish to the minimum value. For example, ""+1"" means it will take +1 hour longer.
+
+Multiplicative modification increases the maximum value obtained from offline bonus (50% by default).
+
+Further details can be found in the help section.
+
+
+Shortcut Slots:
+
+Shortcut slots are no longer used for Sloth or sloth templates. Instead, they will now function as actual shortcuts!
+
+Because the limited number of shortcut slots was one of the reasons for purchasing a sloth template slot in previous versions, we are resetting sloth template slots to their initial state and refunding rubies. If you wish to repurchase them, you can.
+
+In a future update, we plan to allow shortcuts to perform sacred and dark rituals with shortcuts. We also plan to implement a shortcut template.
+
+
+Restrictions on Quest Multiplier for Rubies:
+
+When quest reward multipliers are increased, rubies rewarded are also multiplied. With high multipliers, it was possible to obtain a large number of rubies.
+
+Your Chronicle was designed so that, by playing the game longer, you can obtain rubies without having to pay for them. One of the ways to get rubies is by doing quests, but we did not anticipate that the multiplier for quests would affect the amount of rubies you could get. If the balance of rubies earned is disrupted, it could affect the operation of the game itself.
+
+We are very sorry, but we will limit the quest multiplier for ruby rewards.
+
+Specifically, the game will continue to function as before until the multiplier reaches 5x, after which it will be capped at 5x.
+
+In addition, the ""Quest Reward Bonus"" in Shop will be returned to its original state, and you will receive ruby tickets for the full amount. (You can repurchase it if you choose)
+
+We apologize for any inconvenience caused by our lack of foresight. We hope you will understand.
+
+
+Although the update was much later than we had anticipated, we are happy to have successfully released v2.1.0!
+
+We would like to thank everyone who played the test version, made suggestions and bug reports, kept the Discord community going, and all Your Chronicle players!
+
+We will continue to do our best to make Your Chronicle interesting, and we look forward to working with you!","Your Chronicleをプレイしていただきありがとうございます。Samurai Gamesです。
+
+予想していたよりも時間がかかってしまいましたが、新オフラインボーナスを作成しました！
+これは以前より指摘のあった、オンライン放置とオフライン放置のパワーバランスに加えて、モバイル版におけるプレイ感を向上させることを目的としています。
+以前のオフラインボーナスでは、ループアクションとダンジョンは別画面でオフラインで機能するものを一つ選ぶ仕様でした。
+しかし新オフラインボーナスでは、最後に選択したループアクションとダンジョンが、オフラインの間に獲得したであろうリソースなどを再現する仕組みとなっています。
+それに伴い怠惰もリメイクされています。
+
+
+[ 仕様に変更のあった機能 ]
+・ループアクション
+以前のループアクションのオフラインボーナスは廃止となり、より忠実にオフラインの間の進捗を再現する新オフラインボーナスに統合されました。
+・ダンジョン
+以前のダンジョンのオフラインボーナスは廃止となり、より忠実にオフラインの間の進捗を再現する新オフラインボーナスに統合されました。
+一部のイベントダンジョンを除き、ほとんどのダンジョンにオフラインボーナスが適応されます。
+・怠惰
+怠惰はリメイクされ、ショートカットスロットと連動しない形となり、また新オフラインボーナスが反映されるようになりました。
+ダンジョン、ループアクション、それ以外のコンテンツはキューと呼ばれる異なる設定に登録することができ、それぞれ独立して動作させることができます。
+""Q""キーで怠惰キューにコンテンツを登録することができます。
+怠惰オーバーレイという、どんな画面からでも怠惰の設定を変更できる機能が追加されました。画面上の”怠惰”ボタンを押すか、”O""キーを押すことで開閉することができます。
+v2.0までのバージョンの怠惰スロット、怠惰テンプレートの内容との互換性はありません。
+・ドッペルゲンガー
+ループアクションのオフラインボーナスが最初から解放されることにより、ドッペルゲンガー強化は廃止となります。
+ドッペルゲンガー召喚はこれまで通り機能します。
+・装備
+新オフラインボーナスではダンジョンでの進捗をそのまま再現するため、装備への経験値も入ります。
+
+
+[ 同士討ちの解消 ]
+ダンジョンにオフラインボーナスを導入する過程で、味方と敵が同時にスキルを使用する状況が無くなりました。
+これによりいくつかの不具合が修正されたのですが、ブレインドミネーションを使用したテクニックもそのうちの一つだと考えられます。
+検討を重ねた結果、この度はこのテクニックを存続させることにいたしました。
+これからは、当該のボスを一度倒した後は、ボスはモンスターを自分の後ろに召喚するのではなく、前に召喚するようになります。
+ボスを失った敵は味方は全滅するという仕様上、召喚の以前のテクニックは存続いたします。
+
+
+[ 怠惰によるダンジョンのインターバルスキップの廃止について ]
+以前の怠惰は「クリックを自動化する機能」として実装されていました。
+その結果プレイヤーが手動で行える操作については自動化することができ、ダンジョンのインターバルをスキップできていました。
+リメイクされた怠惰は「コンテンツを繋げ、自動化する機能」として実装されています。
+その結果キューの分離やオフラインボーナスが可能になりましたが、ダンジョンのインターバルは反映されています。
+この仕様の変更により、「怠惰起動中はダンジョンのベースのインターバルを3秒から1秒にする」という調整がされています。
+この1秒という数字はベースの数字のため、ダンジョンリセットのスピードへの倍率も反映されます。
+
+
+[ オフラインボーナスへの倍率について ]
+以前のバージョンの""オフラインボーナスの敵の数""への倍率はオフラインボーナスのリメイクに伴い変更されました。
+オフラインボーナスの敵の数(加算) => オフラインボーナスへの加算倍率
+オフラインボーナスの敵の数(乗算) => オフラインボーナスへの乗算倍率
+
+オフラインボーナスで得られる報酬は、時間が経つにつれその上昇量が減衰します。
+1日目に50%、2日目に40%、3日目に30%、4日目に20%、5日目以降は10%かかります。
+
+加算倍率は、オフラインボーナスが減衰するのにかかる時間を延ばします。加算倍率+1は1時間延ばすことを意味します。
+もしも加算倍率が+24あった場合減衰するのが24時間遅くなるため、
+1日と6時間以内は50%, 2日と12時間以内は40%, 3日と18時間以内は30％、5日以内は20％、6日目以降は10%となります。
+乗算倍率はオフラインボーナスの最大倍率を増やします(一日目50%の50%という部分です)
+詳細はヘルプセクションに記載されています。
+
+[ ショートカットについて ]
+ショートカットは怠惰に使用されない形となり、本来の意味のショートカットの機能となりました。
+その結果怠惰テンプレートでショートカットの内容を保存しない状況となっているため、今後のアップデートでショートカットテンプレートを実装する予定です。
+以前のバージョンにおいては怠惰テンプレートスロットを購入する理由の一つがショートカットのテンプレート機能であったことを踏まえて、以前怠惰テンプレートを購入されているプレイヤーの方には、ルビーチケットを送らせていただいております。
+また、アップデートで聖なる儀式や闇の儀式などをショートカットに登録する機能を追加する予定です。
+
+
+[ クエストのルビーへの倍率の制限について ]
+クエストの倍率を上げると、報酬で出現するルビーにも倍率がかかるため、非常に高い倍率を利用した場合は多くのルビーを入手することが可能でした。
+Your Chronicleはゲームを長くプレイすることで、課金することなくルビーを入手できるというデザインがされています。
+クエストからルビーが得られるというのもその一種なのですが、クエストへの倍率がルビー獲得量へ影響するという事態を想定できておりませんでした。
+ルビー獲得量のバランスが崩れてしまうとゲーム運営そのものへの影響が懸念されます。
+大変申し訳ないのですが、クエストのルビーへの倍率のみ制限させていただきます。
+具体的には、倍率5倍までは以前通り機能し、それ以降は5倍が反映されるというものになります。
+また、ショップの""クエスト報酬アップ""は未購入状態へ戻し、その分のルビーチケットをお送りいたします。
+私の見通しの甘さにより、ご不便をおかけして申し訳ございません。ご理解いただけると幸いです。
+
+
+予想していたよりもアップデートが大幅に遅れてしまいましたが、無事にv2.1.0をリリースできたことを嬉しく思います。
+テスト版をプレイしてくれた方、提案やバグ報告をしてくれた方、Discordコミュニティを盛り上げてくれた方、そして全てのYour Chronicleプレイヤーの方に感謝いたします！
+今後もYour Chronicleをおもしろくできるよう、全力を尽くしてまいりますので、どうぞよろしくお願いいたします！","感谢您扮演编年史，我们是武士游戏！
+
+花费的时间比我们预期的要长，但是我们很高兴地宣布我们已经更新了离线奖金！
+
+此更改旨在提高游戏的移动版本的可玩性，并提高在线和离线游戏之间的平衡。在原始的离线奖金中，您将手动选择脱机行动和地牢。但是，在新的离线奖金中，最近选择的Loop Action和Dungeon将自动生成离线资源等。
+
+作为此更改的一部分，“懒惰”功能已大修：
+
+1.删​​除了“环”和“地牢”的旧离线奖金。
+
+2.新的离线奖励循环自动解锁，因此“升级多普尔格纳”已被删除。 “召唤Doppleganger”将继续像以前一样运作。
+
+3.离线奖金现在反映了您的懒惰设置，以更忠实地复制您的在线进度。对于大多数操作，这应该适用于大多数动作，除了事件地下城等事物外。
+
+4.更忠实地再现进度的一部分意味着地牢的新离线奖金将为设备授予经验。
+
+5.懒惰不再与快捷插槽相关。取而代之的是，它使用独立的懒惰队列作为地牢，循环和其他。热键“ Q”可用于将动作添加到这些队列中。
+
+6.已添加了一项新的覆盖功能，以对懒惰进行简单调整。您可以用热键“ O”打开并关闭它。
+
+
+用技能计时解决问题：
+
+在向地下城引入离线奖金的过程中，我们消除了同时使用其技能时出现的问题。
+
+这解决了零损伤的技能问题，但也影响了已经使用了很长时间的大脑统治技术。
+
+经过仔细的考虑，我们决定复制该技术。从现在开始，在击败老板之后，它将召集盟友向后而不是前线。当老板去世时，所有被召唤的盟友也将死亡。只要间隔比召唤慢，任何技能都应有效。
+
+
+消除由于懒惰而导致的地牢间隔：
+
+以前，懒惰被实现为自动化快捷键点击的功能。
+
+结果，可以自动执行可以手动执行的操作可以自动化，并且可以跳过地牢间隔。
+
+重塑懒惰被实现为自动处理内容的功能。
+
+结果，现在可以进行队列分离和离线奖金，但地牢间隔不容忽视。
+
+由于这种变化，带有懒惰的基本地牢间隔已从3秒减少到1秒。
+
+
+离线奖金：
+
+先前版本中的“离线敌人号码”已更改，以反映离线奖金的翻拍。
+
+离线奖金获得的价值会随着时间的推移而衰减。
+
+离线奖金的基本价值在第一天的离线降至50％，第二天为40％，第三天30％，第四天20％，5天或更长时间的10％。
+
+添加剂修改将使值降低到最小值所需的时间更长。例如，“ +1”意味着它将需要+1小时。
+
+乘法修改增加了从离线奖金获得的最大值（默认情况下为50％）。
+
+可以在“帮助”部分中找到更多详细信息。
+
+
+快捷插槽：
+
+快捷插槽不再用于懒惰或懒惰模板。相反，它们现在将充当实际快捷方式！
+
+由于快捷插槽数量有限是购买懒惰模板插槽的原因之一，因此我们正在将懒惰模板插槽重置为其初始状态并退还红宝石。如果您想回购它们，可以。
+
+在将来的更新中，我们计划允许快捷方式使用快捷方式执行神圣和黑暗的仪式。我们还计划实施快捷模板。
+
+
+对红宝石的任务乘数的限制：
+
+当Quest奖励乘数增加时，奖励的红宝石也会倍增。使用高乘数，可以获得大量红宝石。
+
+您的编年史的设计是，通过玩游戏更长的时间，您就可以获取红宝石而无需为它们付费。获取红宝石的方法之一是执行任务，但是我们预计任务的乘数会影响您可能获得的红宝石量。如果赚取的红宝石的平衡被中断，它可能会影响游戏本身的操作。
+
+我们非常抱歉，但是我们将限制Ruby Rewards的任务乘数。
+
+具体而言，该游戏将继续像以前一样运行，直到乘数达到5倍，之后将其上限为5倍。
+
+此外，商店中的“任务奖励奖金”将返回其原始状态，您将获得全部金额的Ruby门票。 （如果选择的话，可以回购）
+
+对于由于缺乏远见而造成的任何不便，我们深表歉意。希望您能理解。
+
+
+尽管更新比我们预期的要晚得多，但我们很高兴成功发布了v2.1.0！
+
+我们要感谢每个玩过测试版本，提出建议和错误报告，使Discord社区以及您所有的编年史玩家的人！
+
+我们将继续尽力使您的编年史变得有趣，我们期待与您合作！","Your Chronicle을 플레이해 주셔서 감사합니다. 저희는 사무라이 게임즈입니다!
+
+<b>예상보다 시간이 더 걸렸지만, 오프라인 보상 시스템을 업데이트하게 되었다는 기쁜 소식을 전해드립니다!</b>
+
+이번 변경은 게임의 모바일 버전 플레이 가시성을 높이고 온라인과 오프라인 플레이 간의 균형을 개선하기 위한 것입니다. 기존 오프라인 보상에서는 오프라인 상태에서 진행할 루프 행동과 던전을 수동으로 선택해야 했습니다. 하지만 새로운 오프라인 보상에서는 가장 최근에 선택한 루프 행동과 던전이 자동으로 오프라인 리소스 등을 생성하는 역할을 하게 됩니다.
+
+<b>이 변경 사항의 일환으로 '나태' 기능이 개편되었습니다:</b>
+
+1. '루프'와 '던전'의 기존 오프라인 보상이 제거되었습니다.
+
+2. 새로운 오프라인 보상 루프가 자동으로 해제되므로 '도플갱어 업그레이드'가 제거되었습니다. '도플갱어 소환'은 이전과 같이 계속 작동합니다.
+
+3. 이제 오프라인 보상에 나태 설정이 반영되어 온라인 진행도를 더욱 충실하게 재현합니다. 이벤트 던전 등 일부 예외를 제외한 대부분의 행동에 적용됩니다.
+
+4. 진행도를 더 충실하게 재현한다는 것의 일환으로, 새로운 던전 오프라인 보상은 장비에 경험치를 부여합니다.
+
+5. 나태가 더 이상 단축키 슬롯과 연동되지 않습니다. 대신 던전, 루프, 기타를 위한 독립적인 나태 대기열을 사용합니다. 'Q' 단축키를 사용하여 이 대기열에 행동을 추가할 수 있습니다.
+
+6. 나태를 간단하게 조정할 수 있는 새로운 오버레이 기능이 추가되었습니다. 'O' 단축키로 열고 닫을 수 있습니다.
+
+
+<b>스킬 타이밍 문제 해결:</b>
+
+던전에 오프라인 보상을 도입하는 과정에서 아들과 적이 동시에 스킬을 사용할 때 발생하는 문제를 해결했습니다.
+
+이로 인해 스킬이 0의 데미지를 주던 문제가 해결되었지만, 오랫동안 사용되어 온 정신 지배 기술에도 영향을 미쳤습니다.
+
+신중한 검토 끝에 해당 기술을 재현하기로 결정했습니다. 이제부터 보스를 처치한 후, 보스는 앞쪽이 아닌 뒤쪽에 아들을 소환하게 됩니다. 보스가 죽으면 소환된 모든 아들도 함께 사망합니다. 소환 주기보다 간격이 느리기만 하다면 어떤 스킬이든 작동할 것입니다.
+
+
+<b>나태로 인한 던전 간격 건너뛰기 제거:</b>
+
+기존에 나태는 단축키 클릭을 자동화하는 기능으로 구현되었습니다.
+
+그 결과 플레이어가 수동으로 수행할 수 있는 작업이 자동화되어 던전 간격을 건너뛸 수 있었습니다.
+
+새롭게 제작된 나태는 콘텐츠를 자동으로 처리하는 기능으로 구현되었습니다.
+
+그 결과 대기열 분리와 오프라인 보상이 가능해졌지만, 던전 간격은 무시되지 않습니다.
+
+이 변경으로 인해 나태 사용 시 기본 던전 간격이 3초에서 1초로 단축되었습니다.
+
+
+<b>오프라인 보상:</b>
+
+오프라인 보상 개편을 반영하여 이전 버전의 '오프라인 적 수'가 변경되었습니다.
+
+오프라인 보상에서 얻는 값은 시간이 지남에 따라 감소합니다.
+
+오프라인 보상의 기본값은 첫째 날 오프라인 시 50%, 둘째 날 40%, 셋째 날 30%, 넷째 날 20%, 5일 이상은 10%로 감소합니다.
+
+가산 수정자를 사용하면 값이 최소값으로 줄어드는 데 걸리는 시간이 늘어납니다. 예를 들어 '+1'은 +1시간이 더 걸린다는 의미입니다.
+
+곱셈 수정자는 오프라인 보상에서 얻는 최대값(기본 50%)을 증가시킵니다.
+
+자세한 내용은 도움말 섹션에서 확인할 수 있습니다.
+
+
+<b>단축키 슬롯:</b>
+
+단축키 슬롯이 더 이상 나태나 나태 템플릿에 사용되지 않습니다. 대신 이제 실제 단축키로 작동합니다!
+
+이전 버전에서는 제한된 단축키 슬롯 수가 나태 템플릿 슬롯을 구매하는 이유 중 하나였기 때문에, 나태 템플릿 슬롯을 초기 상태로 재설정하고 루비를 환불해 드립니다. 원하시는 경우 다시 구매하실 수 있습니다.
+
+향후 업데이트에서는 단축키를 통해 성스러운 의식과 어둠의 의식을 수행할 수 있도록 지원할 계획입니다. 또한 단축키 템플릿도 구현할 계획입니다.
+
+
+<b>루비의 퀘스트 배율 제한:</b>
+
+퀘스트 보상 배율이 증가하면 보상으로 주어지는 루비도 함께 곱해집니다. 높은 배율을 사용하면 다량의 루비를 획득할 수 있었습니다.
+
+Your Chronicle은 게임을 더 오래 플레이함으로써 과금 없이도 루비를 얻을 수 있도록 설계되었습니다. 루비를 얻는 방법 중 하나는 퀘스트를 수행하는 것이지만, 퀘스트 배율이 획득 가능한 루비 양에 영향을 미칠 것으로는 예상하지 못했습니다. 획득하는 루비의 균형이 무너지면 게임 운영 자체에 영향을 미칠 수 있습니다.
+
+대단히 죄송하지만, 루비 보상에 대한 퀘스트 배율을 제한하고자 합니다.
+
+구체적으로는 배율이 5배에 도달할 때까지는 이전과 같이 작동하며, 그 이후에는 5배로 상한이 적용됩니다.
+
+또한 상점의 '퀘스트 보상 보너스'가 원래 상태로 되돌아치며, 전체 금액에 해당하는 루비 티켓을 받게 됩니다. (원하시는 경우 다시 구매하실 수 있습니다)
+
+저희의 선견지명 부족으로 인해 불편을 끼쳐드려 진심으로 사과드립니다. 너른 양해 부탁드립니다.
+
+
+<B>예상보다 훨씬 늦은 업데이트였지만, 성공적으로 v2.1.0을 출시하게 되어 기쁩니다!</B>
+
+테스트 버전을 플레이해주시고, 제안과 버그 제보를 보내주시며, 디스코드 커뮤니티를 지켜주신 모든 Your Chronicle 플레이어 여러분께 감사드립니다!
+
+앞으로도 Your Chronicle을 흥미진진하게 만들기 위해 최선을 다할 것이며, 여러분과 함께해 나아가기를 기대합니다!",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+other/YC_AnnounceSection.csv:7:version2_1_0:Explanation:Chronicle을,valid-expression,0.95,other/YC_AnnounceSection.csv,7,version2_1_0,Explanation,Chronicle을,한국어 단어 안에 다른 문자 체계가 섞임,"Thank you for playing Your Chronicle, we are Samurai Games!
+
+It's taken longer than we anticipated, but we are very happy to announce that we have updated the offline bonus!
+
+This change is intended to improve the playability of the mobile version of the game and to improve the balance between online and offline play. In the original offline bonus, you would manually choose which Loop Action and Dungeon to work offline. However, in the new Offline Bonus, the most recently selected Loop Action and Dungeon will automatically the ones that generate offline resources, etc.
+
+As part of this change, the ""Sloth"" feature has been overhauled:
+
+1. The old offline bonuses for ""loop"" and ""dungeon"" have been removed.
+
+2. The new offline bonus loop is automatically unlocked, so ""Upgrade doppleganger"" has been removed. ""Summon doppleganger"" will continue to function as before.
+
+3. The offline bonus now reflects your sloth settings to more faithfully reproduce your online progress. This should work for most actions, with some exceptions for things such as event dungeons.
+
+4. Part of reproducing progress more faithfully means the new offline bonus for dungeons will grant experience to equipment.
+
+5. Sloth is no longer linked to shortcut slots. Instead, it uses independent sloth queues for Dungeon, Loop, and Other. The hotkey ""Q"" can be used to add actions to these queues.
+
+6. A new overlay feature has been added to make simple adjustments to sloth. You can open and close it with the hotkey ""O"".
+
+
+Solved problems with skill timing:
+
+In the process of introducing offline bonuses to dungeons, we have eliminated the issues that arise when allies and enemies use their skills at the same time.
+
+This fixed the problem of skills doing zero damage, but also affected the technique with Brain Domination that has been used for so long.
+
+After careful consideration, we decided to replicate the technique. From now on, after defeating the boss, it will summon allies to the back instead of the front. When the boss dies, all of the summoned allies will also die. Any skill should work for this, as long as the interval is slower than summon.
+
+
+Elimination of dungeon interval skipping due to sloth:
+
+Previously, sloth was implemented as feature to automate shortcut clicks.
+
+As a result, operations that could be performed manually by the player could be automated and dungeon intervals could be skipped.
+
+The remade sloth is implemented as a feature to automatically process content.
+
+As a result, queue separation and offline bonuses are now possible, but dungeon intervals are not ignored.
+
+Due to this change, the base dungeon interval with sloth has been reduced from 3 seconds to 1 second.
+
+
+Offline Bonus:
+
+""Offline Enemy Number"" in previous versions has been changed to reflect the remake of the offline bonus.
+
+The value gained from Offline Bonus will decay over time.
+
+The base value of Offline Bonus is reduced to 50% for the first day offline, 40% for the second day, 30% for the third day, 20% the fourth day, and 10% for 5 days or longer.
+
+Additive modification will make it take longer for the value to diminish to the minimum value. For example, ""+1"" means it will take +1 hour longer.
+
+Multiplicative modification increases the maximum value obtained from offline bonus (50% by default).
+
+Further details can be found in the help section.
+
+
+Shortcut Slots:
+
+Shortcut slots are no longer used for Sloth or sloth templates. Instead, they will now function as actual shortcuts!
+
+Because the limited number of shortcut slots was one of the reasons for purchasing a sloth template slot in previous versions, we are resetting sloth template slots to their initial state and refunding rubies. If you wish to repurchase them, you can.
+
+In a future update, we plan to allow shortcuts to perform sacred and dark rituals with shortcuts. We also plan to implement a shortcut template.
+
+
+Restrictions on Quest Multiplier for Rubies:
+
+When quest reward multipliers are increased, rubies rewarded are also multiplied. With high multipliers, it was possible to obtain a large number of rubies.
+
+Your Chronicle was designed so that, by playing the game longer, you can obtain rubies without having to pay for them. One of the ways to get rubies is by doing quests, but we did not anticipate that the multiplier for quests would affect the amount of rubies you could get. If the balance of rubies earned is disrupted, it could affect the operation of the game itself.
+
+We are very sorry, but we will limit the quest multiplier for ruby rewards.
+
+Specifically, the game will continue to function as before until the multiplier reaches 5x, after which it will be capped at 5x.
+
+In addition, the ""Quest Reward Bonus"" in Shop will be returned to its original state, and you will receive ruby tickets for the full amount. (You can repurchase it if you choose)
+
+We apologize for any inconvenience caused by our lack of foresight. We hope you will understand.
+
+
+Although the update was much later than we had anticipated, we are happy to have successfully released v2.1.0!
+
+We would like to thank everyone who played the test version, made suggestions and bug reports, kept the Discord community going, and all Your Chronicle players!
+
+We will continue to do our best to make Your Chronicle interesting, and we look forward to working with you!","Your Chronicleをプレイしていただきありがとうございます。Samurai Gamesです。
+
+予想していたよりも時間がかかってしまいましたが、新オフラインボーナスを作成しました！
+これは以前より指摘のあった、オンライン放置とオフライン放置のパワーバランスに加えて、モバイル版におけるプレイ感を向上させることを目的としています。
+以前のオフラインボーナスでは、ループアクションとダンジョンは別画面でオフラインで機能するものを一つ選ぶ仕様でした。
+しかし新オフラインボーナスでは、最後に選択したループアクションとダンジョンが、オフラインの間に獲得したであろうリソースなどを再現する仕組みとなっています。
+それに伴い怠惰もリメイクされています。
+
+
+[ 仕様に変更のあった機能 ]
+・ループアクション
+以前のループアクションのオフラインボーナスは廃止となり、より忠実にオフラインの間の進捗を再現する新オフラインボーナスに統合されました。
+・ダンジョン
+以前のダンジョンのオフラインボーナスは廃止となり、より忠実にオフラインの間の進捗を再現する新オフラインボーナスに統合されました。
+一部のイベントダンジョンを除き、ほとんどのダンジョンにオフラインボーナスが適応されます。
+・怠惰
+怠惰はリメイクされ、ショートカットスロットと連動しない形となり、また新オフラインボーナスが反映されるようになりました。
+ダンジョン、ループアクション、それ以外のコンテンツはキューと呼ばれる異なる設定に登録することができ、それぞれ独立して動作させることができます。
+""Q""キーで怠惰キューにコンテンツを登録することができます。
+怠惰オーバーレイという、どんな画面からでも怠惰の設定を変更できる機能が追加されました。画面上の”怠惰”ボタンを押すか、”O""キーを押すことで開閉することができます。
+v2.0までのバージョンの怠惰スロット、怠惰テンプレートの内容との互換性はありません。
+・ドッペルゲンガー
+ループアクションのオフラインボーナスが最初から解放されることにより、ドッペルゲンガー強化は廃止となります。
+ドッペルゲンガー召喚はこれまで通り機能します。
+・装備
+新オフラインボーナスではダンジョンでの進捗をそのまま再現するため、装備への経験値も入ります。
+
+
+[ 同士討ちの解消 ]
+ダンジョンにオフラインボーナスを導入する過程で、味方と敵が同時にスキルを使用する状況が無くなりました。
+これによりいくつかの不具合が修正されたのですが、ブレインドミネーションを使用したテクニックもそのうちの一つだと考えられます。
+検討を重ねた結果、この度はこのテクニックを存続させることにいたしました。
+これからは、当該のボスを一度倒した後は、ボスはモンスターを自分の後ろに召喚するのではなく、前に召喚するようになります。
+ボスを失った敵は味方は全滅するという仕様上、召喚の以前のテクニックは存続いたします。
+
+
+[ 怠惰によるダンジョンのインターバルスキップの廃止について ]
+以前の怠惰は「クリックを自動化する機能」として実装されていました。
+その結果プレイヤーが手動で行える操作については自動化することができ、ダンジョンのインターバルをスキップできていました。
+リメイクされた怠惰は「コンテンツを繋げ、自動化する機能」として実装されています。
+その結果キューの分離やオフラインボーナスが可能になりましたが、ダンジョンのインターバルは反映されています。
+この仕様の変更により、「怠惰起動中はダンジョンのベースのインターバルを3秒から1秒にする」という調整がされています。
+この1秒という数字はベースの数字のため、ダンジョンリセットのスピードへの倍率も反映されます。
+
+
+[ オフラインボーナスへの倍率について ]
+以前のバージョンの""オフラインボーナスの敵の数""への倍率はオフラインボーナスのリメイクに伴い変更されました。
+オフラインボーナスの敵の数(加算) => オフラインボーナスへの加算倍率
+オフラインボーナスの敵の数(乗算) => オフラインボーナスへの乗算倍率
+
+オフラインボーナスで得られる報酬は、時間が経つにつれその上昇量が減衰します。
+1日目に50%、2日目に40%、3日目に30%、4日目に20%、5日目以降は10%かかります。
+
+加算倍率は、オフラインボーナスが減衰するのにかかる時間を延ばします。加算倍率+1は1時間延ばすことを意味します。
+もしも加算倍率が+24あった場合減衰するのが24時間遅くなるため、
+1日と6時間以内は50%, 2日と12時間以内は40%, 3日と18時間以内は30％、5日以内は20％、6日目以降は10%となります。
+乗算倍率はオフラインボーナスの最大倍率を増やします(一日目50%の50%という部分です)
+詳細はヘルプセクションに記載されています。
+
+[ ショートカットについて ]
+ショートカットは怠惰に使用されない形となり、本来の意味のショートカットの機能となりました。
+その結果怠惰テンプレートでショートカットの内容を保存しない状況となっているため、今後のアップデートでショートカットテンプレートを実装する予定です。
+以前のバージョンにおいては怠惰テンプレートスロットを購入する理由の一つがショートカットのテンプレート機能であったことを踏まえて、以前怠惰テンプレートを購入されているプレイヤーの方には、ルビーチケットを送らせていただいております。
+また、アップデートで聖なる儀式や闇の儀式などをショートカットに登録する機能を追加する予定です。
+
+
+[ クエストのルビーへの倍率の制限について ]
+クエストの倍率を上げると、報酬で出現するルビーにも倍率がかかるため、非常に高い倍率を利用した場合は多くのルビーを入手することが可能でした。
+Your Chronicleはゲームを長くプレイすることで、課金することなくルビーを入手できるというデザインがされています。
+クエストからルビーが得られるというのもその一種なのですが、クエストへの倍率がルビー獲得量へ影響するという事態を想定できておりませんでした。
+ルビー獲得量のバランスが崩れてしまうとゲーム運営そのものへの影響が懸念されます。
+大変申し訳ないのですが、クエストのルビーへの倍率のみ制限させていただきます。
+具体的には、倍率5倍までは以前通り機能し、それ以降は5倍が反映されるというものになります。
+また、ショップの""クエスト報酬アップ""は未購入状態へ戻し、その分のルビーチケットをお送りいたします。
+私の見通しの甘さにより、ご不便をおかけして申し訳ございません。ご理解いただけると幸いです。
+
+
+予想していたよりもアップデートが大幅に遅れてしまいましたが、無事にv2.1.0をリリースできたことを嬉しく思います。
+テスト版をプレイしてくれた方、提案やバグ報告をしてくれた方、Discordコミュニティを盛り上げてくれた方、そして全てのYour Chronicleプレイヤーの方に感謝いたします！
+今後もYour Chronicleをおもしろくできるよう、全力を尽くしてまいりますので、どうぞよろしくお願いいたします！","感谢您扮演编年史，我们是武士游戏！
+
+花费的时间比我们预期的要长，但是我们很高兴地宣布我们已经更新了离线奖金！
+
+此更改旨在提高游戏的移动版本的可玩性，并提高在线和离线游戏之间的平衡。在原始的离线奖金中，您将手动选择脱机行动和地牢。但是，在新的离线奖金中，最近选择的Loop Action和Dungeon将自动生成离线资源等。
+
+作为此更改的一部分，“懒惰”功能已大修：
+
+1.删​​除了“环”和“地牢”的旧离线奖金。
+
+2.新的离线奖励循环自动解锁，因此“升级多普尔格纳”已被删除。 “召唤Doppleganger”将继续像以前一样运作。
+
+3.离线奖金现在反映了您的懒惰设置，以更忠实地复制您的在线进度。对于大多数操作，这应该适用于大多数动作，除了事件地下城等事物外。
+
+4.更忠实地再现进度的一部分意味着地牢的新离线奖金将为设备授予经验。
+
+5.懒惰不再与快捷插槽相关。取而代之的是，它使用独立的懒惰队列作为地牢，循环和其他。热键“ Q”可用于将动作添加到这些队列中。
+
+6.已添加了一项新的覆盖功能，以对懒惰进行简单调整。您可以用热键“ O”打开并关闭它。
+
+
+用技能计时解决问题：
+
+在向地下城引入离线奖金的过程中，我们消除了同时使用其技能时出现的问题。
+
+这解决了零损伤的技能问题，但也影响了已经使用了很长时间的大脑统治技术。
+
+经过仔细的考虑，我们决定复制该技术。从现在开始，在击败老板之后，它将召集盟友向后而不是前线。当老板去世时，所有被召唤的盟友也将死亡。只要间隔比召唤慢，任何技能都应有效。
+
+
+消除由于懒惰而导致的地牢间隔：
+
+以前，懒惰被实现为自动化快捷键点击的功能。
+
+结果，可以自动执行可以手动执行的操作可以自动化，并且可以跳过地牢间隔。
+
+重塑懒惰被实现为自动处理内容的功能。
+
+结果，现在可以进行队列分离和离线奖金，但地牢间隔不容忽视。
+
+由于这种变化，带有懒惰的基本地牢间隔已从3秒减少到1秒。
+
+
+离线奖金：
+
+先前版本中的“离线敌人号码”已更改，以反映离线奖金的翻拍。
+
+离线奖金获得的价值会随着时间的推移而衰减。
+
+离线奖金的基本价值在第一天的离线降至50％，第二天为40％，第三天30％，第四天20％，5天或更长时间的10％。
+
+添加剂修改将使值降低到最小值所需的时间更长。例如，“ +1”意味着它将需要+1小时。
+
+乘法修改增加了从离线奖金获得的最大值（默认情况下为50％）。
+
+可以在“帮助”部分中找到更多详细信息。
+
+
+快捷插槽：
+
+快捷插槽不再用于懒惰或懒惰模板。相反，它们现在将充当实际快捷方式！
+
+由于快捷插槽数量有限是购买懒惰模板插槽的原因之一，因此我们正在将懒惰模板插槽重置为其初始状态并退还红宝石。如果您想回购它们，可以。
+
+在将来的更新中，我们计划允许快捷方式使用快捷方式执行神圣和黑暗的仪式。我们还计划实施快捷模板。
+
+
+对红宝石的任务乘数的限制：
+
+当Quest奖励乘数增加时，奖励的红宝石也会倍增。使用高乘数，可以获得大量红宝石。
+
+您的编年史的设计是，通过玩游戏更长的时间，您就可以获取红宝石而无需为它们付费。获取红宝石的方法之一是执行任务，但是我们预计任务的乘数会影响您可能获得的红宝石量。如果赚取的红宝石的平衡被中断，它可能会影响游戏本身的操作。
+
+我们非常抱歉，但是我们将限制Ruby Rewards的任务乘数。
+
+具体而言，该游戏将继续像以前一样运行，直到乘数达到5倍，之后将其上限为5倍。
+
+此外，商店中的“任务奖励奖金”将返回其原始状态，您将获得全部金额的Ruby门票。 （如果选择的话，可以回购）
+
+对于由于缺乏远见而造成的任何不便，我们深表歉意。希望您能理解。
+
+
+尽管更新比我们预期的要晚得多，但我们很高兴成功发布了v2.1.0！
+
+我们要感谢每个玩过测试版本，提出建议和错误报告，使Discord社区以及您所有的编年史玩家的人！
+
+我们将继续尽力使您的编年史变得有趣，我们期待与您合作！","Your Chronicle을 플레이해 주셔서 감사합니다. 저희는 사무라이 게임즈입니다!
+
+<b>예상보다 시간이 더 걸렸지만, 오프라인 보상 시스템을 업데이트하게 되었다는 기쁜 소식을 전해드립니다!</b>
+
+이번 변경은 게임의 모바일 버전 플레이 가시성을 높이고 온라인과 오프라인 플레이 간의 균형을 개선하기 위한 것입니다. 기존 오프라인 보상에서는 오프라인 상태에서 진행할 루프 행동과 던전을 수동으로 선택해야 했습니다. 하지만 새로운 오프라인 보상에서는 가장 최근에 선택한 루프 행동과 던전이 자동으로 오프라인 리소스 등을 생성하는 역할을 하게 됩니다.
+
+<b>이 변경 사항의 일환으로 '나태' 기능이 개편되었습니다:</b>
+
+1. '루프'와 '던전'의 기존 오프라인 보상이 제거되었습니다.
+
+2. 새로운 오프라인 보상 루프가 자동으로 해제되므로 '도플갱어 업그레이드'가 제거되었습니다. '도플갱어 소환'은 이전과 같이 계속 작동합니다.
+
+3. 이제 오프라인 보상에 나태 설정이 반영되어 온라인 진행도를 더욱 충실하게 재현합니다. 이벤트 던전 등 일부 예외를 제외한 대부분의 행동에 적용됩니다.
+
+4. 진행도를 더 충실하게 재현한다는 것의 일환으로, 새로운 던전 오프라인 보상은 장비에 경험치를 부여합니다.
+
+5. 나태가 더 이상 단축키 슬롯과 연동되지 않습니다. 대신 던전, 루프, 기타를 위한 독립적인 나태 대기열을 사용합니다. 'Q' 단축키를 사용하여 이 대기열에 행동을 추가할 수 있습니다.
+
+6. 나태를 간단하게 조정할 수 있는 새로운 오버레이 기능이 추가되었습니다. 'O' 단축키로 열고 닫을 수 있습니다.
+
+
+<b>스킬 타이밍 문제 해결:</b>
+
+던전에 오프라인 보상을 도입하는 과정에서 아들과 적이 동시에 스킬을 사용할 때 발생하는 문제를 해결했습니다.
+
+이로 인해 스킬이 0의 데미지를 주던 문제가 해결되었지만, 오랫동안 사용되어 온 정신 지배 기술에도 영향을 미쳤습니다.
+
+신중한 검토 끝에 해당 기술을 재현하기로 결정했습니다. 이제부터 보스를 처치한 후, 보스는 앞쪽이 아닌 뒤쪽에 아들을 소환하게 됩니다. 보스가 죽으면 소환된 모든 아들도 함께 사망합니다. 소환 주기보다 간격이 느리기만 하다면 어떤 스킬이든 작동할 것입니다.
+
+
+<b>나태로 인한 던전 간격 건너뛰기 제거:</b>
+
+기존에 나태는 단축키 클릭을 자동화하는 기능으로 구현되었습니다.
+
+그 결과 플레이어가 수동으로 수행할 수 있는 작업이 자동화되어 던전 간격을 건너뛸 수 있었습니다.
+
+새롭게 제작된 나태는 콘텐츠를 자동으로 처리하는 기능으로 구현되었습니다.
+
+그 결과 대기열 분리와 오프라인 보상이 가능해졌지만, 던전 간격은 무시되지 않습니다.
+
+이 변경으로 인해 나태 사용 시 기본 던전 간격이 3초에서 1초로 단축되었습니다.
+
+
+<b>오프라인 보상:</b>
+
+오프라인 보상 개편을 반영하여 이전 버전의 '오프라인 적 수'가 변경되었습니다.
+
+오프라인 보상에서 얻는 값은 시간이 지남에 따라 감소합니다.
+
+오프라인 보상의 기본값은 첫째 날 오프라인 시 50%, 둘째 날 40%, 셋째 날 30%, 넷째 날 20%, 5일 이상은 10%로 감소합니다.
+
+가산 수정자를 사용하면 값이 최소값으로 줄어드는 데 걸리는 시간이 늘어납니다. 예를 들어 '+1'은 +1시간이 더 걸린다는 의미입니다.
+
+곱셈 수정자는 오프라인 보상에서 얻는 최대값(기본 50%)을 증가시킵니다.
+
+자세한 내용은 도움말 섹션에서 확인할 수 있습니다.
+
+
+<b>단축키 슬롯:</b>
+
+단축키 슬롯이 더 이상 나태나 나태 템플릿에 사용되지 않습니다. 대신 이제 실제 단축키로 작동합니다!
+
+이전 버전에서는 제한된 단축키 슬롯 수가 나태 템플릿 슬롯을 구매하는 이유 중 하나였기 때문에, 나태 템플릿 슬롯을 초기 상태로 재설정하고 루비를 환불해 드립니다. 원하시는 경우 다시 구매하실 수 있습니다.
+
+향후 업데이트에서는 단축키를 통해 성스러운 의식과 어둠의 의식을 수행할 수 있도록 지원할 계획입니다. 또한 단축키 템플릿도 구현할 계획입니다.
+
+
+<b>루비의 퀘스트 배율 제한:</b>
+
+퀘스트 보상 배율이 증가하면 보상으로 주어지는 루비도 함께 곱해집니다. 높은 배율을 사용하면 다량의 루비를 획득할 수 있었습니다.
+
+Your Chronicle은 게임을 더 오래 플레이함으로써 과금 없이도 루비를 얻을 수 있도록 설계되었습니다. 루비를 얻는 방법 중 하나는 퀘스트를 수행하는 것이지만, 퀘스트 배율이 획득 가능한 루비 양에 영향을 미칠 것으로는 예상하지 못했습니다. 획득하는 루비의 균형이 무너지면 게임 운영 자체에 영향을 미칠 수 있습니다.
+
+대단히 죄송하지만, 루비 보상에 대한 퀘스트 배율을 제한하고자 합니다.
+
+구체적으로는 배율이 5배에 도달할 때까지는 이전과 같이 작동하며, 그 이후에는 5배로 상한이 적용됩니다.
+
+또한 상점의 '퀘스트 보상 보너스'가 원래 상태로 되돌아치며, 전체 금액에 해당하는 루비 티켓을 받게 됩니다. (원하시는 경우 다시 구매하실 수 있습니다)
+
+저희의 선견지명 부족으로 인해 불편을 끼쳐드려 진심으로 사과드립니다. 너른 양해 부탁드립니다.
+
+
+<B>예상보다 훨씬 늦은 업데이트였지만, 성공적으로 v2.1.0을 출시하게 되어 기쁩니다!</B>
+
+테스트 버전을 플레이해주시고, 제안과 버그 제보를 보내주시며, 디스코드 커뮤니티를 지켜주신 모든 Your Chronicle 플레이어 여러분께 감사드립니다!
+
+앞으로도 Your Chronicle을 흥미진진하게 만들기 위해 최선을 다할 것이며, 여러분과 함께해 나아가기를 기대합니다!",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+other/YC_HelpSection.csv:3:instant:Explanation:PC에서,valid-expression,0.95,other/YC_HelpSection.csv,3,instant,Explanation,PC에서,한국어 단어 안에 다른 문자 체계가 섞임,"            Click to pay the cost and get the effect immediately. You can repeat Instant Actions as many times as you want.
+
+            To use an Instant Action multiple times, press the [A] key on PC or tap ""Use All"" on mobile. This will use the Instant Action 4000x by default. You can change the default value in the options.
+
+            To set an Instant Action to a Shortcut Slot press [Shift] + [Number] on PC or tap any shortcut and “Select “ to choose your desired action on mobile. You can also lock any Instant Actions to the top of the list by pressing [Right Click] on PC, this highlighting will persist even if you close the game.
+","クリックするとコストを支払い、エフェクトを得ることができます。
+何度でも実行することができます。
+
+一度に複数回実行するには、""PC版ではホバーしながら「A」キーを押す"" / ""モバイル版では「全て使う」をタップ""します。
+
+スロットを所持している場合、インスタントアクションはショートカットに設定することができます。","单击以支付费用并立即获得效果。您可以根据需要多次执行此操作。
+
+要多次使用即时操作，请按PC上的[A]键，或在移动设备上点击“全部使用”。
+
+默认情况下，这将使用即时操作4000 x。您可以更改选项中的默认值。
+
+您可以将即时操作设置为快捷插槽。","            클릭하여 비용을 지불하고 즉시 효과를 얻습니다. 즉시 액션은 원하는 만큼 반복해서 실행할 수 있습니다.
+
+            즉시 액션을 여러 번 사용하려면 PC에서는 [A] 키를 누르고, 모바일에서는 ""모두 사용""을 터치하세요. 기본적으로 즉시 액션이 4000회 사용됩니다. 옵션에서 기본값을 변경할 수 있습니다.
+
+            즉시 액션을 단축키 슬롯에 등록하려면 PC에서는 [Shift] + [숫자]를 누르고, 모바일에서는 아무 단축키나 터치한 뒤 ""선택""을 눌러 원하는 액션을 고르세요. PC에서 [우클릭]을 눌러 특정 즉시 액션을 목록 최상단에 고정할 수도 있으며, 이 강조 표시는 게임을 종료해도 유지됩니다.
+",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+other/YC_HelpSection.csv:3:instant:Explanation:PC에서는,valid-expression,0.95,other/YC_HelpSection.csv,3,instant,Explanation,PC에서는,한국어 단어 안에 다른 문자 체계가 섞임,"            Click to pay the cost and get the effect immediately. You can repeat Instant Actions as many times as you want.
+
+            To use an Instant Action multiple times, press the [A] key on PC or tap ""Use All"" on mobile. This will use the Instant Action 4000x by default. You can change the default value in the options.
+
+            To set an Instant Action to a Shortcut Slot press [Shift] + [Number] on PC or tap any shortcut and “Select “ to choose your desired action on mobile. You can also lock any Instant Actions to the top of the list by pressing [Right Click] on PC, this highlighting will persist even if you close the game.
+","クリックするとコストを支払い、エフェクトを得ることができます。
+何度でも実行することができます。
+
+一度に複数回実行するには、""PC版ではホバーしながら「A」キーを押す"" / ""モバイル版では「全て使う」をタップ""します。
+
+スロットを所持している場合、インスタントアクションはショートカットに設定することができます。","单击以支付费用并立即获得效果。您可以根据需要多次执行此操作。
+
+要多次使用即时操作，请按PC上的[A]键，或在移动设备上点击“全部使用”。
+
+默认情况下，这将使用即时操作4000 x。您可以更改选项中的默认值。
+
+您可以将即时操作设置为快捷插槽。","            클릭하여 비용을 지불하고 즉시 효과를 얻습니다. 즉시 액션은 원하는 만큼 반복해서 실행할 수 있습니다.
+
+            즉시 액션을 여러 번 사용하려면 PC에서는 [A] 키를 누르고, 모바일에서는 ""모두 사용""을 터치하세요. 기본적으로 즉시 액션이 4000회 사용됩니다. 옵션에서 기본값을 변경할 수 있습니다.
+
+            즉시 액션을 단축키 슬롯에 등록하려면 PC에서는 [Shift] + [숫자]를 누르고, 모바일에서는 아무 단축키나 터치한 뒤 ""선택""을 눌러 원하는 액션을 고르세요. PC에서 [우클릭]을 눌러 특정 즉시 액션을 목록 최상단에 고정할 수도 있으며, 이 강조 표시는 게임을 종료해도 유지됩니다.
+",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+other/YC_HelpSection.csv:4:loop:Explanation:PC에서,valid-expression,0.95,other/YC_HelpSection.csv,4,loop,Explanation,PC에서,한국어 단어 안에 다른 문자 체계가 섞임,"            Click to start a looping action that takes resources and gives effects over a period of time. You can repeat Loop Actions as many times as you want.
+
+            The ""Complete Effect"" is earned when the bar is filled. When there is a “Progress Effect”, it is earned every second. Only one loop action can be selected at a time, but it will continue for as long as you want. If you get any effects that increase your Loop Action Speed the total resources used to reach the “Complete Effect"" will remain the same. Thus the resource consumption will have a faster rate to compensate.
+
+To stop the loop action, press the [L] key on PC or tap ""Stop"" on mobile.
+
+            To set a Loop Action to a Shortcut Slot press [Shift] + [Number] on PC or tap any shortcut and “Select “ to choose your desired action on mobile. You can also pin any Loop Actions to the top of the list by pressing [Right Click] on PC, this highlighting will persist even if you close the game.
+","クリックするとコストを支払い、ゲージが貯まり始めます。
+ゲージを貯めている間、コスト/sを毎秒消費し続け、エフェクト/sを毎秒得ることができます。
+ゲージが貯まるとコンプリートエフェクトを得ることができます。
+一度に選択できるアクションは一つだけです。何度でも実行することができます。
+
+現在実行しているループアクションを停止するには、""PC版では「L」キーを押す"" / ""モバイル版では「停止」をタップ""します。
+
+スロットを所持している場合、ループアクションはショートカットに設定することができます。","单击以开始循环操作。
+
+     填充条时，将获得“完全效果”。当有进度效果时，每秒就会赚取一次。一次只能选择一个循环动作，但只要您需要，它就会持续。
+
+要停止循环动作，请按PC上的[L]键，或在移动设备上点击“停止”。
+
+您可以将循环操作设置为快捷插槽。","            클릭하여 일정 시간에 걸쳐 자원을 소모하고 효과를 얻는 반복 행동을 시작합니다. 반복 행동은 원하는 만큼 몇 번이라도 반복할 수 있습니다.
+
+            게이지가 가득 차면 ""완료 효과""를 획득합니다. ""진행 효과""가 있는 경우, 매초마다 획득됩니다. 한 번에 하나의 반복 행동만 선택할 수 있지만, 원하는 만큼 계속 유지됩니다. 반복 행동 속도를 증가시키는 효과를 획득하더라도 ""완료 효과""에 도달하는 데 사용되는 총 자원량은 동일하게 유지됩니다. 따라서 이를 보상하기 위해 자원 소모 속도가 더 빨라집니다.
+
+반복 행동을 중지하려면 PC에서는 [L] 키를 누르거나 모바일에서 ""중지""를 탭하세요.
+
+            반복 행동을 바로 가기 슬롯에 설정하려면 PC에서는 [Shift] + [숫자]를 누르거나, 모바일에서는 아무 바로 가기나 탭하고 ""선택""을 눌러 원하는 행동을 고르세요. 또한 PC에서 [우클릭]을 눌러 모든 반복 행동을 목록 맨 위에 고정할 수 있으며, 이 강조 표시는 게임을 종료해도 유지됩니다.
+",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+other/YC_HelpSection.csv:4:loop:Explanation:PC에서는,valid-expression,0.95,other/YC_HelpSection.csv,4,loop,Explanation,PC에서는,한국어 단어 안에 다른 문자 체계가 섞임,"            Click to start a looping action that takes resources and gives effects over a period of time. You can repeat Loop Actions as many times as you want.
+
+            The ""Complete Effect"" is earned when the bar is filled. When there is a “Progress Effect”, it is earned every second. Only one loop action can be selected at a time, but it will continue for as long as you want. If you get any effects that increase your Loop Action Speed the total resources used to reach the “Complete Effect"" will remain the same. Thus the resource consumption will have a faster rate to compensate.
+
+To stop the loop action, press the [L] key on PC or tap ""Stop"" on mobile.
+
+            To set a Loop Action to a Shortcut Slot press [Shift] + [Number] on PC or tap any shortcut and “Select “ to choose your desired action on mobile. You can also pin any Loop Actions to the top of the list by pressing [Right Click] on PC, this highlighting will persist even if you close the game.
+","クリックするとコストを支払い、ゲージが貯まり始めます。
+ゲージを貯めている間、コスト/sを毎秒消費し続け、エフェクト/sを毎秒得ることができます。
+ゲージが貯まるとコンプリートエフェクトを得ることができます。
+一度に選択できるアクションは一つだけです。何度でも実行することができます。
+
+現在実行しているループアクションを停止するには、""PC版では「L」キーを押す"" / ""モバイル版では「停止」をタップ""します。
+
+スロットを所持している場合、ループアクションはショートカットに設定することができます。","单击以开始循环操作。
+
+     填充条时，将获得“完全效果”。当有进度效果时，每秒就会赚取一次。一次只能选择一个循环动作，但只要您需要，它就会持续。
+
+要停止循环动作，请按PC上的[L]键，或在移动设备上点击“停止”。
+
+您可以将循环操作设置为快捷插槽。","            클릭하여 일정 시간에 걸쳐 자원을 소모하고 효과를 얻는 반복 행동을 시작합니다. 반복 행동은 원하는 만큼 몇 번이라도 반복할 수 있습니다.
+
+            게이지가 가득 차면 ""완료 효과""를 획득합니다. ""진행 효과""가 있는 경우, 매초마다 획득됩니다. 한 번에 하나의 반복 행동만 선택할 수 있지만, 원하는 만큼 계속 유지됩니다. 반복 행동 속도를 증가시키는 효과를 획득하더라도 ""완료 효과""에 도달하는 데 사용되는 총 자원량은 동일하게 유지됩니다. 따라서 이를 보상하기 위해 자원 소모 속도가 더 빨라집니다.
+
+반복 행동을 중지하려면 PC에서는 [L] 키를 누르거나 모바일에서 ""중지""를 탭하세요.
+
+            반복 행동을 바로 가기 슬롯에 설정하려면 PC에서는 [Shift] + [숫자]를 누르거나, 모바일에서는 아무 바로 가기나 탭하고 ""선택""을 눌러 원하는 행동을 고르세요. 또한 PC에서 [우클릭]을 눌러 모든 반복 행동을 목록 맨 위에 고정할 수 있으며, 이 강조 표시는 게임을 종료해도 유지됩니다.
+",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+other/YC_HelpSection.csv:5:upgrade:Explanation:PC에서는,valid-expression,0.95,other/YC_HelpSection.csv,5,upgrade,Explanation,PC에서는,한국어 단어 안에 다른 문자 체계가 섞임,"Click to pay the cost and get the effect immediately.
+
+            Most disappear once used, but some Upgrade Actions can be repeated a few times. Completed Upgrade Actions increase Guardian's Bane.
+
+Some Upgrade Actions lock others.
+
+            To set an Upgrade Action to a Shortcut Slot press [Shift] + [Number] on PC or tap any shortcut and “Select “ to choose your desired action.
+                                                                                                                    ","クリックするとコストを支払い、エフェクトを得ることができます。
+実行できる数に限りがあり、ほとんどのアップグレードアクションは一度実行すると消えますが、数回繰り返すことができるアップグレードアクションもあります。
+
+一部のアップグレードアクションを実行すると、他のアクションをロックすることがあります。
+過去にクリアしたことのあるアップグレードアクションは、ショートカットに設定することができます。","单击以支付费用并立即获得效果。
+
+大多数使用一旦使用，但是可以重复几次升级操作。完成的升级动作增加了监护人的祸根。
+
+一些升级动作锁定了其他动作。
+
+如果您以前已经清除了捷径，则可以将升级操作设置为捷径。","클릭하여 비용을 지불하고 즉시 효과를 얻습니다.
+
+            대부분은 사용 후 사라지지만, 일부 업그레이드 행동은 몇 번 반복할 수 있습니다. 완료된 업그레이드 행동은 수호자의 파멸을 증가시킵니다.
+
+일부 업그레이드 행동은 다른 행동을 잠그기도 합니다.
+
+            업그레이드 행동을 바로 가기 슬롯에 설정하려면 PC에서는 [Shift] + [숫자]를 누르거나, 아무 바로 가기를 탭하고 ""선택""을 눌러 원하는 행동을 고르세요.
+                                                                                                                    ",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+other/YC_HelpSection.csv:6:next:Explanation:PC에서는,valid-expression,0.95,other/YC_HelpSection.csv,6,next,Explanation,PC에서는,한국어 단어 안에 다른 문자 체계가 섞임,"Click to pay the cost and get the effect immediately.
+
+            A Next Action is an Upgrade Action that has a large impact on the story, they determine the trajectory of your journey.
+
+Completing a Next Action increases Guardian's Bane.
+
+            To set a, previously cleared, Next Action to a Shortcut Slot press [Shift] + [Number] on Pc or tap any shortcut and “Select “ to choose your desired action.
+",ネクストアクションは、ストーリーに大きな影響を与えるアップグレードアクションです。,"下一个动作是升级动作，对故事产生了很大影响。
+
+完成的下一个动作增加了监护人的祸根。
+
+如果您以前已经清除了捷径，则可以将下一个操作设置为捷径。","클릭하여 비용을 지불하고 즉시 효과를 얻습니다.
+
+            다음 행동은 이야기 전개에 큰 영향을 미치는 업그레이드 행동으로, 여정의 궤도를 결정합니다.
+
+다음 행동을 완료하면 수호자의 파멸이 증가합니다.
+
+            이전에 클리어한 다음 행동을 바로 가기 슬롯에 설정하려면 PC에서는 [Shift] + [숫자]를 누르거나, 아무 바로 가기를 탭하고 ""선택""을 눌러 원하는 행동을 고르세요.
+",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+other/YC_HelpSection.csv:7:dungeon:Explanation:PC에서는,valid-expression,0.95,other/YC_HelpSection.csv,7,dungeon,Explanation,PC에서는,한국어 단어 안에 다른 문자 체계가 섞임,"Click to enter a dungeon and fight to get rewards.
+
+            Enemies can drop research, seeds, and other items. Use dropped research to summon an ally and dropped seeds to power them up.
+
+            A Dungeon is composed of a number of floors with 1 to 5 enemies on them, there’s a delay when changing floors called “Floor Change Timer”. After you beat a Dungeon it will automatically be re-entered when the “Dungeon Reset Timer” finishes. If you fail to clear a dungeon, there is a longer delay before you re-enter.
+
+            To enter a Dungeon without opening the battle screen, press [Shift] + click on PC or tap ""Sneak"" on mobile.
+
+To exit a Dungeon, press the [D] key on PC or tap ""Stop"" on mobile.
+
+            To set a Dungeon to a Shortcut Slot press [Shift] + [Number] on Pc or tap any shortcut and “Select “ to choose your desired action. 
+","クリックすると現在のパーティーでダンジョンに入り、戦闘が始まります。ダンジョンをクリアすると報酬を得ることができます。
+また、敵を倒すと個別にドロップ品を得ることができます。
+敵からは固有の「リサーチ」がドロップすることがあり、それを使用するとそのキャラを味方として召喚することができます。（パーティー＞レベルアップ＞召喚）
+一度クリアしたダンジョンを再度クリアした時、自動でダンジョンに再突入します。
+最後に実行した闇の儀式以前にクリアしていたダンジョンの場合、負けたとしても自動でダンジョンに再突入します。
+
+潜入 ... ダンジョンの戦闘画面を開かずに実行する機能です。
+""PC版では「Shift」キーを押しながらクリック"" / ""モバイル版では「潜入」をタップ"" することで実行します。
+
+現在実行しているダンジョンを停止するには、""PC版では「D」キーを押す"" / ""モバイル版では「停止」をタップ""します。
+
+スロットを所持している場合、ダンジョンはショートカットに設定することができます。","清除地牢以获得奖励。
+
+敌人可以放弃研究，种子和其他物品。使用丢弃的研究来召唤一个盟友。
+
+地牢将自动重新输入。如果您无法清除地牢，则在重新输入之前会有更长的延迟。
+
+要在不打开战斗屏幕的情况下输入地牢，请按[Shift] +单击PC或在移动设备上点击“ Sneak”。
+
+要退出地牢，请按PC上的[D]键，或在移动设备上点击“停止”。
+
+您可以将地牢设置为快捷插槽。","클릭하여 던전에 입장하고 전투를 벌여 보상을 획득하세요.
+
+            적은 연구 자료, 씨앗 및 기타 아이템을 드롭할 수 있습니다. 드롭된 연구 자료를 사용하여 동료를 소환하고, 드롭된 씨앗으로 강화하세요.
+
+            던전은 1~5마리의 적이 배치된 여러 층으로 구성되어 있으며, 층이 바뀔 때 “층 변경 타이머”라는 지연 시간이 존재합니다. 던전을 클리어한 후에는 “던전 재시작 타이머”가 끝나면 자동으로 다시 입장합니다. 던전 클리어에 실패하면 재입장까지 더 긴 지연 시간이 발생합니다.
+
+            전투 화면을 열지 않고 던전에 입장하려면 PC에서는 [Shift] + 클릭을 하거나 모바일에서 ""잠입""을 탭하세요.
+
+던전을 나가려면 PC에서는 [D] 키를 누르거나 모바일에서 ""중지""를 탭하세요.
+
+            던전을 바로 가기 슬롯에 설정하려면 PC에서는 [Shift] + [숫자]를 누르거나, 아무 바로 가기를 탭하고 ""선택""을 눌러 원하는 행동을 고르세요.
+",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+other/YC_HelpSection.csv:14:quest_party:Explanation:DR의,valid-expression,0.95,other/YC_HelpSection.csv,14,quest_party,Explanation,DR의,한국어 단어 안에 다른 문자 체계가 섞임,"Send your allies on quests!
+
+            To initiate a Quest you need to form a Squad, any number of allies can be added to a Squad. When a Quest is in progress, allies cannot be added to the Squad. They can be removed as long as there is more than one ally in the Squad.
+
+            Quests have two rewards, a [Progress Effect] and a [Complete effect]. The Progress Effect is a reward gained every minute when the Progress Effect bar is filled. The Complete Effect is only gained when the quest is finished and progress towards the Quest’s completion is only made in one minute increments when you fill the Progress Effect bar.
+
+            A squad's stamina is based on the total stamina of all the allies in the squad. The squad's stamina is consumed when you receive the Progress Effect. If a squad's stamina is 0, the time to receive the Progress Effect doubles, this effectively doubles the amount of time it takes to complete the Quest. You can fully recover your stamina by pressing the Recover button. (If you check Auto Recoverer, it will consume an ""Auto Recoverer"" item and stamina will recover automatically).
+
+            A Squad’s max stamina also increases the Complete Effect. Allies cannot be in the party and a squad at the same time. Hover over the squad name to see the overall Complete Effect summary. ""Complete Effect"" rewards have diminishing returns after reaching certain thresholds. (+10k% for SR/DR, +100% for the rest).
+","部隊を編成し、クエストに出発させることができます。
+クエストには「プログレスエフェクト」、「コンプリートエフェクト」、「インターバル」といった要素があります。
+実行するとゲージが貯まり始め、プログレスエフェクトは1分に1度獲得されます。ゲージが満タンになるとコンプリートエフェクトを獲得でき、クエストは完了となります。
+インターバルが、ゲージが貯まりきるのに必要な時間を示します。
+部隊には味方キャラを好きなだけ加入させることができます。部隊の体力は加入させた味方の総体力で計算されます。
+クエストには体力が要求され、プログレスエフェクトを受け取る度に部隊の体力が消費されます。
+体力が0になってしまうと、プログレスエフェクトを受け取れる間隔が1分に1度から2分に1度になってしまいます。
+「回復」ボタンを押すことで体力は完全に回復します。
+「回復」ボタンの横のチェックボックスにチェックを入れると、オートリカバラーを消費して自動で回復します。
+体力量はコンプリートエフェクトにも影響します。
+パーティーに編成しているキャラは部隊に編成できませんし、部隊に編成しているキャラはパーティーに編成できません。
+部隊名にカーソルを合わせると、効果一覧を確認できます。
+ある値を越えると効果の上昇量が減衰するコンプリートエフェクトもあります。それは通常+100%より後です。","组成一个小队并将其发送到一个任务中。
+
+可以将任何数量的盟友添加到小队中。在进行任务时，无法将盟友添加到小队中。只要小队中有多个盟友，就可以将它们删除。
+
+在任务期间，每分钟都会赚取进度效果。它给予奖励和进步，以实现完整的效果。当完整效果的栏已满时，您可以要求奖励以结束任务。间隔是完成任务所需的基本时间。
+
+小队的耐力是基于球队所有盟友的总耐力。当您收到进度效果时，该小队的耐力就会消耗。如果小队的耐力为0，那么收到进度效果的时间加倍了。您可以通过按恢复按钮来完全恢复耐力。 （如果您检查自动恢复器，它将消耗“自动恢复器”项目，耐力将自动恢复）
+
+盟友的最大耐力也增加了完整的效果。盟友不能同时参加聚会和小队。悬停在小队名称上，以查看总体完整效果摘要。 “完全效果”奖励在达到某些阈值后的回报率会降低。 （SR/DR的 +10K％，其余的100％）
+
+临时奖励持续到轮回。","아군을 퀘스트에 보내세요!
+
+            퀘스트를 시작하려면 분대를 결성해야 하며, 분대에는 원하는 수의 아군을 추가할 수 있습니다. 퀘스트가 진행 중인 동안에는 아군을 분대에 추가할 수 없습니다. 분대에 2명 이상의 아군이 있는 한 아군을 제외할 수는 있습니다.
+
+            퀘스트에는 [진행 효과]와 [완료 효과] 두 가지 보상이 있습니다. 진행 효과는 진행 효과 바가 가득 찼을 때 1분마다 획득하는 보상입니다. 완료 효과는 퀘스트가 완료되었을 때만 획득하며, 퀘스트 완료를 위한 진행도는 진행 효과 바를 채울 때마다 1분 단위로만 올라갑니다.
+
+            분대의 스태미나는 분대에 속한 모든 아군의 총스태미나를 기준으로 합니다. 진행 효과를 받을 때 분대의 스태미나가 소모됩니다. 분대의 스태미나가 0이면 진행 효과를 받는 시간이 두 배로 늘어나며, 이로 인해 퀘스트를 완료하는 데 걸리는 시간도 실질적으로 두 배가 됩니다. '회복' 버튼을 누르면 스태미나를 완전히 회복할 수 있습니다. ('자동 회복'을 체크하면 ""자동 회복제"" 아이템이 소모되며 스태미나가 자동으로 회복됩니다).
+
+            분대의 최대 스태미나는 완료 효과도 증가시킵니다. 아군은 파티와 분대에 동시에 속할 수 없습니다. 분대 위에 마우스를 올려 전체 완료 효과 요약을 확인하세요. ""완료 효과"" 보상은 특정 임계점에 도달한 후 수치가 점차 감소합니다. (SR/DR의 경우 +10k%, 나머지는 +100%).
+",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+other/YC_HelpSection.csv:16:additional_effect:Explanation:HP를,valid-expression,0.95,other/YC_HelpSection.csv,16,additional_effect,Explanation,HP를,한국어 단어 안에 다른 문자 체계가 섞임,"[Physical formation]
+ Penetrate ...
+This increases the ally’s physical/magical attack by 50%. When the ally defeats the enemy, it attacks the next enemy for 5% of extra damage.
+ Guard Break ...
+The ally ignores 50% of the enemy´s physical/magical defense.
+ Toughness ...
+This increases the ally's physical defense by 50%. 
+
+[Magical formation]
+ AoE ...
+This increases the ally’s physical/magical attack by 50%. When the ally attacks the enemy, it attacks other enemies for 5% of the original attack.
+ Drain ...
+When the ally attacks the enemy, the ally recovers hp for 5% of that damage. 
+ Blessing ...
+This increases the ally's magical defense by 50%.
+
+[Friendly formation]
+ Luck ...
+When the ally defeats the enemy, the research drop chance increases by 5%.
+ Collection ...
+When the ally defeats the enemy, the resource drop chance increases by 5%. Special drops such as chests are not affected by this ability.
+ Atk-Attachment ...
+The ally increases physical/magical attack by 50% of the next ally when it attacks. 
+ Def-Attachment ...
+The ally increases physical/magical defense by 50% of the next ally when it attacks. 
+
+[Etc]
+ Hp+ ...
+This increases the ally's hp by 10%.
+ PAtk+ ...
+This increases the ally's physical attack by 10%. 
+ PDef+ ...
+This increases the ally's physical defense by 10%. 
+ MAtk+ ...
+This increases the ally's magical attack by 10%.
+ MDef+ ...
+This increases the ally's magical defense by 10%.
+ Maintenance ...
+This increases the duration of the current formation by 0.5s when the ally attacks. 
+ Rebuilding ...
+This decreases the cooltime of all formation by 0.5s when the ally attacks. 
+ Power-Weapon ...
+This increases the ally’s physical/magical attack by 5% x (the number of Weapon attribute of the current party).
+ Power-Fire ...
+This increases the ally’s physical/magical attack by 5% x (the number of Fire attribute of the current party). 
+ Power-Water ...
+This increases the ally’s physical/magical attack by 5% x (the number of Water attribute of the current party). 
+ Power-Wind ...
+This increases the ally’s physical/magical attack by 5% x (the number of Wind attribute of the current party). 
+ Power-Earth ...
+This increases the ally’s physical/magical attack by 5% x (the number of Earth attribute of the current party). 
+ Power-Thunder ...
+This increases the ally’s physical/magical attack by 10% x (the number of Thunder attribute of the current party). 
+ Power-Ice ...
+This increases the ally’s physical/magical attack by 10% x (the number of Ice attribute of the current party). 
+ Power-Light ...
+This increases the ally’s physical/magical attack by 10% x (the number of Light attribute of the current party). 
+ Power-Dark ...
+This increases the ally’s physical/magical attack by 10% x (the number of Dark attribute of the current party). ","[物理陣形]
+ 貫通 ...
+威力を50%上昇させます。もしもこの攻撃で敵を倒したら、余剰ダメージの5%を次の敵に与えます。
+ ガードブレイク ...
+攻撃する際、敵の物理防御/魔法防御を50%下げます。二つ発揮した場合は75%下げます。
+ 堅牢 ...
+物理防御が50%上昇します。二つ発揮した場合は125%上昇します。
+
+[魔法陣形]
+ 全体攻撃 ...
+威力を50%上昇させます。攻撃するとき、同時に他の敵にも5%の威力で攻撃します。
+ ドレイン ...
+敵に与えたダメージ5%分HPを回復します。二つ発揮した場合10%回復します。
+ 加護 ...
+魔法防御が50%上昇します。二つ発揮した場合は125%上昇します。
+
+[友愛陣形]
+ 幸運 ...
+この攻撃で敵を倒した場合リサーチのドロップ率が5%上昇します。二つ発揮した場合は10%上昇します。
+ 収集 ...
+この攻撃で敵を倒した場合リソースのドロップ率が5%上昇します。二つ発揮した場合は10%上昇します。チェストなど特別なドロップはこの能力によって影響されません。
+ 攻撃付加 ...
+次の味方の物理攻撃・魔法攻撃を50%上昇させます。二つ発揮した場合は125%上昇します。
+ 防御付加 ...
+次の味方の物理防御・魔法防御を50%上昇させます。二つ発揮した場合は125%上昇します。
+
+[Etc]
+ HP+ ...
+自身のHPを10%上昇させます。二つ発揮した場合は21%上昇します。
+ PAtk+ ...
+自身の物理攻撃を10%上昇させます。二つ発揮した場合は21%上昇します。
+ PDef+ ...
+自身の物理防御を10%上昇させます。二つ発揮した場合は21%上昇します。
+ MAtk+ ...
+自身の魔法攻撃を10%上昇させます。二つ発揮した場合は21%上昇します。
+ MDef+ ...
+自身の魔法防御を10%上昇させます。二つ発揮した場合は21%上昇します。
+ 陣形維持 ...
+攻撃した際、現在の陣形の持続時間を0.5秒増加させます。二つ発揮した場合は1秒増加させます。
+ 陣形回復 ...
+攻撃した際、全ての陣形のクールダウンを0.5秒減少させます。二つ発揮した場合は1秒減少させます。
+ 武器の力 ...
+パーティ内の武器属性の数x5%の威力倍率がかかります。この効果が複数発揮した場合は乗算的に働きます。
+ 火の力 ...
+パーティ内の火属性の数x5%の威力倍率がかかります。この効果が複数発揮した場合は乗算的に働きます。
+ 水の力 ...
+パーティ内の水属性の数x5%の威力倍率がかかります。この効果が複数発揮した場合は乗算的に働きます。
+ 風の力 ...
+パーティ内の風属性の数x5%の威力倍率がかかります。この効果が複数発揮した場合は乗算的に働きます。
+ 土の力 ...
+パーティ内の土属性の数x5%の威力倍率がかかります。この効果が複数発揮した場合は乗算的に働きます。
+ 雷の力 ...
+パーティ内の雷属性の数x10%の威力倍率がかかります。この効果が複数発揮した場合は乗算的に働きます。
+ 氷の力 ...
+パーティ内の氷属性の数x10%の威力倍率がかかります。この効果が複数発揮した場合は乗算的に働きます。
+ 光の力 ...
+パーティ内の光属性の数x10%の威力倍率がかかります。この効果が複数発揮した場合は乗算的に働きます。
+ 闇の力 ...
+パーティ内の闇属性の数x10%の威力倍率がかかります。この効果が複数発揮した場合は乗算的に働きます。","[物理阵型]
+ 穿透 ...
+攻击力增加 50%。 如果这次攻击杀死了一名敌人，多余伤害的 5%会施加给下一名敌人。
+ 破防 ...
+攻击时，降低敌人 50%的物理/魔法防御。效果叠乘。
+ 坚固 ...
+物理防御增加 50%。 效果叠乘。
+
+[魔法阵型]
+ 范围攻击 ...
+攻击力增加 50%。同伴攻击某个敌人时，其他敌人会受到该攻击的 5% 。
+ 吸收 ...
+当同伴攻击敌人时，该同伴受到伤害值 5% 的生命值回复。效果叠加。
+ 祝福 ...
+魔法防御增加 50%。 效果叠乘。
+
+[友爱阵型]
+ 幸运 ...
+当同伴击败敌人时，研究掉落概率增加 5% 。效果叠加。
+ 收集 ...
+当同伴击败敌人时，资源掉落率增加 5%。 效果叠加。 特殊掉落物 （例如宝箱）不受此能力影响。
+ 攻击附加 ...
+使下一个同伴的物理/魔法攻击提高当前伙伴的 50%。效果叠乘。
+ 防御附加 ...
+使下一个同伴的物理/魔法防御提高当前伙伴的 50%。效果叠乘。
+
+[Etc]
+ 生命增益 ...
+同伴生命值提升 10%。 效果叠乘。
+ 物攻增益 ...
+同伴物理攻击提升 10%。 效果叠乘。
+ 物防增益 ...
+同伴物理防御提升 10%。 效果叠乘。
+ 魔攻增益 ...
+同伴魔法攻击提升 10%。 效果叠乘。
+ 物防增益 ...
+同伴魔法防御提升 10%。 效果叠乘。
+ 维持阵型 ...
+攻击时，当前阵型的持续时间增加 0.5 秒。 效果叠加。
+ 阵型恢复 ...
+攻击时，所有阵型的冷却时间缩短 0.5 秒。效果叠加。
+ 武器加护 ...
+攻击力增加 5% x (当前队伍武器属性总和)。效果叠乘。
+ 火之加护 ...
+攻击力增加 5% x (当前队伍火属性总和)。效果叠乘。
+ 水之加护 ...
+攻击力增加 5% x (当前队伍水属性总和)。效果叠乘。
+ 风之加护 ...
+攻击力增加 5% x (当前队伍风属性总和)。效果叠乘。
+ 土之加护 ...
+攻击力增加 5% x (当前队伍土属性总和)。效果叠乘。
+ 雷之加护 ...
+攻击力增加 10% x (当前队伍雷属性总和)。效果叠乘。
+ 冰之加护 ...
+攻击力增加 10% x (当前队伍冰属性总和)。效果叠乘。
+ 光之加护 ...
+攻击力增加 10% x (当前队伍光属性总和)。效果叠乘。
+ 暗之加护 ...
+攻击力增加 10% x (当前队伍暗属性总和)。效果叠乘。","[물리 진형]
+<size=19><sprite=""AdditionalEffects"" name=""penetrate_p""></size> 관통 ...
+아군의 물리/마법 공격력을 50% 증가시킵니다. 아군이 적을 처치하면 추가 피해의 5%만큼 다음 적을 공격합니다.
+<size=19><sprite=""AdditionalEffects"" name=""guard_break_p""></size> 가드 브레이크 ...
+아군이 적의 물리/마법 방어력을 50% 무시합니다.
+<size=19><sprite=""AdditionalEffects"" name=""def_p""></size> 맷집 ...
+아군의 물리 방어력을 50% 증가시킵니다.
+
+[마법 진형]
+<size=19><sprite=""AdditionalEffects"" name=""aoe_m""></size> 광역 ...
+아군의 물리/마법 공격력을 50% 증가시킵니다. 아군이 적을 공격할 때, 원래 공격력의 5%로 다른 적들을 공격합니다.
+<size=19><sprite=""AdditionalEffects"" name=""drain_m""></size> 흡혈 ...
+아군이 적을 공격할 때, 해당 피해량의 5%만큼 HP를 회복합니다.
+<size=19><sprite=""AdditionalEffects"" name=""mdef_m""></size> 축복 ...
+아군의 마법 방어력을 50% 증가시킵니다.
+
+[우애 진형]
+<size=19><sprite=""AdditionalEffects"" name=""luck_f""></size> 행운 ...
+아군이 적을 처치할 때, 연구 드롭 확률이 5% 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""collect_f""></size> 수집 ...
+아군이 적을 처치할 때, 리소스 드롭 확률이 5% 증가합니다. 상자와 같은 특수 드롭은 이 능력의 영향을 받지 않습니다.
+<size=19><sprite=""AdditionalEffects"" name=""attach_atk_f""></size> 공격 부착 ...
+공격 시 다음 아군의 물리/마법 공격력을 자신의 50%만큼 증가시킵니다.
+<size=19><sprite=""AdditionalEffects"" name=""attach_def_f""></size> 방어 부착 ...
+공격 시 다음 아군의 물리/마법 방어력을 자신의 50%만큼 증가시킵니다.
+
+[기타]
+<size=19><sprite=""AdditionalEffects"" name=""maxhp_base""></size> HP+ ...
+아군의 HP를 10% 증가시킵니다.
+<size=19><sprite=""AdditionalEffects"" name=""atk_base""></size> PAtk+ ...
+아군의 물리 공격력을 10% 증가시킵니다.
+<size=19><sprite=""AdditionalEffects"" name=""def_base""></size> PDef+ ...
+아군의 물리 방어력을 10% 증가시킵니다.
+<size=19><sprite=""AdditionalEffects"" name=""matk_base""></size> MAtk+ ...
+아군의 마법 공격력을 10% 증가시킵니다.
+<size=19><sprite=""AdditionalEffects"" name=""mdef_base""></size> MDef+ ...
+아군의 마법 방어력을 10% 증가시킵니다.
+<size=19><sprite=""AdditionalEffects"" name=""maintain_formation""></size> 유지 ...
+아군이 공격할 때 현재 진형의 지속 시간이 0.5초 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""recover_formation""></size> 재구축 ...
+아군이 공격할 때 모든 진형의 재사용 대기시간이 0.5초 감소합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_weapon""></size> 무기의 힘 ...
+현재 파티의 무기 속성 수 x 5%만큼 아군의 물리/마법 공격력이 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_fire""></size> 화염의 힘 ...
+현재 파티의 화염 속성 수 x 5%만큼 아군의 물리/마법 공격력이 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_water""></size> 물의 힘 ...
+현재 파티의 물 속성 수 x 5%만큼 아군의 물리/마법 공격력이 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_wind""></size> 바람의 힘 ...
+현재 파티의 바람 속성 수 x 5%만큼 아군의 물리/마법 공격력이 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_earth""></size> 대지의 힘 ...
+현재 파티의 대지 속성 수 x 5%만큼 아군의 물리/마법 공격력이 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_thunder""></size> 번개의 힘 ...
+현재 파티의 번개 속성 수 x 10%만큼 아군의 물리/마법 공격력이 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_ice""></size> 얼음의 힘 ...
+현재 파티의 얼음 속성 수 x 10%만큼 아군의 물리/마법 공격력이 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_light""></size> 빛의 힘 ...
+현재 파티의 빛 속성 수 x 10%만큼 아군의 물리/마법 공격력이 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_dark""></size> 어둠의 힘 ...
+현재 파티의 어둠 속성 수 x 10%만큼 아군의 물리/마법 공격력이 증가합니다.",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+other/YC_HelpSection.csv:31:alchemy_pot:Explanation:M의,valid-expression,0.95,other/YC_HelpSection.csv,31,alchemy_pot,Explanation,M의,한국어 단어 안에 다른 문자 체계가 섞임,"           Mix Score is a number that determines the rank of the Orb to be generated.
+Higher Mix Scores are more likely to generate Orbs with higher ranks.
+
+           Adding a large number of the same resource will cause a gradual decay in the amount of the Mix Score that specific resource generates, so any time you add that resource, after reaching the threshold, you get less Mix Score. When decay occurs, it will be shown in the list of added resources.
+
+           Orb production (Transmutation) can be performed once every 20 hours. You need a minimum amount of 5M Mix Score to be able to Transmute an Orb. After transmutation, the added ingredients are reset, and the Mix Score returns to zero.
+
+           After Transmuting an Orb, a window will appear asking if you want to Transmute again. By spending Rubies, you can Transmute additional Orbs before the ingredients reset. This additional Transmutation can be done up to 5 times, with the number of Rubies required increasing with each attempt.
+","ミックススコアとは、生成するオーブのランクを決定する数字です。
+高いミックススコアからは高ランクのオーブが生成されやすくなります。
+
+追加したリソースの数と、そのリソース固有の数字を乗じた結果が表示されています。
+リソースごとの結果の合計がミックススコアとなります。
+
+同一のリソースを大量に追加すると、上昇するミックススコアの量が少しずつ減衰するようになります。
+減衰が発生した場合、投入リソース一覧に表示されます。
+例) Goldを追加した際、本来であればミックススコアは1上昇するが、0.9しか上昇しない。
+
+オーブの生成 (錬成) は20時間に1度実行することができます。
+( 時間が経過していても、最低5Mほどのミックススコアが必要です )
+オーブを錬成した後は追加された材料はリセットされ、ミックススコアも0となります。
+
+オーブを錬成すると、再び錬成しますか？というウィンドウが表示されます。
+ルビーを消費することで、材料のリセット前に追加でオーブを錬成することができます。
+追加の錬成は計5回まで行うことができ、実行するたびに消費ルビーの数が増えます。","混合分数是从附加资源自动计算的。您添加的资源越多，混合分数就越高。混合分数的增加取决于资源。
+
+要产生的球体的等级由混合分数确定。较高的混合分数倾向于产生更高的球体。
+
+可以每20小时执行一次ORB生产（trans变）。 （即使经过时间，最低混合分数也需要约5M。）传输球后，重置添加的成分，混合分数返回为零。
+
+传输球后，会出现一个窗口，询问您是否要再次传输。通过花费红宝石，您可以在重置成分之前传输其他球体。这项额外的trans变最多可以完成5次，每次尝试都需要增加红宝石的数量。","           믹스 점수는 생성될 오르브의 랭크를 결정하는 수치입니다.
+믹스 점수가 높을수록 더 높은 랭크의 오르브가 생성될 확률이 높아집니다.
+
+           동일한 재료를 대량으로 추가하면 해당 재료가 생성하는 믹스 점수의 양이 점진적으로 감소하므로, 임계점에 도달한 후 해당 재료를 추가할 때마다 믹스 점수가 적게 부여됩니다. 감소 효과가 발생하면 추가된 재료 목록에 표시됩니다.
+
+           오르브 생산(연성)은 20시간마다 한 번씩 수행할 수 있습니다. 오르브를 연성하려면 최소 5M의 믹스 점수가 필요합니다. 연성 후에는 추가된 재료가 초기화되고 믹스 점수가 0으로 돌아갑니다.
+
+           오르브를 연성한 후에는 다시 연성할 것인지 묻는 창이 나타납니다. 루비를 소모하면 재료가 초기화되기 전에 추가 오르브를 연성할 수 있습니다. 이 추가 연성은 최대 5회까지 가능하며, 시도할 때마다 필요한 루비의 수가 증가합니다.
+",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+other/YC_HelpSection.csv:39:wrath:Explanation:EXP가,valid-expression,0.95,other/YC_HelpSection.csv,39,wrath,Explanation,EXP가,한국어 단어 안에 다른 문자 체계가 섞임,"Wrath is an ability that allows you to spend Wrath Points obtained by defeating enemies to gain various benefits, such as increasing the stats of your Allies and unlocking new passive skills.
+
+[ Wrath Points and Wrath EXP ]
+When you defeat an enemy, you obtain that enemy's Wrath EXP.
+You also obtain the Wrath EXP of the Ally who defeated the enemy.
+Every time 1000 Wrath EXP is accumulated, it is converted into Wrath Points.
+
+[ Using Wrath Points ]
+When you open the Wrath enhancement screen, a total of nine Personalities will be displayed.
+Each Personality has a level, and you can increase its level by spending Wrath Points.
+
+The cost required to increase a level rises each time the level increases.
+Since this cost is shared across all Personalities, increasing the level of any one Personality will also increase the cost of the others.
+
+If you reset all levels, you can regain half of the Wrath Points you have spent so far.
+By using Wrath Point+, you can regain all of the Wrath Points you have spent so far.
+
+Additionally, by using an Auto Wrath Slot, acquired Wrath Points can be automatically allocated to the Personality you have set.
+
+[ Personalities and Abilities ]
+There are nine types of Personalities.
+Their abilities differ depending on whether the Ally is:
+- Player
+- An Ally obtained from a regular dungeon
+- An Ally obtained from a Guardian
+Here we introduce the abilities of Allies obtained from regular dungeons.
+The abilities of the Player and Guardian Allies are also based on these.
+Please check the Wrath enhancement page in-game for more details.
+
+Affection
+Increases the multiplier of passive skills that Allies originally have.
+Passive skills added by Equipment or Wrath are not included.
+
+Devotion
+Increases the multiplier at which passive skills take effect even when the Ally is not in the party.
+After reaching 100%, the multiplier to passive skills increases instead.
+
+Idealism
+When assigned to a quest squad, increases the multiplier of the quest complete effect.
+
+Principle
+When assigned to a quest squad, increases the multiplier of quest speed.
+
+Righteousness
+Increases the damage multiplier during battle.
+An additional effect can also be obtained at Lv100.
+
+Integrity
+Increases damage reduction during battle.
+An additional effect can also be obtained at Lv100.
+
+Passion
+Increases action speed during battle.
+However, the damage multiplier and damage reduction will decrease.
+
+Expectation
+Unlocks a new passive skill.
+Its values change depending on the level of this Personality.
+
+Hope
+Unlocks a new passive skill.
+Its values change depending on the level of this Personality.
+
+The effects of Personalities increase more slowly after Lv100. However, Passion always increases more slowly regardless of level.
+
+[ Stress ]
+Stress accumulates automatically depending on the Personality levels of your Allies.
+
+Before reaching the limit, multipliers such as Sacred Ritual will increase.
+After reaching the limit, multipliers such as Inspiration Gain will increase.
+
+Immediately after Wrath is unlocked, these are the only two Stress effects available.
+However, additional Stress effects can be unlocked through other content such as Pride.
+
+The amount of Stress gained per second is the sum of the square roots of the total levels of each Personality across all Allies.
+Therefore, rather than specializing all Allies into a single Personality, strengthening multiple Personalities evenly will result in a greater increase in Stress.
+
+The maximum amount of Stress is 10,000,000.","憤怒とは、敵を倒して得られる 憤怒ポイント を使い、味方の能力値を上昇させたり、新しいパッシブスキルを解禁したりできる能力です。
+
+[ 憤怒ポイントと憤怒EXP ]
+敵を倒すと、その敵の 憤怒EXP を入手できます。
+また、敵を倒した味方の 憤怒EXP も入手できます。
+憤怒EXPは1000貯まるごとに 憤怒ポイント に変換されます。
+
+[ 憤怒ポイントの使用について ]
+憤怒の強化画面を開くと、合計9つの性格が表示されます。
+各性格にはレベルがあり、憤怒ポイントを消費することでレベルを上昇させることができます。
+
+レベルを上昇させるためのコストは、レベルが上がるたびに増加します。
+このコストはすべての性格で共通のため、どれか一つの性格のレベルを上げると、他の性格のコストも上昇します。
+
+レベルをすべてリセットすると、これまでに使用した憤怒ポイントの半分を再び入手できます。
+憤怒ポイント+を使用すると、これまでに使用した憤怒ポイントすべてを再び入手できます。
+
+また、オート憤怒スロットを使用すると、獲得した憤怒ポイントを設定した性格へ自動で割り振ることができます。
+
+[ 性格と能力 ]
+性格は9種類存在します。
+その能力は、
+- プレイヤー
+- 一般的なダンジョンで入手できる味方
+- 守護者から入手できる味方
+によって異なります。
+
+ここでは一般的なダンジョンで入手できる味方の能力を紹介します。
+主人公や守護者から入手できる味方の能力も、これをベースに設定されています。
+詳しくは実際の憤怒の強化ページをご覧ください。
+
+愛情
+味方が元々持っているパッシブスキルの倍率が上昇します。装備や憤怒から追加されるパッシブスキルは含みません。
+
+責任感
+パーティに編成していない場合でも、パッシブスキルが発揮する倍率が上昇します。
+100％に到達した後は、代わりにパッシブスキルへの倍率が上昇します。
+
+理想
+クエストの部隊に編成すると、クエストのコンプリートエフェクトの倍率が上昇します。
+
+美意識
+クエストの部隊に編成すると、クエストのスピードの倍率が上昇します。
+
+正義
+戦闘時のダメージ倍率が上昇します。
+また、Lv100で付加効果を獲得できます。
+
+誠実
+戦闘時のダメージ軽減率が上昇します。
+また、Lv100で付加効果を獲得できます。
+
+情熱
+戦闘時の行動スピードが上昇します。
+ただし、ダメージ倍率とダメージ軽減率は減少します。
+
+期待
+新たなパッシブスキルを解禁します。
+その能力値は、この性格のレベルによって変化します。
+
+希望
+新たなパッシブスキルを解禁します。
+その能力値は、この性格のレベルによって変化します。
+
+性格の効果はLv100を超えると上昇量が鈍化します。ただし、情熱の効果はレベルに関係なく常に上昇量が鈍化していきます。
+
+[ ストレス ]
+味方の性格レベルに応じて、自動的にストレスが蓄積していきます。
+
+上限に達するまでは聖なる儀式などの倍率が上昇し、
+上限に達した後はひらめきの獲得量などの倍率が上昇します。
+
+憤怒が解禁された直後は、ストレスによる効果はこの2種類のみですが、
+傲慢などの他コンテンツから、ストレスの効果をさらに解禁することができます。
+
+1秒間に増加するストレス量は、全味方の各性格レベルの合計値の√の総和です。
+そのため、すべての味方を1つの性格に特化させるよりも、複数の性格を満遍なく強化したほうがストレスの上昇量は大きくなります。
+
+ストレスの上限は10,000,000です。","愤怒是一种能力。通过击败敌人获得的 愤怒点 可以用来获得各种效果，例如提升同伴的能力值、解锁新的被动技能等。
+
+[ 愤怒点与愤怒经验 ]
+击败敌人时，可以获得该敌人的 愤怒经验。
+同时，也会获得击败该敌人的同伴的 愤怒经验。
+每累计 1000 愤怒经验，就会转换为 愤怒点。
+
+[ 愤怒点的使用 ]
+打开愤怒强化界面后，会显示共 9 种性格。
+每种性格都有等级，可以通过消耗愤怒点来提升等级。
+
+提升等级所需的消耗会随着等级提高而增加。
+由于该消耗在所有性格之间是共享的，因此提升任意一种性格的等级时，其它性格的消耗也会提高。
+
+如果重置所有等级，可以重新获得至今为止消耗的愤怒点的一半。
+使用 愤怒点+ 时，可以重新获得至今为止消耗的全部愤怒点。
+
+此外，使用 自动愤怒槽 后，可以将获得的愤怒点自动分配到设定的性格。
+
+[ 性格与能力 ]
+性格共有 9 种。
+其能力会根据同伴的来源而有所不同：
+- 玩家
+- 在普通地下城获得的同伴
+- 从守护者获得的同伴
+
+这里介绍的是在普通地下城获得的同伴的能力。
+玩家和守护者同伴的能力也以此为基础进行设定。
+详情请查看游戏中的愤怒强化页面。
+
+爱意
+提高同伴原本拥有的被动技能倍率。
+不包括通过装备或愤怒获得的被动技能。
+
+奉献
+即使未编入队伍，也会提高被动技能生效时的倍率。
+当达到 100% 后，将改为提高被动技能本身的倍率。
+
+理想主义
+编入任务队伍时，提高任务完成效果的倍率。
+
+原则
+编入任务队伍时，提高任务速度的倍率。
+
+正义
+提高战斗时的伤害倍率。
+此外，在 Lv100 时可以获得附加效果。
+
+正直
+提高战斗时的伤害减免率。
+此外，在 Lv100 时可以获得附加效果。
+
+激情
+提高战斗时的行动速度。
+但伤害倍率和伤害减免率会下降。
+
+期待
+解锁新的被动技能。
+其能力值会根据该性格的等级发生变化。
+
+希望
+解锁新的被动技能。
+其能力值会根据该性格的等级发生变化。
+
+性格的效果在 Lv100 之后提升幅度会变慢。不过，激情的效果在所有等级下提升幅度都会变慢。
+
+[ 压力 ]
+根据同伴的性格等级，压力会自动累积。
+
+在达到上限之前，圣之仪式 等效果的倍率会提升。
+达到上限之后，则会提升 灵感获取量 等倍率。
+
+在刚解锁愤怒时，压力效果只有这两种。
+但可以通过傲慢等其他内容进一步解锁新的压力效果。
+
+每秒增加的压力值为：
+所有同伴的各性格等级总和的平方根之和。
+
+因此，与其让所有同伴专精于一种性格，不如均衡提升多种性格，这样可以获得更多的压力增长。
+
+压力的上限为 10,000,000。","분노는 적을 처치하여 얻는 <b>분노 포인트</b>를 소모하여 아군의 능력치를 높이고 새로운 패시브 스킬을 해제할 수 있는 능력입니다.
+
+[ 분노 포인트와 분노 EXP ]
+적을 처치하면 해당 적의 <b>분노 EXP</b>를 획득합니다.
+또한 적을 처치한 아군의 <b>분노 EXP</b>도 획득합니다.
+분노 EXP가 1000 쌓일 때마다 <b>분노 포인트</b>로 변환됩니다.
+
+[ 분노 포인트 사용하기 ]
+분노 강화 화면을 열면 총 9개의 <b>성격</b>이 표시됩니다.
+각 성격에는 레벨이 있으며, 분노 포인트를 소모하여 레벨을 올릴 수 있습니다.
+
+레벨을 올리는 데 필요한 비용은 레벨이 오를 때마다 증가합니다.
+이 비용은 모든 성격에 공유되므로, 어느 한 성격의 레벨을 올리면 다른 성격의 비용도 함께 증가합니다.
+
+모든 레벨을 초기화하면 지금까지 사용한 분노 포인트의 절반을 돌려받을 수 있습니다.
+<b>분노 포인트+</b>를 사용하면 지금까지 사용한 분노 포인트를 전부 돌려받을 수 있습니다.
+
+또한 <b>오토 분노 슬롯</b>을 사용하면 획득한 분노 포인트가 설정한 성격에 자동으로 할당됩니다.
+
+[ 성격과 능력 ]
+성격에는 9종류가 있습니다.
+그 능력은 아군이 다음 중 어디에 해당하는지에 따라 달라집니다.
+- 플레이어
+- 일반 던전에서 획득한 아군
+- 수호자에게서 획득한 아군
+
+여기서는 일반 던전에서 획득한 아군의 능력을 소개합니다.
+주인공과 수호자 아군의 능력도 이를 바탕으로 설정되어 있습니다.
+자세한 내용은 게임 내 분노 강화 페이지를 확인해 주세요.
+
+<b>애정</b>
+아군이 원래 가지고 있는 패시브 스킬의 배율이 증가합니다.
+장비나 분노로 추가된 패시브 스킬은 포함되지 않습니다.
+
+<b>헌신</b>
+파티에 편성되어 있지 않아도 패시브 스킬이 발휘되는 배율이 증가합니다.
+100%에 도달한 후에는 대신 패시브 스킬 자체의 배율이 증가합니다.
+
+<b>이상주의</b>
+퀘스트 부대에 편성 시, 퀘스트 완료 효과의 배율이 증가합니다.
+
+<b>원칙</b>
+퀘스트 부대에 편성 시, 퀘스트 속도의 배율이 증가합니다.
+
+<b>정의</b>
+전투 중 피해 배율이 증가합니다.
+Lv100에 도달하면 추가 효과를 얻을 수 있습니다.
+
+<b>청렴</b>
+전투 중 피해 감소량이 증가합니다.
+Lv100에 도달하면 추가 효과를 얻을 수 있습니다.
+
+<b>열정</b>
+전투 중 행동 속도가 증가합니다.
+단, 피해 배율과 피해 감소량은 감소합니다.
+
+<b>기대</b>
+새로운 패시브 스킬을 해제합니다.
+능력치 수치는 이 성격의 레벨에 따라 변화합니다.
+
+<b>희망</b>
+새로운 패시브 스킬을 해제합니다.
+능력치 수치는 이 성격의 레벨에 따라 변화합니다.
+
+성격의 효과는 Lv100을 넘으면 증가 폭이 완만해집니다. 단, 열정은 레벨에 상관없이 항상 증가 폭이 완만해집니다.
+
+[ 스트레스 ]
+아군의 성격 레벨에 따라 <b>스트레스</b>가 자동으로 축적됩니다.
+
+한계에 도달하기 전에는 <b>성스러운 의식</b> 등의 배율이 증가합니다.
+한계에 도달한 후에는 <b>영감 획득량</b> 등의 배율이 증가합니다.
+
+분노가 해제된 직후에는 이 두 가지 스트레스 효과만 사용할 수 있습니다.
+하지만 오만 등의 다른 콘텐츠를 통해 추가 스트레스 효과를 해제할 수 있습니다.
+
+초당 증가하는 스트레스량은 모든 아군의 각 성격 레벨 합계의 제곱근을 모두 더한 값입니다.
+따라서 모든 아군을 하나의 성격에 몰아주기보다, 여러 성격을 골고루 강화하는 것이 스트레스 증가량에 더 유리합니다.
+
+스트레스의 최댓값은 10,000,000입니다.",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+other/YC_HelpSection.csv:41:sloth_routine:Explanation:AHA가,valid-expression,0.95,other/YC_HelpSection.csv,41,sloth_routine,Explanation,AHA가,한국어 단어 안에 다른 문자 체계가 섞임,"Even lazier!
+
+           Auto Habit Allocation (AHA) enables you to create a template that automatically assigns unused Habit Points to routines. Locked Routines will be ignored by AHA until the Routines are unlocked.
+
+           Habits Points are assigned every 10 seconds. They are immediately assigned when you activate a new AHA template.
+
+           Disabling a template will remove all Habit Points allocated by AHA, but not manually allocated points.
+
+          Pressing ""Convert to Manual"" will convert AHA allocated Habit Points to be considered manually allocated Habit Points.
+","自動習慣割り振り（Auto habit allocationを略してAHA）
+ルーティンに習慣を割り振る動作を自動化します。闇の儀式などで数が増減する習慣をあらかじめ決めておいたルーティンに自動で割り振ります。
+設定はできても、ロックされているルーティンには習慣を割り振ることはできません。
+スロットを変更したタイミングと、それ以降10秒に1度習慣の状態が更新され、余っている習慣を設定したとおりに割り振ります。
+スロットをオフにすると、怠惰によって割り振られた習慣は全て外されます。
+「手動割り振り」ボタンを押すと、怠惰によって割り振られた習慣を手動で割り振ったものに変更します。","汽车习惯分配（AHA）
+
+aha使您可以创建一个模板，该模板自动为例程分配了免费习惯。锁定的例程将被AHA忽略，直到例程解锁为止。
+
+习惯每10秒分配一次。激活新的AHA模板时，它们会立即分配。
+
+禁用模板将消除由AHA分配的习惯，但不会手动分配的习惯。
+
+按下“转换为手动”将将AHA分配习惯转换为手动分配的习惯。","더욱 게으르게!
+
+           자동 습관 할당(AHA)을 사용하면 사용하지 않는 습관 포인트를 루틴에 자동으로 할당하는 템플릿을 만들 수 있습니다. 잠긴 루틴은 해제될 때까지 AHA에서 무시됩니다.
+
+           습관 포인트는 10초마다 할당됩니다.새로운 AHA 템플릿을 활성화하면 즉시 할당됩니다.
+
+           템플릿을 비활성화하면 AHA에 의해 할당된 모든 습관 포인트는 제거되지만, 수동으로 할당된 포인트는 제거되지 않습니다.
+
+          ""수동으로 변환""을 누르면 AHA가 할당한 습관 포인트가 수동으로 할당된 습관 포인트로 간주되도록 전환됩니다.
+",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+other/YC_HelpSection.csv:41:sloth_routine:Explanation:AHA에,valid-expression,0.95,other/YC_HelpSection.csv,41,sloth_routine,Explanation,AHA에,한국어 단어 안에 다른 문자 체계가 섞임,"Even lazier!
+
+           Auto Habit Allocation (AHA) enables you to create a template that automatically assigns unused Habit Points to routines. Locked Routines will be ignored by AHA until the Routines are unlocked.
+
+           Habits Points are assigned every 10 seconds. They are immediately assigned when you activate a new AHA template.
+
+           Disabling a template will remove all Habit Points allocated by AHA, but not manually allocated points.
+
+          Pressing ""Convert to Manual"" will convert AHA allocated Habit Points to be considered manually allocated Habit Points.
+","自動習慣割り振り（Auto habit allocationを略してAHA）
+ルーティンに習慣を割り振る動作を自動化します。闇の儀式などで数が増減する習慣をあらかじめ決めておいたルーティンに自動で割り振ります。
+設定はできても、ロックされているルーティンには習慣を割り振ることはできません。
+スロットを変更したタイミングと、それ以降10秒に1度習慣の状態が更新され、余っている習慣を設定したとおりに割り振ります。
+スロットをオフにすると、怠惰によって割り振られた習慣は全て外されます。
+「手動割り振り」ボタンを押すと、怠惰によって割り振られた習慣を手動で割り振ったものに変更します。","汽车习惯分配（AHA）
+
+aha使您可以创建一个模板，该模板自动为例程分配了免费习惯。锁定的例程将被AHA忽略，直到例程解锁为止。
+
+习惯每10秒分配一次。激活新的AHA模板时，它们会立即分配。
+
+禁用模板将消除由AHA分配的习惯，但不会手动分配的习惯。
+
+按下“转换为手动”将将AHA分配习惯转换为手动分配的习惯。","더욱 게으르게!
+
+           자동 습관 할당(AHA)을 사용하면 사용하지 않는 습관 포인트를 루틴에 자동으로 할당하는 템플릿을 만들 수 있습니다. 잠긴 루틴은 해제될 때까지 AHA에서 무시됩니다.
+
+           습관 포인트는 10초마다 할당됩니다.새로운 AHA 템플릿을 활성화하면 즉시 할당됩니다.
+
+           템플릿을 비활성화하면 AHA에 의해 할당된 모든 습관 포인트는 제거되지만, 수동으로 할당된 포인트는 제거되지 않습니다.
+
+          ""수동으로 변환""을 누르면 AHA가 할당한 습관 포인트가 수동으로 할당된 습관 포인트로 간주되도록 전환됩니다.
+",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+other/YC_HelpSection.csv:41:sloth_routine:Explanation:AHA에서,valid-expression,0.95,other/YC_HelpSection.csv,41,sloth_routine,Explanation,AHA에서,한국어 단어 안에 다른 문자 체계가 섞임,"Even lazier!
+
+           Auto Habit Allocation (AHA) enables you to create a template that automatically assigns unused Habit Points to routines. Locked Routines will be ignored by AHA until the Routines are unlocked.
+
+           Habits Points are assigned every 10 seconds. They are immediately assigned when you activate a new AHA template.
+
+           Disabling a template will remove all Habit Points allocated by AHA, but not manually allocated points.
+
+          Pressing ""Convert to Manual"" will convert AHA allocated Habit Points to be considered manually allocated Habit Points.
+","自動習慣割り振り（Auto habit allocationを略してAHA）
+ルーティンに習慣を割り振る動作を自動化します。闇の儀式などで数が増減する習慣をあらかじめ決めておいたルーティンに自動で割り振ります。
+設定はできても、ロックされているルーティンには習慣を割り振ることはできません。
+スロットを変更したタイミングと、それ以降10秒に1度習慣の状態が更新され、余っている習慣を設定したとおりに割り振ります。
+スロットをオフにすると、怠惰によって割り振られた習慣は全て外されます。
+「手動割り振り」ボタンを押すと、怠惰によって割り振られた習慣を手動で割り振ったものに変更します。","汽车习惯分配（AHA）
+
+aha使您可以创建一个模板，该模板自动为例程分配了免费习惯。锁定的例程将被AHA忽略，直到例程解锁为止。
+
+习惯每10秒分配一次。激活新的AHA模板时，它们会立即分配。
+
+禁用模板将消除由AHA分配的习惯，但不会手动分配的习惯。
+
+按下“转换为手动”将将AHA分配习惯转换为手动分配的习惯。","더욱 게으르게!
+
+           자동 습관 할당(AHA)을 사용하면 사용하지 않는 습관 포인트를 루틴에 자동으로 할당하는 템플릿을 만들 수 있습니다. 잠긴 루틴은 해제될 때까지 AHA에서 무시됩니다.
+
+           습관 포인트는 10초마다 할당됩니다.새로운 AHA 템플릿을 활성화하면 즉시 할당됩니다.
+
+           템플릿을 비활성화하면 AHA에 의해 할당된 모든 습관 포인트는 제거되지만, 수동으로 할당된 포인트는 제거되지 않습니다.
+
+          ""수동으로 변환""을 누르면 AHA가 할당한 습관 포인트가 수동으로 할당된 습관 포인트로 간주되도록 전환됩니다.
+",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+other/YC_HelpSection.csv:45:hotkey:Explanation:저cpu,valid-expression,0.95,other/YC_HelpSection.csv,45,hotkey,Explanation,저cpu,한국어 단어 안에 다른 문자 체계가 섞임,"Main:
+- [Mouse Over Instant action] + [A] = Use all (Adjust quantity in options)
+- [L] = Stop Loop action.
+- [D] = Exit Dungeon.
+- [Shift] + [Click dungeon] = Start a dungeon without opening dungeon screen.
+- [Shift] + [Number] = Assign a shortcut.
+- [Number] = Use an assigned shortcut.
+
+Party:
+- [S] = Swaps the edit mode (Default, Skill, and so on)
+- [Shift] + [Click template] = Register your current party to a template.
+- [Ctrl] + [Click template] = Rename a template.
+- [Alt] (or option) + [Number] = Switch the template.
+
+Routine:
+- [S] = Add 1
+- [A] = Add all
+- [Z] = Remove all
+- [X] = Remove 1
+- [R] = Reset all on this page
+
+Sloth:
+- [Ctrl] + [Number] = Switch the sloth template.
+- [Space] = Start/Stop the selected queue of Sloth.
+- [Shift] + [Space] = Start/Stop all queues of Sloth.
+
+Folder:
+- [Click folder] = Open/Close the folder.
+- [Mouse over folder] + [+/-] = Open/Close the folder.
+- [Shift] + [Click folder] = Open/Close all folders in column.
+- [Mouse over folder] + [Shift] + [+/-] = Open/Close all folders in column. (Requires [+] key, does not work with [Shift][=])
+
+Etc:
+- [T] = Disable tooltip if you enable it on the option screen.
+- [P] = Toggle ""Put in"" (Must be enabled on option screen).
+- [Shift] + [L] = Start Low Cpu Mode.
+- [Enter] = Repeat last mouse click.
+","【メイン】
+- インスタントアクションにカーソルを合わせる + A ...すべて実行
+- L ...ループアクションの停止
+- D ...ダンジョンから退出
+- Shift + ダンジョンをクリック ...戦闘画面を表示せずに開始
+- カーソルを合わせる + Shift + 数字キー ...ショートカットに登録
+- 数字キー ...ショートカットを使用
+
+【パーティー】
+- S ... Default, スキルなどの編集モードの変更
+- Shift + テンプレートをクリック ...現在のパーティをテンプレートに登録
+- Ctrl + テンプレートをクリック ...テンプレートの名前を変更
+- Alt (もしくはOption) + 数字 ...テンプレートを切り替え。
+
+【ルーティン】
+- A ...すべて追加
+- S ... 1追加
+- Z ...すべて削除
+- X ...1削除
+- R ...表示ページ内のすべてをリセット
+
+【怠惰】
+- Ctrl + 数字 ...怠惰スロットを切り替え。
+- Space ... 現在選択中の怠惰キューの開始/停止
+- Shift + Space ... 全キューの開始/停止
+
+【フォルダー】
+- ""+/-"" ... フォルダの開閉
+- Shift + ""+/-"" ... 全フォルダの開閉
+- Shift + クリック ... 全フォルダの開閉
+
+【その他】
+- T ...オプション画面で有効にした場合、ツールチップを無効
+- P ...オプション画面で有効にした場合、クリスタルコンバーター「投入」のチェックマークを切り替え。
+- Shift + L ...Low Cpu Mode起動。","主要的：
+ -  [鼠标对即时动作] + [a] =使用全部（调整选项中的数量）
+ -  [L] =停止环动作。
+ -  [D] =退出地牢。
+ -  [shift] + [单击地下城] =在不打开地牢屏幕的情况下启动地牢。
+ -  [shift] + [number] =分配快捷方式。
+ -  [数字] =使用分配的快捷方式。
+
+派对：
+ -  [s] =交换编辑模式（默认，技能等）
+ -  [Shift] + [单击模板] =将当前聚会注册到模板。
+ -  [CTRL] + [单击模板] =重命名模板。
+ -  [alt]（或选项） + [number] =切换模板。
+
+常规：
+ -  [s] =添加1
+ -  [a] =添加全部
+ -  [z] =删除全部
+ -  [x] =删除1
+ -  [r] =本页上全部重置
+
+懒惰：
+ -  [ctrl] + [number] =切换懒惰模板。
+ -  [space] =开始/停止懒惰的选定队列。
+ -  [SHIFT] + [SPACE] = start/stop sloth的所有队列。
+
+文件夹：
+ -  [单击文件夹] =打开/关闭文件夹。
+ -  [文件夹上的鼠标] + [+/-] =打开/关闭文件夹。
+ -  [shift] + [单击文件夹] =打开/关闭列中的所有文件夹。
+ -  [文件夹上的鼠标] + [shift] + [+/-] =打开/关闭列中的所有文件夹。 （需要[+]键，不适用于[shift] [=]）
+
+ETC：
+ -  [t] =禁用工具提示，如果在选项屏幕上启用它。
+ -  [p] =切换“放入”（必须在选项屏幕上启用）。
+ -  [Shift] + [L] =启动低CPU模式。
+ -  [Enter] =重复最后一个鼠标单击。","메인:
+- [즉시 행동 위에 마우스 오버] + [A] = 모두 사용 (옵션에서 수량 조정)
+- [L] = 루프 행동 중지.
+- [D] = 던전 나가기.
+- [Shift] + [던전 클릭] = 던전 화면을 열지 않고 던전 시작.
+- [Shift] + [숫자] = 단축키 할당.
+- [숫자] = 할당된 단축키 사용.
+
+파티:
+- [S] = 편집 모드 전환 (기본, 스킬 등)
+- [Shift] + [템플릿 클릭] = 현재 파티를 템플릿에 등록.
+- [Ctrl] + [템플릿 클릭] = 템플릿 이름 변경.
+- [Alt] (또는 option) + [숫자] = 템플릿 전환.
+
+루틴:
+- [S] = 1 추가
+- [A] = 모두 추가
+- [Z] = 모두 제거
+- [X] = 1 제거
+- [R] = 이 페이지의 모든 항목 초기화
+
+나태:
+- [Ctrl] + [숫자] = 나태 템플릿 전환.
+- [Space] = 선택한 나태 큐 시작/정지.
+- [Shift] + [Space] = 모든 나태 큐 시작/정지.
+
+폴더:
+- [폴더 클릭] = 폴더 열기/닫기.
+- [폴더 위에 마우스 오버] + [+/-] = 폴더 열기/닫기.
+- [Shift] + [폴더 클릭] = 열의 모든 폴더 열기/닫기.
+- [폴더 위에 마우스 오버] + [Shift] + [+/-] = 열의 모든 폴더 열기/닫기. ([+] 키 필요, [Shift][=]으로는 작동하지 않음)
+
+기타:
+- [T] = 옵션 화면에서 활성화한 경우 툴팁 비활성화.
+- [P] = ""넣기"" 토글 (옵션 화면에서 활성화해야 함).
+- [Shift] + [L] = 저cpu 모드 시작.
+- [Enter] = 마지막 마우스 클릭 반복.
+",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+other/YC_HelpSection.csv:52:steam_guide:Explanation:IV가,valid-expression,0.95,other/YC_HelpSection.csv,52,steam_guide,Explanation,IV가,한국어 단어 안에 다른 문자 체계가 섞임,Very good steam guide by the player pear / IV,Very good steam guide by the player pear / IV,非常好的蒸汽指南。,"<u><i><link=""https://steamcommunity.com/profiles/76561198083514395/myworkshopfiles/?section=guides&appid=1546320"">플레이어 pear / IV가 작성한 매우 유용한 스팀 가이드</link></i></u>",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+other/backers.csv:3:sombra:UpgradeDescription:Tips를,valid-expression,0.95,other/backers.csv,3,sombra,UpgradeDescription,Tips를,한국어 단어 안에 다른 문자 체계가 섞임,"You can see an incredible string of symbols that no living being remembers, but it's still understandable nonetheless. It reads: ""Please read the Tips, they contain valuable information about this vast world.""","信じられないような記号の文字で、誰一人覚えている者はいないが、なぜだか理解はできる。このように読むことができる：「Tipsを読んでください。この広大な世界についての有益な情報が含まれていますから。」
+
+(Sombra, The Last Scribe
+You can see an incredible string of symbols that no living being remembers, but it's still understandable nonetheless. It reads: ""Please read the Tips, they contain valuable information about this vast world."")","一串不可思议的符号，没有任何生物能记住，但还是可以理解。上面写着：“请阅读Tips，其中包含关于这个广阔世界的宝贵信息”。
+
+(Sombra, The Last Scribe
+You can see an incredible string of symbols that no living being remembers, but it's still understandable nonetheless. It reads: ""Please read the Tips, they contain valuable information about this vast world."")","어떤 생명체도 기억하지 못하는 기괴한 기호들이 적혀 있지만, 이상하게도 이해할 수 있습니다. 이렇게 쓰여 있습니다: ""Tips를 읽어보세요. 이 광활한 세계에 대한 소중한 정보가 담겨 있습니다.""",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+other/yc_version_list.csv:18:2.6.2:name:저CPU,valid-expression,0.95,other/yc_version_list.csv,18,2.6.2,name,저CPU,한국어 단어 안에 다른 문자 체계가 섞임,"- [ Modify ] How to exit low CPU mode.
+- [ Fix ] Bug in the Chronicle 3 guide.","- [ Modify ] 低CPUモードの解除方法
+- [ Modify ] 一部日本語テキスト
+- [ Fix ] クロニクル3のガイドのバグ","- [ Modify ] 如何退出低CPU模式。
+- [ Fix ] ""编年史3""攻略中的错误。","- [ Modify ] 저CPU 모드 해제 방법 변경
+- [ Fix ] 연대기 3 가이드의 버그 수정",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+other/yc_version_list.csv:20:2.6.0:name:저CPU,valid-expression,0.95,other/yc_version_list.csv,20,2.6.0,name,저CPU,한국어 단어 안에 다른 문자 체계가 섞임,"- [ Add ] New Chronicle.
+- [ Add ] AHA to shortcuts.
+- [ Modify ] Title calculation category (from Ally to Title).
+- [ Modify ] Balance adjustments for some titles.
+- [ Modify ] Display numbers instead when the number of title stars is high.
+- [ Modify ] Rewards are hidden while the Chronicle name is concealed.
+- [ Modify ] Auto Devote checkmark can always be changed.
+- [ Modify ] Option to display completion effect in quest list.
+- [ Modify ] Display current numbers in achievements.
+- [ Modify ] Conditions added to Fate Conversion.
+- [ Modify ] Method to cancel Low CPU Mode.
+- [ Modify ] Some text.
+- [ Fix ] Some Greeds resetting issue.
+- [ Fix ] Conditions for some actions.","- [ Add ] 新しいクロニクル
+- [ Add ] AHAをショートカットに追加
+- [ Modify ] 称号の計算カテゴリの変更 (味方から称号へ)
+- [ Modify ] 一部の称号のバランス調整
+- [ Modify ] 称号の星の数が多い時に代わりに数字を表示するように修正
+- [ Modify ] クロニクルの名前が伏せられている間は、報酬も伏せられるように修正
+- [ Modify ] オートやる気のチェックマークを常時変更できるように修正
+- [ Modify ] クエスト一覧でコンプリートエフェクトを表示するオプションの追加
+- [ Modify ] アチーブメントに現在の数字を表示
+- [ Modify ] 宿命転換に条件を追加
+- [ Modify ] 低CPUモードの解除方法を変更
+- [ Modify ] 日本語訳の追加・修正
+- [ Fix ] 一部の強欲がリセットされる問題の修正
+- [ Fix ] 一部アクションの出現条件の修正","- [ Add ] 新的编年史。
+- [ Add ] AHA 到快捷方式。
+- [ Modify ] 称号的计算类别（从“同伴”改为“称号”）。
+- [ Modify ] 部分称号的平衡调整。
+- [ Modify ] 当称号星数较多时显示数字。
+- [ Modify ] 当编年史名称被隐藏时，奖励也会被隐藏。
+- [ Modify ] 自动干劲的勾选框可随时更改。
+- [ Modify ] 在任务列表中显示完成特效的选项。
+- [ Modify ] 在成就中显示当前数值。
+- [ Modify ] 宿命转化中添加条件。
+- [ Modify ] 修改取消低 CPU 模式的方法。
+- [ Modify ] 部分文本。
+- [ Fix ] 修复部分贪欲会被重置的问题。
+- [ Fix ] 修复部分动作的出现条件。","- [ Add ] 신규 연대기
+- [ Add ] 단축키에 AHA 추가
+- [ Modify ] 칭호 계산 카테고리 변경 (아군 기준에서 칭호 기준으로 변경)
+- [ Modify ] 일부 칭호의 밸런스 조정
+- [ Modify ] 칭호의 별 개수가 많을 경우 숫자로 표시되도록 수정
+- [ Modify ] 연대기 이름이 가려져 있는 동안에는 보상도 가려지도록 수정
+- [ Modify ] 자동 의욕 체크박스를 상시 변경할 수 있도록 수정
+- [ Modify ] 퀘스트 목록에서 완료 효과를 표시하는 옵션 추가
+- [ Modify ] 업적에 현재 진행도를 숫자로 표시
+- [ Modify ] 숙명 전환에 조건 추가
+- [ Modify ] 저CPU 모드 해제 방법 변경
+- [ Modify ] 일부 텍스트 수정
+- [ Fix ] 일부 탐욕이 초기화되던 문제 수정
+- [ Fix ] 일부 액션의 조건 수정",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+other/yc_version_list.csv:24:2.5.6:name:Shift를,valid-expression,0.95,other/yc_version_list.csv,24,2.5.6,name,Shift를,한국어 단어 안에 다른 문자 체계가 섞임,"- [ Add ] Option to disable the Space shortcut key for Sloth.
+- [ Add ] Option to add a limit to rare enemy appearance rate.
+- [ Add ] Added information to kill all.
+- [ Add ] Added a second equipment inventory in the shop.
+- [ Modify ] How to get fate.
+- [ Modify ] Specification of the orb template.
+- [ Modify ] Mix score formula.
+- [ Modify ] Alchemy set bonus.
+- [ Modify ] Tarot tier cost formula.
+- [ Modify ] Orb effects of seeds/formations.
+- [ Modify ] Envy x10/10 button limit.
+- [ Modify ] Modified to show the total cost of Greed.
+- [ Modify ] Modified to show the value at lvl 0 when Shift is pressed on the 2nd Equipment page.
+- [ Modify ] Quests are now displayed in interval order when refreshing quests.","- [ Add ] 怠惰のSpaceのショートカットキーを無効化する設定を追加
+- [ Add ] レアエネミーの出現率に制限を加えるオプションの追加
+- [ Add ] キルオールに情報を追加
+- [ Add ] 第二装備のインベントリをショップに追加
+- [ Modify ] 宿命を獲得する方法を変更
+- [ Modify ] オーブテンプレートの仕様の変更
+- [ Modify ] ミックススコアの計算式を変更
+- [ Modify ] 錬金術のセットボーナスを変更
+- [ Modify ] タロットのTierのコストの計算式を変更
+- [ Modify ] 種とフォーメーションのオーブの効果を変更
+- [ Modify ] 嫉妬のx10/10ボタンの上限を修正
+- [ Modify ] 強欲のコストの合計を表示するよう修正
+- [ Modify ] 第二装備上でShiftを押すとLv0の時の値を表示するように修正
+- [ Modify ] クエスト更新の際にインターバル順で表示されるように修正","- [ Add ] 禁用 “懒惰 ”的空格快捷键的选项。
+- [ Add ] 添加稀有敌人出现率限制的选项。
+- [ Add ] 添加了全杀信息。
+- [ Add ] 在商店中添加了第二个装备库。
+- [ Modify ] 如何获得命运。
+- [ Modify ] 球体模板的规格。
+- [ Modify ] 混合得分公式。
+- [ Modify ] 炼金套装奖励。
+- [ Modify ] 塔罗牌等级成本公式。
+- [ Modify ] 种子/形态的球体效果。
+- [ Modify ] 嫉妒 x10/10 按钮限制。
+- [ Modify ] 修改为显示贪婪的总成本。
+- [ Modify ] 修改为在第二装备页面按下 Shift 键时显示 0 级时的数值。
+- [ Modify ] 任务现在在刷新任务时按间隔顺序显示。","- [ Add ] 나태의 Space 단축키를 비활성화하는 옵션 추가
+- [ Add ] 희귀 적 출현율에 제한을 두는 옵션 추가
+- [ Add ] 모두 처치 정보 추가
+- [ Add ] 상점에 두 번째 장비 인벤토리 추가
+- [ Modify ] 숙명 획득 방식 변경
+- [ Modify ] 오브 템플릿 사양 변경
+- [ Modify ] 조합 점수 공식 변경
+- [ Modify ] 연금술 세트 보너스 변경
+- [ Modify ] 타로 티어 비용 공식 변경
+- [ Modify ] 씨앗/진형의 오브 효과 변경
+- [ Modify ] 질투 x10/10 버튼 한도 수정
+- [ Modify ] 탐욕의 총비용이 표시되도록 수정
+- [ Modify ] 2번째 장비 페이지에서 Shift를 누르면 0레벨일 때의 값이 표시되도록 수정
+- [ Modify ] 퀘스트 새로고침 시 간격 순으로 정렬되어 표시되도록 수정",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+other/yc_version_list.csv:71:2.1.5:name:UI로,valid-expression,0.95,other/yc_version_list.csv,71,2.1.5,name,UI로,한국어 단어 안에 다른 문자 체계가 섞임,"- [ Add ] Function to show the time to complete Loop Action.
+- [ Modify ] Rename ""Attack/Defense"" to ""Physical Attack/Physical Defense"".
+- [ Modify ] Current formation UI can open/close all formations.
+- [ Modify ] Tooltips for Dungeon and Upgrade Action display current resource amounts.
+- [ Fix ] Negative timer bug.
+- [ Fix ] Manual Save in the web version.
+- [ Fix ] Offline Bonus on web version.
+- [ Fix ] Reduced Memory leak.
+- [ Fix ] Research obtained from Offline Bonus.","- [ Add ] ループアクションを完了するまでの時間を表示。
+- [ Modify ] ""攻撃力/防御力"" を ""魔法攻撃力/魔法防御力"" という名前に変更
+- [ Modify ] 現在のフォーメーションを押した際に全フォーメーションを開閉できるように変更。
+- [ Modify ] ダンジョンとアップグレードアクションのポップアップで、現在のリソース量を表示。
+- [ Fix ] 時間が負になるバグ
+- [ Fix ] ブラウザ版の手動セーブ
+- [ Fix ] ブラウザ版のオフラインボーナス
+- [ Fix ] メモリリークを軽減
+- [ Fix ] オフラインボーナスで得られるリサーチの量",,"- [ 추가 ] 루프 행동 완료까지 남은 시간을 표시하는 기능
+- [ 수정 ] ""공격/방어""의 이름을 ""물리 공격/물리 방어""로 변경
+- [ 수정 ] 현재 진형 UI로 모든 진형을 열거나 닫을 수 있도록 변경
+- [ 수정 ] 던전 및 업그레이드 행동 툴팁에 현재 자원 양 표시
+- [ 수정 ] 타이머가 음수가 되는 버그 수정
+- [ 수정 ] 웹 버전 수동 저장 기능 수정
+- [ 수정 ] 웹 버전 오프라인 보너스 수정
+- [ 수정 ] 메모리 누수 현상 완화
+- [ 수정 ] 오프라인 보너스로 획득하는 연구 수정",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+other/yc_version_list.csv:86:1.9.1:name:World에서,valid-expression,0.95,other/yc_version_list.csv,86,1.9.1,name,World에서,한국어 단어 안에 다른 문자 체계가 섞임,"- [ Modify ] Stats calculation (Other -> Announcements for details)
+- [ Modify ] UI (Button sizes, header size)
+- [ Modify ] Translation updates (Announcements, Actions, Bestiary, Items)
+- [ Fix ] Offline Dungeons not unlocking after a DV dungeon is cleared
+- [ Fix ] Loading party templates put 2nd Equipment in the wrong slots
+- [ Fix ] Loading party templates with deleted 2nd Equipment temporarily disabled the slot
+- [ Fix ] Errors caused by too many infinite purchases in Astral World.","- [ Modify ] ベースの計算方法の変更 (詳細はゲーム内のお知らせへ)
+- [ Modify ] UI (ボタンやヘッダーのサイズ)
+- [ Fix ] 竜の里のダンジョンのオフラインボーナス
+- [ Fix ] 第二装備をパーティテンプレートから上書きした際に誤った箇所にロードされるバグ
+- [ Fix ] 削除した第二装備をパーティテンプレートから呼び出すとそのスロットが一時的に使用不可になるバグ
+- [ Fix ] アストラルワールドで購入回数がオーバーフローする問題",,"- [ 수정 ] 능력치 계산 방식 (자세한 내용은 기타 -> 공지사항 참조)
+- [ 수정 ] UI (버튼 크기, 헤더 크기)
+- [ 수정 ] 번역 업데이트 (공지사항, 행동, 도감, 아이템)
+- [ 수정 ] 용의 마을 던전 클리어 후 오프라인 던전이 해제되지 않던 문제
+- [ 수정 ] 파티 템플릿을 불러올 때 두 번째 장비가 잘못된 슬롯에 들어가던 문제
+- [ 수정 ] 삭제된 두 번째 장비가 포함된 파티 템플릿을 불러올 때 해당 슬롯이 일시적으로 비활성화되던 문제
+- [ 수정 ] 아스트랄 World에서 무한 구매가 너무 많이 발생하여 발생하던 오류",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+other/yc_version_list.csv:99:1.7.3:name:FPS를,valid-expression,0.95,other/yc_version_list.csv,99,1.7.3,name,FPS를,한국어 단어 안에 다른 문자 체계가 섞임,"- [ Add ] Enabled multiplier(/10, x10) in Gluttony, Greed, Envy
+- [ Add ] Hotkey : Shift+Click to open/close all folders.
+- [ Add ] Hotkey : Space to start/stop Sloth.
+- [ Add ] Function to rename AHA slots
+- [ Modify ] x5 x10 to /10 x10 in Routine
+- [ Modify ] Modify Gluttony/Greed to calculate all levels at once
+- [ Modify ] Change fps to 30.
+- [ Modify ] Show inactive effects (Ally, Routine)
+- [ Modify ] Show the multiplier in Crystal Converter.
+- [ Modify ] Save next strategy in Envy
+- [ Rename ] Base Stats to Core Stats
+- [ Rename ] Re-lottery to Reroll in Equipment
+- [ Fix ] Stats display of Reincarnation.
+- [ Fix ] Revert offline bonus condition.
+- [ Fix ] Routine level bug","- [ Add ] 暴食などのルーティンでもx10などの倍率を有効化
+- [ Add ] ショートカット : Shift+Clickで全フォルダ開閉
+- [ Add ] ショートカット : Spaceで怠惰のスタート/ストップ
+- [ Add ] AHAスロットの名前を変更する機能
+- [ Modify ] ルーティンにおけるx5 x10という倍率を/10 x10に変更
+- [ Modify ] 暴食・強欲にて一括でレベルが上昇するように変更
+- [ Modify ] FPSを60から30に変更
+- [ Modify ] 機能していない効果を表示(仲間、ルーティン)
+- [ Modify ] クリスタルコンバーターで倍率を表示
+- [ Modify ] 嫉妬にて次の戦略を保存
+- [ Fix ] 転生のスタッツの表示の修正
+- [ Fix ] ルーティンのレベルが上昇しないバグの修正",,"- [ Add ] 폭식, 탐욕, 질투에 배율(/10, x10) 기능 활성화
+- [ Add ] 단축키: Shift + 클릭으로 모든 폴더 열기/닫기
+- [ Add ] 단축키: 스페이스바로 나태 시작/정지
+- [ Add ] AHA 슬롯 이름 변경 기능 추가
+- [ Modify ] 루틴의 x5, x10을 /10, x10으로 변경
+- [ Modify ] 폭식/탐욕에서 모든 레벨을 한 번에 계산하도록 변경
+- [ Modify ] FPS를 30으로 변경
+- [ Modify ] 비활성 효과 표시 (아군, 루틴)
+- [ Modify ] 크리스탈 변환기에 배율 표시
+- [ Modify ] 질투에서 다음 전략 저장 기능 추가
+- [ Rename ] 기본 스탯을 핵심 스탯으로 이름 변경
+- [ Rename ] 장비의 재추첨을 재조정으로 이름 변경
+- [ Fix ] 환생 스탯 표시 오류 수정
+- [ Fix ] 오프라인 보너스 조건 원복
+- [ Fix ] 루틴 레벨 버그 수정",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Dungeon_AllyName.csv:39:blackInsect:description:이봐,valid-expression,0.99,translation/Translation_Dungeon_AllyName.csv,39,blackInsect,description,이봐,같은 단어가 공백을 두고 중복됨,"It is very curious. It jumps on various things shouting, ""Hey, hey, what's that?!""",知的好奇心が旺盛なので、「ねぇねぇなにそれ！」と色々な物に飛び掛かる。,"有着旺盛的好奇心，喜欢跳到各种物体上，叫道 ""嘿，嘿，那是什么？"" 。","호기심이 매우 많다. ""이봐 이봐, 저게 뭐야?!""라고 외치며 이것저것에 덤벼든다.",,"관용적 반복, 감탄, 강조, 화자 특성 표현으로 쓰인 자연스러운 반복이다."
+translation/Translation_Dungeon_AllyName.csv:112:overdoseLizard:description:으아아아아아,valid-expression,0.99,translation/Translation_Dungeon_AllyName.csv,112,overdoseLizard,description,으아아아아아,같은 2음절이 연속 반복됨,"""Awwwwwwwww....Yeah! Yeah! Yeah! ...oh yes, it's poison! Nice and spicy!""",ひゃあああああああああシビれるぜえええええええええ...こいつぁアタリだ猛毒だ...！ナイススパイシー！,咿呀啊啊啊啊啊啊啊啊鞋头麻了了了了了了了... 介东西可系猛毒哇...！辣得过瘾！,"""으아아아아아....좋아! 좋아! 좋아! ...오, 그래, 이거야! 독이 아주 지독하게 매콤한걸!""",,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Dungeon_BattleLog.csv:63:FerociousRoar_sen:name:크아아아아악,valid-expression,0.99,translation/Translation_Dungeon_BattleLog.csv,63,FerociousRoar_sen,name,크아아아아악,같은 2음절이 연속 반복됨,"""GRAAAAAAH!!!"" he roared devoid of reason. He who was once the Swift Spearman was reborn as a Demon.",グオオオオオオオ、と彼は知性を感じられない咆哮を上げる。槍使いだった者は、魔人としてそこに生まれ変わった。,“咯啊啊啊啊啊啊啊！！！” 他咆哮着，毫无理智可言。昔日的神速长枪手，如今化为魔人。,"""크아아아아악!!!"" 그가 이성을 잃은 채 포효했다. 한때 신속의 창사였던 자는 마인으로 다시 태어났다.",,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Dungeon_EnemyName.csv:167:variantOctopus:description:말랑말랑하고,valid-expression,0.99,translation/Translation_Dungeon_EnemyName.csv,167,variantOctopus,description,말랑말랑하고,같은 2음절이 연속 반복됨,It is a soft and multi-legged abomination. It looks like a terrifying monster.,軟体で多足の異形だ。恐ろしい悪魔のような見た目をしている。,它是一种身体柔软的多足异形。 它有着可怕的恶魔般的外表。,말랑말랑하고 다리가 많은 이형의 존재다. 끔찍한 악마 같은 모습을 하고 있다.,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Dungeon_EnemyName.csv:179:graySlime:description:거칠거칠하다,valid-expression,0.99,translation/Translation_Dungeon_EnemyName.csv,179,graySlime,description,거칠거칠하다,같은 2음절이 연속 반복됨,"Even though it is a slime, it is rough.",スライムのくせにざらざらしている。,虽然是史莱姆，但它很粗糙。,슬라임 주제에 표면이 거칠거칠하다.,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Dungeon_EnemyName.csv:201:A13_rare_LibraChimera:description:무시무시한,valid-expression,0.99,translation/Translation_Dungeon_EnemyName.csv,201,A13_rare_LibraChimera,description,무시무시한,같은 2음절이 연속 반복됨,"A fearsome chimera with the head of a lion, horns of a sheep, body of a bear, and wings made of libra scales.",ライオンの頭、羊の角、熊の体、そして天秤でできた翼を持つ恐ろしいキメラ。,可怕的奇美拉，长着狮头、羊角、熊身和天秤座的翅膀。,"사자의 머리, 양의 뿔, 곰의 몸, 그리고 천칭 저울로 이루어진 날개를 가진 무시무시한 키메라.",,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Dungeon_EnemyName.csv:203:A14_1_HighCalorieSlime:description:미끌미끌한,valid-expression,0.99,translation/Translation_Dungeon_EnemyName.csv,203,A14_1_HighCalorieSlime,description,미끌미끌한,같은 2음절이 연속 반복됨,A slime that absorbs surrounding food to grow larger. Adventurers avoid it due to its greasy texture.,周囲の食べ物を吸収して成長したスライム。触れると油っぽい感触がするため冒険者に嫌われている。,吸收周围食物成长的史莱姆。接触是如同油一般的触感让冒险者们都避而远之。,주위의 음식을 흡수해 거대해진 슬라임. 미끌미끌한 촉감 때문에 모험가들이 질색한다.,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Dungeon_EnemyName.csv:205:A14_3_ButterGolem:description:미끌미끌한,valid-expression,0.99,translation/Translation_Dungeon_EnemyName.csv,205,A14_3_ButterGolem,description,미끌미끌한,같은 2음절이 연속 반복됨,"Weak to heat, but its slippery body makes weapons slide off when attacked.",溶けやすい弱点を持つが、攻撃されると体がぬるぬるして相手の武器を滑らせる。,有着容易融化的弱点，受到攻击时滑溜溜的身体会让对手的武器滑开。,"열에 약하지만, 미끌미끌한 몸 덕분에 공격해 오는 상대의 무기를 미끄러뜨린다.",,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Dungeon_EnemyName.csv:209:A14_boss_JunkOrc:description:토실토실하게,valid-expression,0.99,translation/Translation_Dungeon_EnemyName.csv,209,A14_boss_JunkOrc,description,토실토실하게,같은 2음절이 연속 반복됨,A well-fed Orc that has grown plump from consuming nutrient-rich ingredients. Its fat serves as an overwhelming defense.,栄養たっぷりの食材を食べて、まるまる太ったオーク。その脂肪は圧倒的防御力を誇る。,吃饱喝足的兽人，因为摄入了营养丰富的食材而胖成了球。因它的脂肪压倒性的防御作用而而自傲。,영양 만점의 식재료를 잔뜩 먹고 토실토실하게 살찐 오크. 두툼한 지방은 압도적인 방어력을 자랑한다.,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Dungeon_EnemySkillName.csv:288:Reave_avatarStrife:name:갈기갈기,valid-expression,0.99,translation/Translation_Dungeon_EnemySkillName.csv,288,Reave_avatarStrife,name,갈기갈기,같은 2음절이 연속 반복됨,Reave,引き裂く,撕裂,갈기갈기 찢기,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Option_OptionName.csv:19:vsync:description:FPS를,valid-expression,0.95,translation/Translation_Option_OptionName.csv,19,vsync,description,FPS를,한국어 단어 안에 다른 문자 체계가 섞임,Check this to enable a maximum of 30 FPS (This is the recommended setting). This an option for those who want to change the maximum FPS with their graphics card.,最大FPSを30に制限します。グラフィックボードの設定で自分でFPSを設定したい場合にはチェックをはずしてください。推奨設定はオンです。,"限制 FPS。 如果您想在图形卡设置中设置自己的 FPS，则可以使用 ""取消限制""。 默认为开启。",최대 30 FPS를 활성화하려면 체크하세요. (권장 설정입니다.) 그래픽 카드로 최대 FPS를 직접 설정하려는 경우를 위한 옵션입니다.,,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Permanent_Resource_Name.csv:19:thankForMobile:description:Store를,valid-expression,0.95,translation/Translation_Permanent_Resource_Name.csv,19,thankForMobile,description,Store를,한국어 단어 안에 다른 문자 체계가 섞임,"Hi,
+
+Thanks to your support, we were able to release the newest version of this game!
+Version 2.0.0 is now available on all current platforms, a well as the App Store and the Google Play Store!
+Please accept this small token of our appreciation. :)
+We will continue to do our best with development!
+
+Enjoy!
+Samurai Games","皆様の応援のおかげで、バージョン2の公開と併せてApp Store, Google Play Storeにもリリースすることができました！
+感謝の印としてこれを送ります(^^)
+これからも頑張って開発してまいります！
+Samurai Gamesより","大家好
+
+感谢您的支持，我们得以发布这款游戏的最新版本！
+2.0.0 版现已登陆当前所有平台，包括手机端的App Store 和 Google Play Store！
+请接受我们的小小谢意：）
+我们将继续尽最大努力进行开发！
+
+祝您玩得愉快
+Samurai Games","안녕하세요,
+
+여러분의 성원 덕분에 게임의 최신 버전을 출시할 수 있었습니다!
+이제 버전 2.0.0을 App Store와 Google Play Store를 포함한 모든 현재 플랫폼에서 만나보실 수 있습니다!
+감사의 뜻으로 이 작은 선물을 받아주세요. :)
+앞으로도 개발에 최선을 다하겠습니다!
+
+즐겁게 플레이해 주세요!
+Samurai Games 드림",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Permanent_Resource_Name.csv:19:thankForMobile:description:Store와,valid-expression,0.95,translation/Translation_Permanent_Resource_Name.csv,19,thankForMobile,description,Store와,한국어 단어 안에 다른 문자 체계가 섞임,"Hi,
+
+Thanks to your support, we were able to release the newest version of this game!
+Version 2.0.0 is now available on all current platforms, a well as the App Store and the Google Play Store!
+Please accept this small token of our appreciation. :)
+We will continue to do our best with development!
+
+Enjoy!
+Samurai Games","皆様の応援のおかげで、バージョン2の公開と併せてApp Store, Google Play Storeにもリリースすることができました！
+感謝の印としてこれを送ります(^^)
+これからも頑張って開発してまいります！
+Samurai Gamesより","大家好
+
+感谢您的支持，我们得以发布这款游戏的最新版本！
+2.0.0 版现已登陆当前所有平台，包括手机端的App Store 和 Google Play Store！
+请接受我们的小小谢意：）
+我们将继续尽最大努力进行开发！
+
+祝您玩得愉快
+Samurai Games","안녕하세요,
+
+여러분의 성원 덕분에 게임의 최신 버전을 출시할 수 있었습니다!
+이제 버전 2.0.0을 App Store와 Google Play Store를 포함한 모든 현재 플랫폼에서 만나보실 수 있습니다!
+감사의 뜻으로 이 작은 선물을 받아주세요. :)
+앞으로도 개발에 최선을 다하겠습니다!
+
+즐겁게 플레이해 주세요!
+Samurai Games 드림",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Permanent_Resource_Name.csv:21:rubyTicket_autoSummontSlot:description:Chronicle을,valid-expression,0.95,translation/Translation_Permanent_Resource_Name.csv,21,rubyTicket_autoSummontSlot,description,Chronicle을,한국어 단어 안에 다른 문자 체계가 섞임,"With version 2.0.0, the price of the ""Auto Summon Slot"" in Shop has been reduced from 10,000 to 2,000 rubies. This Ruby ticket is to credit you for the reduction in price. Thank you for playing Your Chronicle!","バージョン2.0.0より、ショップの""オートサモンスロット""の値段が10000ルビーから2000ルビーに引き下げられました。それに伴い、バージョン2.0.0以前にこのアイテムを購入された方に差額分のルビーチケットをお送りします。いつもYour Chronicleをプレイしていただきありがとうございます！","随着版本 2.0.0 的推出，商店中 ""自动召唤插槽 ""的价格从 10,000 红宝石降至 2,000 红宝石。这张红宝石票将作为您的降价奖励。感谢您玩《你的编年史》！","버전 2.0.0 업데이트에 따라 상점의 '자동 소환 슬롯' 가격이 10,000루비에서 2,000루비로 인하되었습니다. 본 루비 티켓은 가격 인하에 대한 차액 보상입니다. Your Chronicle을 플레이해 주셔서 감사합니다!",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Permanent_Resource_Name.csv:22:rubyTicket_autoLevelUpSlot:description:Chronicle을,valid-expression,0.95,translation/Translation_Permanent_Resource_Name.csv,22,rubyTicket_autoLevelUpSlot,description,Chronicle을,한국어 단어 안에 다른 문자 체계가 섞임,"With version 2.0.0, the price of the ""Auto Level Up Slot"" in Shop has been reduced from 10,000 to 2,500 rubies. This Ruby ticket is to credit you for the reduction in price. Thank you for playing Your Chronicle!","バージョン2.0.0より、ショップの""オートレベルアップスロット""の値段が10000ルビーから2500ルビーに引き下げられました。それに伴い、バージョン2.0.0以前にこのアイテムを購入された方に差額分のルビーチケットをお送りします。いつもYour Chronicleをプレイしていただきありがとうございます！","随着版本 2.0.0 的发布，商店中的 ""自动升级槽 ""的价格从 10,000 红宝石降至 2,500 红宝石。这张红宝石兑换券将作为您的降价奖励。感谢您能游玩《你的编年史》！","버전 2.0.0 업데이트에 따라 상점의 '자동 레벨업 슬롯' 가격이 10,000루비에서 2,500루비로 인하되었습니다. 본 루비 티켓은 가격 인하에 대한 차액 보상입니다. Your Chronicle을 플레이해 주셔서 감사합니다!",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Permanent_Resource_Name.csv:23:rubyTicket_autoExpSlot:description:Chronicle을,valid-expression,0.95,translation/Translation_Permanent_Resource_Name.csv,23,rubyTicket_autoExpSlot,description,Chronicle을,한국어 단어 안에 다른 문자 체계가 섞임,"With version 2.0.0, the price of the ""Equip Automation Slot"" in Shop has been reduced from 10,000 to 5,000 rubies. This Ruby ticket is to credit you for the reduction in price. Thank you for playing Your Chronicle!","バージョン2.0.0より、ショップの""装備自動化スロット""の値段が10000ルビーから5000ルビーに引き下げられました。それに伴い、バージョン2.0.0以前にこのアイテムを購入された方に差額分のルビーチケットをお送りします。いつもYour Chronicleをプレイしていただきありがとうございます！","随着版本 2.0.0 的发布，商店中的 ""装备自动化插槽 ""的价格从 10,000 红宝石降至 5,000 红宝石。这张红宝石票将作为您的降价奖励。感谢您玩《你的编年史》！","버전 2.0.0 업데이트에 따라 상점의 '장비 자동화 슬롯' 가격이 10,000루비에서 5,000루비로 인하되었습니다. 본 루비 티켓은 가격 인하에 대한 차액 보상입니다. Your Chronicle을 플레이해 주셔서 감사합니다!",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Permanent_Resource_Name.csv:29:rubyTicket_wrathPointPlus:description:Chronicle을,valid-expression,0.95,translation/Translation_Permanent_Resource_Name.csv,29,rubyTicket_wrathPointPlus,description,Chronicle을,한국어 단어 안에 다른 문자 체계가 섞임,"With version 2.7.7, the price of ""Wrath Point+"" in the Shop has been reduced from 1,000 rubies to 500 rubies. As a result, players who purchased this item or the Wrath Pack before version 2.7.7 will receive Ruby tickets equivalent to the price difference. Thank you for playing Your Chronicle!","バージョン2.7.7より、ショップの""憤怒ポイント+""の値段が1000ルビーから500ルビーに引き下げられました。それに伴い、バージョン2.7.7より前にこのアイテムや憤怒パックを購入された方に差額分のルビーチケットをお送りします。いつもYour Chronicleをプレイしていただきありがとうございます！",随着版本 2.7.7 的推出，商店中“愤怒点数+”的价格已从 1000 红宝石下调至 500 红宝石。因此，在版本 2.7.7 之前购买过该道具或愤怒包的玩家，将会收到等同差价的红宝石票。感谢您游玩《你的编年史》！,"버전 2.7.7부터 상점의 '분노 포인트+' 가격이 1,000루비에서 500루비로 인하되었습니다. 이에 따라 버전 2.7.7 이전에 해당 아이템이나 분노 팩을 구매하신 플레이어분들께 차액에 해당하는 루비 티켓을 지급해 드립니다. Your Chronicle을 플레이해 주셔서 감사합니다!",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Resource_Name.csv:59:dragonLiver:description:조각조각마다,valid-expression,0.99,translation/Translation_Resource_Name.csv,59,dragonLiver,description,조각조각마다,같은 2음절이 연속 반복됨,"Dragon liver can cure a cold, Every little piece, Every little crease ... money money money by the pound!",ドラゴンの肝で風邪知らず。欠片１つもしわ１本も、金になる！,龙肝可以治感冒，每一小块，每一个小褶皱......都tmd是钱！,"용의 간은 감기에도 낫지! 조각조각마다, 주름주름마다... 전부 돈이 된다고!",,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Resource_Name.csv:59:dragonLiver:description:주름주름마다,valid-expression,0.99,translation/Translation_Resource_Name.csv,59,dragonLiver,description,주름주름마다,같은 2음절이 연속 반복됨,"Dragon liver can cure a cold, Every little piece, Every little crease ... money money money by the pound!",ドラゴンの肝で風邪知らず。欠片１つもしわ１本も、金になる！,龙肝可以治感冒，每一小块，每一个小褶皱......都tmd是钱！,"용의 간은 감기에도 낫지! 조각조각마다, 주름주름마다... 전부 돈이 된다고!",,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Resource_Name.csv:67:slimeJelly:description:탱글탱글해서,valid-expression,0.99,translation/Translation_Resource_Name.csv,67,slimeJelly,description,탱글탱글해서,같은 2음절이 연속 반복됨,Nice and bouncy.,プルプルして気持ちいい。,柔软而有弹性。,탱글탱글해서 기분이 좋다.,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Resource_Name.csv:176:slimePancake:description:탱글탱글한,valid-expression,0.99,translation/Translation_Resource_Name.csv,176,slimePancake,description,탱글탱글한,같은 2음절이 연속 반복됨,The bouncy texture is addictive! But it might take a bit of courage to eat.,プルプル食感がクセになる！だけどちょっと食べるのに勇気がいる。,弹力十足的口感让人上瘾！不过吃起来可能需要一点勇气。,탱글탱글한 식감이 일품! 하지만 먹으려면 약간의 용기가 필요할지도 모릅니다.,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Routine_Name.csv:86:eatSlimeJelly:description:탱글탱글해서,valid-expression,0.99,translation/Translation_Routine_Name.csv,86,eatSlimeJelly,description,탱글탱글해서,같은 2음절이 연속 반복됨,"It is tasteless and odorless. However, the texture is not bad because it is jiggly.",無味無臭だ。しかし食感はプルプルとしていて悪くない。,无味无臭。不过，抖动的口感还挺不错的。,무맛에 무취다. 하지만 탱글탱글해서 식감은 나쁘지 않다.,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Routine_Name.csv:94:eatEgg:description:이봐,valid-expression,0.99,translation/Translation_Routine_Name.csv,94,eatEgg,description,이봐,같은 단어가 공백을 두고 중복됨,"Hey hey hey, is he insane to eat as it is? He'll die for sure.",オイオイオイ、そのまま食べるなんて正気か？死んだわアイツ。,喂喂喂，直接吃这个，他认真的吗？会死的啊喂。,"이봐 이봐, 이걸 그냥 날로 먹다니 제정신이야? 저러다 죽겠는데.",,"관용적 반복, 감탄, 강조, 화자 특성 표현으로 쓰인 자연스러운 반복이다."
+translation/Translation_Routine_Name.csv:116:eatPalm:description:아삭아삭,valid-expression,0.99,translation/Translation_Routine_Name.csv,116,eatPalm,description,아삭아삭,같은 2음절이 연속 반복됨,The crispy texture is comfortable.,シャリっとした食感が心地いい。,口感软糯，嚼起来很舒服,아삭아삭 씹히는 식감이 기분 좋다.,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Routine_Name.csv:150:eatSlimePancake:description:말랑말랑합니다,valid-expression,0.99,translation/Translation_Routine_Name.csv,150,eatSlimePancake,description,말랑말랑합니다,같은 2음절이 연속 반복됨,"Flat as a pancake, gelatinous as a slime.",パンケーキみたいにぺったんこ、スライムのようにプルプル。,像煎饼一样扁平，像史莱姆一样Q弹。,"팬케이크처럼 얇고, 슬라임처럼 말랑말랑합니다.",,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Routine_Name.csv:159:greed4:name:구석구석,valid-expression,0.99,translation/Translation_Routine_Name.csv,159,greed4,name,구석구석,같은 2음절이 연속 반복됨,Check Every Last Nook and Cranny,隅々まで確認,冒险报酬提升,구석구석 샅샅이 뒤지기,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Sentence_All.csv:185:AssignedAutomatedHabitManually:name:AHA가,valid-expression,0.95,translation/Translation_Sentence_All.csv,185,AssignedAutomatedHabitManually,name,AHA가,한국어 단어 안에 다른 문자 체계가 섞임,You assigned habits assigned by AHA manually.,怠惰AHAによって割り当てられた習慣を手動割り当てに変更しました。,自动分配习惯已更改为手动分配。,AHA가 할당한 습관을 수동 할당으로 변경했습니다.,,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Sentence_All.csv:190:DLC_usedWrongly:name:DLC를,valid-expression,0.95,translation/Translation_Sentence_All.csv,190,DLC_usedWrongly,name,DLC를,한국어 단어 안에 다른 문자 체계가 섞임,You have DLC : {0}. But it has been already used in another save file.,DLC:{0}を持っています。しかし別のセーブファイルで既に使われているようです。,DLC：已拥有{0}。但是它似乎已经在另一个存档中使用。,{0} DLC를 보유하고 있습니다. 하지만 이미 다른 저장 파일에서 사용되었습니다.,,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Sentence_All.csv:191:DLC_introduce:name:DLC를,valid-expression,0.95,translation/Translation_Sentence_All.csv,191,DLC_introduce,name,DLC를,한국어 단어 안에 다른 문자 체계가 섞임,You have DLC : {0}. Please use it on Shop > Ruby shop > Use DLC,DLC:{0}を持っています。「ショップ」>>「ルビーショップ」>>「Use DLC」から使用してください。,DLC：已拥有{0}。使用“商店” >>“ 红宝石商店” >>“使用DLC”。,{0} DLC를 보유하고 있습니다. 상점 > 루비 상점 > DLC 사용에서 사용해 주세요.,,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Sentence_All.csv:192:DLC_notInstalled:name:DLC가,valid-expression,0.95,translation/Translation_Sentence_All.csv,192,DLC_notInstalled,name,DLC가,한국어 단어 안에 다른 문자 체계가 섞임,You've not installed DLC,DLCをインストールしてません。,DLC未安装。,DLC가 설치되지 않았습니다.,,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Sentence_All.csv:194:DLC_confirm:name:DLC를,valid-expression,0.95,translation/Translation_Sentence_All.csv,194,DLC_confirm,name,DLC를,한국어 단어 안에 다른 문자 체계가 섞임,"You have DLC.
+Are you sure to use it?
+(Make sure you're playing in your latest save)","DLCを所持しています。
+本当に使いますか？
+(最新のセーブデータでプレイしていることを確認してください)","你已拥有DLC。
+确定要使用吗？
+（确保您正在使用最新的存档）","DLC를 보유하고 있습니다.
+정말 사용하시겠습니까?
+(최신 저장 데이터로 플레이하고 있는지 확인하세요)",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Sentence_All.csv:262:MobileMode_ConfirmToEnable:name:PC용,valid-expression,0.95,translation/Translation_Sentence_All.csv,262,MobileMode_ConfirmToEnable,name,PC용,한국어 단어 안에 다른 문자 체계가 섞임,You are currently using a layout for PCs. Would you like to change to a layout for mobile or touch screens?,現在はPC向けのレイアウトを使用しています。モバイル版やタッチ画面向けのレイアウトに変更しますか？,目前，您正在使用PC版布局。是否更改为手机版布局？,현재 PC용 레이아웃을 사용 중입니다. 모바일 또는 터치 화면용 레이아웃으로 변경하시겠습니까?,,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Sentence_All.csv:263:MobileMode_ConfirmToDisable:name:PC용,valid-expression,0.95,translation/Translation_Sentence_All.csv,263,MobileMode_ConfirmToDisable,name,PC용,한국어 단어 안에 다른 문자 체계가 섞임,You are currently using a layout for mobile or touch screens. Would you like to change to a layout for PC?,現在はモバイル版やタッチ画面向けのレイアウトを使用しています。PC版向けのレイアウトに変更しますか？,目前，您正在使用手机版布局。是否更改为PC版布局？,현재 모바일 또는 터치 화면용 레이아웃을 사용 중입니다. PC용 레이아웃으로 변경하시겠습니까?,,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Sentence_All.csv:264:Illustration_not_added_yet:name:DLC에,valid-expression,0.95,translation/Translation_Sentence_All.csv,264,Illustration_not_added_yet,name,DLC에,한국어 단어 안에 다른 문자 체계가 섞임,This illustration has not yet been added to the DLC.,このイラストはまだDLCに追加されていません。,该插图尚未添加到DLC中。,이 일러스트는 아직 DLC에 추가되지 않았습니다.,,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Tooltip_Name.csv:13:assign_manually:description:AHA에,valid-expression,0.95,translation/Translation_Tooltip_Name.csv,13,assign_manually,description,AHA에,한국어 단어 안에 다른 문자 체계가 섞임,"Change habits allocated by AHA into manually allocated habits.
+
+This enables you to keep your habits assigned when you turn the slot off.
+
+This can't be undone.","ボタンを押すと、怠惰によって割り振られた習慣を手動で割り振ったものに変更します。
+スロットをオフにしたいときに、現在の習慣をリセットしないようにすることができます。
+元に戻すことはできません。","将自动分配的习惯更改为手动分配的习惯。
+
+可以关闭插槽并避免重置习惯。
+
+此操作无法撤销。","AHA에 의해 할당된 습관을 수동으로 할당된 습관으로 변경합니다.
+
+이를 통해 슬롯을 끌더라도 할당된 습관을 유지할 수 있습니다.
+
+이 작업은 되돌릴 수 없습니다.",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Tooltip_Name.csv:25:import_bestiary:description:Steam의,valid-expression,0.95,translation/Translation_Tooltip_Name.csv,25,import_bestiary,description,Steam의,한국어 단어 안에 다른 문자 체계가 섞임,"Select multiple pictures that have the appropriate name. (.png)
+
+(If you export when no images have been imported, you will get blank images with the default file names.
+The Linux version of Steam may not work properly.)","適切な名前を付けられた複数の画像ファイルをインポートします。(拡張子は.png)
+
+(Steam版のLinux上では正常に動作しない可能性がございます。)","选择具有适当名称的多个图片。 （.png）
+
+（如果未导入图像时导出，则将获得带有默认文件名称的空白图像。
+Steam的Linux版本可能无法正常工作。）","적절한 이름의 이미지 여러 장을 선택하세요. (.png)
+
+(이미지를 가져오지 않은 상태로 내보내기를 하면 기본 파일 이름의 빈 이미지가 생성됩니다.
+Steam의 Linux 버전에서는 정상적으로 작동하지 않을 수 있습니다.)",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Tooltip_Name.csv:26:export_bestiary:description:Steam의,valid-expression,0.95,translation/Translation_Tooltip_Name.csv,26,export_bestiary,description,Steam의,한국어 단어 안에 다른 문자 체계가 섞임,"Export current image files.
+
+Select the folder where you want the files to be saved.
+
+If you export when no images have been imported, you will get blank images with the default file names.
+
+(The Linux version of Steam may not work properly.)","現在のデータを複数の画像ファイルとして出力します。
+画像ファイルの一覧を保存したいファイルを選択してください。
+データが存在しない状態でこれを行うと、デフォルトの画像を出力することができます。
+
+(Steam版のLinux上では正常に動作しない可能性がございます。)","导出当前图像文件。
+
+选择要保存文件的文件夹。
+
+如果在没有导入图像时导出，则将获得带有默认文件名称的空白图像。
+
+（Steam的Linux版本可能无法正常工作。）","현재 이미지 파일을 내보냅니다.
+
+파일을 저장할 폴더를 선택하세요.
+
+이미지를 가져오지 않은 상태로 내보내기를 하면 기본 파일 이름의 빈 이미지가 생성됩니다.
+
+(Steam의 Linux 버전에서는 정상적으로 작동하지 않을 수 있습니다.)",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Tooltip_Name.csv:27:delete_bestiary:description:Steam의,valid-expression,0.95,translation/Translation_Tooltip_Name.csv,27,delete_bestiary,description,Steam의,한국어 단어 안에 다른 문자 체계가 섞임,"Delete imported images.
+
+(The Linux version of Steam may not work properly.)","インポートされたデータを削除します。
+
+(Steam版のLinux上では正常に動作しない可能性がございます。)","删除导入的图像。
+
+（Steam的Linux版本可能无法正常工作。）","가져온 이미지를 삭제합니다.
+
+(Steam의 Linux 버전에서는 정상적으로 작동하지 않을 수 있습니다.)",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Tooltip_Name.csv:28:tips_bestiary:description:Steam의,valid-expression,0.95,translation/Translation_Tooltip_Name.csv,28,tips_bestiary,description,Steam의,한국어 단어 안에 다른 문자 체계가 섞임,"How to use this function
+> When you don't have files to import.
+1. Press ""Export"" and create a folder for default blank images to be exported to.
+2. Move your desired images to the folder, rename them to match the blank image file name and replace them.
+3. Press ""Import"" and select the image.
+
+
+> When you have files to import
+1. Press ""Import"" to use your files. 
+
+The appropriate extension is .png.
+It works at any resolution, but the width of the image is adjusted to 350px.
+We would like to introduce Steam Workshop function to share images in the future!
+
+(The Linux version of Steam may not work properly.)","この機能の使い方
+> インポートするファイルを持っていない時
+1. ""Export""ボタンを押し、デフォルトのファイル群を出力する。
+2. 出力したファイルを編集する (名前は変更しないでください)
+3. ""Import""ボタンを押し、編集したファイル群を選択する。
+
+> インポートするファイルを持っている時
+1. ""Import""ボタンを押しファイル群を選択する。
+
+適切なファイルの拡張子は.pngです。
+いかなる解像度でも動作しますが、画像の横幅は350pxに合わせられます。
+将来的にSteam Workshop機能を導入し、作成したファイルを公開できるようにする予定です！
+
+(Steam版のLinux上では正常に動作しない可能性がございます。)","如何使用此功能
+>当您没有要导入的文件时。
+1.按“导出”键，创建文件夹，作为获取默认图像文件的保存位置。
+2.将你需要的图片移动到文件夹内，修改文件名替换原有的默认图像文件。
+3.按“导入”键，然后选择编辑的图片。
+
+
+>当您有要导入的文件时
+.按“导入”键使用您的文件。
+
+适当的扩展名为.png。
+它以任何分辨率都起作用，但图像的宽度会被调整为350px。
+我们希望在未来的版本中引入Steam Workshop功能以便于玩家分享图片！
+
+（Steam的Linux版本可能无法正常工作。）","기능 사용법
+> 가져올 파일이 없는 경우
+1. ""내보내기""를 눌러 기본 빈 이미지를 내보낼 폴더를 만듭니다.
+2. 원하는 이미지를 해당 폴더로 이동시킨 후, 빈 이미지 파일 이름과 일치하도록 이름을 변경하여 교체합니다.
+3. ""가져오기""를 눌러 이미지를 선택합니다.
+
+
+> 가져올 파일이 있는 경우
+1. ""가져오기""를 눌러 파일을 사용합니다.
+
+적절한 확장자는 .png입니다.
+모든 해상도에서 작동하지만, 이미지 너비는 350px로 조정됩니다.
+추후 이미지를 공유할 수 있는 Steam 워크숍 기능을 도입할 예정입니다!
+
+(Steam의 Linux 버전에서는 정상적으로 작동하지 않을 수 있습니다.)",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Tooltip_Name.csv:28:tips_bestiary:description:png입니다,valid-expression,0.95,translation/Translation_Tooltip_Name.csv,28,tips_bestiary,description,png입니다,한국어 단어 안에 다른 문자 체계가 섞임,"How to use this function
+> When you don't have files to import.
+1. Press ""Export"" and create a folder for default blank images to be exported to.
+2. Move your desired images to the folder, rename them to match the blank image file name and replace them.
+3. Press ""Import"" and select the image.
+
+
+> When you have files to import
+1. Press ""Import"" to use your files. 
+
+The appropriate extension is .png.
+It works at any resolution, but the width of the image is adjusted to 350px.
+We would like to introduce Steam Workshop function to share images in the future!
+
+(The Linux version of Steam may not work properly.)","この機能の使い方
+> インポートするファイルを持っていない時
+1. ""Export""ボタンを押し、デフォルトのファイル群を出力する。
+2. 出力したファイルを編集する (名前は変更しないでください)
+3. ""Import""ボタンを押し、編集したファイル群を選択する。
+
+> インポートするファイルを持っている時
+1. ""Import""ボタンを押しファイル群を選択する。
+
+適切なファイルの拡張子は.pngです。
+いかなる解像度でも動作しますが、画像の横幅は350pxに合わせられます。
+将来的にSteam Workshop機能を導入し、作成したファイルを公開できるようにする予定です！
+
+(Steam版のLinux上では正常に動作しない可能性がございます。)","如何使用此功能
+>当您没有要导入的文件时。
+1.按“导出”键，创建文件夹，作为获取默认图像文件的保存位置。
+2.将你需要的图片移动到文件夹内，修改文件名替换原有的默认图像文件。
+3.按“导入”键，然后选择编辑的图片。
+
+
+>当您有要导入的文件时
+.按“导入”键使用您的文件。
+
+适当的扩展名为.png。
+它以任何分辨率都起作用，但图像的宽度会被调整为350px。
+我们希望在未来的版本中引入Steam Workshop功能以便于玩家分享图片！
+
+（Steam的Linux版本可能无法正常工作。）","기능 사용법
+> 가져올 파일이 없는 경우
+1. ""내보내기""를 눌러 기본 빈 이미지를 내보낼 폴더를 만듭니다.
+2. 원하는 이미지를 해당 폴더로 이동시킨 후, 빈 이미지 파일 이름과 일치하도록 이름을 변경하여 교체합니다.
+3. ""가져오기""를 눌러 이미지를 선택합니다.
+
+
+> 가져올 파일이 있는 경우
+1. ""가져오기""를 눌러 파일을 사용합니다.
+
+적절한 확장자는 .png입니다.
+모든 해상도에서 작동하지만, 이미지 너비는 350px로 조정됩니다.
+추후 이미지를 공유할 수 있는 Steam 워크숍 기능을 도입할 예정입니다!
+
+(Steam의 Linux 버전에서는 정상적으로 작동하지 않을 수 있습니다.)",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Tooltip_Name.csv:28:tips_bestiary:description:px로,valid-expression,0.95,translation/Translation_Tooltip_Name.csv,28,tips_bestiary,description,px로,한국어 단어 안에 다른 문자 체계가 섞임,"How to use this function
+> When you don't have files to import.
+1. Press ""Export"" and create a folder for default blank images to be exported to.
+2. Move your desired images to the folder, rename them to match the blank image file name and replace them.
+3. Press ""Import"" and select the image.
+
+
+> When you have files to import
+1. Press ""Import"" to use your files. 
+
+The appropriate extension is .png.
+It works at any resolution, but the width of the image is adjusted to 350px.
+We would like to introduce Steam Workshop function to share images in the future!
+
+(The Linux version of Steam may not work properly.)","この機能の使い方
+> インポートするファイルを持っていない時
+1. ""Export""ボタンを押し、デフォルトのファイル群を出力する。
+2. 出力したファイルを編集する (名前は変更しないでください)
+3. ""Import""ボタンを押し、編集したファイル群を選択する。
+
+> インポートするファイルを持っている時
+1. ""Import""ボタンを押しファイル群を選択する。
+
+適切なファイルの拡張子は.pngです。
+いかなる解像度でも動作しますが、画像の横幅は350pxに合わせられます。
+将来的にSteam Workshop機能を導入し、作成したファイルを公開できるようにする予定です！
+
+(Steam版のLinux上では正常に動作しない可能性がございます。)","如何使用此功能
+>当您没有要导入的文件时。
+1.按“导出”键，创建文件夹，作为获取默认图像文件的保存位置。
+2.将你需要的图片移动到文件夹内，修改文件名替换原有的默认图像文件。
+3.按“导入”键，然后选择编辑的图片。
+
+
+>当您有要导入的文件时
+.按“导入”键使用您的文件。
+
+适当的扩展名为.png。
+它以任何分辨率都起作用，但图像的宽度会被调整为350px。
+我们希望在未来的版本中引入Steam Workshop功能以便于玩家分享图片！
+
+（Steam的Linux版本可能无法正常工作。）","기능 사용법
+> 가져올 파일이 없는 경우
+1. ""내보내기""를 눌러 기본 빈 이미지를 내보낼 폴더를 만듭니다.
+2. 원하는 이미지를 해당 폴더로 이동시킨 후, 빈 이미지 파일 이름과 일치하도록 이름을 변경하여 교체합니다.
+3. ""가져오기""를 눌러 이미지를 선택합니다.
+
+
+> 가져올 파일이 있는 경우
+1. ""가져오기""를 눌러 파일을 사용합니다.
+
+적절한 확장자는 .png입니다.
+모든 해상도에서 작동하지만, 이미지 너비는 350px로 조정됩니다.
+추후 이미지를 공유할 수 있는 Steam 워크숍 기능을 도입할 예정입니다!
+
+(Steam의 Linux 버전에서는 정상적으로 작동하지 않을 수 있습니다.)",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:173:A2EventH5B:description:지긋지긋하거든,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,173,A2EventH5B,description,지긋지긋하거든,같은 2음절이 연속 반복됨,I want to be strong like you. I'm tired of being weak.,私ね、君みたいに強くなりたいの。弱いままでいたくないの。,我呢，好想变得和你一样强大。才不要一直像现在这样弱呢。,너처럼 강해지고 싶어. 약한 모습은 이제 지긋지긋하거든.,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:273:talkReceptionistsA4:description:꼬질꼬질하기는,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,273,talkReceptionistsA4,description,꼬질꼬질하기는,같은 2음절이 연속 반복됨,Whew! That smell is awful! Putrid even! Go clean yourself...NOW!,くっさぁ！臭いやばいですよ！ばっちい！洗ってきて！すぐ！,好臭！臭死了！好难闻！洗澡去！立刻！,으악! 냄새 장난 아니잖아! 꼬질꼬질하기는! 당장 씻고 와요!,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:335:A3EventB4:description:무럭무럭,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,335,A3EventB4,description,무럭무럭,같은 2음절이 연속 반복됨,"Hehehe, thanks a lot. I'll use this to create Manure and spread it all over the fields! Grow, grow, grow!",ケケケ、ありがとよ。こいつを肥料にして、畑にばらまくのさ！育てよ育てよ～。,嘿嘿嘿，谢了。我要把它制作成肥料撒在田里！快快长大，快快长大！,"헤헤헤, 정말 고마워. 이걸로 거름을 만들어서 밭 전체에 뿌릴 거야! 무럭무럭 자라라!",,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:417:knightEventB3:description:차례차례,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,417,knightEventB3,description,차례차례,같은 2음절이 연속 반복됨,"It was a sight to behold, to see the men at the training ground being knocked down one after the other. I was watching from a special seat...right at her feet!",訓練場の男たちがバタバタと倒されていくのは見ものだったよ。僕も、特等席で観ていたからね。...彼女の足元でね！,训练场上的男人们被她一个接一个撂倒，那场面也是一道亮丽的风景线了。我嘛，也算是在特等席观赏的。……就躺在她脚下！,훈련장의 사내들이 차례차례 쓰러져나가는 건 정말 볼만했지. 나도 특등석에서 구경했거든… 바로 그분의 발치에서 말이야!,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:419:knightEventC1:description:드문드문,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,419,knightEventC1,description,드문드문,같은 2음절이 연속 반복됨,"It seems that pickpockets are running rampant now. There were some abduction cases a while ago, and just as things settled down, this happens.",最近、スリの被害が多いね。ちょっと前までは人攫いの事件がちらほらとあって、それが落ち着いたとたんにこれだ。,最近扒窃的受害者很多呢。就在不久之前还零零星星地有人口失踪事件，那件事刚平息，这个又开始了。,"요즘 소매치기가 기승을 부리는 모양이야. 조금 전까지는 납치 사건이 드문드문 있더니, 그것 좀 잠잠해지니 이 모양이네.",,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:449:historyBook15:description:아슬아슬한,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,449,historyBook15,description,아슬아슬한,같은 2음절이 연속 반복됨,"However, after barely managing to do so, the Elemental Master was unable to escape the pursuit of the Demon King. Thus, only four of the heroes returned.",しかしそれはぎりぎりのことで、エレメンタルマスターは魔王の追撃から逃れることができなかった。かくして四人の勇者のみが生還した。,在这电光火石之间，她已无法逃离魔王的追击。最终只有四位勇士幸存。,"하지만 그것은 아슬아슬한 작전이었고, 엘리멘탈 마스터는 마왕의 추격을 뿌리치지 못했다. 그리하여 네 명의 용사만이 살아 돌아올 수 있었다.",,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:524:examineWithTheKnights:description:구석구석,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,524,examineWithTheKnights,description,구석구석,같은 2음절이 연속 반복됨,"Work with the Knights to investigate the entire hideout and the bandits you have captured. With this many people, you will be able to efficiently investigate every corner.",騎士団と協力して隠れ家全体と、捕らえた山賊を調べる。これだけの人数が居れば効率よく隅々まで調べられるだろう。,与骑士团协作，搜索整个藏身处，调查被抓获的山贼。有这么多人手在的话，应该能高效地调查到每个角落吧。,기사단과 협력하여 은신처 전체와 붙잡은 산적들을 조사한다. 인원이 이 정도라면 구석구석 효율적으로 조사할 수 있을 것이다.,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:615:A4EventH8:description:하하하하하,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,615,A4EventH8,description,하하하하하,같은 2음절이 연속 반복됨,Greeeeaaaaat!!! Amazing! You also understand art! Wonderful! How Incredible! Hahahahaha!,グレイトォォォォォ！！素晴らしい！君も芸術が分かってきたな！素晴らしかろう！素晴らしかろう！ハハハハハ！,太棒了——！！太好了！你终于开始理解艺术了！多么出色！多么出色！哈哈哈哈哈！,그레이이이트!!! 놀랍군! 자네도 예술을 아는가! 대단해! 너무나도 멋지군! 하하하하하!,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:681:A5EventC4:description:구석구석에,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,681,A5EventC4,description,구석구석에,같은 2음절이 연속 반복됨,We are all over the world. We always help the humans.,おいらたちは世界のいたるところにいるんだ。人間の手助けをしないといけないからね。,俺们这些精灵在世界各处都有。因为必须得帮助人类才行嘛。,우린 이 세상 구석구석에 존재하지. 언제나 인간들을 도와줘야 하거든.,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:765:A6EventD1:name:너덜너덜한,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,765,A6EventD1,name,너덜너덜한,같은 2음절이 연속 반복됨,Tattered Diary 1/3,ボロボロの日記 1/3,破旧的日记 1/3,너덜너덜한 일기 1/3,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:766:A6EventD2:name:너덜너덜한,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,766,A6EventD2,name,너덜너덜한,같은 2음절이 연속 반복됨,Tattered Diary 2/3,ボロボロの日記 2/3,破旧的日记 2/3,너덜너덜한 일기 2/3,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:767:A6EventD3:name:너덜너덜한,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,767,A6EventD3,name,너덜너덜한,같은 2음절이 연속 반복됨,Tattered Diary 3/3,ボロボロの日記 3/3,破旧的日记 3/3,너덜너덜한 일기 3/3,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:768:A6EventE1:name:꼬질꼬질한,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,768,A6EventE1,name,꼬질꼬질한,같은 2음절이 연속 반복됨,Dirty Diary 1/5,薄汚れた日記 1/5,蒙尘的日记 1/5,꼬질꼬질한 일기 1/5,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:769:A6EventE2:name:꼬질꼬질한,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,769,A6EventE2,name,꼬질꼬질한,같은 2음절이 연속 반복됨,Dirty Diary 2/5,薄汚れた日記 2/5,蒙尘的日记 2/5,꼬질꼬질한 일기 2/5,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:770:A6EventE3:name:꼬깃꼬깃한,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,770,A6EventE3,name,꼬깃꼬깃한,같은 2음절이 연속 반복됨,Dirty Diary 3/5,薄汚れた日記 3/5,蒙尘的日记 3/5,꼬깃꼬깃한 일기 3/5,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:771:A6EventE4:name:꼬깃꼬깃한,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,771,A6EventE4,name,꼬깃꼬깃한,같은 2음절이 연속 반복됨,Dirty Diary 4/5,薄汚れた日記 4/5,蒙尘的日记 4/5,꼬깃꼬깃한 일기 4/5,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:772:A6EventE5:name:꼬깃꼬깃한,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,772,A6EventE5,name,꼬깃꼬깃한,같은 2음절이 연속 반복됨,Dirty Diary 5/5,薄汚れた日記 5/5,蒙尘的日记 5/5,꼬깃꼬깃한 일기 5/5,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:800:A8EventC1:description:이런,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,800,A8EventC1,description,이런,같은 단어가 공백을 두고 중복됨,"My, my...is that a traveler I see? Thank you for coming such a long way.",これはこれは、旅のお方ですかな？遠路はるばるご苦労様です。,您是旅行者吗？ 感谢您从遥远的地方赶来，辛苦了。,이런 이런... 여행자분이신가요? 먼 길 오시느라 고생 많으셨습니다.,,"관용적 반복, 감탄, 강조, 화자 특성 표현으로 쓰인 자연스러운 반복이다."
+translation/Translation_Upgrade_Action_Name.csv:802:A8EventC3:description:이런,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,802,A8EventC3,description,이런,같은 단어가 공백을 두고 중복됨,"Ooh! My, my...that is wonderful. As long as you have water magic, you should never worry about running out of water.",おお！これはこれは、素晴らしいですな。水魔法さえあれば水分には困りますまい。,哦 那太好了 只要你有水魔法，你就不愁找不到水。,오오! 이런 이런... 정말 다행이군요. 물 마법만 있다면 물 부족으로 고생할 일은 절대 없겠습니다.,,"관용적 반복, 감탄, 강조, 화자 특성 표현으로 쓰인 자연스러운 반복이다."
+translation/Translation_Upgrade_Action_Name.csv:834:A8EventH2:description:쫄깃쫄깃한,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,834,A8EventH2,description,쫄깃쫄깃한,같은 2음절이 연속 반복됨,"How is it? Is it delicious? The juicy meat is addictive! If you come to the desert, this is the best dish here!",どうだい？うめぇだろ！そのぷりっぷりの身がやみつきになるんだ！やっぱ砂漠に来たらこれだよなぁ！,怎么样？ 好吃吗？ 我对它丰满的肉质上瘾了 这就是你来沙漠的收获,어때? 맛있지? 쫄깃쫄깃한 식감이 아주 일품이라 중독될걸! 사막에 왔으면 역시 이거지!,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:837:A8EventH5:description:으하하하하하,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,837,A8EventH5,description,으하하하하하,같은 2음절이 연속 반복됨,"Well, everything will be OK! If you believe in yourself, it will be, somehow! Trust the words of an experienced desert man! Hahahahahaha!",まぁなるようになるさ！ドンと構えていればいずれどうにかなる！砂漠の男の教えさ！がっはっはっはっは！,我们要没水喝了 如果你坚守阵地，就能摆脱困境 这是沙漠里的人教给我们的 哈 -哈 -哈,"뭐, 어떻게든 되겠지! 스스로를 믿으면 언젠가는 풀릴 거야! 산전수전 다 겪은 사막 남자의 말을 믿으라고! 으하하하하하!",,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:1183:talkSisterF:description:무럭무럭,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,1183,talkSisterF,description,무럭무럭,같은 2음절이 연속 반복됨,"As the first director, I cannot fail. I want my children to live without feeling poor so that they can laugh and have time to grow.",私は初代院長として、失敗できません。子供たちが笑って過ごせるように、貧しい思いをせずに生きて行けるようにしたいんです。,作为第一任院长，我不能失败。 我要让孩子们不受贫穷影响，笑着活下去。,"초대 원장으로서 실패할 수는 없어요. 아이들이 부족함 없이 웃으며 지낼 수 있고, 무럭무럭 자랄 수 있는 시간을 만들어주고 싶거든요.",,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:1640:C5IariEventALT5:description:차례차례,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,1640,C5IariEventALT5,description,차례차례,같은 2음절이 연속 반복됨,"Having lost the Demon King, the remaining demons were taken captive one after another. They have more magical power than humans, therefore they were subjected to forced labor.",魔王を失った魔族は次々に捕虜となった。彼らは人間より高い魔力量を持っている。彼らは労働力として扱われるようになった。,"失去魔王后, 剩下的魔族们也陆续被俘虏. 他们的拥有比人类更多的魔力, 因此被强迫作为劳动力.","마왕을 잃은 마족들은 차례차례 포로가 되었다. 그들은 인간보다 더 많은 마력을 가지고 있었기에, 강제로 노동에 동원되었다.",,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:1741:A10EventA1:description:지긋지긋하게,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,1741,A10EventA1,description,지긋지긋하게,같은 2음절이 연속 반복됨,"Well, I didn't have any luck, so I came to this city thinking that it would be beneficial! But the statue in the central square is broken! Noooooooo!",うぅ、私運がないから、ご利益あるかなって思ってこの都市にまで来たのに！中央広場の像が壊れているなんて！びええええん。,唉，我是个倒霉的人，所以来到这个城市，希望能得到祝福。但是中央广场上的雕像居然碎了！呜哇哇哇——,"으으, 난 운이 지긋지긋하게 없어서 가호라도 받을 수 있을까 하고 이 도시까지 찾아왔는데! 중앙 광장의 조각상이 부서져 있다니! 으아아앙.",,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:1929:A10EventR11:description:무시무시한,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,1929,A10EventR11,description,무시무시한,같은 2음절이 연속 반복됨,"The Ancient Civilization developed a frightening technology. A god, fearing this new power, tried to destroy the civilization.",旧文明とは本当に恐ろしいテクノロジーだよ。その力を恐れた神が、文明を破壊しようとする気持ちには頷ける。,古老的文明真是一种可怕的技术。 难怪上帝惧怕它的力量，不得不摧毁文明。,고대 문명은 실로 무시무시한 기술을 발전시켰지. 이 새로운 힘을 두려워한 신이 그 문명을 파괴하려 했던 것도 이해가 갈 만해.,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:1932:A10EventR14:description:크하하하하,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,1932,A10EventR14,description,크하하하하,같은 2음절이 연속 반복됨,Hahahahaha! You are really strong. This is great.,ふはははは！実に強いな。さすがだ。,哈哈哈 你真的很强 不出所料,크하하하하! 정말 강하군. 아주 마음에 들어.,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:2027:A11EventC1:description:지긋지긋하네,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,2027,A11EventC1,description,지긋지긋하네,같은 2음절이 연속 반복됨,"Hmph, what a pain. It's been weeks since the last traveler came through. Since then it's only merchants have come and I can't get any money out of them. Ugh!",はあ、やる気がおきない。数週間前に旅人が1人来たくらいか...。それ以来商人しか来なくて入市税がちょろまかせない。ぐぬぬ。,唉，我不想这么做。 几周前，只有一个旅行者来过...... 从那以后，就只有商人来了 所以我拿不到城市税了 我不能...,"하아, 지긋지긋하네. 여행자가 찾아온 지도 몇 주나 지났어. 그 뒤로는 상인들만 찾아와서 한 푼도 우려내질 못하겠단 말이지. 쯧!",,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:2077:A11EventCommonG2:description:하하하하,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,2077,A11EventCommonG2,description,하하하하,같은 2음절이 연속 반복됨,AH-HA-HA-HA! That guy has a lot of imagination and is surprisingly funny!,がっはっは！こいつ、想像力が高くて意外と面白いぞ！,哈哈哈 这家伙想象力真丰富，真让人吃惊,"하하하하! 이 녀석, 상상력이 아주 풍부한 게 의외로 재미있는걸!",,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:2083:A11EventCommonI1:description:카하하하하,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,2083,A11EventCommonI1,description,카하하하하,같은 2음절이 연속 반복됨,KYA-ha-ha-ha-ha! So funny. Those two are fighting for me.,きゃはははは。あーおかし。あの二人、私を取り合って争ってるわ。,呵哈哈哈哈！真有趣，他们两个在为我争风吃醋,"카하하하하! 너무 웃겨. 저 두 사람, 나를 차지하겠다고 싸우고 있잖아.",,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:2100:A11EventM1:description:아하하하하,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,2100,A11EventM1,description,아하하하하,같은 2음절이 연속 반복됨,Ahahahahaha! Amnesia is nothing! I am invincible!,あははははは！記憶喪失がなんのもんじゃーい！僕たちは無敵だーい！,啊哈哈哈哈哈！失忆又如何！我们是无敌的！,아하하하하! 기억상실쯤은 아무것도 아니야! 나는 무적이다!,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:2171:habitMul5_sin:description:하나하나가,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,2171,habitMul5_sin,description,하나하나가,같은 2음절이 연속 반복됨,Increase the power of habits.,習慣ひとつひとつがもつパワーを増やす。,增加习惯的力量。,습관 하나하나가 지닌 힘을 증가시킵니다.,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:2313:talkSwordsmithB:description:차근차근,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,2313,talkSwordsmithB,description,차근차근,같은 2음절이 연속 반복됨,"So, she's steadily making progress and trying to make a name for herself... Oh, I'm glad to hear she's doing so well. Once she sets a goal, she just heads straight toward it. I'm so proud of her.",着実に実績を得て、有名になろうとしているんだね...。ああ、元気そうなら良かったよ。目標を決めたら真直ぐ進むところは変わらないなぁ。自慢の娘だよ。,她正在稳步取得成果，正准备扬名呢... 啊，只要她有恒心，一切都会顺利的。她是我的骄傲。,"그렇군요, 차근차근 성과를 쌓으며 이름을 알리려 하고 있군요... 오, 그렇게 잘 지내고 있다니 기쁩니다. 목표를 정하면 곧장 그 길로 향하는 건 여전하네요. 정말 자랑스러운 제 딸이에요.",,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:2349:A12TalkTamer:description:다니다니,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,2349,A12TalkTamer,description,다니다니,같은 2음절이 연속 반복됨,"You are also a tamer, aren't you? I envy you for having so many friends! Oh? A summoner? That's a profession similar to tamer?",あなたもテイマーさんですね！たくさんのお仲間を連れていて羨ましいです！ん？召喚士？なんですかそれ、テイマーの親戚みたいな職業ですか？,你也是驯兽师吧？ 我很羡慕你，因为你有这么多朋友！ 驯兽师？ 驯兽师？ 那是什么，一种类似于驯兽师亲戚的职业？,"당신도 조련사이시군요? 동료를 그렇게 많이 데리고 다니다니 부러워요! 어? 소환사라고요? 그건 또 뭐죠, 조련사의 친척 같은 직업인가요?",,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:2499:A12TalkCheerfulMerchant:description:우후하하하하,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,2499,A12TalkCheerfulMerchant,description,우후하하하하,같은 2음절이 연속 반복됨,"It's fairly common...in this village, but in any other city, it would be priceless! It'll sell like crazy, it'll explode! Woo-hoo-HA-HA-HA!",この里では一般的だそうだが、他の街では貴重だぞ！...売れる、爆売れ間違いなし！ウハウハウッハハハー！！,热石...在这个村子里很常见，但是在别的地方，它会是无价之宝！一定会被一抢而空，卖得无比火爆！呜呼~哈！哈！哈！,"이 마을에서는 꽤 흔하지만... 다른 도시에 가져가면 그야말로 값을 매길 수 없을걸! 엄청나게 팔려나갈 거야, 대박이 터질 거라고! 우후하하하하!",,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:2512:A12TalkClassyLady:description:어머어머어머,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,2512,A12TalkClassyLady,description,어머어머어머,같은 2음절이 연속 반복됨,"Well, well, well! So delicious! And all you have to do is press it in your hands...it's wonderful!",まぁまぁまぁ！なんて美味しいのかしら！これが握るだけでできますのね！素敵ですわ...！,哎呀，真美味！只要握在手里就味道绝佳！真是太棒了...！,어머어머어머! 어쩜 이렇게 맛있을 수가! 이걸 그냥 손으로 쥐기만 해서 만든다고요? 정말 멋져요...!,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:2667:C6TalkSpearmanB2:description:하하하하하,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,2667,C6TalkSpearmanB2,description,하하하하하,같은 2음절이 연속 반복됨,HA HA HA HA HA! I didn't know you already had that kind of power; it's more than I hoped for!,ハハハハハ！もうそんな力を手にしていたか、期待以上だ！,哈哈，哈哈！我没想到你竟然已经拥有这种能力！,"하하하하하! 벌써 그런 힘을 손에 넣었을 줄이야, 기대 이상인데!",,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:2856:A13Chore_P3:description:이건,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,2856,A13Chore_P3,description,이건,같은 단어가 공백을 두고 중복됨,I respect Mr. Franz and I think he's a fine man. But that doesn't matter.,フランツさんのことは尊敬してるし立派な方だと思う。だがそれとこれとは話が違うんだ。,我真心尊敬弗朗茨先生，也觉得他是个了不起的人。但那和这件事是两码事。,프란츠 씨는 존경하고 멋진 분이라고 생각해. 하지만 그건 그거고 이건 이건 엄연히 다른 문제지.,,"관용적 반복, 감탄, 강조, 화자 특성 표현으로 쓰인 자연스러운 반복이다."
+translation/Translation_Upgrade_Action_Name.csv:2867:A13Chore_P4:description:차례차례,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,2867,A13Chore_P4,description,차례차례,같은 2음절이 연속 반복됨,"The Commander was right after all! The Commander used his experience as a knight to produce results one after another, and finally he became the representative of the practical magic group.",やっぱり団長は正しかった！団長は騎士としての経験を活かして次々と成果を出していって、遂に実用魔法派でも代表者になっちまった。,团长果然是正确的！团长利用他作为骑士的经验，接连不断地做出成果，最终竟然还成为了实用魔法派的代表人。,"역시 단장님의 선택이 맞았어! 단장님은 기사 시절의 경험을 살려 차례차례 성과를 내시더니, 결국 실용마법파의 대표 자리까지 오르셨지.",,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:2986:A13Competition_T3:description:B랭크,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,2986,A13Competition_T3,description,B랭크,한국어 단어 안에 다른 문자 체계가 섞임,"The result is... Rank ""B""! That's great for Practical Magic school, the result is seamless and stable!",結果は...「Bランク」です！さすがは実用魔法派、隙のない安定した結果です！,结果是……“B级”！不愧是实用魔法派，这结果真是完美且稳健！,결과는... 「B랭크」입니다! 과연 실용마법파답게 틈 없는 안정적인 결과네요!,,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:2992:A13Competition_T5:description:B랭크,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,2992,A13Competition_T5,description,B랭크,한국어 단어 안에 다른 문자 체계가 섞임,"Rank ""B."" Although it does not directly affect the improvement of our defenses, it seems that the Sacred Scales gave it a high rating!",「Bランク」です！防衛力の向上に直接は影響しませんが、聖なる秤は高い評価をしたようです！,是“B级”！虽然对防御力的提升没有直接影响，但圣洁天秤似乎给出了很高的评价！,"「B랭크」입니다! 방위력 향상에 직접적인 영향은 없지만, 성스러운 저울은 높게 평가해 준 모양입니다!",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:2993:A13Competition_T5:description:B랭크였는데,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,2993,A13Competition_T5,description,B랭크였는데,한국어 단어 안에 다른 문자 체계가 섞임,"The next announcement is for the magical theory school! We have been ranked ""B"" so far, but what will happen to this one? Now, Mr. Wisegrove, please!",次の発表は、魔法理論派です！今までBランクが続いていますが、こちらはどうなることでしょう。では、ワイズグローブ様、お願いします！,接下来发表的是，魔法理论派！目前都是B级，不知道这一次会是怎样的结果呢。那么，维斯格罗夫先生，有请！,"다음 발표는 마법 이론파입니다! 지금까지 계속 B랭크였는데, 이번에는 어떤 결과를 받게 될까요? 자, 와이즈그로브님, 부탁드립니다!",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:2998:A13Competition_T7:description:S랭크,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,2998,A13Competition_T7,description,S랭크,한국어 단어 안에 다른 문자 체계가 섞임,"The result is... ""S"" Rank! This is truly a surprising result! Have you ever seen such an announcement before?",結果は... 「Sランク」です！これは本当に驚きの結果です！こんな発表、今まで見たことがありますか？,结果……是S级！我的天，竟然能评出这样的结果！你们之前见过吗？,"결과는… 'S랭크'입니다! 이야, 정말 놀라운 결과네요! 이런 발표, 지금까지 본 적 있으신가요?",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:2999:A13Competition_T7:description:S랭크라는,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,2999,A13Competition_T7,description,S랭크라는,한국어 단어 안에 다른 문자 체계가 섞임,"It is said that there are still some things we don't know about the Sacred Scale, but there is such a thing as an ""S"" rank?",聖なる秤についてはまだ分からないこともあるとされていますが、Sランクなんて存在するんですね。,关于圣洁天秤，虽然还有许多未解之谜，但没想到竟然真的存在S级。,"성스러운 저울에 대해서는 아직 밝혀지지 않은 부분도 많다고 하는데, S랭크라는 것도 실제로 존재하군요.",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3021:A13Competition_T15:description:S등급이며,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3021,A13Competition_T15,description,S등급이며,한국어 단어 안에 다른 문자 체계가 섞임,"The ""Elemental Wand"" of the Magical Theory School! All schools had great results, but this is the first time in history that it has been ranked S. It is a perfection that lives up to its rank, making it the number one!",魔法理論派の「エレメンタルワンド」です！どの派閥も素晴らしい成果だったのですが、史上初のＳランクであることと、そのランクに恥じぬ完成度で見事一番となりました！,魔法理论派的“元素魔杖”！虽然每个学派都取得了杰出的成果，但它凭借着史上首个S级，以及与其等级相符的完成度，最终获得了第一名！,"마법 이론파의 ""원소의 지팡이""입니다! 모든 학파가 훌륭한 성과를 거두었지만, 역사상 최초의 S등급이며 그 등급에 걸맞은 완성도로 당당히 1위를 차지했습니다!",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3029:A13Competition_P3:description:B등급,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3029,A13Competition_P3,description,B등급,한국어 단어 안에 다른 문자 체계가 섞임,"The result... Rank ""B"". The Sacred Scales rated the Elemental Wand as B rank! I look forward to a future where even I can freely manipulate attribute magic!",結果は... 「Bランク」です！聖なる秤はエレメンタルワンドをBランクと評価しました！私でも属性魔法を自由に操れるような未来を楽しみにしています！,结果是……“B级”！圣洁天秤将元素魔杖评定为B级！我非常期待未来，连像我这样的人，也能随心所欲地使用属性魔法！,"결과는... ""B등급""입니다! 성스러운 저울은 원소의 지팡이를 B등급으로 평가했습니다! 저 같은 사람도 속성 마법을 자유롭게 부릴 수 있는 미래를 기대해 봅니다!",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3029:A13Competition_P3:description:B등급으로,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3029,A13Competition_P3,description,B등급으로,한국어 단어 안에 다른 문자 체계가 섞임,"The result... Rank ""B"". The Sacred Scales rated the Elemental Wand as B rank! I look forward to a future where even I can freely manipulate attribute magic!",結果は... 「Bランク」です！聖なる秤はエレメンタルワンドをBランクと評価しました！私でも属性魔法を自由に操れるような未来を楽しみにしています！,结果是……“B级”！圣洁天秤将元素魔杖评定为B级！我非常期待未来，连像我这样的人，也能随心所欲地使用属性魔法！,"결과는... ""B등급""입니다! 성스러운 저울은 원소의 지팡이를 B등급으로 평가했습니다! 저 같은 사람도 속성 마법을 자유롭게 부릴 수 있는 미래를 기대해 봅니다!",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3032:A13Competition_P4:description:OOPArt의,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3032,A13Competition_P4,description,OOPArt의,한국어 단어 안에 다른 문자 체계가 섞임,"We used the power of OOPArts found in the ruins to create it. I am more interested in understanding its nature, but that is a subject for the future.",作成には遺跡から見つかったオーパーツの力を利用しているのよ。私としてはその性質の解明にこそ興味があるけれど、それは今後の課題とするわ。,在制作时，我们利用了从遗迹中发现的异宝的力量。就我个人而言，我对解开它的性质之谜更感兴趣，不过那将是今后的课题。,"유적에서 발견된 OOPArt의 힘을 빌려 만들었지. 개인적으로는 그 성질을 파헤치는 데 더 관심이 가지만, 그건 앞으로의 과제로 남겨두겠어.",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3035:A13Competition_P5:description:B등급,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3035,A13Competition_P5,description,B등급,한국어 단어 안에 다른 문자 체계가 섞임,"Rank ""B."" Although it does not directly affect the improvement of our defenses, it seems that the Sacred Scales gave it a high rating!",「Bランク」です！防衛力の向上に直接は影響しませんが、聖なる秤は高い評価をしたようです！,是“B级”！虽然对防御力的提升没有直接影响，但圣洁天秤似乎给出了很高的评价！,"""B등급""입니다! 방위력 향상에 직접적인 영향은 주지 않지만, 성스러운 저울이 높게 평가해 준 모양입니다!",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3036:A13Competition_P5:description:B등급이었는데,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3036,A13Competition_P5,description,B등급이었는데,한국어 단어 안에 다른 문자 체계가 섞임,"The next announcement is for the Practical Magic School! We have been ranked B so far, but let's see what will happen here. So, Mr. Franz, please!",次の発表は、実用魔法派です！今までBランクが続いていますが、こちらはどうなることでしょう。では、フランツ様、お願いします！,下一个发表的是实用魔法派！到目前为止，一直都是B级，不知道这个会如何呢。那么，弗朗茨先生，有请！,"다음 발표는 실용 마법파입니다! 지금까지 계속 B등급이었는데, 과연 여기서는 어떻게 될지. 그럼 프란츠 님, 부탁드립니다!",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3041:A13Competition_P7:description:S등급,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3041,A13Competition_P7,description,S등급,한국어 단어 안에 다른 문자 체계가 섞임,"The result is... ""S"" Rank! This is truly a surprising result! Have you ever seen such an announcement before?",結果は... 「Sランク」です！これは本当に驚きの結果です！こんな発表、今まで見たことがありますか？,结果……是S级！我的天，竟然能评出这样的结果！你们之前见过吗？,"결과는... ""S등급""입니다! 정말 놀라운 결과가 아닐 수 없습니다! 이런 발표를 보신 적이 있으신가요?",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3042:A13Competition_P7:description:S등급이란,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3042,A13Competition_P7,description,S등급이란,한국어 단어 안에 다른 문자 체계가 섞임,"It is said that there are still some things we don't know about the Sacred Scale, but there is such a thing as an ""S"" rank?",聖なる秤についてはまだ分からないこともあるとされていますが、Sランクなんて存在するんですね。,关于圣洁天秤，虽然还有许多未解之谜，但没想到竟然真的存在S级。,"성스러운 저울에 대해서는 아직 밝혀지지 않은 점도 많다고 하지만, S등급이란 게 정말 존재했군요.",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3053:A13Competition_P9:description:이런,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,3053,A13Competition_P9,description,이런,같은 단어가 공백을 두고 중복됨,"Well, well... It's too big to be measured on a sacred scale, but... What you are saying sounds decent. How about this?",これはこれは... 大きすぎて聖なる秤では測れないですが... 言っていることはまともに聞こえます。これはいかがしましょうか？,哦哦……这玩意儿太大了，圣洁天秤根本没法测量……不过，你说的听起来倒也像模像样的。这该如何是好呢？,이런 이런... 너무 커서 신성한 저울로도 측정할 수 없지만... 하시는 말씀은 제법 그럴듯하군요. 이건 어떻게 해야 할까요?,,"관용적 반복, 감탄, 강조, 화자 특성 표현으로 쓰인 자연스러운 반복이다."
+translation/Translation_Upgrade_Action_Name.csv:3064:A13Competition_P15:description:S랭크라는,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3064,A13Competition_P15,description,S랭크라는,한국어 단어 안에 다른 문자 체계가 섞임,"This is the ""Anti-Magic Wand"" of the Practical Magic school! All schools had great results, but this is the first time in history that it has been ranked S. It is a perfection that lives up to its rank, making it the number one!",実用魔法派の「アンチマジック・ワンド」です！どの派閥も素晴らしい成果だったのですが、史上初のＳランクであることと、そのランクに恥じぬ完成度で見事一番となりました！,实用魔法派的“反魔法魔杖”！虽然每个学派都有不错的成果，但它是有史以来第一次出现的S级。它的完成度配得上这个等级，是名副其实的第一名！,"실용마법파의 ""반마법 완드""입니다! 모든 파벌의 성과가 훌륭했지만, 사상 최초의 S랭크라는 점과 그에 걸맞은 완성도로 당당히 1위를 차지했습니다!",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3072:A13Competition_C3:description:B등급,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3072,A13Competition_C3,description,B등급,한국어 단어 안에 다른 문자 체계가 섞임,"The result is... ""B"" rank! The Sacred Scale rated the Elemental Wand as ""B"" rank! I look forward to a future where even I can freely manipulate attribute magic!",結果は... 「Bランク」です！聖なる秤はエレメンタルワンドをBランクと評価しました！私でも属性魔法を自由に操れるような未来を楽しみにしています！,结果是……“B级”！圣洁天秤将元素魔杖评定为B级！我非常期待未来，连像我这样的人，也能随心所欲地使用属性魔法！,결과는... 'B등급'입니다! 성스러운 저울이 엘리멘탈 완드를 B등급으로 평가했습니다! 저 같은 사람도 속성 마법을 자유롭게 다룰 수 있는 미래가 기대되네요!,,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3072:A13Competition_C3:description:B등급으로,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3072,A13Competition_C3,description,B등급으로,한국어 단어 안에 다른 문자 체계가 섞임,"The result is... ""B"" rank! The Sacred Scale rated the Elemental Wand as ""B"" rank! I look forward to a future where even I can freely manipulate attribute magic!",結果は... 「Bランク」です！聖なる秤はエレメンタルワンドをBランクと評価しました！私でも属性魔法を自由に操れるような未来を楽しみにしています！,结果是……“B级”！圣洁天秤将元素魔杖评定为B级！我非常期待未来，连像我这样的人，也能随心所欲地使用属性魔法！,결과는... 'B등급'입니다! 성스러운 저울이 엘리멘탈 완드를 B등급으로 평가했습니다! 저 같은 사람도 속성 마법을 자유롭게 다룰 수 있는 미래가 기대되네요!,,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3078:A13Competition_C5:description:B등급,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3078,A13Competition_C5,description,B등급,한국어 단어 안에 다른 문자 체계가 섞임,"The result is... Rank ""B""! That's great for Practical Magic school, the result is seamless and stable!",結果は...「Bランク」です！さすがは実用魔法派、隙のない安定した結果です！,结果是……“B级”！不愧是实用魔法派，这结果真是完美且稳健！,결과는... 'B등급'입니다! 역시 실용 마법파답게 빈틈없고 안정적인 결과네요!,,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3084:A13Competition_C7:description:S등급,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3084,A13Competition_C7,description,S등급,한국어 단어 안에 다른 문자 체계가 섞임,"The result is... ""S"" Rank! This is truly a surprising result! Have you ever seen such an announcement before?",結果は... 「Sランク」です！これは本当に驚きの結果です！こんな発表、今まで見たことがありますか？,结果……是S级！我的天，竟然能评出这样的结果！你们之前见过吗？,결과는... 'S등급'입니다! 정말 놀라운 결과네요! 이런 발표를 보신 적이 있으신가요?,,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3085:A13Competition_C7:description:S등급이란,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3085,A13Competition_C7,description,S등급이란,한국어 단어 안에 다른 문자 체계가 섞임,"It is said that there are still some things we don't know about the Sacred Scale, but there is such a thing as an ""S"" rank?",聖なる秤についてはまだ分からないこともあるとされていますが、Sランクなんて存在するんですね。,关于圣洁天秤，虽然还有许多未解之谜，但没想到竟然真的存在S级。,"성스러운 저울에 대해서는 아직 밝혀지지 않은 점도 많다고 하지만, S등급이란 것도 존재하군요.",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3107:A13Competition_C15:description:S등급이라는,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3107,A13Competition_C15,description,S등급이라는,한국어 단어 안에 다른 문자 체계가 섞임,"It is the ""Harvest Wand"" of the Classical Magic School! All schools had great results, but this is the first time in history that it has been ranked S. It is a perfection that lives up to its rank, making it the number one!",古典魔法派の「豊穣の杖」です！どの派閥も素晴らしい成果だったのですが、史上初のＳランクであることと、そのランクに恥じぬ完成度で見事一番となりました！,"古典魔法派的""丰收魔杖""！虽然每个学派都有不错的成果，但它是有史以来第一次出现的S级。它的完成度配得上这个等级，是名副其实的第一名！","바로 고전마법학파의 '풍요의 지팡이'입니다! 모든 학파가 훌륭한 성과를 거두었지만, 역사상 최초의 S등급이라는 점과 그에 걸맞은 완성도로 당당히 1위를 차지했습니다!",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3123:A13Competition_GA3:description:B랭크,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3123,A13Competition_GA3,description,B랭크,한국어 단어 안에 다른 문자 체계가 섞임,"The result is... ""B"" rank! The Sacred Scale rated the Elemental Wand as B rank! I look forward to a future where even I can freely manipulate attribute magic!",結果は... 「Bランク」です！聖なる秤はエレメンタルワンドをBランクと評価しました！私でも属性魔法を自由に操れるような未来を楽しみにしています！,结果是...「B级」！ 神圣的秤将属性魔杖评分为B级！期待着未来，我也能像这样自由地操纵属性魔法！,결과는... 「B랭크」입니다! 성스러운 저울은 엘리멘탈 완드를 B랭크로 평가했습니다! 저라도 속성 마법을 자유롭게 다룰 수 있는 미래를 기대해 봅니다!,,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3123:A13Competition_GA3:description:B랭크로,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3123,A13Competition_GA3,description,B랭크로,한국어 단어 안에 다른 문자 체계가 섞임,"The result is... ""B"" rank! The Sacred Scale rated the Elemental Wand as B rank! I look forward to a future where even I can freely manipulate attribute magic!",結果は... 「Bランク」です！聖なる秤はエレメンタルワンドをBランクと評価しました！私でも属性魔法を自由に操れるような未来を楽しみにしています！,结果是...「B级」！ 神圣的秤将属性魔杖评分为B级！期待着未来，我也能像这样自由地操纵属性魔法！,결과는... 「B랭크」입니다! 성스러운 저울은 엘리멘탈 완드를 B랭크로 평가했습니다! 저라도 속성 마법을 자유롭게 다룰 수 있는 미래를 기대해 봅니다!,,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3129:A13Competition_GA5:description:B랭크,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3129,A13Competition_GA5,description,B랭크,한국어 단어 안에 다른 문자 체계가 섞임,"The result is... Rank ""B""! That's great for Practical Magic school, the result is seamless and stable!",結果は...「Bランク」です！さすがは実用魔法派、隙のない安定した結果です！,结果是……“B级”！不愧是实用魔法派，这结果真是完美且稳健！,결과는... 「B랭크」입니다! 역시 실용 마법파답게 흠 잡을 데 없이 안정적인 결과네요!,,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3135:A13Competition_GA7:description:B랭크,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3135,A13Competition_GA7,description,B랭크,한국어 단어 안에 다른 문자 체계가 섞임,"Rank ""B."" Although it does not directly affect the improvement of our defenses, it seems that the Sacred Scales gave us a high rating!",「Bランク」です！防衛力の向上に直接は影響しませんが、聖なる秤は高い評価をしたようです！,排名 'B'！'BRAKK' ！它并不直接影响我们的防御，但是看这排名！,"「B랭크」입니다! 방위력 향상에 직접적인 영향은 주지 않지만, 성스러운 저울이 높게 평가해 준 모양입니다!",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3136:A13Competition_GA7:description:B랭크인,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3136,A13Competition_GA7,description,B랭크인,한국어 단어 안에 다른 문자 체계가 섞임,"We now have the results for the three major schools! All are ranked B, so the results will be in the hands of the jury!",これで三大派閥の結果が出そろいました！すべてBランクということで、結果は審査員の手に委ねられるでしょう！,现在，三大门派的结果已经出来了！全都是B等级，所以结果将交到评审团手中！,"이로써 3대 파벌의 결과가 모두 나왔습니다! 전부 B랭크인 만큼, 최종 결과는 심사위원들의 손에 맡겨지겠네요!",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3178:A13Competition_GB3:description:A랭크,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3178,A13Competition_GB3,description,A랭크,한국어 단어 안에 다른 문자 체계가 섞임,"The result is... An ""A"" grade! This is amazing! There have been only a few examples of A-ranks recorded in the past Arcana Forum!",結果は... 「Aランク」です！これはすごい！過去のアルカナフォーラムでもAランクを記録した例は数少ないそうです！,结果是：A级！这真是令人惊讶！过去奥术论坛上记录的A级寥寥无几！,결과는... 「A랭크」입니다! 대단하네요! 과거의 아르카나 포럼에서도 A랭크를 기록한 예는 드물다고 합니다!,,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3178:A13Competition_GB3:description:A랭크를,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3178,A13Competition_GB3,description,A랭크를,한국어 단어 안에 다른 문자 체계가 섞임,"The result is... An ""A"" grade! This is amazing! There have been only a few examples of A-ranks recorded in the past Arcana Forum!",結果は... 「Aランク」です！これはすごい！過去のアルカナフォーラムでもAランクを記録した例は数少ないそうです！,结果是：A级！这真是令人惊讶！过去奥术论坛上记录的A级寥寥无几！,결과는... 「A랭크」입니다! 대단하네요! 과거의 아르카나 포럼에서도 A랭크를 기록한 예는 드물다고 합니다!,,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3184:A13Competition_GB5:description:A랭크,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3184,A13Competition_GB5,description,A랭크,한국어 단어 안에 다른 문자 체계가 섞임,"The result is...""A"" rank! Two A's in a row, something is different about this Arcana Forum!",結果は...「Aランク」です！2連続でAランクとは、今回のアルカナフォーラムは何かが違うぞ！？,结果是...A级！ 两个连续的A级！这届奥术论坛是什么情况！？,"결과는... 「A랭크」입니다! 2연속 A랭크라니, 이번 아르카나 포럼은 뭔가 달라도 다르군요!?",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3184:A13Competition_GB5:description:A랭크라니,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3184,A13Competition_GB5,description,A랭크라니,한국어 단어 안에 다른 문자 체계가 섞임,"The result is...""A"" rank! Two A's in a row, something is different about this Arcana Forum!",結果は...「Aランク」です！2連続でAランクとは、今回のアルカナフォーラムは何かが違うぞ！？,结果是...A级！ 两个连续的A级！这届奥术论坛是什么情况！？,"결과는... 「A랭크」입니다! 2연속 A랭크라니, 이번 아르카나 포럼은 뭔가 달라도 다르군요!?",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3190:A13Competition_GB7:description:A랭크,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3190,A13Competition_GB7,description,A랭크,한국어 단어 안에 다른 문자 체계가 섞임,"Another ""A"" rank! It is clear from the perfection of the wand that the sacred scales have not been broken!",またもや「Aランク」です！聖なる秤が壊れてしまったわけではないことは、杖の完成度を見れば明らかです！,又一个“A级”！绝对不是圣洁天秤出了问题，这根魔杖就是如此完美！,또다시 「A랭크」입니다! 성스러운 저울이 고장 난 게 아니라는 건 지팡이의 완성도를 보면 명백합니다!,,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3191:A13Competition_GB7:description:A랭크라는,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3191,A13Competition_GB7,description,A랭크라는,한국어 단어 안에 다른 문자 체계가 섞임,"We now have the results for the three major schools! The results will be in the hands of the judges, as all schools are ranked A, which is astounding!",これで三大派閥の結果が出そろいました！驚愕の全派閥Aランクということで、結果は審査員の手に委ねられるでしょう！,现在，三大派系的结果已经出来了！令人震惊的是，所有派系的成果都获得了A级评价！,"이로써 세 파벌의 결과가 모두 나왔습니다! 놀랍게도 전 파벌 A랭크라는 경이로운 결과가 되어, 최종 판단은 심사위원들의 손에 맡겨지겠군요!",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3230:A13ThankYou_P:description:S랭크라는,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3230,A13ThankYou_P,description,S랭크라는,한국어 단어 안에 다른 문자 체계가 섞임,"Thank you very much for your cooperation with our school of practical magic. Thanks to your help, we were able to obtain an S rank, which is a wonderful result.",この度は、私達実用魔法派の協力をしてくださり大変ありがとうございました。おかげでSランクという、素晴らしい結果も得ることができました。,非常感谢您与我们实用魔法派的合作。多亏了您的帮助，我们才能获得S等级。非常美妙的结果。,이번에 저희 실용 마법파에 협력해 주셔서 정말 감사합니다. 덕분에 S랭크라는 멋진 결과를 얻을 수 있었습니다.,,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3330:A13_EvilWitch:description:아하하하하,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,3330,A13_EvilWitch,description,아하하하하,같은 2음절이 연속 반복됨,"Ahaha haaa! I wish you could see your face right now. That never gets old... but I'm serious! The small, humble blueberry can be so much more in the hands of a skilled witch.",ひゃっひゃっひゃ！その顔が見たかったのさ！飽きないね...こうでないとね！小さくて地味なブルーベリーも、熟練の魔女の手にかかればこうなるのさ。,哈哈哈哈哈！真想让你看看你现在的脸！这永远不会过时...但是，我可是认真的！这小小的， humble blueberry，到了熟练的魔女手里，就能变成无尽的财富。,아하하하하! 지금 네 표정을 볼 수 있어야 하는데. 이 반응은 언제 봐도 질리지가 않단 말이지... 하지만 진담이야! 작고 소박한 블루베리도 숙련된 마녀의 손길을 거치면 엄청난 것이 될 수 있거든.,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:3376:A13_ClumsyWoman:description:정말,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,3376,A13_ClumsyWoman,description,정말,같은 단어가 공백을 두고 중복됨,For real this time! Scram! ..... and thank you so very much!,今回は本当の本当よ！どこかへ行って頂戴！...本当にありがとうね。,这次真的是真的！你快走吧！还有，真的谢谢你！,이번엔 정말 진심이야! 당장 꺼져! ……그리고 정말 정말 고마웠어!,,"관용적 반복, 감탄, 강조, 화자 특성 표현으로 쓰인 자연스러운 반복이다."
+translation/Translation_Upgrade_Action_Name.csv:3419:walkHiddenAlley:description:뚜벅뚜벅,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,3419,walkHiddenAlley,description,뚜벅뚜벅,같은 2음절이 연속 반복됨,"Following the old man deeper into the alley, there is no sight of him, but his footsteps still march on.",老人の後を追って路地の奥へ進むと、老人の姿は見えないが、足音はまだ続いている。,跟着老人向巷子深处走去，虽然没有看到他的身影，但他的脚步声仍在回响。,"노인을 따라 골목 안쪽으로 더 들어가 보았지만 모습은 보이지 않고, 여전히 그의 발소리만이 뚜벅뚜벅 이어지고 있다.",,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:3591:A14_Cooking_Spring:name:폭신폭신,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,3591,A14_Cooking_Spring,name,폭신폭신,같은 2음절이 연속 반복됨,Spring Bread Festival,春のふんわり祭り,春季面包节,봄날의 폭신폭신 축제,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:3623:A14EvilWitch1B:description:그래,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,3623,A14EvilWitch1B,description,그래,같은 단어가 공백을 두고 중복됨,"Alright, alright, you’ve got it.",よしよし、わかってるね。,好了，好了，你学会了,"그래 그래, 말귀를 잘 알아듣네.",,"관용적 반복, 감탄, 강조, 화자 특성 표현으로 쓰인 자연스러운 반복이다."
+translation/Translation_Upgrade_Action_Name.csv:3657:A14MagicCookingBook_2:description:・재료와의,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3657,A14MagicCookingBook_2,description,・재료와의,한국어 단어 안에 다른 문자 체계가 섞임,"・Resonance with Ingredients
+Magic must always align with the inherent qualities of the ingredient. For example, ""Sweet Magic"" is suitable for strawberries, but ""Power Magic"" is never a good match. Listen closely to the unspoken voice of the ingredients.","・素材との共鳴
+魔力は必ずや素材本来の性質に寄り添うべし。例えば、イチゴには「甘美の魔法」が適するが、「力の魔法」は決して相性よろしくない。素材の声なき声に耳を傾けよ。","・与材料共鸣
+魔力必须始终顺应食材的内在性质。例如，“甜蜜魔法”适合草莓，但“强力魔法”就相性不佳。请仔细聆听无声的食材之音。","・재료와의 공명
+마력은 반드시 재료 본연의 성질과 조화를 이루어야 한다. 예를 들어 딸기에는 '달콤함의 마법'이 적합하지만, '힘의 마법'은 결코 어울리지 않는다. 재료의 소리 없는 목소리에 귀를 기울여라.",,목록 기호와 항목 표기이며 문맥상 자연스러운 정리 표기다.
+translation/Translation_Upgrade_Action_Name.csv:3658:A14MagicCookingBook_2:description:・마력,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3658,A14MagicCookingBook_2,description,・마력,한국어 단어 안에 다른 문자 체계가 섞임,"・Limits of Magic Infusion
+Each ingredient has a ""Magic Resistance Value,"" and exceeding this limit can cause the magic to run wild, potentially altering the ingredient beyond recognition.","・魔力注入の限度
+食材にはそれぞれ「魔力耐性値」が存在し、それを超える魔力が注入された場合、魔力は暴走を始め、食材は本来の姿を失う恐れあり。","・魔力注入的限制
+每种材料都有一个“魔力耐性值”，超过这个限制就会导致魔力暴走，有可能使材料发生面目全非的改变。","・마력 주입의 한계
+각 재료에는 '마력 저항값'이 존재하며, 이 한계를 넘어서는 마력이 주입되면 마력이 폭주하여 재료가 원형을 알아볼 수 없을 정도로 변형될 수 있다.",,목록 기호와 항목 표기이며 문맥상 자연스러운 정리 표기다.
+translation/Translation_Upgrade_Action_Name.csv:3661:A14MagicCookingBook_3:description:・예상치,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3661,A14MagicCookingBook_3,description,・예상치,한국어 단어 안에 다른 문자 체계가 섞임,"Light
+・Abnormal brilliance of ingredients
+・Unexpected changes in taste
+・Temporary floating phenomena","軽度
+・食材の異常な輝き
+・予期せぬ味の変化
+・一時的な浮遊現象","轻度
+・食材的异常发光
+・味道的意外变化
+・暂时的漂浮现象","경도
+・재료의 비정상적인 발광
+・예상치 못한 맛의 변화
+・일시적인 부유 현상",,목록 기호와 항목 표기이며 문맥상 자연스러운 정리 표기다.
+translation/Translation_Upgrade_Action_Name.csv:3661:A14MagicCookingBook_3:description:・일시적인,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3661,A14MagicCookingBook_3,description,・일시적인,한국어 단어 안에 다른 문자 체계가 섞임,"Light
+・Abnormal brilliance of ingredients
+・Unexpected changes in taste
+・Temporary floating phenomena","軽度
+・食材の異常な輝き
+・予期せぬ味の変化
+・一時的な浮遊現象","轻度
+・食材的异常发光
+・味道的意外变化
+・暂时的漂浮现象","경도
+・재료의 비정상적인 발광
+・예상치 못한 맛의 변화
+・일시적인 부유 현상",,목록 기호와 항목 표기이며 문맥상 자연스러운 정리 표기다.
+translation/Translation_Upgrade_Action_Name.csv:3661:A14MagicCookingBook_3:description:・재료의,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3661,A14MagicCookingBook_3,description,・재료의,한국어 단어 안에 다른 문자 체계가 섞임,"Light
+・Abnormal brilliance of ingredients
+・Unexpected changes in taste
+・Temporary floating phenomena","軽度
+・食材の異常な輝き
+・予期せぬ味の変化
+・一時的な浮遊現象","轻度
+・食材的异常发光
+・味道的意外变化
+・暂时的漂浮现象","경도
+・재료의 비정상적인 발광
+・예상치 못한 맛의 변화
+・일시적인 부유 현상",,목록 기호와 항목 표기이며 문맥상 자연스러운 정리 표기다.
+translation/Translation_Upgrade_Action_Name.csv:3662:A14MagicCookingBook_3:description:・섭취자의,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3662,A14MagicCookingBook_3,description,・섭취자의,한국어 단어 안에 다른 문자 체계가 섞임,"Moderate
+・Self-replication of ingredients
+・Temporary discoloration of the consumer's body
+・Uncontrollable hunger","中度
+・食材の自己増殖
+・摂取者の体の一時的な変色
+・制御不能な食欲の発生","中度
+・食材产生自我增殖
+・食者暂时身体变色
+・难以控制的饥饿感","중도
+・재료의 자체 증식
+・섭취자의 신체 일시 변색
+・제어할 수 없는 식욕 발생",,목록 기호와 항목 표기이며 문맥상 자연스러운 정리 표기다.
+translation/Translation_Upgrade_Action_Name.csv:3662:A14MagicCookingBook_3:description:・재료의,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3662,A14MagicCookingBook_3,description,・재료의,한국어 단어 안에 다른 문자 체계가 섞임,"Moderate
+・Self-replication of ingredients
+・Temporary discoloration of the consumer's body
+・Uncontrollable hunger","中度
+・食材の自己増殖
+・摂取者の体の一時的な変色
+・制御不能な食欲の発生","中度
+・食材产生自我增殖
+・食者暂时身体变色
+・难以控制的饥饿感","중도
+・재료의 자체 증식
+・섭취자의 신체 일시 변색
+・제어할 수 없는 식욕 발생",,목록 기호와 항목 표기이며 문맥상 자연스러운 정리 표기다.
+translation/Translation_Upgrade_Action_Name.csv:3662:A14MagicCookingBook_3:description:・제어할,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3662,A14MagicCookingBook_3,description,・제어할,한국어 단어 안에 다른 문자 체계가 섞임,"Moderate
+・Self-replication of ingredients
+・Temporary discoloration of the consumer's body
+・Uncontrollable hunger","中度
+・食材の自己増殖
+・摂取者の体の一時的な変色
+・制御不能な食欲の発生","中度
+・食材产生自我增殖
+・食者暂时身体变色
+・难以控制的饥饿感","중도
+・재료의 자체 증식
+・섭취자의 신체 일시 변색
+・제어할 수 없는 식욕 발생",,목록 기호와 항목 표기이며 문맥상 자연스러운 정리 표기다.
+translation/Translation_Upgrade_Action_Name.csv:3663:A14MagicCookingBook_3:description:・섭취자의,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3663,A14MagicCookingBook_3,description,・섭취자의,한국어 단어 안에 다른 문자 체계가 섞임,"Severe
+・Sudden changes in the consumer's personality
+・Persistent unwanted magical effects","重度
+・摂取者の性格の急激な変化
+・望まぬ魔法効果の永続化","重度
+・消费者的性格急剧变化
+・永久的负面的魔法效果","중증
+・섭취자의 성격 급변
+・원치 않는 마법 효과의 영구화",,목록 기호와 항목 표기이며 문맥상 자연스러운 정리 표기다.
+translation/Translation_Upgrade_Action_Name.csv:3663:A14MagicCookingBook_3:description:・원치,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3663,A14MagicCookingBook_3,description,・원치,한국어 단어 안에 다른 문자 체계가 섞임,"Severe
+・Sudden changes in the consumer's personality
+・Persistent unwanted magical effects","重度
+・摂取者の性格の急激な変化
+・望まぬ魔法効果の永続化","重度
+・消费者的性格急剧变化
+・永久的负面的魔法效果","중증
+・섭취자의 성격 급변
+・원치 않는 마법 효과의 영구화",,목록 기호와 항목 표기이며 문맥상 자연스러운 정리 표기다.
+translation/Translation_Upgrade_Action_Name.csv:3665:A14MagicCookingBook_4:description:・생명의,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3665,A14MagicCookingBook_4,description,・생명의,한국어 단어 안에 다른 문자 체계가 섞임,"・Life Magic
+Preserves the freshness of ingredients and enhances nutritional value. Particularly effective for vegetables.","・生命力の魔法
+素材の鮮度を保ち、栄養価を高める。野菜類に特に有効。","・活力魔法
+保持食材新鲜，提高营养价值。对蔬菜特别有效。","・생명의 마법
+재료의 신선도를 유지하고 영양가를 높여준다. 채소류에 특히 효과적이다.",,목록 기호와 항목 표기이며 문맥상 자연스러운 정리 표기다.
+translation/Translation_Upgrade_Action_Name.csv:3666:A14MagicCookingBook_4:description:・풍부의,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3666,A14MagicCookingBook_4,description,・풍부의,한국어 단어 안에 다른 문자 체계가 섞임,"・Richness Magic
+Brings out the umami of ingredients and enriches their fragrance. Suitable for meat and seafood.","・芳醇の魔法
+素材の旨味を引き出し、香りを豊かにする。肉類、魚介類に適す。","・美味魔法
+突出食材鲜味，丰富食材香味。适用于肉类和海鲜。","・풍부의 마법
+재료의 감칠맛을 이끌어내고 향을 풍성하게 한다. 육류와 해산물에 적합하다.",,목록 기호와 항목 표기이며 문맥상 자연스러운 정리 표기다.
+translation/Translation_Upgrade_Action_Name.csv:3667:A14MagicCookingBook_4:description:・조화의,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3667,A14MagicCookingBook_4,description,・조화의,한국어 단어 안에 다른 문자 체계가 섞임,"・Harmony Magic
+Enhances the compatibility of multiple ingredients. Recommended for soups and stews.","・調和の魔法
+複数の食材の相性を高める。スープや煮込み料理に推奨。","・和谐魔法
+增强多种食材的相容性。推荐用于煲汤和炖菜。","・조화의 마법
+여러 재료의 상성을 높여준다. 수프나 스튜 요리에 권장한다.",,목록 기호와 항목 표기이며 문맥상 자연스러운 정리 표기다.
+translation/Translation_Upgrade_Action_Name.csv:3668:A14MagicCookingBook_4:description:・기억의,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3668,A14MagicCookingBook_4,description,・기억의,한국어 단어 안에 다른 문자 체계가 섞임,"・Memory Magic
+Evokes warm memories in the heart of the consumer. Pairs well with desserts.","・記憶の魔法
+食する者の心に温かき思い出を呼び起こす。デザートとの相性よし。","・记忆魔法
+唤起食用者心中的温暖回忆。与甜点完美搭配。","・기억의 마법
+섭취자의 마음에 따스한 추억을 불러일으킨다. 디저트와 잘 어울린다.",,목록 기호와 항목 표기이며 문맥상 자연스러운 정리 표기다.
+translation/Translation_Upgrade_Action_Name.csv:3671:A14MagicCookingBook_5:description:・서쪽,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3671,A14MagicCookingBook_5,description,・서쪽,한국어 단어 안에 다른 문자 체계가 섞임,"・In a town to the west, a chef infused excessive ""Joy Magic"" into a cake for a banquet. The guests danced joyfully for three days and nights, eventually collapsing from exhaustion.",・西方の町にて、一人の料理人が祝宴のためのケーキに過度の「歓喜の魔法」を込めたり。客人たちは狂喜乱舞し、三日三晩踊り明かし、疲労困憊して倒れたという。,・在西部的一个小镇上，一位厨师在宴会蛋糕中注入了过量的“欢乐魔法”。宾客们欢快地跳了整整三天三夜的舞，最后筋疲力竭，累倒在地。,・서쪽 마을의 한 요리사가 연회용 케이크에 과도한 '환희의 마법'을 불어넣었다. 손님들은 사흘 밤낮으로 광란의 춤을 추다가 결국 탈진하여 쓰러졌다고 한다.,,목록 기호와 항목 표기이며 문맥상 자연스러운 정리 표기다.
+translation/Translation_Upgrade_Action_Name.csv:3672:A14MagicCookingBook_5:description:・남쪽,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3672,A14MagicCookingBook_5,description,・남쪽,한국어 단어 안에 다른 문자 체계가 섞임,"・In a village to the south, vegetables infused with excessive ""Fertility Magic"" continued to grow uncontrollably, eventually becoming a massive plant that threatened to engulf the entire village.",・南方の村にて、「豊穣の魔法」を過度に込められし野菜は、制御不能なまでに成長を続け、ついには村全体を飲み込まんばかりの巨大な植物となりし。,・在南方的一个村庄里，被注入了过量“丰收魔法”的蔬菜疯狂生长，最终变成了一棵巨大的植物，几乎吞噬整个村庄。,"・남쪽 마을에서 '풍요의 마법'을 과도하게 주입받은 채소들이 제어 불능 상태로 계속 자라나, 마침내 마을 전체를 집어삼킬 듯한 거대한 식물로 변해버렸다.",,목록 기호와 항목 표기이며 문맥상 자연스러운 정리 표기다.
+translation/Translation_Upgrade_Action_Name.csv:3675:A14MagicCookingBook_6:description:・은은한,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3675,A14MagicCookingBook_6,description,・은은한,한국어 단어 안에 다른 문자 체계가 섞임,・Appearance of a gentle halo (excessive brilliance indicates overuse of magic),・穏やかなる光輪の出現（激しき輝きは過度の魔力を示す）,・出现柔和的光晕（若为刺眼光晕表示魔力已经过量）,・은은한 후광의 출현 (격렬한 빛은 과도한 마력을 의미함),,목록 기호와 항목 표기이며 문맥상 자연스러운 정리 표기다.
+translation/Translation_Upgrade_Action_Name.csv:3676:A14MagicCookingBook_6:description:・기분,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3676,A14MagicCookingBook_6,description,・기분,한국어 단어 안에 다른 문자 체계가 섞임,"・Pleasant warmth (not too hot, not too cold)",・心地よき温もり（熱すぎず、冷たすぎず）,・令人舒适的温暖（不太热，也不太冷）,・기분 좋은 온기 (너무 뜨겁지도 차갑지도 않음),,목록 기호와 항목 표기이며 문맥상 자연스러운 정리 표기다.
+translation/Translation_Upgrade_Action_Name.csv:3677:A14MagicCookingBook_6:description:・자연스러운,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3677,A14MagicCookingBook_6,description,・자연스러운,한국어 단어 안에 다른 문자 체계가 섞임,・Enhanced natural fragrance (artificial scents should be avoided),・自然な香りの増強（人工的な香りは警戒すべし）,・增强天然香气（应避免人工调香）,・자연스러운 향의 증강 (인위적인 향은 경계해야 함),,목록 기호와 항목 표기이며 문맥상 자연스러운 정리 표기다.
+translation/Translation_Upgrade_Action_Name.csv:3678:A14MagicCookingBook_6:description:・먹는,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3678,A14MagicCookingBook_6,description,・먹는,한국어 단어 안에 다른 문자 체계가 섞임,・A calm sense of satisfaction for the consumer (intense emotional outbursts are a dangerous sign),・食する者の穏やかなる満足感（激しき感情の発露は危険信号なり）,・食用者平静的满足感（强烈的情绪爆发是危险的信号）,・먹는 자의 평온한 만족감 (감정이 격앙되는 것은 위험 신호임),,목록 기호와 항목 표기이며 문맥상 자연스러운 정리 표기다.
+translation/Translation_Upgrade_Action_Name.csv:3864:researcherBookA:description:MP가,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3864,researcherBookA,description,MP가,한국어 단어 안에 다른 문자 체계가 섞임,"Since a large amount of magical energy is required to generate a large phenomenon, the higher your ""Magical Cap"", the more powerful magic you will be able to perform. If you choose to not use a wand or staff as a catalyst, I'd recommend training the body, since the MP will need to be channeled through it.",大きな現象を引き起こすためには大量の魔力が必要ですので、「魔力最大値」が高いほど、より強力な魔法を使えることになります。もし杖や魔法の道具を使わないつもりなら、身体を鍛えることをお勧めします。なぜなら、MPは身体を通じて行使されなければならないからです。,想引发大规模魔法现象，就需要大量魔法能量，因此你的“魔力上限”越高，你就能施展越强大的魔法。如果你选择不使用魔杖或法杖作为媒介，我建议你训练身体，因为魔力需要通过身体来引导。,"거대한 현상을 일으키려면 막대한 양의 마법 에너지가 필요하므로, '마법 상한'이 높을수록 더 강력한 마법을 구사할 수 있다. 완드나 지팡이를 촉매로 사용하지 않겠다면, MP가 신체를 통해 흘러야 하므로 신체를 단련하는 것을 추천한다.",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:3872:researcherBookA:description:MP에만,valid-expression,0.95,translation/Translation_Upgrade_Action_Name.csv,3872,researcherBookA,description,MP에만,한국어 단어 안에 다른 문자 체계가 섞임,"Since I only have access to the MP in the air, harnessing this ""Erasure"" is still far beyond my reach, but I'm making great progress. Maybe there's a future where humanity can break their shackles with this.",私は空気中のMPにしかアクセスできませんので、この「消去」を使いこなすにはまだ遠い道のりですが、進展はしています。もしかしたら、人類がこの力で束縛を打破する未来があるかもしれません。,由于只能操控空气中的魔力，距运用这种“消去”之力还很遥远，但我已经取得了很大的进展。也许在未来，人类能借此力量打破束缚。,"나는 공기 중의 MP에만 접근할 수 있기 때문에, 이 '소거'를 다루는 것은 여전히 내 능력을 훨씬 뛰어넘지만 큰 진전을 이루고 있다. 어쩌면 인류가 이 힘으로 쇠사슬을 끊어낼 수 있는 미래가 올지도 모른다.",,"고유명사, 약어, UI/버튼 표기, 등급 표기처럼 한국어에서 통용되는 혼용 표기다."
+translation/Translation_Upgrade_Action_Name.csv:4160:A15talkMasterLeather:description:하하하하,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,4160,A15talkMasterLeather,description,하하하하,같은 2음절이 연속 반복됨,"A master? From doing just that? Hahahaha! Maybe after making 10,000 of those, you can call yourself one.",達人だと？ それしきでか？ はははは！ 一万は作ってから名乗るんだな。,大师？就凭这个？哈哈哈哈！等你做上一万件再自称大师吧。,장인이라고? 고작 그 정도로? 하하하하! 한 만 개쯤 만들고 나서 그 소릴 하라고.,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:4209:A15talkBeastManA:description:하하하하,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,4209,A15talkBeastManA,description,하하하하,같은 2음절이 연속 반복됨,"Wait a minute... You ain't one of them, you're my bastard disciple's son! Hahahaha!",待て…お前、あいつらじゃないな。あの出来損ないの弟子の息子か！ ハハハ！,等等……你不是他们的人。你是我那个废物弟子的儿子吧！哈哈哈哈！,"잠깐만... 너 그 녀석들이 아니잖아, 내 몹쓸 제자의 아들이구나! 하하하하!",,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:4234:A15talkBeastManF:description:하하하하,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,4234,A15talkBeastManF,description,하하하하,같은 2음절이 연속 반복됨,HAHAHAHA! AT LEAST YOU RUN FASTER THAN YOUR FATHER WHEN HE WAS YOUNG.,ハハハハ！若い頃のお前の父親よりは速いな！,哈哈哈哈！你跑得可比你父亲年轻的时候快多了！,하하하하! 적어도 네 아비가 젊었을 때보다는 훨씬 빠르게 뛰는구나!,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.
+translation/Translation_Upgrade_Action_Name.csv:4235:A15talkBeastManF:description:하하하하,valid-expression,0.99,translation/Translation_Upgrade_Action_Name.csv,4235,A15talkBeastManF,description,하하하하,같은 2음절이 연속 반복됨,GOT YOU! I'm still faster! Hahahaha!,捕まえたぞ！やはり俺の方が速い！,抓到你了！果然还是我更快！,잡았다! 역시 내가 더 빠르지! 하하하하!,,웃음·의태어·의성어의 의도적 반복으로 보이며 오타가 아니다.

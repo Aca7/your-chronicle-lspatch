@@ -1,0 +1,68 @@
+category,source_term,canonical_ko,policy,status,notes
+creature,Wolf,늑대,종족명은 자연스러운 한국어,확정 후보,아군은 늑대 적은 울프
+creature,White Wolf,흰 늑대,종족명은 자연스러운 한국어,확정 후보,현재 화이트 울프
+creature,Mud Wolf,진흙 늑대,종족명은 자연스러운 한국어,확정 후보,현재 머드 울프
+creature,Wolf Claw,늑대의 발톱,종족명은 자연스러운 한국어,확정 후보,현재 울프 클로
+creature,Wolf Bite,늑대의 물기,종족명은 자연스러운 한국어,확정 후보,현재 울프 바이트
+creature,Lizard Man,리자드맨,장르 고유 종족명은 관용 음역,확정 후보,리자드맨과 리저드맨 혼재
+creature,Overdose Lizard,오버도즈 리자드,장르 고유 종족명은 관용 음역,확정 후보,리저드/리자드 및 도스/도즈 혼재
+creature,Rune Lizard,룬 리자드,장르 고유 종족명은 관용 음역,확정 후보,현재 양쪽 모두 리저드/리자드 계열
+creature,Wyvern,와이번,장르 고유 종족명은 관용 음역,확정 후보,현재 와이버른/와이번
+creature,Lesser Wyvern,하급 와이번,수식어는 한국어,확정 후보,현재 레서 와이번/하급 와이번
+creature,Treant,트렌트,장르 고유 종족명은 관용 음역,확정 후보,트렌트/트런트/트랜트 혼재
+creature,Elder Treant,고대 트렌트,수식어는 한국어,검토 후 통일,현재 엘더 트런트와 고대 트런트 혼재
+creature,Rock Golem,바위 골렘,설명형 수식어는 한국어,검토 후 통일,록/락 골렘 혼재
+creature,Iron Golem,철 골렘,설명형 수식어는 한국어,검토 후 통일,현재 아이언 골렘
+creature,Genius Golem,천재 골렘,설명형 수식어는 한국어,확정 후보,천재/지니어스 혼재
+creature,Shadow Beast,그림자 야수,설명형 수식어는 한국어,검토 후 통일,섀도/섀도우 비스트 혼재
+creature,Greedy Beast,탐욕의 야수,설명형 수식어는 한국어,확정 후보,탐욕의 야수/그리디 비스트 혼재
+creature,Rage Goblin,분노의 고블린,설명형 수식어는 한국어,확정 후보,분노의/레이지 혼재
+creature,Libra Chimera,천칭 키메라,별자리명은 한국어,확정 후보,천칭/리브라 혼재
+creature,Monster,마물,세계관의 생물 일반명은 마물,검토 후 통일,튜토리얼·기록의 기술적 용례는 문맥 확인 필요
+creature,Beast,야수,생물 종족명은 야수,검토 후 통일,문장 속 일반명사는 짐승 유지 가능
+creature,Dragon,용,세계관의 일반 종족명은 용,검토 후 통일,드래곤/용이 혼재하며 고유명은 별도 결정 필요
+creature,Dragon Baby,아기 용,수식어는 한국어,검토 후 통일,현재 드래곤 베이비
+creature,Dragon Slayer,용 사냥꾼,수식어는 한국어,검토 후 통일,현재 드래곤 슬레이어
+creature,Dragon Village,용의 마을,지명은 자연스러운 한국어,확정 후보,현재도 동일
+creature,Mt. Dragon,용의 산,지명은 자연스러운 한국어,검토 후 통일,현재 드래곤 산/용의 산
+creature,Dragon's Nest,용의 둥지,지명·장소명은 자연스러운 한국어,검토 후 통일,현재 드래곤의 둥지
+creature,Dragon Claw,용의 발톱,종족명은 자연스러운 한국어,확정 후보,현재도 동일
+creature,Dragon Liver,용의 간,종족명은 자연스러운 한국어,확정 후보,현재도 동일
+creature,Fairy Dragon,요정룡,복합 종족명은 장르식 합성어,검토 후 통일,현재 페어리 드래곤
+creature,Scarlet Dragon,진홍빛 용,고유명 수식어는 한국어,검토 후 통일,현재 스칼렛 드래곤
+magic,Dark Ritual,어둠의 의식,세계관 핵심 용어는 고정 번역,확정 후보,암흑 의식 1건 혼재
+magic,Sacred Ritual,신성한 의식,세계관 핵심 용어는 고정 번역,확정 후보,성스러운 의식과 혼재
+magic,Spirit,정령,세계관 핵심 종족명은 고정 번역,확정 후보,일부 영물·스피릿 혼재 여부 추가 확인
+magic,Spirit Shrine,정령의 사당,시설명은 사당으로 통일,확정 후보,정령 신전/정령의 신전/정령의 사당 혼재
+magic,Spirit Spring,정령의 샘,시설명은 자연스러운 한국어,확정 후보,현재 전부 동일
+magic,Elementalist,정령술사,직업·칭호는 한국어 직업명,확정 후보,현재 동일
+magic,Elemental Master,정령술의 대가,직업·칭호는 한국어 직업명,확정 후보,정령술의 대가/엘리멘탈 마스터 혼재
+magic,Mana Shard,마나 파편,마나 자원은 마나로 고정하고 shard는 파편,검토 후 통일,마나 조각과 혼재
+magic,Blessing,축복,일반 효과명은 축복,문맥 유지,가호와 혼재하므로 칭호는 별도 허용
+magic,Goddess' Blessing,여신의 축복,고유 자원명은 고정 번역,확정 후보,현재 동일
+magic,Orb,보주,마법 물체명은 보주,검토 후 통일,오브·보주·구슬 혼재
+magic,Orb Template,보주 템플릿,시스템 용어는 보주로 고정,확정 후보,오르브/오브/보주 혼재
+magic,Spirit Orb,정령의 보주,마법 물체명은 보주로 고정,검토 후 통일,현재 정령의 오브
+system,Action,행동,게임 메뉴의 행동 체계는 행동,문맥 유지,자원 수량 표시는 행동력
+system,Tamer,조련사,직업명은 자연스러운 한국어,검토 후 통일,조련사/테이머 혼재
+system,Beast Tamer,야수 조련사,직업명은 한국어 합성어,검토 후 통일,비스트 테이머 혼재
+system,Sorcerer,마법사,직업명은 자연스러운 한국어,검토 후 통일,마법사/마술사/소서러 혼재
+system,Wizard,위저드,서로 다른 원문 직업명은 별도 유지,문맥 유지,마법사로 번역된 대화는 wizard 원문 확인 후 통일
+system,Priest,사제,종교 직업명은 사제로 통일,검토 후 통일,사제/프리스트/성직자/신관/신부 혼재
+system,Queue Slot,대기열 슬롯,UI 용어는 한국어,확정 후보,대기열 슬롯/큐 슬롯 혼재
+system,Queue,대기열,UI 용어는 한국어,확정 후보,대기열/큐 혼재
+system,Drop,드롭,게임 UI 외래어 표기는 표준형,확정 후보,드롭/드랍 혼재
+system,Research,연구,게임 자원명은 한국어,확정 후보,연구/리서치 혼재
+system,Routine,루틴,게임 시스템 고유명은 기존 용어 유지,문맥 유지,루틴/일과 혼재
+system,Training Room,훈련실,시설명은 실로 통일,확정 후보,훈련실/훈련장 혼재
+world,Astral World,아스트랄 세계,세계명은 직관적인 한국어,검토 후 통일,아스트랄계/아스트랄 세계 혼재
+world,Lostlorn Forest,미혹의 숲,고유 지명은 의미를 살린 한국어,검토 후 통일,길잃은/미혹의/방황의 숲 혼재
+world,Ruins,유적,지형명은 유적으로 통일,확정 후보,유적/폐허 혼재
+world,Evil City,마인의 도시,판타지 지명은 세계관식 명칭,검토 후 통일,마인의 도시/범죄 도시 혼재
+world,Holy City,성도,판타지 지명은 관용어 유지,확정 후보,성도시가 아닌 성도로 통일
+world,Shrine,사당,시설 일반명은 사당,문맥 유지,정령의 사당과 신전은 원문별 구분 필요
+concept,Fate,숙명,게임 자원명은 Destiny와 구분,문맥 유지,자원·시스템 용어는 숙명
+concept,Destiny,운명,게임 자원명은 Fate와 구분,문맥 유지,자원·서사 핵심어는 운명
+concept,Rune,룬,마법 문자·자원명은 룬,검토 후 통일,룬/룬 문자 혼재
+concept,Orichalcum,오리하르콘,판타지 금속명은 관용 표기,검토 후 통일,오리할콘/오리하르콘 혼재
+concept,Miasma,마기,판타지 오염 기운은 마기로 통일 검토,검토 후 통일,장기·瘴氣(장기) 표기 혼재

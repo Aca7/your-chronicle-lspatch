@@ -1,0 +1,358 @@
+category,source_term,canonical_ko,policy,status,notes
+creature,Wolf,늑대,종족명은 자연스러운 한국어,적용 승인,아군은 늑대 적은 울프
+creature,White Wolf,흰 늑대,종족명은 자연스러운 한국어,적용 승인,현재 화이트 울프
+creature,Mud Wolf,진흙 늑대,종족명은 자연스러운 한국어,적용 승인,현재 머드 울프
+creature,Wolf Claw,늑대의 발톱,종족명은 자연스러운 한국어,적용 승인,현재 울프 클로
+creature,Wolf Bite,늑대의 물기,종족명은 자연스러운 한국어,적용 승인,현재 울프 바이트
+creature,Lizard Man,리자드맨,장르 고유 종족명은 관용 음역,적용 승인,리자드맨과 리저드맨 혼재
+creature,Overdose Lizard,오버도즈 리자드,장르 고유 종족명은 관용 음역,적용 승인,리저드/리자드 및 도스/도즈 혼재
+creature,Rune Lizard,룬 리자드,장르 고유 종족명은 관용 음역,적용 승인,현재 양쪽 모두 리저드/리자드 계열
+creature,Wyvern,와이번,장르 고유 종족명은 관용 음역,적용 승인,현재 와이버른/와이번
+creature,Lesser Wyvern,하급 와이번,수식어는 한국어,적용 승인,현재 레서 와이번/하급 와이번
+creature,Treant,트렌트,장르 고유 종족명은 관용 음역,적용 승인,트렌트/트런트/트랜트 혼재
+creature,Elder Treant,고대 트렌트,수식어는 한국어,적용 승인,현재 엘더 트런트와 고대 트런트 혼재
+creature,Rock Golem,바위 골렘,설명형 수식어는 한국어,적용 승인,록/락 골렘 혼재
+creature,Iron Golem,철 골렘,설명형 수식어는 한국어,적용 승인,현재 아이언 골렘
+creature,Genius Golem,천재 골렘,설명형 수식어는 한국어,적용 승인,천재/지니어스 혼재
+creature,Shadow Beast,그림자 야수,설명형 수식어는 한국어,적용 승인,섀도/섀도우 비스트 혼재
+creature,Greedy Beast,탐욕의 야수,설명형 수식어는 한국어,적용 승인,탐욕의 야수/그리디 비스트 혼재
+creature,Rage Goblin,분노의 고블린,설명형 수식어는 한국어,적용 승인,분노의/레이지 혼재
+creature,Libra Chimera,천칭 키메라,별자리명은 한국어,적용 승인,천칭/리브라 혼재
+creature,Monster,마물,세계관의 생물 일반명은 마물,적용 승인,튜토리얼·기록의 기술적 용례는 문맥 확인 필요
+creature,Beast,야수,생물 종족명은 야수,적용 승인,문장 속 일반명사는 짐승 유지 가능
+creature,Dragon,용,세계관의 일반 종족명은 용,적용 승인,드래곤/용이 혼재하며 고유명은 별도 결정 필요
+creature,Dragon Baby,아기 용,수식어는 한국어,적용 승인,현재 드래곤 베이비
+creature,Dragon Slayer,용 사냥꾼,수식어는 한국어,적용 승인,현재 드래곤 슬레이어
+creature,Dragon Village,용의 마을,지명은 자연스러운 한국어,적용 승인,현재도 동일
+creature,Mt. Dragon,용의 산,지명은 자연스러운 한국어,적용 승인,현재 드래곤 산/용의 산
+creature,Dragon's Nest,용의 둥지,지명·장소명은 자연스러운 한국어,적용 승인,현재 드래곤의 둥지
+creature,Dragon Claw,용의 발톱,종족명은 자연스러운 한국어,적용 승인,현재도 동일
+creature,Dragon Liver,용의 간,종족명은 자연스러운 한국어,적용 승인,현재도 동일
+creature,Fairy Dragon,요정룡,복합 종족명은 장르식 합성어,적용 승인,현재 페어리 드래곤
+creature,Scarlet Dragon,진홍빛 용,고유명 수식어는 한국어,적용 승인,현재 스칼렛 드래곤
+magic,Dark Ritual,어둠의 의식,세계관 핵심 용어는 고정 번역,적용 승인,암흑 의식 1건 혼재
+magic,Sacred Ritual,신성한 의식,세계관 핵심 용어는 고정 번역,적용 승인,성스러운 의식과 혼재
+magic,Spirit,정령,세계관 핵심 종족명은 고정 번역,적용 승인,일부 영물·스피릿 혼재 여부 추가 확인
+magic,Spirit Shrine,정령의 사당,시설명은 사당으로 통일,적용 승인,정령 신전/정령의 신전/정령의 사당 혼재
+magic,Spirit Spring,정령의 샘,시설명은 자연스러운 한국어,적용 승인,현재 전부 동일
+magic,Elementalist,정령술사,직업·칭호는 한국어 직업명,적용 승인,현재 동일
+magic,Elemental Master,정령술의 대가,직업·칭호는 한국어 직업명,적용 승인,정령술의 대가/엘리멘탈 마스터 혼재
+magic,Mana Shard,마나 파편,마나 자원은 마나로 고정하고 shard는 파편,적용 승인,마나 조각과 혼재
+magic,Blessing,축복,일반 효과명은 축복,문맥 검토 유지,가호와 혼재하므로 칭호는 별도 허용
+magic,Goddess' Blessing,여신의 축복,고유 자원명은 고정 번역,적용 승인,현재 동일
+magic,Orb,보주,마법 물체명은 보주,적용 승인,오브·보주·구슬 혼재
+magic,Orb Template,보주 템플릿,시스템 용어는 보주로 고정,적용 승인,오르브/오브/보주 혼재
+magic,Spirit Orb,정령의 보주,마법 물체명은 보주로 고정,적용 승인,현재 정령의 오브
+system,Action,행동,게임 메뉴의 행동 체계는 행동,문맥 검토 유지,자원 수량 표시는 행동력
+system,Tamer,조련사,직업명은 자연스러운 한국어,적용 승인,조련사/테이머 혼재
+system,Beast Tamer,야수 조련사,직업명은 한국어 합성어,적용 승인,비스트 테이머 혼재
+system,Sorcerer,마법사,직업명은 자연스러운 한국어,적용 승인,마법사/마술사/소서러 혼재
+system,Wizard,위저드,서로 다른 원문 직업명은 별도 유지,문맥 검토 유지,마법사로 번역된 대화는 wizard 원문 확인 후 통일
+system,Priest,사제,종교 직업명은 사제로 통일,적용 승인,사제/프리스트/성직자/신관/신부 혼재
+system,Queue Slot,대기열 슬롯,UI 용어는 한국어,적용 승인,대기열 슬롯/큐 슬롯 혼재
+system,Queue,대기열,UI 용어는 한국어,적용 승인,대기열/큐 혼재
+system,Drop,드롭,게임 UI 외래어 표기는 표준형,적용 승인,드롭/드랍 혼재
+system,Research,연구,게임 자원명은 한국어,적용 승인,연구/리서치 혼재
+system,Routine,일과,게임 시스템 고유명은 기존 용어 유지,적용 승인,루틴/일과 혼재
+system,Training Room,훈련실,시설명은 실로 통일,적용 승인,훈련실/훈련장 혼재
+world,Astral World,아스트랄 세계,세계명은 직관적인 한국어,적용 승인,아스트랄계/아스트랄 세계 혼재
+world,Lostlorn Forest,미혹의 숲,고유 지명은 의미를 살린 한국어,적용 승인,길잃은/미혹의/방황의 숲 혼재
+world,Ruins,유적,지형명은 유적으로 통일,적용 승인,유적/폐허 혼재
+world,Evil City,마인의 도시,판타지 지명은 세계관식 명칭,적용 승인,마인의 도시/범죄 도시 혼재
+world,Holy City,성도,판타지 지명은 관용어 유지,적용 승인,성도시가 아닌 성도로 통일
+world,Shrine,사당,시설 일반명은 사당,문맥 검토 유지,정령의 사당과 신전은 원문별 구분 필요
+concept,Fate,숙명,게임 자원명은 Destiny와 구분,문맥 검토 유지,자원·시스템 용어는 숙명
+concept,Destiny,운명,게임 자원명은 Fate와 구분,문맥 검토 유지,자원·서사 핵심어는 운명
+concept,Rune,룬,마법 문자·자원명은 룬,적용 승인,룬/룬 문자 혼재
+concept,Orichalcum,오리하르콘,판타지 금속명은 관용 표기,적용 승인,오리할콘/오리하르콘 혼재
+concept,Miasma,마기,판타지 오염 기운은 마기로 통일 검토,적용 승인,장기·瘴氣(장기) 표기 혼재
+proper_name,Eluisia,엘루이시아,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Fili,필리,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Ottar,오타르,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Madame Phat,마담 팻,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Fire Drake,파이어 드레이크,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Pretorian Guard,프레토리안 근위병,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Rock Eater,록 이터,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Hoarder's House,수집광의 저택,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Rocky Road,바위길,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Moon Forest,달의 숲,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Griffon's Nest,그리폰의 둥지,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Foothills,산기슭,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Bandit Hideout,산적 소굴,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Muscle Gym,근육 도장,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Strange Door,기묘한 문,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Mutant,뮤턴트,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Aquarius,물병자리,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Pisces,물고기자리,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Aries,양자리,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Taurus,황소자리,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Gemini,쌍둥이자리,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Cancer,게자리,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Leo,사자자리,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Beetle,풍뎅이,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Rat,쥐,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Rock Turtle,암석 거북,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Soldier Bee,병사 벌,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Ferocious Bear,흉포한 곰,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Gray Slime,회색 슬라임,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Honey Pot Bear,꿀단지 곰,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Beauty Camel,미의 낙타,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Charity Larva,자애의 유충,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Robbery Condor,약탈 콘도르,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Variant Octopus,변종 문어,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Sacred Bird Chick,성조의 새끼,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+proper_name,Sand Swordfish,모래 황새치,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Bronze chest,청동 상자,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Auto Eat Slot,자동 식사 슬롯,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Common Action,공통 행동,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Private Room,개인실,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,You,당신,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Upgrade,업그레이드,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Report Achievements,성과 보고하기,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Final Blow,최후의 일격,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Don't need Envy,질투는 필요 없어,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Don't need Wrath,분노는 필요 없어,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Offline Bonus+,오프라인 보너스+,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Sacred Ritual+,신성한 의식+,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Spearman,창병,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Additional Effect,부가 효과,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Extension,확장,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Status+,능력치+,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Habit Efficiency+,습관 효율+,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Habit+,습관+,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Seeds Drop Amount+,씨앗 드롭량+,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Seeds Cap+,씨앗 최대치+,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Status%,능력치%,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Watch the stage,무대 관람하기,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Fly away,날아가기,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Cleared,완료,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Golem destroyed.,골렘 파괴됨.,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Available,사용 가능,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,No,아니오,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Yes,예,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,All,전체,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Loop,반복,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Valley Village,계곡 마을,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,About Arcana Forum,아르카나 포럼에 대해,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,About Magic City,마법 도시에 대해,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Adventurers Guild,모험가 길드,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Action regen+,행동력 자동 회복+,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Auto Level up+,자동 레벨업+,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Auto Summon+,자동 소환+,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Baked Potato,군감자,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Bean Soup,콩수프,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Chest drop chance,상자 드롭 확률,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Crater,분화구,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Demon Kingdom,마왕국,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Dragon Noodles,용 국수,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Duration :,지속 시간:,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Edit Name,이름 변경,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Explosion,폭발,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Grilled Fish,생선구이,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Medicine Max+,약품 최대치+,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Research Drop Amount+,연구 드롭량+,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Report to Sigurd,시구르드에게 보고하기,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Silver Rosary,은빛 묵주,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Silver chest,은색 상자,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Slash,베기,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Stab,찌르기,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Stone Noodles,돌 국수,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Talk with Man with Amnesia 2/3,기억상실증 남성과 대화하기 2/3,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Talk with Man with Amnesia 3/3,기억상실증 남성과 대화하기 3/3,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Wine,포도주,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Wizard's Gloves,위저드 장갑,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Sword Teacher,검술 교관,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Spear Teacher,창술 교관,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Rod Teacher,봉술 교관,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Fire Magic Teacher,화염 마법 교관,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Water Magic Teacher,수냉 마법 교관,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Wind Magic Teacher,바람 마법 교관,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Earth Magic Teacher,대지 마법 교관,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Tamer Teacher,조련사 교관,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Tactical Teacher,전술 교관,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Hunter Teacher,사냥꾼 교관,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Statue of Muscle,근육 남신상,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Resource,자원,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Satiety,포만감,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Satiety :,포만감:,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Satiety:,포만감:,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Mark of the Goddess,여신의 각인,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Mix Score,혼합 점수,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Orb Transmutated : {0},보주 연성 횟수: {0},동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Stamina,스태미나,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Swift Spearman,신속의 창술사,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Prison,지하 감옥,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Dungeon reset speed,던전 초기화 속도,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Total Level of Envy: {0},질투 총 레벨: {0},동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Research Amount,연구 드롭량+,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Total Secondary Equipment Generated: {0},총 보조 장비 생성 수: {0},동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Total Times Endless Pride Cleared: {0},끝없는 오만 클리어 횟수 총합: {0},동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Crayfish Stew,가재 스튜,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Rock Stew,암석 스튜,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Rock Grilled Steak,암반 구이 스테이크,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Twice Smoked Fish,두 번 훈연한 생선,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Mushroom Saute,버섯 버터볶음,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Hefty Loaf,묵직한 빵 덩어리,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Honey,꿀,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Into the Cellar,지하실로 들어가기,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Elder's Room,장로실,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Speech by the Principal 1/3,교장 선생님의 연설 1/3,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Explain the Circumstances,상황 설명하기,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Golem is stopped,골렘을 정지시켰다,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Harvest Mushroom,버섯 수확,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Help him,도와준다,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Liberators' Base,해방자의 기지,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Look around,주변 둘러보기,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Mysterious Meat,수상한 고기,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Slurp,쩝쩝...,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,"After you ""Summon"" a monster, it can join your party as an ally.","마물을 ""소환""한 후 동료로 파티에 합류시킬 수 있습니다.",동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Father hugs you,아버지가 당신을 끌어안는다,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Father looks at you with teary eyes,아버지가 눈물이 고인 눈으로 당신을 바라본다,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Give Father the remains,아버지께 유해를 건네기,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,He can't know,알려드릴 수 없다,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Knight Commander 1/4,기사단장과 대화하기 1/4,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Knight Commander 2/4,기사단장과 대화하기 2/4,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Knight Commander 3/4,기사단장과 대화하기 3/4,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Knight Commander 4/4,기사단장과 대화하기 4/4,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,You 1/5,플레이어 1/5,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,You 2/5,플레이어 2/5,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,You 3/5,플레이어 3/5,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,You 4/5,플레이어 4/5,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,You 5/5,플레이어 5/5,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,{0} attacked {1} for {2} damage.,{0}이(가) {1}에게 {2}의 피해를 입혔습니다.,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,AHA Slot,습관 자동 할당 슬롯,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Auto Habit Allocation,습관 자동 할당,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Auto Habit Allocation Slot+,습관 자동 할당 슬롯+,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Drop Chance+,드롭 확률+,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Exp+,경험치+,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Powder+,가루+,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Research+,연구+,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Squad Slot,소대 슬롯,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Tarot pick number,타로 카드 선택 횟수,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Willing Revenge,복수의 의지,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,A Moment of Peace,잠시 동안의 평화,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Each Feeling,저마다의 마음,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Thirst for Victory,승리를 향한 갈망,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,The Advent of Strife,투쟁의 도래,동일 원문 충돌은 단일 표기로 통일,적용 승인,동일 name 원문의 표기 충돌을 판타지 세계관·UI 규칙에 맞춰 정리
+ui,Blessing [mdef_m],가호,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Additional_Effect_Name.csv / name에서만 적용
+ui,Blessing [blessing],축복,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Resource_Name.csv / name에서만 적용
+ui,Dark [dark],암흑,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Attribute_Name.csv / name에서만 적용
+ui,Emerald [green],심록,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Alchemy_Orb.csv / name에서만 적용
+ui,Emerald [emerald],에메랄드,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Resource_Name.csv / name에서만 적용
+ui,Exp [exp],경험치,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Resource_Name.csv / name에서만 적용
+ui,Exp [ExpectationLabel],기대,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Wrath_Sentence.csv / name에서만 적용
+ui,Inventory [inventory],인벤토리,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Folder_Upgrade.csv / name에서만 적용
+ui,Inventory [Inventory],보유량,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Other_Name.csv / name에서만 적용
+ui,Medicine [medicine],약품,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Folder_Resource.csv / name에서만 적용
+ui,Reserve [Reserve],대기실,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Other_Name.csv / name에서만 적용
+ui,Reserve [Reserve_Hardmode],예약,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Other_Name.csv / name에서만 적용
+ui,Smash [Smash],부수기,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Alchemy_Word.csv / name에서만 적용
+ui,Total Exp [total_exp],총 경험치,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Statistics_Name.csv / name에서만 적용
+ui,Total Exp [this_exp],획득 경험치,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Statistics_Name.csv / name에서만 적용
+ui,Action [Action],행동,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Other_Name.csv / name에서만 적용
+ui,Action [action],행동력,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Resource_Name.csv / name에서만 적용
+ui,Chicken [chicken],닭,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Dungeon_EnemyName.csv / name에서만 적용
+ui,Chicken [eatChicken],닭고기,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Routine_Name.csv / name에서만 적용
+ui,Cook [cook],요리,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Folder_Instant.csv / name에서만 적용
+ui,Cook [Cook],요리,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Other_Name.csv / name에서만 적용
+ui,Magical Attack [Magical_Attack],마법 공격,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Other_Name.csv / name에서만 적용
+ui,Magical Attack [magicalAttack_envy],마법 공격력,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Routine_Name.csv / name에서만 적용
+ui,Magical Attack [m_attack],마법 공격력,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Status_Name.csv / name에서만 적용
+ui,Physical Attack [Physical_Attack],물리 공격,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Other_Name.csv / name에서만 적용
+ui,Physical Attack [attack_envy],물리 공격력,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Routine_Name.csv / name에서만 적용
+ui,Physical Attack [attack],물리 공격력,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Status_Name.csv / name에서만 적용
+ui,Remove [Remove_quest],해제,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Other_Name.csv / name에서만 적용
+ui,Remove [Remove],제거,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Other_Name.csv / name에서만 적용
+ui,Remove [Remove_Skill],스킬 제거,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Other_Name.csv / name에서만 적용
+ui,Concentration [Concentration],집중,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Dungeon_EnemySkillName.csv / name에서만 적용
+ui,Concentration [concentration],정신 집중,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Routine_Name.csv / name에서만 적용
+ui,Max [max],최대,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Other_Name.csv / name에서만 적용
+ui,Max [resource_max],최대치,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Statistics_Label.csv / name에서만 적용
+ui,Additive [Additive],가산,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Other_Name.csv / name에서만 적용
+ui,Additive [Additive_will_forStats],추가 한도,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Other_Name.csv / name에서만 적용
+ui,Assign [Assign_skill],장착,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Other_Name.csv / name에서만 적용
+ui,Assign [assign_shortcut],할당,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_SelectionWord_Name.csv / name에서만 적용
+ui,Monster's Laboratory [monsters],마물 연구소,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_History_Name.csv / name에서만 적용
+ui,Monster's Laboratory [goToTheMonstersLaboratory],마물 연구소로 가기,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Upgrade_Action_Name.csv / name에서만 적용
+ui,Orphanage [orphanage],고아원,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Folder_Upgrade.csv / name에서만 적용
+ui,Orphanage [sister],고아원,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_History_Name.csv / name에서만 적용
+ui,Orphanage [goToAnOrphanage],고아원으로 가기,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Upgrade_Action_Name.csv / name에서만 적용
+ui,Desert Lodging [desertLodging],사막의 숙박촌,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Area_Name.csv / name에서만 적용
+ui,Desert Lodging [desert_lodging],사막의 숙소,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Folder_Upgrade.csv / name에서만 적용
+ui,Effect Summary [Effect_Summary],효과 요약,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Other_Name.csv / name에서만 적용
+ui,Effect Summary [Effect_Summary_Label],<u>효과 요약</u>,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Other_Name.csv / name에서만 적용
+ui,Municipal Library [goToTheMunicipalLibrary],시립 도서관으로 가기,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Upgrade_Action_Name.csv / name에서만 적용
+ui,Municipal Library [books],시립 도서관,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_History_Name.csv / name에서만 적용
+ui,Repairsmith [repairsmithForge],수리 대장간,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Folder_Upgrade.csv / name에서만 적용
+ui,Repairsmith [A7EventK3],수리공,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Upgrade_Action_Name.csv / name에서만 적용
+ui,Skip [Skip_if_stuck],막혔을 때 스킵,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Other_Name.csv / name에서만 적용
+ui,Skip [Enable_Skip],스킵,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Other_Name.csv / name에서만 적용
+ui,You 1/5 [C1EventA1],나 1/5,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Upgrade_Action_Name.csv / name에서만 적용
+ui,You 2/5 [C1EventA2],나 2/5,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Upgrade_Action_Name.csv / name에서만 적용
+ui,You 3/5 [C1EventA3],나 3/5,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Upgrade_Action_Name.csv / name에서만 적용
+ui,You 4/5 [C1EventA4],나 4/5,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Upgrade_Action_Name.csv / name에서만 적용
+ui,You 5/5 [C1EventA5],나 5/5,원문 파일·키별 문맥 유지,적용 승인,translation/Translation_Upgrade_Action_Name.csv / name에서만 적용
+ui,Inventory expansion [description],인벤토리 확장,반복 설명 문구 통일,적용 승인,description 필드의 동일 원문에 적용
+sentence,Inventory expansion. [sentence],인벤토리를 확장합니다.,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,Increase the power of habits. [sentence],습관의 위력을 증가시킵니다.,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,Gain more stats. [sentence],능력치를 더 얻습니다.,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,Return to the guild to report that the request has been fulfilled. [sentence],의뢰를 완수했다고 길드에 보고하러 가자.,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,Increase the power of the Sacred Ritual. [sentence],신성한 의식의 위력을 증가시킵니다.,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,"Increase the stats of ""Additive factor for Offline Bonus"". See the Offline Bonus page in the Help section for more information. [sentence]","""오프라인 보너스 가산 계수""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요.",반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,The effect of Wrath is disabled. [sentence],분노 효과가 비활성화됩니다.,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,Get the item by watching the video ad! Ads can be watched once every 20 hours. [sentence],"동영상 광고를 시청하고 아이템을 획득하세요!
+광고는 20시간마다 한 번 시청할 수 있습니다.",반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,The guild gathers requests from the people of the city. Adventurers earn gold when they complete a request. [sentence],길드에는 도시 사람들의 의뢰가 모입니다. 모험가들은 의뢰를 완수하고 골드를 벌어들입니다.,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,The story of the Demon King being repelled by the heroes quickly spread throughout the land. [sentence],용사들이 마왕을 격퇴했다는 이야기는 대륙 전역으로 퍼져나갔습니다.,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,The taste is divine. [sentence],신성한 맛이 납니다.,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,"When you defeat monsters, you sometimes obtain ""Research"". Using their research, you can ""Summon"" them. [sentence]","마물을 처치하면 일정 확률로 ""연구""를 획득할 수 있습니다. 획득한 연구로 마물을 ""소환""할 수 있습니다.",반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,"You can increase stats with ""seeds"". Use them in the ""Level Up"" section of the ""Party"" tab. [sentence]","""씨앗""으로 능력치를 높일 수 있습니다. ""파티"" 탭의 ""레벨 업"" 메뉴에서 사용하세요.",반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,Gain the efficiency of desire accumulation. [sentence],욕망이 더 쉽게 축적됩니다.,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,"Challenge the next guardian to gain deeper access to the Akashic Records. To do that, I need more sin. [sentence]",아카식 레코드에 더 깊이 접근하기 위해 다음 수호자에게 도전한다. 그러기 위해서는 더 많은 원죄가 필요하다.,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,"Equipment that facilitates the use of magic of a specific attribute has already been put to practical use, but this is an all-attribute version of that. In a sense, it is a feat of strength, using a large number of magic stones. [sentence]","특정 속성의 마법을 쓰기 쉽게 만드는 장비는 이미 실용화되어 있지만, 이건 그 전 속성 버전이지. 대량의 마석을 사용한, 어떤 의미로는 힘으로 밀어붙인 방식이라고도 할 수 있겠군.",반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,What's wrong with the genius school's golem? Is it moving? [sentence],어라? 천재학파의 골렘 상태가 이상한데요? 움직이고 있나요?,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,"The Genius Golem has a barrier against magical attacks. In this Magic City with its wards, there will be no one who can match it. [sentence]",천재 골렘은 마법 공격을 무효화하는 배리어를 두르고 있다. 결계로 둘러싸인 이 마법 도시에서 이 녀석을 능가할 자는 없을 것이다.,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,"The way it works is that if you hit it with an attack of all its attributes, the barrier will be disabled! All six of them! Until it runs out of power, the genius golem will do its utmost to destroy it! [sentence]",모든 속성의 공격을 명중시키면 배리어가 무효화되는 구조다! 6가지 속성 전부 말이지! 동력이 다할 때까지 천재 골렘은 파괴를 멈추지 않을 거다!,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,"Everyone, please calm down and evacuate this town immediately! Contact your neighbors! Request the Adventurers' Guild as well!\ [sentence]","여러분, 진정하시고 즉시 이 마을에서 대피해 주세요! 이웃 주민들에게도 연락해 주세요! 모험가 길드에도 지원을 요청해 주세요!\",반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,"Everyone, please calm down and evacuate this town immediately! Contact your neighbors! Request the Adventurers' Guild as well! [sentence]","여러분, 진정하시고 즉시 이 마을에서 대피해 주세요! 이웃 주민들에게도 연락해 주세요! 모험가 길드에도 지원을 요청해 주세요!",반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,"Next, the latissimus dorsi. To reproduce my latissimus dorsi, it's not enough to just make them big. It has to have thickness, form, and above all, its massiveness! [sentence]","다음은 광배근. 내 광배근을 재현하려면 단순히 크기만 키워서는 안 된다. 두께와 형태, 그리고 무엇보다 묵직함이 있어야 하지!",반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,"We have created a wand called ""Harvest Wand,"" which makes research on monsters more efficient. When we defeat monsters equipped with this wand, somehow we can understand their nature better than usual. [sentence]","우리가 만든 건 「풍요의 지팡이」라는, 마물 연구를 효율화해 주는 지팡이야. 이 지팡이를 장비하고 마물을 쓰러뜨리면 웬일인지 평소보다 마물의 성질이 더 잘 파악되거든.",반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,"I've already collected enough for the Harvest Wand, but Lady Eluisia wants more. [sentence]","풍요의 지팡이에 쓸 분량은 이미 모았지만, 엘루이시아 님께서 오파츠가 더 필요하다고 하시지 않겠나.",반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,The power of sin creates a storage vault in a pocket dimension. It goes against the theory of the world. This is not lost on reincarnation. [sentence],"원죄의 힘으로 차원 주머니에 보관함을 생성합니다. 이는 세계의 이치에 어긋나며, 환생해도 사라지지 않습니다.",반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,Line 000:GoTo Line 007 Line 007:Form battle pattern Line 008:Commence Battle Routine. [sentence],"라인 000: 라인 007로 이동
+라인 007: 전투 패턴 형성
+라인 008: 전투 일과 개시.",반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,"To defeat the enemy, we have to start by knowing the enemy. That's all. [sentence]","적을 쓰러뜨리려면, 우선 적을 아는 것부터 시작해야 하니까 말이야. 이상이야.",반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,Your father successfully rescued your mother. You reunited with them and brought them back home. [sentence],"아버지는 어머니를 무사히 구출했고, 당신은 두 사람과 재회하여 집으로 데려왔다.",반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,Let's go report to the guild that we accomplished the request. [sentence],길드에 의뢰를 완수했다고 보고하러 가자.,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,"School differences are none of my business. If someone is in need, I will help. [sentence]",학파의 차이는 내 알 바가 아니다. 곤란한 사람이 있다면 도와주자.,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,It's a different school. Of course I have no business to help. [sentence],다른 학파의 일이다. 내가 나설 이유는 전혀 없다.,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,"Thank you very much, Mr. Franz of the Practical Magic School! Now please place the anti-magic wand on the sacred scales. [sentence]","실용 마법파의 프란츠 님, 감사합니다! 그럼 안티매직 완드를 성스러운 저울 위에 올려주세요.",반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,"Thank you very much, Mr. Franz of the Practical Magic School! Now please place the Anti-Magic Wand on the sacred scales. [sentence]","실용 마법파의 프란츠 님, 감사합니다! 그럼 안티매직 완드를 성스러운 저울 위에 올려주세요.",반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,"A bipedal monster. Its movement is slow, but its heavy attack is deadly when it hits. [sentence]","이족 보행 마물입니다. 움직임은 느리지만, 묵직한 일격에 맞으면 치명적입니다.",반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,A giant made of rock. Its heavy attacks make it extremely dangerous. [sentence],바위로 이루어진 거인. 묵직한 공격은 매우 위험하다.,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,Examine the Private Room. [sentence],개인실을 조사한다.,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,"Explain To Father what happened, and how the Goddess of Destiny intervened. [sentence]","아버지께 무슨 일이 일어났는지, 그리고 운명의 여신이 어떻게 개입했는지 설명한다.",반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,Increase the amount auto-summoned each time. NOTE: It doesn't increase the number of auto-summon slots. [sentence],"자동 소환 시 한 번에 소환되는 양을 증가시킵니다.
+참고: 자동 소환 슬롯 수는 증가하지 않습니다.",반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,Increase the amount Auto-summoned each time. NOTE: It doesn't increase the number of Auto-summon slots. [sentence],"자동 소환 시 한 번에 소환되는 양을 증가시킵니다.
+참고: 자동 소환 슬롯 수는 증가하지 않습니다.",반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,Golem stopped...? Are you one of the Genius School? [sentence],골렘이 멈췄다니...? 당신도 천재학파의 일원인가요?,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,"Wait a minute! Let's show this guy that we, the geniuses, can control it! [sentence]",잠깐 기다려라! 이 녀석은 우리 천재학파가 통제할 수 있다는 걸 보여주지!,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,"I can't believe a golem like that was made. I've never seen anything like it before, but I'm very curious. [sentence]","설마 저런 골렘이 만들어졌을 줄이야. 본 적 없는 메커니즘으로 움직이던데, 정말 흥미롭네요.",반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,"I was convinced that if I used the artificial artifacts he brought, I would suddenly be able to complete the project! [sentence]",그 녀석이 가져온 인공 아티팩트를 쓰면 단숨에 완성까지 해낼 수 있을 거라고 확신했지!,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,It mimics a treasure chest. [sentence],보물 상자로 위장하고 있습니다.,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,It throws apples at me while making a scary face. ...it scares me! [sentence],무서운 표정을 지으며 사과를 던져온다. …무섭다!,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,It's also decorated in a way that doesn't seem to affect its functionality in any way... [sentence],기능성에는 전혀 영향이 없을 것 같은 장식도 되어 있군요...,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,Local specialty. Salty. [sentence],고향의 명물. 짭조름하다.,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,Tell everyone in the hall. [sentence],홀에 있는 모두에게 알리자.,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,"Thank you very much, Eluisia of the Classical Magic School! The result is... [sentence]","고전 마법파의 엘루이시아 님, 감사합니다! 결과는...",반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,"... Hmm? It seems that this time there is yet another presenter. Mr. Alder, of the Genius School? Please make an announcement! [sentence]","…어라? 이번에는 아직 발표자가 남아 있는 모양입니다. 천재학파의 알더 님, 발표를 부탁드립니다!",반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,"Exhausted, the five heroes decided to withdraw. They decided to temporarily halt the advance of the demons by destroying the only bridge over the Great Chasm that separates us from the Demon Kingdom. [sentence]",지칠 대로 지친 다섯 용사는 후퇴를 결정했다. 우리와 마왕국을 가르는 대협곡 위에 놓인 유일한 다리를 끊어 마족의 진격을 일시적으로 막아내기로 한 것이다.,반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,"Earn ""EXP"" and perform the ""Sacred Ritual"" to increase your ""Rank"". As your ""Rank"" increases, you earn more ""Habits"" to use for various routines. [sentence]","""경험치""를 획득하고 ""신성한 의식""을 거행하여 ""랭크""를 올리세요. ""랭크""가 높아지면 다양한 일과에 사용할 수 있는 ""습관""이 늘어납니다.",반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,"Earn ""EXP"" and perform the ""Sacred Ritual"" to increase your ""Rank"". As your ""Rank"" increases, you earn more ""Habits"" to use for various ""Routines"". [sentence]","""경험치""를 획득하고 ""신성한 의식""을 거행하여 ""랭크""를 올리세요. ""랭크""가 높아지면 다양한 일과에 사용할 수 있는 ""습관""이 늘어납니다.",반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+sentence,"As your ""Rank"" increases, you earn more ""Habits"" to use for various routines. [sentence]","""랭크""가 올라갈수록, 다양한 일과에 사용할 수 있는 ""습관""을 더 많이 얻게 됩니다.",반복 문장 문구 통일,적용 승인,영어 공백·줄바꿈 정규화 후 동일 원문에 적용
+term,Genius School,천재학파,영어 원문 범위 안에서 용어 통일,적용 승인,학파·세력명으로 통일
+term,Defensiveness,방위력,영어 원문 범위 안에서 용어 통일,적용 승인,마법 도시의 방위 체계 문맥
+term,Elemental Wand,엘리멘탈 완드,영어 원문 범위 안에서 용어 통일,적용 승인,고유 장비명은 음역
+term,Sin,원죄,영어 원문 범위 안에서 용어 통일,적용 승인,세계관 자원명은 원죄로 통일

@@ -1,0 +1,30 @@
+# Local/editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Python-generated files and local environments
+__pycache__/
+*.py[cod]
+work/unitypy-venv/
+.venv/
+venv/
+
+# Secrets and local signing material
+*.jks
+*.keystore
+*.p12
+.env
+.env.*
+
+# Large generated extraction/build directories
+work/translation/full-*/
+work/tools/Il2CppDumper/
+work/your-chronicle-analysis/
+work/your-chronicle-apk/
+work/analysis/
+work/poc-*/
+work/final-korean-patch/
+work/device-captures/
+
+# Keep the curated release APKs under work/translation/releases/ tracked.

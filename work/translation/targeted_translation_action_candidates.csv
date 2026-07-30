@@ -1,0 +1,1090 @@
+candidate_id,recommended_action,second_verdict,second_confidence,has_proposal,placeholders_preserved,proposal_similarity,ko,second_corrected_ko,second_rationale,source_file,row_number,key,field,en,ja,zh,candidate_reason_codes
+TQ-0012,blocked-placeholder-change,confirmed-typo,high,yes,no,0.9989,"           오프라인 상태일 때 ""오프라인 보너스""는 게임이 켜져 있던 것처럼 감소된 보상을 제공합니다. 오프라인 보너스로 얻는 가치는 시간이 지남에 따라 감소합니다.
+
+           오프라인 보너스는 오프라인 첫 날에는 기본값 50%, 둘째 날은 40%, 셋째 날은 30%, 넷째 날은 20%, 5일 이상은 10%로 시작합니다. 즉, 10일 동안 오프라인 상태일 경우 오프라인 보너스의 평균 가치는 20%가 됩니다. 이는 가산 및 승수 보너스로 향상시킬 수 있습니다.
+
+           가산 수정은 가치가 최솟값으로 감소하는 데 걸리는 시간을 늘려줍니다. 예를 들어 ""+1""은 보너스가 50%에서 10%로 떨어지는 데 걸리는 시간이 1시간 더 늘어난다는 뜻입니다.
+
+           승수 수정은 기본 계수를 증가시켜 50보다 큰 값에서 시작할 수 있게 해줍니다. 최대 기본 계수는 95%입니다.
+","           오프라인 상태일 때 ""오프라인 보너스""는 게임이 켜져 있던 것처럼 감소된 보상을 제공합니다. 오프라인 보너스로 얻는 가치는 시간이 지남에 따라 감소합니다.
+
+           오프라인 보너스는 오프라인 첫 날에는 기본값 50%, 둘째 날은 40%, 셋째 날은 30%, 넷째 날은 20%, 5일 이상은 10%로 시작합니다. 즉, 10일 동안 오프라인 상태일 경우 오프라인 보너스의 평균 가치는 20%가 됩니다. 이는 가산 및 승수 보너스로 향상시킬 수 있습니다.
+
+           가산 수정은 가치가 최솟값으로 감소하는 데 걸리는 시간을 늘려줍니다. 예를 들어 ""+1""은 보너스가 50%에서 10%로 떨어지는 데 걸리는 시간이 1시간 더 늘어난다는 뜻입니다.
+
+           승수 수정은 기본 계수를 증가시켜 50%보다 큰 값에서 시작할 수 있게 해줍니다. 최대 기본 계수는 95%입니다.
+",명백한 한국어 오타 또는 단위/띄어쓰기 누락을 영문 의미에 맞게 바로잡음.,other/YC_HelpSection.csv,43,offline_bonus,Explanation,"           When you’re offline “Offline Bonus” will give you decreased rewards as if the game was open. The value gained from Offline Bonus will decay over time.
+
+           Offline Bonus starts at a 50% base value for the first day offline, 40% for the second day, 30% for the third day, 20% the fourth day, and 10% for 5 days or longer.Meaning the offline bonus would average out to 20% value for 10 days offline. This can be improved with additive and multiplicative bonuses.
+
+           Additive modification will make it take longer for the value to diminish to the minimum value. For example, ""+1"" means it will take +1 hour longer from your bonus to go from 50% to 10%.
+
+           Multiplicative modification increases the base factor so you’ll start at a value bigger than 50%. The maximum base factor is 95%.
+","オフラインボーナスで得られる報酬は、時間が経つにつれその上昇量が減衰します。
+加算倍率は、オフラインボーナスが減衰するのにかかる時間を延ばします。加算倍率+1は1時間延ばすことを意味します。
+乗算倍率はオフラインボーナスの最大倍率を増やします。
+詳しくはヘルプセクション内の公式セクションをご覧ください。","离线奖金获得的价值会随着时间的推移而衰减。
+
+离线奖金的基本价值在第一天的离线降至50％，第二天为40％，第三天30％，第四天20％，5天或更长时间的10％。
+
+例如，基本价值10天：
+
+第一天：50％= 24H * 0.5
+第二天：40％= 24H * 0.4
+第三天：30％= 24H * 0.3
+第四天：20％= 24H * 0.2
+5th+：10％= 24H * 6 * 0.1
+
+= [24H * 0.5] + [24H * 0.4] + [24H * 0.3] + [24H * 0.2] + [6 * 24H * 0.1]
+= 24H * [0.5 + 0.4 + 0.3 + 0.2 + 0.6]
+= 24H * 2
+= 48h / 240h = 20％
+
+这意味着离线奖金平均为10天的离线价值为20％。通过添加和乘法奖金可以改善这一点。
+
+添加剂修改将使值降低到最小值所需的时间更长。例如，“ +1”意味着它将需要+1小时。
+
+因此，使用+24添加因子，将基本价值更改为1天和6小时的50％，在2天和12小时内40％，30％的30％，3天和18小时，20％，5天，以及10％离线6天或更长时间。
+
+乘法修改会增加最大因子（默认情况下为0.5）。
+
+（max）= 0.95  - （1/0.45）^{ - （乘法因子）^0.3}
+因此，最大因素来自0.5〜0.95。乘法因子不会影响最小因子。
+
+因此，乘法因子为200％：
+
+（max）= 0.95  - （1/0.45）^{ -  [2]^0.3}
+= 0.95  - （1/0.45）^（-1.231144413）
+= 0.95-0.3741575592
+= 0.576
+
+如果是10天，
+第一天：57.6％
+第二天：45.7％
+第三天：33.8％
+第四天：21.9％
+第五+：10％
+结果是21.9％。
+
+最大因素来自0.5〜0.95。乘法因子不会影响最小因子。
+",prior-confirmed-typo
+TQ-0185,blocked-placeholder-change,confirmed-typo,1.00,yes,no,0.9487,"<b><i>수없이 ""다시하기""를 거친 끝에 성검의 위치를 찾아냈다. 하지만 그곳의 선택받은 소유자가 다른 사람이었다면 어땠을까?<b><i>","<b><i>수없이 ""다시하기""를 거친 끝에 성검의 위치를 찾아냈다. 하지만 그곳의 선택받은 소유자가 다른 사람이었다면 어땠을까?</i></b>",문장 끝에 닫는 태그 대신 <b><i>가 다시 열려 마크업 구조가 깨져 있습니다.,translation/Translation_Sentence_All.csv,221,C1EventA4_You_AnnounceC,name,"Having ""redoed"" many times I had located the Holy Sword. But what if its chosen bearer was someone else?",何度も”やり直し”ている自分は聖剣に辿り着いた。だがもし、神によって選ばれた聖剣の使い手が別にいたら？, 经历了无数次的重来，我终于到达了圣剑所在。但是，如果神把圣剑交予了别人，我该怎么办？  ,prior-confirmed-typo
+TQ-0127,manual-context-candidate,context-review,medium,no,yes,1.0000,저절전 모드가 자동으로 활성화될 때까지의 초를 설정합니다. 0으로 설정하면 비활성화됩니다. 자동 저절전 모드는 애플리케이션이 백그라운드에 있을 때만 작동합니다.,,명백한 오타로 확정하기보다 용어·문체·문맥 선택의 검토 항목으로 보류함.,translation/Translation_Option_ValueOptionName.csv,5,thresholdAutoLowCpuMode,description,"Choose the number of seconds before low CPU mode automatically activates. If the value is 0, it will disable. Auto Low CPU only works when the application is in the background.",自動で低CPUモードを起動させるまでの秒数を指定します。アプリがバックグラウンドの時のみ機能します。0を指定すると自動で起動しません。,指定低CPU模式自动激活前的秒数。仅在应用程序处于后台时有效。如果指定为 0，则不会自动启动。,prior-translation-issue
+TQ-0133,manual-context-candidate,context-review,medium,no,yes,1.0000,"""클릭""하여 이 템플릿을 불러옵니다.
+""Shift + 클릭""하여 현재 템플릿으로 설정합니다.
+""Ctrl + 클릭""하여 이름을 변경합니다.",,명백한 오타로 확정하기보다 용어·문체·문맥 선택의 검토 항목으로 보류함.,translation/Translation_Other_Name.csv,238,Party_Template,name,"""Click"" to get this template.
+""Shift + Click"" to set this template.
+""Ctrl + Click"" to change the name.","クリックすると、このテンプレートを読み込み、パーティーを変更します。
+「Shift」キーを押しながらクリックすると、現在のパーティーをここにテンプレートとして保存します。
+「Ctrl」キーを押しながらクリックすると、テンプレート名を変更できます。","[单击]切换到该模板。
+[Shift] + [单击] 保存模板。
+[Ctrl] + [单击] 更改模板名称。",prior-translation-issue
+TQ-0141,manual-context-candidate,context-review,medium,no,yes,1.0000,여러 개의 룬 문자가 새겨진 돌입니다.,,명백한 오타로 확정하기보다 용어·문체·문맥 선택의 검토 항목으로 보류함.,translation/Translation_Resource_Name.csv,22,runeStone,description,A stone with an inscription made of a dozen runes.,１２のルーン文字が刻まれた石。,一块刻有一些符文的石头,prior-translation-issue
+TQ-0143,manual-context-candidate,context-review,medium,no,yes,1.0000,경건한 자의 마법으로 축복받은 영험한 물.,,명백한 오타로 확정하기보다 용어·문체·문맥 선택의 검토 항목으로 보류함.,translation/Translation_Resource_Name.csv,39,holyWater,description,Spirit water consecrated with magic by a pious person.,敬虔なる者の魔法によって聖別された霊水。,由虔诚者使用魔法供奉的精灵之水,prior-translation-issue
+TQ-0145,manual-context-candidate,context-review,medium,no,yes,1.0000,야생 가죽,,명백한 오타로 확정하기보다 용어·문체·문맥 선택의 검토 항목으로 보류함.,translation/Translation_Resource_Name.csv,49,pelt,name,Pelt,獣の皮,毛皮,prior-translation-issue
+TQ-0155,manual-context-candidate,context-review,medium,no,yes,1.0000,마력의 아이템. 이걸 갖고 있다면 언젠가 기적이 일어날 거야!,,명백한 오타로 확정하기보다 용어·문체·문맥 선택의 검토 항목으로 보류함.,translation/Translation_Routine_Name.csv,5,advSacredRitual1,description,"Power item. If you have this, a miracle will happen someday!",パワーアイテム。これを持っていればいつか奇跡が！,强力物品。如果你拥有它，总有一天奇迹会发生！,prior-translation-issue
+TQ-0156,manual-context-candidate,context-review,medium,no,yes,1.0000,"마력의 아이템. 이것만 지니고 있어도 좋은 하루가 될 것 같은 기분이 드니, 자 출발하자!",,명백한 오타로 확정하기보다 용어·문체·문맥 선택의 검토 항목으로 보류함.,translation/Translation_Routine_Name.csv,6,advSacredRitual2,description,"Power item. With just having this on you, it feels like the day can only go better, so, let's go!",パワーアイテム。持っているだけで幸運が、あちらから歩いてきます！,强力物品。只要带着它，你就觉得这一天只会更好，所以，出发吧！,prior-translation-issue
+TQ-0160,manual-context-candidate,context-review,medium,no,yes,1.0000,아이러니하게도 씹기 힘든 빵을 억지로 삼키면 정신이 번쩍 든다. 대체 이걸 어디가 미식이라는 걸까?,,명백한 오타로 확정하기보다 용어·문체·문맥 선택의 검토 항목으로 보류함.,translation/Translation_Routine_Name.csv,83,eatBread,description,It's ironic. Stomaching the chewy bread steels you. Why on earth is this gourmet?,皮肉なことだ。パンが硬いほど、食べた私も硬くなるのだ。これの何が美食と言えようか？,面包越硬，吃完我的身体也越强硬，真是讽刺。这也能算美食？,prior-translation-issue
+TQ-0164,manual-context-candidate,context-review,medium,no,yes,1.0000,그을린 정도를 넘어 숯검댕이가 되었다.,,명백한 오타로 확정하기보다 용어·문체·문맥 선택의 검토 항목으로 보류함.,translation/Translation_Routine_Name.csv,139,eatRockGrilledSteak,description,Tastes more than a little charred.,焦げ目と言うには焦げすぎている。,要说是焦香也实在焦过头了。,prior-translation-issue
+TQ-0184,manual-context-candidate,context-review,medium,no,yes,1.0000,<b><i>이 세상에는 성검이 존재한다. 그리고 그 소유자는 운명의 신이 선택한다.</i></b>,,명백한 오타로 확정하기보다 용어·문체·문맥 선택의 검토 항목으로 보류함.,translation/Translation_Sentence_All.csv,217,C1EventA3_You_AnnounceC,name,There is a Holy Sword in this world. And the bearer is chosen by the god of destiny.,この世には聖剣が存在する。そして、その担い手が運命の神によって選ばれる。, 这个世上存在一把圣剑。命运之神会选出它的承载者。  ,prior-translation-issue
+TQ-0189,manual-context-candidate,context-review,medium,no,yes,1.0000,오프라인 보상이 없습니다.,,명백한 오타로 확정하기보다 용어·문체·문맥 선택의 검토 항목으로 보류함.,translation/Translation_Sentence_All.csv,288,Zero_OfflineBonus,name,There was no Offline Bonus.,オフラインボーナスはありませんでした。,没有离线奖励。,prior-translation-issue
+TQ-0192,manual-context-candidate,context-review,medium,no,yes,1.0000,모든 속성이 손바닥 안에서 움직인다.,,명백한 오타로 확정하기보다 용어·문체·문맥 선택의 검토 항목으로 보류함.,translation/Translation_Title_Name.csv,15,masterOfAttributes,description,All attributes in the palm of your hand.,全ての属性を掌握する。,一切属性，尽在掌握。,prior-translation-issue
+TQ-0193,manual-context-candidate,context-review,medium,no,yes,1.0000,맛을 극복하는 것은 곧 인생을 극복하는 것이다.,,명백한 오타로 확정하기보다 용어·문체·문맥 선택의 검토 항목으로 보류함.,translation/Translation_Title_Name.csv,16,grandGourmet,description,To master flavor is to master life itself.,味を極めることは、人生を極めることだ。,精通百味，方能参透人生。,prior-translation-issue
+TQ-0237,manual-context-candidate,term-conflict,medium,no,yes,1.0000,"도항 수단과 부활을 봉인할 방법에 대해서는 앞으로 연구를 진행해야 할 것이다. 그리고 마왕 토벌은 다음 세대에 맡기려 한다. - 미래의 용자에게, 신의 가호가 있기를.",,“용자”는 문맥상 영웅을 뜻할 수 있어 명백한 오타로 단정하지 않는다.,translation/Translation_Upgrade_Action_Name.csv,453,historyBook19,description,The means of travel and the means to seal the resurrection must be researched in the future. And I'll leave it to the next generation to kill the Demon King. May the gods bless the future heroes.,渡航手段と復活を封じる手段は今後、研究を進めなければいけない。そして魔王討伐は次世代に任せようと思う。ー未来の勇者に、神の御加護があらんことを。,渡河手段与封印复活之法，此二者之研究必须持续推进。至于讨伐魔王的重任，我唯有寄望于下一代了。——愿未来的勇者能得享神恩加护。,prior-confirmed-typo
+TQ-0001,meaning-review-candidate,translation-issue,0.83,yes,yes,0.7000,깃털 장식의 팔보호구,화살깃의 팔보호구,'Fletching'은 장식용 깃털보다 화살의 깃 또는 그 제작을 가리키므로 현재 번역은 의미가 흐려진다.,other/UniqueEquipmentNameList.csv,3,Bracers of Fletching,name,Bracers of Fletching,フレッチングのブレーサー,铸甲臂章,prior-translation-issue
+TQ-0002,meaning-review-candidate,translation-issue,0.99,yes,yes,0.8235,태양화의 장신구,태양불꽃의 장신구,'Sunfire'가 '태양화'로 잘못 옮겨져 의미가 달라졌다.,other/UniqueEquipmentNameList.csv,24,Trinket of Sunfire,name,Trinket of Sunfire,サンファイアの装身具,太阳火饰品,prior-translation-issue
+TQ-0003,meaning-review-candidate,translation-issue,0.86,yes,yes,0.6667,비극의 의복,고난의 의복,'Misery'는 '비극'보다 '고난/비참/불행' 쪽에 가까워 현재 번역은 의미가 어긋난다.,other/UniqueEquipmentNameList.csv,34,Garment of Misery,name,Garment of Misery,不幸の衣服,苦难之衣,prior-translation-issue
+TQ-0004,meaning-review-candidate,translation-issue,0.88,yes,yes,0.6000,처형의 창,살육의 창,'Slaying'은 일반적인 살해/살육 계열인데 '처형'은 의미가 더 좁고 다르다.,other/UniqueEquipmentNameList.csv,43,Spear of Slaying,name,Spear of Slaying,殺害の槍,杀戮之矛,prior-translation-issue
+TQ-0005,meaning-review-candidate,translation-issue,0.9,yes,yes,0.8750,위엄의 팔보호구,위신의 팔보호구,'Prestige'는 '위엄'보다 '위신/명성'이 더 가깝다.,other/UniqueEquipmentNameList.csv,46,Bracers of Prestige,name,Bracers of Prestige,威信の弓籠,声望弓筐,prior-translation-issue
+TQ-0006,meaning-review-candidate,translation-issue,0.84,yes,yes,0.7143,고향의 드레스,가정의 드레스,'Home'을 '고향'으로 옮기면 hometown 의미가 강해져 원문 '집/가정'과 어긋난다.,other/UniqueEquipmentNameList.csv,48,Dress of Home,name,Dress of Home,家のドレス,家族礼服,prior-translation-issue
+TQ-0007,meaning-review-candidate,translation-issue,high,yes,yes,0.9963,"Your Chronicle을 플레이해 주셔서 감사합니다. 저희는 사무라이 게임즈입니다!
+
+<b>예상보다 시간이 더 걸렸지만, 오프라인 보상 시스템을 업데이트하게 되었다는 기쁜 소식을 전해드립니다!</b>
+
+이번 변경은 게임의 모바일 버전 플레이 가시성을 높이고 온라인과 오프라인 플레이 간의 균형을 개선하기 위한 것입니다. 기존 오프라인 보상에서는 오프라인 상태에서 진행할 루프 행동과 던전을 수동으로 선택해야 했습니다. 하지만 새로운 오프라인 보상에서는 가장 최근에 선택한 루프 행동과 던전이 자동으로 오프라인 리소스 등을 생성하는 역할을 하게 됩니다.
+
+<b>이 변경 사항의 일환으로 '나태' 기능이 개편되었습니다:</b>
+
+1. '루프'와 '던전'의 기존 오프라인 보상이 제거되었습니다.
+
+2. 새로운 오프라인 보상 루프가 자동으로 해제되므로 '도플갱어 업그레이드'가 제거되었습니다. '도플갱어 소환'은 이전과 같이 계속 작동합니다.
+
+3. 이제 오프라인 보상에 나태 설정이 반영되어 온라인 진행도를 더욱 충실하게 재현합니다. 이벤트 던전 등 일부 예외를 제외한 대부분의 행동에 적용됩니다.
+
+4. 진행도를 더 충실하게 재현한다는 것의 일환으로, 새로운 던전 오프라인 보상은 장비에 경험치를 부여합니다.
+
+5. 나태가 더 이상 단축키 슬롯과 연동되지 않습니다. 대신 던전, 루프, 기타를 위한 독립적인 나태 대기열을 사용합니다. 'Q' 단축키를 사용하여 이 대기열에 행동을 추가할 수 있습니다.
+
+6. 나태를 간단하게 조정할 수 있는 새로운 오버레이 기능이 추가되었습니다. 'O' 단축키로 열고 닫을 수 있습니다.
+
+
+<b>스킬 타이밍 문제 해결:</b>
+
+던전에 오프라인 보상을 도입하는 과정에서 아들과 적이 동시에 스킬을 사용할 때 발생하는 문제를 해결했습니다.
+
+이로 인해 스킬이 0의 데미지를 주던 문제가 해결되었지만, 오랫동안 사용되어 온 정신 지배 기술에도 영향을 미쳤습니다.
+
+신중한 검토 끝에 해당 기술을 재현하기로 결정했습니다. 이제부터 보스를 처치한 후, 보스는 앞쪽이 아닌 뒤쪽에 아들을 소환하게 됩니다. 보스가 죽으면 소환된 모든 아들도 함께 사망합니다. 소환 주기보다 간격이 느리기만 하다면 어떤 스킬이든 작동할 것입니다.
+
+
+<b>나태로 인한 던전 간격 건너뛰기 제거:</b>
+
+기존에 나태는 단축키 클릭을 자동화하는 기능으로 구현되었습니다.
+
+그 결과 플레이어가 수동으로 수행할 수 있는 작업이 자동화되어 던전 간격을 건너뛸 수 있었습니다.
+
+새롭게 제작된 나태는 콘텐츠를 자동으로 처리하는 기능으로 구현되었습니다.
+
+그 결과 대기열 분리와 오프라인 보상이 가능해졌지만, 던전 간격은 무시되지 않습니다.
+
+이 변경으로 인해 나태 사용 시 기본 던전 간격이 3초에서 1초로 단축되었습니다.
+
+
+<b>오프라인 보상:</b>
+
+오프라인 보상 개편을 반영하여 이전 버전의 '오프라인 적 수'가 변경되었습니다.
+
+오프라인 보상에서 얻는 값은 시간이 지남에 따라 감소합니다.
+
+오프라인 보상의 기본값은 첫째 날 오프라인 시 50%, 둘째 날 40%, 셋째 날 30%, 넷째 날 20%, 5일 이상은 10%로 감소합니다.
+
+가산 수정자를 사용하면 값이 최소값으로 줄어드는 데 걸리는 시간이 늘어납니다. 예를 들어 '+1'은 +1시간이 더 걸린다는 의미입니다.
+
+곱셈 수정자는 오프라인 보상에서 얻는 최대값(기본 50%)을 증가시킵니다.
+
+자세한 내용은 도움말 섹션에서 확인할 수 있습니다.
+
+
+<b>단축키 슬롯:</b>
+
+단축키 슬롯이 더 이상 나태나 나태 템플릿에 사용되지 않습니다. 대신 이제 실제 단축키로 작동합니다!
+
+이전 버전에서는 제한된 단축키 슬롯 수가 나태 템플릿 슬롯을 구매하는 이유 중 하나였기 때문에, 나태 템플릿 슬롯을 초기 상태로 재설정하고 루비를 환불해 드립니다. 원하시는 경우 다시 구매하실 수 있습니다.
+
+향후 업데이트에서는 단축키를 통해 성스러운 의식과 어둠의 의식을 수행할 수 있도록 지원할 계획입니다. 또한 단축키 템플릿도 구현할 계획입니다.
+
+
+<b>루비의 퀘스트 배율 제한:</b>
+
+퀘스트 보상 배율이 증가하면 보상으로 주어지는 루비도 함께 곱해집니다. 높은 배율을 사용하면 다량의 루비를 획득할 수 있었습니다.
+
+Your Chronicle은 게임을 더 오래 플레이함으로써 과금 없이도 루비를 얻을 수 있도록 설계되었습니다. 루비를 얻는 방법 중 하나는 퀘스트를 수행하는 것이지만, 퀘스트 배율이 획득 가능한 루비 양에 영향을 미칠 것으로는 예상하지 못했습니다. 획득하는 루비의 균형이 무너지면 게임 운영 자체에 영향을 미칠 수 있습니다.
+
+대단히 죄송하지만, 루비 보상에 대한 퀘스트 배율을 제한하고자 합니다.
+
+구체적으로는 배율이 5배에 도달할 때까지는 이전과 같이 작동하며, 그 이후에는 5배로 상한이 적용됩니다.
+
+또한 상점의 '퀘스트 보상 보너스'가 원래 상태로 되돌아치며, 전체 금액에 해당하는 루비 티켓을 받게 됩니다. (원하시는 경우 다시 구매하실 수 있습니다)
+
+저희의 선견지명 부족으로 인해 불편을 끼쳐드려 진심으로 사과드립니다. 너른 양해 부탁드립니다.
+
+
+<B>예상보다 훨씬 늦은 업데이트였지만, 성공적으로 v2.1.0을 출시하게 되어 기쁩니다!</B>
+
+테스트 버전을 플레이해주시고, 제안과 버그 제보를 보내주시며, 디스코드 커뮤니티를 지켜주신 모든 Your Chronicle 플레이어 여러분께 감사드립니다!
+
+앞으로도 Your Chronicle을 흥미진진하게 만들기 위해 최선을 다할 것이며, 여러분과 함께해 나아가기를 기대합니다!","Your Chronicle을 플레이해 주셔서 감사합니다. 저희는 사무라이 게임즈입니다!
+
+<b>예상보다 시간이 더 걸렸지만, 오프라인 보상 시스템을 업데이트하게 되었다는 기쁜 소식을 전해드립니다!</b>
+
+이번 변경은 게임의 모바일 버전 플레이 편의성을 높이고 온라인과 오프라인 플레이 간의 균형을 개선하기 위한 것입니다. 기존 오프라인 보상에서는 오프라인 상태에서 진행할 루프 행동과 던전을 수동으로 선택해야 했습니다. 하지만 새로운 오프라인 보상에서는 가장 최근에 선택한 루프 행동과 던전이 자동으로 오프라인 리소스 등을 생성하는 역할을 하게 됩니다.
+
+<b>이 변경 사항의 일환으로 '나태' 기능이 개편되었습니다:</b>
+
+1. '루프'와 '던전'의 기존 오프라인 보상이 제거되었습니다.
+
+2. 새로운 오프라인 보상 루프가 자동으로 해제되므로 '도플갱어 업그레이드'가 제거되었습니다. '도플갱어 소환'은 이전과 같이 계속 작동합니다.
+
+3. 이제 오프라인 보상에 나태 설정이 반영되어 온라인 진행도를 더욱 충실하게 재현합니다. 이벤트 던전 등 일부 예외를 제외한 대부분의 행동에 적용됩니다.
+
+4. 진행도를 더 충실하게 재현한다는 것의 일환으로, 새로운 던전 오프라인 보상은 장비에 경험치를 부여합니다.
+
+5. 나태가 더 이상 단축키 슬롯과 연동되지 않습니다. 대신 던전, 루프, 기타를 위한 독립적인 나태 대기열을 사용합니다. 'Q' 단축키를 사용하여 이 대기열에 행동을 추가할 수 있습니다.
+
+6. 나태를 간단하게 조정할 수 있는 새로운 오버레이 기능이 추가되었습니다. 'O' 단축키로 열고 닫을 수 있습니다.
+
+
+<b>스킬 타이밍 문제 해결:</b>
+
+던전에 오프라인 보상을 도입하는 과정에서 동료와 적이 동시에 스킬을 사용할 때 발생하는 문제를 해결했습니다.
+
+이로 인해 스킬이 0의 데미지를 주던 문제가 해결되었지만, 오랫동안 사용되어 온 정신 지배 기술에도 영향을 미쳤습니다.
+
+신중한 검토 끝에 해당 기술을 재현하기로 결정했습니다. 이제부터 보스를 처치한 후, 보스는 앞쪽이 아닌 뒤쪽에 동료를 소환하게 됩니다. 보스가 죽으면 소환된 모든 동료도 함께 사망합니다. 소환 주기보다 간격이 느리기만 하다면 어떤 스킬이든 작동할 것입니다.
+
+
+<b>나태로 인한 던전 간격 건너뛰기 제거:</b>
+
+기존에 나태는 단축키 클릭을 자동화하는 기능으로 구현되었습니다.
+
+그 결과 플레이어가 수동으로 수행할 수 있는 작업이 자동화되어 던전 간격을 건너뛸 수 있었습니다.
+
+새롭게 제작된 나태는 콘텐츠를 자동으로 처리하는 기능으로 구현되었습니다.
+
+그 결과 대기열 분리와 오프라인 보상이 가능해졌지만, 던전 간격은 무시되지 않습니다.
+
+이 변경으로 인해 나태 사용 시 기본 던전 간격이 3초에서 1초로 단축되었습니다.
+
+
+<b>오프라인 보상:</b>
+
+오프라인 보상 개편을 반영하여 이전 버전의 '오프라인 적 수'가 변경되었습니다.
+
+오프라인 보상에서 얻는 값은 시간이 지남에 따라 감소합니다.
+
+오프라인 보상의 기본값은 첫째 날 오프라인 시 50%, 둘째 날 40%, 셋째 날 30%, 넷째 날 20%, 5일 이상은 10%로 감소합니다.
+
+가산 수정자를 사용하면 값이 최소값으로 줄어드는 데 걸리는 시간이 늘어납니다. 예를 들어 '+1'은 +1시간이 더 걸린다는 의미입니다.
+
+곱셈 수정자는 오프라인 보상에서 얻는 최대값(기본 50%)을 증가시킵니다.
+
+자세한 내용은 도움말 섹션에서 확인할 수 있습니다.
+
+
+<b>단축키 슬롯:</b>
+
+단축키 슬롯이 더 이상 나태나 나태 템플릿에 사용되지 않습니다. 대신 이제 실제 단축키로 작동합니다!
+
+이전 버전에서는 제한된 단축키 슬롯 수가 나태 템플릿 슬롯을 구매하는 이유 중 하나였기 때문에, 나태 템플릿 슬롯을 초기 상태로 재설정하고 루비를 환불해 드립니다. 원하시는 경우 다시 구매하실 수 있습니다.
+
+향후 업데이트에서는 단축키를 통해 성스러운 의식과 어둠의 의식을 수행할 수 있도록 지원할 계획입니다. 또한 단축키 템플릿도 구현할 계획입니다.
+
+
+<b>루비의 퀘스트 배율 제한:</b>
+
+퀘스트 보상 배율이 증가하면 보상으로 주어지는 루비도 함께 곱해집니다. 높은 배율을 사용하면 다량의 루비를 획득할 수 있었습니다.
+
+Your Chronicle은 게임을 더 오래 플레이함으로써 과금 없이도 루비를 얻을 수 있도록 설계되었습니다. 루비를 얻는 방법 중 하나는 퀘스트를 수행하는 것이지만, 퀘스트 배율이 획득 가능한 루비 양에 영향을 미칠 것으로는 예상하지 못했습니다. 획득하는 루비의 균형이 무너지면 게임 운영 자체에 영향을 미칠 수 있습니다.
+
+대단히 죄송하지만, 루비 보상에 대한 퀘스트 배율을 제한하고자 합니다.
+
+구체적으로는 배율이 5배에 도달할 때까지는 이전과 같이 작동하며, 그 이후에는 5배로 상한이 적용됩니다.
+
+또한 상점의 '퀘스트 보상 보너스'가 원래 상태로 되돌아치며, 전체 금액에 해당하는 루비 티켓을 받게 됩니다. (원하시는 경우 다시 구매하실 수 있습니다)
+
+저희의 선견지명 부족으로 인해 불편을 끼쳐드려 진심으로 사과드립니다. 너른 양해 부탁드립니다.
+
+
+<B>예상보다 훨씬 늦은 업데이트였지만, 성공적으로 v2.1.0을 출시하게 되어 기쁩니다!</B>
+
+테스트 버전을 플레이해주시고, 제안과 버그 제보를 보내주시며, 디스코드 커뮤니티를 지켜주신 모든 Your Chronicle 플레이어 여러분께 감사드립니다!
+
+앞으로도 Your Chronicle을 흥미진진하게 만들기 위해 최선을 다할 것이며, 여러분과 함께해 나아가기를 기대합니다!",영문은 allies(동료)를 뜻하지만 한국어에 아들로 번역되어 의미가 바뀌었습니다. 플레이ability는 플레이 편의성으로 옮기는 편이 자연스럽습니다.,other/YC_AnnounceSection.csv,7,version2_1_0,Explanation,"Thank you for playing Your Chronicle, we are Samurai Games!
+
+It's taken longer than we anticipated, but we are very happy to announce that we have updated the offline bonus!
+
+This change is intended to improve the playability of the mobile version of the game and to improve the balance between online and offline play. In the original offline bonus, you would manually choose which Loop Action and Dungeon to work offline. However, in the new Offline Bonus, the most recently selected Loop Action and Dungeon will automatically the ones that generate offline resources, etc.
+
+As part of this change, the ""Sloth"" feature has been overhauled:
+
+1. The old offline bonuses for ""loop"" and ""dungeon"" have been removed.
+
+2. The new offline bonus loop is automatically unlocked, so ""Upgrade doppleganger"" has been removed. ""Summon doppleganger"" will continue to function as before.
+
+3. The offline bonus now reflects your sloth settings to more faithfully reproduce your online progress. This should work for most actions, with some exceptions for things such as event dungeons.
+
+4. Part of reproducing progress more faithfully means the new offline bonus for dungeons will grant experience to equipment.
+
+5. Sloth is no longer linked to shortcut slots. Instead, it uses independent sloth queues for Dungeon, Loop, and Other. The hotkey ""Q"" can be used to add actions to these queues.
+
+6. A new overlay feature has been added to make simple adjustments to sloth. You can open and close it with the hotkey ""O"".
+
+
+Solved problems with skill timing:
+
+In the process of introducing offline bonuses to dungeons, we have eliminated the issues that arise when allies and enemies use their skills at the same time.
+
+This fixed the problem of skills doing zero damage, but also affected the technique with Brain Domination that has been used for so long.
+
+After careful consideration, we decided to replicate the technique. From now on, after defeating the boss, it will summon allies to the back instead of the front. When the boss dies, all of the summoned allies will also die. Any skill should work for this, as long as the interval is slower than summon.
+
+
+Elimination of dungeon interval skipping due to sloth:
+
+Previously, sloth was implemented as feature to automate shortcut clicks.
+
+As a result, operations that could be performed manually by the player could be automated and dungeon intervals could be skipped.
+
+The remade sloth is implemented as a feature to automatically process content.
+
+As a result, queue separation and offline bonuses are now possible, but dungeon intervals are not ignored.
+
+Due to this change, the base dungeon interval with sloth has been reduced from 3 seconds to 1 second.
+
+
+Offline Bonus:
+
+""Offline Enemy Number"" in previous versions has been changed to reflect the remake of the offline bonus.
+
+The value gained from Offline Bonus will decay over time.
+
+The base value of Offline Bonus is reduced to 50% for the first day offline, 40% for the second day, 30% for the third day, 20% the fourth day, and 10% for 5 days or longer.
+
+Additive modification will make it take longer for the value to diminish to the minimum value. For example, ""+1"" means it will take +1 hour longer.
+
+Multiplicative modification increases the maximum value obtained from offline bonus (50% by default).
+
+Further details can be found in the help section.
+
+
+Shortcut Slots:
+
+Shortcut slots are no longer used for Sloth or sloth templates. Instead, they will now function as actual shortcuts!
+
+Because the limited number of shortcut slots was one of the reasons for purchasing a sloth template slot in previous versions, we are resetting sloth template slots to their initial state and refunding rubies. If you wish to repurchase them, you can.
+
+In a future update, we plan to allow shortcuts to perform sacred and dark rituals with shortcuts. We also plan to implement a shortcut template.
+
+
+Restrictions on Quest Multiplier for Rubies:
+
+When quest reward multipliers are increased, rubies rewarded are also multiplied. With high multipliers, it was possible to obtain a large number of rubies.
+
+Your Chronicle was designed so that, by playing the game longer, you can obtain rubies without having to pay for them. One of the ways to get rubies is by doing quests, but we did not anticipate that the multiplier for quests would affect the amount of rubies you could get. If the balance of rubies earned is disrupted, it could affect the operation of the game itself.
+
+We are very sorry, but we will limit the quest multiplier for ruby rewards.
+
+Specifically, the game will continue to function as before until the multiplier reaches 5x, after which it will be capped at 5x.
+
+In addition, the ""Quest Reward Bonus"" in Shop will be returned to its original state, and you will receive ruby tickets for the full amount. (You can repurchase it if you choose)
+
+We apologize for any inconvenience caused by our lack of foresight. We hope you will understand.
+
+
+Although the update was much later than we had anticipated, we are happy to have successfully released v2.1.0!
+
+We would like to thank everyone who played the test version, made suggestions and bug reports, kept the Discord community going, and all Your Chronicle players!
+
+We will continue to do our best to make Your Chronicle interesting, and we look forward to working with you!","Your Chronicleをプレイしていただきありがとうございます。Samurai Gamesです。
+
+予想していたよりも時間がかかってしまいましたが、新オフラインボーナスを作成しました！
+これは以前より指摘のあった、オンライン放置とオフライン放置のパワーバランスに加えて、モバイル版におけるプレイ感を向上させることを目的としています。
+以前のオフラインボーナスでは、ループアクションとダンジョンは別画面でオフラインで機能するものを一つ選ぶ仕様でした。
+しかし新オフラインボーナスでは、最後に選択したループアクションとダンジョンが、オフラインの間に獲得したであろうリソースなどを再現する仕組みとなっています。
+それに伴い怠惰もリメイクされています。
+
+
+[ 仕様に変更のあった機能 ]
+・ループアクション
+以前のループアクションのオフラインボーナスは廃止となり、より忠実にオフラインの間の進捗を再現する新オフラインボーナスに統合されました。
+・ダンジョン
+以前のダンジョンのオフラインボーナスは廃止となり、より忠実にオフラインの間の進捗を再現する新オフラインボーナスに統合されました。
+一部のイベントダンジョンを除き、ほとんどのダンジョンにオフラインボーナスが適応されます。
+・怠惰
+怠惰はリメイクされ、ショートカットスロットと連動しない形となり、また新オフラインボーナスが反映されるようになりました。
+ダンジョン、ループアクション、それ以外のコンテンツはキューと呼ばれる異なる設定に登録することができ、それぞれ独立して動作させることができます。
+""Q""キーで怠惰キューにコンテンツを登録することができます。
+怠惰オーバーレイという、どんな画面からでも怠惰の設定を変更できる機能が追加されました。画面上の”怠惰”ボタンを押すか、”O""キーを押すことで開閉することができます。
+v2.0までのバージョンの怠惰スロット、怠惰テンプレートの内容との互換性はありません。
+・ドッペルゲンガー
+ループアクションのオフラインボーナスが最初から解放されることにより、ドッペルゲンガー強化は廃止となります。
+ドッペルゲンガー召喚はこれまで通り機能します。
+・装備
+新オフラインボーナスではダンジョンでの進捗をそのまま再現するため、装備への経験値も入ります。
+
+
+[ 同士討ちの解消 ]
+ダンジョンにオフラインボーナスを導入する過程で、味方と敵が同時にスキルを使用する状況が無くなりました。
+これによりいくつかの不具合が修正されたのですが、ブレインドミネーションを使用したテクニックもそのうちの一つだと考えられます。
+検討を重ねた結果、この度はこのテクニックを存続させることにいたしました。
+これからは、当該のボスを一度倒した後は、ボスはモンスターを自分の後ろに召喚するのではなく、前に召喚するようになります。
+ボスを失った敵は味方は全滅するという仕様上、召喚の以前のテクニックは存続いたします。
+
+
+[ 怠惰によるダンジョンのインターバルスキップの廃止について ]
+以前の怠惰は「クリックを自動化する機能」として実装されていました。
+その結果プレイヤーが手動で行える操作については自動化することができ、ダンジョンのインターバルをスキップできていました。
+リメイクされた怠惰は「コンテンツを繋げ、自動化する機能」として実装されています。
+その結果キューの分離やオフラインボーナスが可能になりましたが、ダンジョンのインターバルは反映されています。
+この仕様の変更により、「怠惰起動中はダンジョンのベースのインターバルを3秒から1秒にする」という調整がされています。
+この1秒という数字はベースの数字のため、ダンジョンリセットのスピードへの倍率も反映されます。
+
+
+[ オフラインボーナスへの倍率について ]
+以前のバージョンの""オフラインボーナスの敵の数""への倍率はオフラインボーナスのリメイクに伴い変更されました。
+オフラインボーナスの敵の数(加算) => オフラインボーナスへの加算倍率
+オフラインボーナスの敵の数(乗算) => オフラインボーナスへの乗算倍率
+
+オフラインボーナスで得られる報酬は、時間が経つにつれその上昇量が減衰します。
+1日目に50%、2日目に40%、3日目に30%、4日目に20%、5日目以降は10%かかります。
+
+加算倍率は、オフラインボーナスが減衰するのにかかる時間を延ばします。加算倍率+1は1時間延ばすことを意味します。
+もしも加算倍率が+24あった場合減衰するのが24時間遅くなるため、
+1日と6時間以内は50%, 2日と12時間以内は40%, 3日と18時間以内は30％、5日以内は20％、6日目以降は10%となります。
+乗算倍率はオフラインボーナスの最大倍率を増やします(一日目50%の50%という部分です)
+詳細はヘルプセクションに記載されています。
+
+[ ショートカットについて ]
+ショートカットは怠惰に使用されない形となり、本来の意味のショートカットの機能となりました。
+その結果怠惰テンプレートでショートカットの内容を保存しない状況となっているため、今後のアップデートでショートカットテンプレートを実装する予定です。
+以前のバージョンにおいては怠惰テンプレートスロットを購入する理由の一つがショートカットのテンプレート機能であったことを踏まえて、以前怠惰テンプレートを購入されているプレイヤーの方には、ルビーチケットを送らせていただいております。
+また、アップデートで聖なる儀式や闇の儀式などをショートカットに登録する機能を追加する予定です。
+
+
+[ クエストのルビーへの倍率の制限について ]
+クエストの倍率を上げると、報酬で出現するルビーにも倍率がかかるため、非常に高い倍率を利用した場合は多くのルビーを入手することが可能でした。
+Your Chronicleはゲームを長くプレイすることで、課金することなくルビーを入手できるというデザインがされています。
+クエストからルビーが得られるというのもその一種なのですが、クエストへの倍率がルビー獲得量へ影響するという事態を想定できておりませんでした。
+ルビー獲得量のバランスが崩れてしまうとゲーム運営そのものへの影響が懸念されます。
+大変申し訳ないのですが、クエストのルビーへの倍率のみ制限させていただきます。
+具体的には、倍率5倍までは以前通り機能し、それ以降は5倍が反映されるというものになります。
+また、ショップの""クエスト報酬アップ""は未購入状態へ戻し、その分のルビーチケットをお送りいたします。
+私の見通しの甘さにより、ご不便をおかけして申し訳ございません。ご理解いただけると幸いです。
+
+
+予想していたよりもアップデートが大幅に遅れてしまいましたが、無事にv2.1.0をリリースできたことを嬉しく思います。
+テスト版をプレイしてくれた方、提案やバグ報告をしてくれた方、Discordコミュニティを盛り上げてくれた方、そして全てのYour Chronicleプレイヤーの方に感謝いたします！
+今後もYour Chronicleをおもしろくできるよう、全力を尽くしてまいりますので、どうぞよろしくお願いいたします！","感谢您扮演编年史，我们是武士游戏！
+
+花费的时间比我们预期的要长，但是我们很高兴地宣布我们已经更新了离线奖金！
+
+此更改旨在提高游戏的移动版本的可玩性，并提高在线和离线游戏之间的平衡。在原始的离线奖金中，您将手动选择脱机行动和地牢。但是，在新的离线奖金中，最近选择的Loop Action和Dungeon将自动生成离线资源等。
+
+作为此更改的一部分，“懒惰”功能已大修：
+
+1.删​​除了“环”和“地牢”的旧离线奖金。
+
+2.新的离线奖励循环自动解锁，因此“升级多普尔格纳”已被删除。 “召唤Doppleganger”将继续像以前一样运作。
+
+3.离线奖金现在反映了您的懒惰设置，以更忠实地复制您的在线进度。对于大多数操作，这应该适用于大多数动作，除了事件地下城等事物外。
+
+4.更忠实地再现进度的一部分意味着地牢的新离线奖金将为设备授予经验。
+
+5.懒惰不再与快捷插槽相关。取而代之的是，它使用独立的懒惰队列作为地牢，循环和其他。热键“ Q”可用于将动作添加到这些队列中。
+
+6.已添加了一项新的覆盖功能，以对懒惰进行简单调整。您可以用热键“ O”打开并关闭它。
+
+
+用技能计时解决问题：
+
+在向地下城引入离线奖金的过程中，我们消除了同时使用其技能时出现的问题。
+
+这解决了零损伤的技能问题，但也影响了已经使用了很长时间的大脑统治技术。
+
+经过仔细的考虑，我们决定复制该技术。从现在开始，在击败老板之后，它将召集盟友向后而不是前线。当老板去世时，所有被召唤的盟友也将死亡。只要间隔比召唤慢，任何技能都应有效。
+
+
+消除由于懒惰而导致的地牢间隔：
+
+以前，懒惰被实现为自动化快捷键点击的功能。
+
+结果，可以自动执行可以手动执行的操作可以自动化，并且可以跳过地牢间隔。
+
+重塑懒惰被实现为自动处理内容的功能。
+
+结果，现在可以进行队列分离和离线奖金，但地牢间隔不容忽视。
+
+由于这种变化，带有懒惰的基本地牢间隔已从3秒减少到1秒。
+
+
+离线奖金：
+
+先前版本中的“离线敌人号码”已更改，以反映离线奖金的翻拍。
+
+离线奖金获得的价值会随着时间的推移而衰减。
+
+离线奖金的基本价值在第一天的离线降至50％，第二天为40％，第三天30％，第四天20％，5天或更长时间的10％。
+
+添加剂修改将使值降低到最小值所需的时间更长。例如，“ +1”意味着它将需要+1小时。
+
+乘法修改增加了从离线奖金获得的最大值（默认情况下为50％）。
+
+可以在“帮助”部分中找到更多详细信息。
+
+
+快捷插槽：
+
+快捷插槽不再用于懒惰或懒惰模板。相反，它们现在将充当实际快捷方式！
+
+由于快捷插槽数量有限是购买懒惰模板插槽的原因之一，因此我们正在将懒惰模板插槽重置为其初始状态并退还红宝石。如果您想回购它们，可以。
+
+在将来的更新中，我们计划允许快捷方式使用快捷方式执行神圣和黑暗的仪式。我们还计划实施快捷模板。
+
+
+对红宝石的任务乘数的限制：
+
+当Quest奖励乘数增加时，奖励的红宝石也会倍增。使用高乘数，可以获得大量红宝石。
+
+您的编年史的设计是，通过玩游戏更长的时间，您就可以获取红宝石而无需为它们付费。获取红宝石的方法之一是执行任务，但是我们预计任务的乘数会影响您可能获得的红宝石量。如果赚取的红宝石的平衡被中断，它可能会影响游戏本身的操作。
+
+我们非常抱歉，但是我们将限制Ruby Rewards的任务乘数。
+
+具体而言，该游戏将继续像以前一样运行，直到乘数达到5倍，之后将其上限为5倍。
+
+此外，商店中的“任务奖励奖金”将返回其原始状态，您将获得全部金额的Ruby门票。 （如果选择的话，可以回购）
+
+对于由于缺乏远见而造成的任何不便，我们深表歉意。希望您能理解。
+
+
+尽管更新比我们预期的要晚得多，但我们很高兴成功发布了v2.1.0！
+
+我们要感谢每个玩过测试版本，提出建议和错误报告，使Discord社区以及您所有的编年史玩家的人！
+
+我们将继续尽力使您的编年史变得有趣，我们期待与您合作！",prior-translation-issue
+TQ-0013,meaning-review-candidate,translation-issue,high,yes,yes,0.5263,멍청한 오렐리아,뇌엽 절제된 오렐리아,영문 Lobotomized의 의미가 ‘멍청한’으로 바뀌어 의미가 명백히 이탈함.,other/backers.csv,9,Aureliaa,UpgradeName,"Aurelia, The Lobotomized",おとぼけオーレリア,迷糊的奥瑞莉娅,prior-translation-issue
+TQ-0014,meaning-review-candidate,translation-issue,high,yes,yes,0.9847,"낡은 눈물 모양 묘비에 부서진 칼자루들이 장식되어 있다. 묘비 꼭대기에는 두 개의 단검을 쥔 작고 용감한 소녀의 동상이 세워져 있다. 비문에는 다음과 같이 적혀 있다. ""어떤 검도 그녀를 해칠 수 없기에, 우리는 화살을 사용했다.""","낡은 눈물 모양 묘비에 부서진 칼자루들이 장식되어 있다. 묘비 꼭대기에는 두 개의 단검을 쥔 작고 용감한 소녀의 동상이 세워져 있다. 비문에는 다음과 같이 적혀 있다. ""어떤 검도 그녀를 해칠 수 없었기에, 우리는 대신 화살을 사용했다.""",영문 could harm와 used arrows instead의 의미가 한국어에서 현재형·원인 연결로 바뀌어 의미가 어긋남.,other/backers.csv,20,Guinevere,UpgradeDescription,"A worn tear-shaped tombstone is adorned with the hilts of shattered blades. A small but heroic statue tops the grave, depicting a girl with two daggers. Its inscription reads: ""No sword could harm her, so we used arrows instead.""","擦り切れた涙型の墓石に、砕けた刃の柄が飾られている。小さくも勇敢な少女が2本の短剣を持つ像が墓を冠している。その碑文にはこう記されている「剣では彼女を傷つけられなかった。よって我々は矢を用いた。」
+
+(Guinevere, Saintess of Blades
+A worn tear-shaped tombstone is adorned with the hilts of shattered blades. A small but heroic statue tops the grave, depicting a girl with two daggers. Its inscription reads: ""No sword could harm her, so we used arrows instead."")","一块磨损的泪形墓碑上装饰着破碎的剑柄。墓碑上方是一个持有两把匕首的小型英雄雕像。碑文写道：“没有剑能伤她，于是我们用箭。”
+
+(Guinevere, Saintess of Blades
+A worn tear-shaped tombstone is adorned with the hilts of shattered blades. A small but heroic statue tops the grave, depicting a girl with two daggers. Its inscription reads: ""No sword could harm her, so we used arrows instead."")",prior-translation-issue
+TQ-0015,meaning-review-candidate,translation-issue,high,yes,yes,0.4706,아니의 드레스,아니의 희미한 등불,영문 Fading Lantern이 ‘드레스’로 번역되어 장비 종류와 의미가 모두 달라짐.,other/backers.csv,21,DysphoricFerret,SecondaryEquipmentName,Ani's Fading Lantern,アニのドレス,阿妮的礼服,prior-translation-issue
+TQ-0016,meaning-review-candidate,translation-issue,high,yes,yes,0.8235,조시의 대기 검,조시의 공기의 검,‘Air sword’를 ‘대기 검’으로 옮기면 한국어에서 다른 의미로 읽히므로 명백한 의미 오류다.,other/backers.csv,39,Sir Josh the wack,SecondaryEquipmentName,Josh's Air sword,ジョシュの剣,乔什的风之剑,prior-translation-issue
+TQ-0017,meaning-review-candidate,translation-issue,medium,yes,yes,0.9091,단테레의 마술 지팡이,단테레의 마법 지팡이,"Sorcery는 판타지 마법 문맥의 용어이며, ""마술""은 공연·트릭 의미로 읽혀 원문의 판타지 의미와 어긋날 수 있다.",other/backers.csv,46,Dantere,SecondaryEquipmentName,Dantere's Staff of Sorcery,ダンテレの魔術の杖,丹特雷的魔法杖,prior-translation-issue
+TQ-0018,meaning-review-candidate,translation-issue,high,yes,yes,0.2667,발레리우스의 전추,화로의 심장,영문 장비명 Kiln-Heart가 한국어에서 인물명과 전추(전투 망치)로 바뀌어 원문 장비명과 의미가 일치하지 않는다.,other/backers.csv,47,TheMisterS03,SecondaryEquipmentName,Kiln-Heart,ヴァレリウスの戦鎚,瓦莱里乌斯之战锤,prior-translation-issue
+TQ-0019,meaning-review-candidate,translation-issue,high,yes,yes,0.9581,"그랜드 피아노 모양의 묘비가 조용히 서 있다. 재화음의 피아니스트 나리에즈는 이제 이 세상에 존재하지 않는다.
+정해진 곡을 결코 연주하지 않으며, 연주될 때마다 모습을 바꾸고 스스로를 다시 써 내려가는 악곡만을 연주하는 것으로 유명했다.
+이이제이가 과연 '그 작곡가' 본인인지 이제는 아무도 알지 못한다.","그랜드 피아노 모양의 묘비가 조용히 서 있다. 재화음의 피아니스트 나리에즈는 이제 이 세상에 존재하지 않는다.
+정해진 곡을 결코 연주하지 않으며, 연주될 때마다 모습을 바꾸고 스스로를 다시 써 내려가는 악곡만을 연주하는 것으로 유명했다.
+그가 이제도 '그 작곡가' 본인인지 아무도 알지 못한다.",영문 주어 Nariiez를 뜻해야 하는 문장이 '이이제이'라는 오역으로 바뀌어 의미가 어긋남.,other/backers.csv,57,Nariiez,UpgradeDescription,"A tombstone stands in the shape of a grand piano. Nariiez, The Reharmonized Pianist, no longer lives among us. Known by never playing fixed songs, only shifting versions that rewrite themselves as they’re performed.
+Every listener hears a different version of the same song.
+No one knows if he’s THE composer anymore.","グランドピアノの形をした墓石が静かに佇んでいる。
+再和声のピアニストナリエズは、もはやこの世には存在しない。
+決まった曲を決して演奏せず、演奏されるたびに姿を変え、自ら書き換わっていく楽曲だけを奏でることで知られていた。
+もはや彼が「あの作曲家」本人なのかどうか、誰にも分からない。
+
+(Nariiez, The Reharmonized Pianist
+A tombstone stands in the shape of a grand piano. Nariiez, The Reharmonized Pianist, no longer lives among us. Known by never playing fixed songs, only shifting versions that rewrite themselves as they’re performed.
+Every listener hears a different version of the same song.
+No one knows if he’s THE composer anymore.)","一块形如三角钢琴的墓碑静静矗立着。
+“纳里耶兹，重和声的钢琴家”如今已不再存于世间。
+他从不演奏固定的曲目，只演奏那些会在演奏时不断改变、不断改写自身的乐曲，因此闻名。
+同一首曲子，在每位听众耳中都会呈现出截然不同的版本。
+没有人知道，他是否仍是“那位”作曲家。
+
+(Nariiez, The Reharmonized Pianist
+A tombstone stands in the shape of a grand piano. Nariiez, The Reharmonized Pianist, no longer lives among us. Known by never playing fixed songs, only shifting versions that rewrite themselves as they’re performed.
+Every listener hears a different version of the same song.
+No one knows if he’s THE composer anymore.)",prior-translation-issue
+TQ-0021,meaning-review-candidate,translation-issue,high,yes,yes,0.9938,"- [ Add ] 폭식, 탐욕, 질투에 배율(/10, x10) 기능 활성화
+- [ Add ] 단축키: Shift + 클릭으로 모든 폴더 열기/닫기
+- [ Add ] 단축키: 스페이스바로 나태 시작/정지
+- [ Add ] AHA 슬롯 이름 변경 기능 추가
+- [ Modify ] 루틴의 x5, x10을 /10, x10으로 변경
+- [ Modify ] 폭식/탐욕에서 모든 레벨을 한 번에 계산하도록 변경
+- [ Modify ] FPS를 30으로 변경
+- [ Modify ] 비활성 효과 표시 (아군, 루틴)
+- [ Modify ] 크리스탈 변환기에 배율 표시
+- [ Modify ] 질투에서 다음 전략 저장 기능 추가
+- [ Rename ] 기본 스탯을 핵심 스탯으로 이름 변경
+- [ Rename ] 장비의 재추첨을 재조정으로 이름 변경
+- [ Fix ] 환생 스탯 표시 오류 수정
+- [ Fix ] 오프라인 보너스 조건 원복
+- [ Fix ] 루틴 레벨 버그 수정","- [ Add ] 폭식, 탐욕, 질투에 배율(/10, x10) 기능 활성화
+- [ Add ] 단축키: Shift + 클릭으로 모든 폴더 열기/닫기
+- [ Add ] 단축키: 스페이스바로 나태 시작/정지
+- [ Add ] AHA 슬롯 이름 변경 기능 추가
+- [ Modify ] 루틴의 x5, x10을 /10, x10으로 변경
+- [ Modify ] 폭식/탐욕에서 모든 레벨을 한 번에 계산하도록 변경
+- [ Modify ] FPS를 30으로 변경
+- [ Modify ] 비활성 효과 표시 (아군, 루틴)
+- [ Modify ] 크리스탈 변환기에 배율 표시
+- [ Modify ] 질투에서 다음 전략 저장 기능 추가
+- [ Rename ] 기본 스탯을 핵심 스탯으로 이름 변경
+- [ Rename ] 장비의 재추첨을 리롤로 이름 변경
+- [ Fix ] 환생 스탯 표시 오류 수정
+- [ Fix ] 오프라인 보너스 조건 원복
+- [ Fix ] 루틴 레벨 버그 수정",Reroll은 재조정이 아니라 장비 재추첨/리롤 의미이므로 원문 의미가 어긋남.,other/yc_version_list.csv,99,1.7.3,name,"- [ Add ] Enabled multiplier(/10, x10) in Gluttony, Greed, Envy
+- [ Add ] Hotkey : Shift+Click to open/close all folders.
+- [ Add ] Hotkey : Space to start/stop Sloth.
+- [ Add ] Function to rename AHA slots
+- [ Modify ] x5 x10 to /10 x10 in Routine
+- [ Modify ] Modify Gluttony/Greed to calculate all levels at once
+- [ Modify ] Change fps to 30.
+- [ Modify ] Show inactive effects (Ally, Routine)
+- [ Modify ] Show the multiplier in Crystal Converter.
+- [ Modify ] Save next strategy in Envy
+- [ Rename ] Base Stats to Core Stats
+- [ Rename ] Re-lottery to Reroll in Equipment
+- [ Fix ] Stats display of Reincarnation.
+- [ Fix ] Revert offline bonus condition.
+- [ Fix ] Routine level bug","- [ Add ] 暴食などのルーティンでもx10などの倍率を有効化
+- [ Add ] ショートカット : Shift+Clickで全フォルダ開閉
+- [ Add ] ショートカット : Spaceで怠惰のスタート/ストップ
+- [ Add ] AHAスロットの名前を変更する機能
+- [ Modify ] ルーティンにおけるx5 x10という倍率を/10 x10に変更
+- [ Modify ] 暴食・強欲にて一括でレベルが上昇するように変更
+- [ Modify ] FPSを60から30に変更
+- [ Modify ] 機能していない効果を表示(仲間、ルーティン)
+- [ Modify ] クリスタルコンバーターで倍率を表示
+- [ Modify ] 嫉妬にて次の戦略を保存
+- [ Fix ] 転生のスタッツの表示の修正
+- [ Fix ] ルーティンのレベルが上昇しないバグの修正",,prior-translation-issue
+TQ-0022,meaning-review-candidate,translation-issue,medium,yes,yes,0.8571,총 골드 전환량: {0},총 골드 전환 횟수: {0},achievement name의 count 문맥에서 전환량은 수량 의미가 달라질 수 있다.,translation/Translation_Achievement_Sentence.csv,17,CrystalConverter,name,Total Gold Converted: {0},合計Goldコンバート数 : {0},总金钱转换数 : {0},prior-translation-issue
+TQ-0024,meaning-review-candidate,translation-issue,높은 확신,yes,yes,0.3529,공격력이 5% x (현재 부대의 무기 속성 총합)만큼 증가합니다. 효과는 중곱으로 적용됩니다.,효과는 곱연산으로 중첩됩니다.,"중국어 叠乘은 효과가 곱연산으로 중첩된다는 뜻이며, 현재 한국어의 ‘중곱’은 잘못된 표현이다.",translation/Translation_Additional_Effect_Name.csv,20,power_weapon,description,,,攻击力增加5% x（当前队伍武器属性总和）。效果叠乘。,prior-translation-issue
+TQ-0025,meaning-review-candidate,translation-issue,높은 확신,yes,yes,0.3582,공격력이 5% x (현재 부대의 화 속성 총합)만큼 증가합니다. 효과는 중곱으로 적용됩니다.,효과는 곱연산으로 중첩됩니다.,"중국어 叠乘은 효과가 곱연산으로 중첩된다는 뜻이며, 현재 한국어의 ‘중곱’은 잘못된 표현이다.",translation/Translation_Additional_Effect_Name.csv,21,power_fire,description,,,攻击力增加5% x （当前队伍火属性总和）。效果叠乘。,prior-translation-issue
+TQ-0026,meaning-review-candidate,translation-issue,높은 확신,yes,yes,0.3582,공격력이 5% x (현재 부대의 수 속성 총합)만큼 증가합니다. 효과는 중곱으로 적용됩니다.,효과는 곱연산으로 중첩됩니다.,"중국어 叠乘은 효과가 곱연산으로 중첩된다는 뜻이며, 현재 한국어의 ‘중곱’은 잘못된 표현이다.",translation/Translation_Additional_Effect_Name.csv,22,power_water,description,,,攻击力增加5% x （当前队伍水属性总和）。效果叠乘。,prior-translation-issue
+TQ-0027,meaning-review-candidate,translation-issue,높은 확신,yes,yes,0.3582,공격력이 5% x (현재 부대의 풍 속성 총합)만큼 증가합니다. 효과는 중곱으로 적용됩니다.,효과는 곱연산으로 중첩됩니다.,"중국어 叠乘은 효과가 곱연산으로 중첩된다는 뜻이며, 현재 한국어의 ‘중곱’은 잘못된 표현이다.",translation/Translation_Additional_Effect_Name.csv,23,power_wind,description,,,攻击力增加5% x （当前队伍风属性总和）。效果叠乘。,prior-translation-issue
+TQ-0028,meaning-review-candidate,translation-issue,높은 확신,yes,yes,0.3582,공격력이 5% x (현재 부대의 토 속성 총합)만큼 증가합니다. 효과는 중곱으로 적용됩니다.,효과는 곱연산으로 중첩됩니다.,"중국어 叠乘은 효과가 곱연산으로 중첩된다는 뜻이며, 현재 한국어의 ‘중곱’은 잘못된 표현이다.",translation/Translation_Additional_Effect_Name.csv,24,power_earth,description,,,攻击力增加5% x （当前队伍土属性总和）。效果叠乘。,prior-translation-issue
+TQ-0029,meaning-review-candidate,translation-issue,높은 확신,yes,yes,0.6000,강화-우애,강화-아군,"Friendly는 우애라는 추상 명사가 아니라 우호적인 대상, 즉 아군을 가리키며 중국어도 友方(아군)이다.",translation/Translation_Additional_Effect_Name.csv,31,formation_effect_f,name,Reinforce-Friendly,増強-友愛,强化-友方,prior-translation-issue
+TQ-0030,meaning-review-candidate,translation-issue,높은 확신,yes,yes,0.6667,메아리-우애,메아리-아군,"Friendly는 우애라는 추상 명사가 아니라 우호적인 대상, 즉 아군을 가리키며 중국어도 友方(아군)이다.",translation/Translation_Additional_Effect_Name.csv,34,additional_effect_f,name,Echo-Friendly,反響-友愛,回响-友方,prior-translation-issue
+TQ-0031,meaning-review-candidate,translation-issue,높은 확신,yes,yes,0.0000,심록,에메랄드,"영문 Emerald는 보석명 에메랄드이며, 현재 ‘심록’은 dark green에 해당한다. 보조 언어도 일치하지 않아 의미가 어긋난다.",translation/Translation_Alchemy_Orb.csv,5,green,name,Emerald,深緑,翡翠,prior-translation-issue
+TQ-0034,meaning-review-candidate,translation-issue,0.96,yes,yes,0.2500,마족 영토,마왕국,Demon Kingdom을 마인의 도시로 옮겨 Kingdom/영토 의미와 어긋난다.,translation/Translation_Area_Name.csv,16,demonEmpire,name,Demon Kingdom,魔帝国,魔帝国,prior-translation-issue
+TQ-0035,meaning-review-candidate,translation-issue,0.95,yes,yes,0.1212,세계에서 가장 큰 산을 중심으로 축조된 도시입니다.,산악 마을,Town을 도시로 옮겨 원문의 마을 규모 의미가 달라졌다.,translation/Translation_Area_Name.csv,25,mountainTown,description,A town built around the biggest mountain in the world.,世界最大の山を中心に築かれた町。,围绕世界最大山峰建造的城镇。,prior-translation-issue
+TQ-0036,meaning-review-candidate,translation-issue,high,yes,yes,0.9111,어떤 행동이 더 나은지 알려주는 가이드가 없습니다. 숙련된 플레이어를 위한 모드입니다.,어떤 행동이 더 나은지 알려주는 가이드가 없습니다. 숙련된 플레이어용입니다.,원문은 숙련된 플레이어를 위한 안내 없음이라는 뜻인데 한국어가 '모드'를 추가함.,translation/Translation_Chronicle_Name.csv,2,nothing,description,There is no guide to show what action is better. For experienced players.,選択するべきアクションのガイドがありません。上級者向けです。,不开启行动指南。 适合经验丰富的玩家。,prior-translation-issue
+TQ-0037,meaning-review-candidate,translation-issue,high,yes,yes,0.3333,원하는 복수,복수의 의지,의지에 의한 복수라는 원문의 의미가 '원하는 복수'로 잘못 옮겨짐.,translation/Translation_Chronicle_Name.csv,3,chronicleA,name,Willing Revenge,復讐の意思,复仇的意志,prior-translation-issue
+TQ-0039,meaning-review-candidate,translation-issue,high,yes,yes,0.9118,"마을 근처에 사는 위험한 마물로 알려져 있지만, 길들이면 귀엽다. …아버지께 집에 한 마리 키워도 되는지 여쭤봐야겠다!","마을 근처에 사는 위험한 마물로 알려져 있지만, 나는 귀엽다고 생각한다. …아버지께 집에 한 마리 키워도 되는지 여쭤봐야겠다!",영어의 ‘but I think they’re cute’가 한국어에서 ‘길들이면 귀엽다’로 바뀌어 원문의 화자 판단이 조건부 의미로 변함.,translation/Translation_Dungeon_AllyName.csv,28,wolf,description,"They're known as dangerous monsters that reside near the Village, but I think they're cute. ...I should ask Father if I can keep one at home!",村の付近では危険な魔物として知られるが、なつくと可愛い。お父さんに飼っていいか聞かないと...！,村子附近的危险魔物，但它很可爱。我应该问问父亲能不能养一只在家……！,prior-translation-issue
+TQ-0044,meaning-review-candidate,translation-issue,high,yes,yes,0.3774,스스로를 희생하기 위한 왼손입니다. 이로써 마지막 위협마저 사라졌습니다.,자살을 위한 왼손입니다.,영문의 suicide가 ‘스스로를 희생’으로 완화되어 자살이라는 핵심 의미가 누락되었습니다.,translation/Translation_Dungeon_AllyName.csv,80,MartyrsLeftArm,description,"Its left hand is for suicide. With that, the last threat is now gone.",その左手は自害するために。最後の脅威はここに潰えた。,左手以身殉道，最后的威胁在此溃散。,prior-translation-issue
+TQ-0045,meaning-review-candidate,translation-issue,high,yes,yes,0.9481,"""이곳은 남을 속이는 자가 언제나 웃는 세상이다. 기사로서, 나는 사랑하는 이들을 지키기 위해 남을 속이며 살아간다.""","이곳은 남을 속이는 자가 언제나 마지막에 웃는 세상이다. 기사로서, 나는 사랑하는 이들을 지키기 위해 남을 속이며 살아간다.","get the last laugh는 최종적으로 승리하거나 마지막에 웃는다는 관용 의미인데, 현재 번역은 ‘마지막에’가 빠져 의미가 약화되었습니다.",translation/Translation_Dungeon_AllyName.csv,84,CowardlyKnight,description,"""This is a world where deceivers always get the last laugh. As a knight, I live my life deceiving others in order to protect the ones I love.""",いつだって騙す者が笑う世界だ。ナイトとして大切な人を守るために、今日も誰かを騙して生きる。,这是一个骗子永远在嘲笑的世界。 作为一名骑士，为了保护他所关心的人，他通过欺骗别人活到了今天。,prior-translation-issue
+TQ-0046,meaning-review-candidate,translation-issue,medium,yes,yes,0.9589,"그는 신을 위해 명예롭게 생을 마감했다. 하지만 그의 영혼은 천국의 환영을 받지 못한 채, 현재 지상을 떠도는 언데드로 묶여 있다. 그가 믿었던 신은 그의 영혼을 위해 무엇을 하고 있는 걸까?","그는 자신의 신을 기리며 명예롭게 생을 마감했다. 하지만 그의 영혼은 천국의 환영을 받지 못한 채, 현재 지상을 떠도는 언데드로 묶여 있다. 그가 믿었던 신은 그의 영혼을 위해 무엇을 하고 있는 걸까?",in honor of his god는 ‘신을 기리며’에 가깝지만 현재의 ‘신을 위해’는 생을 마친 이유를 신을 위한 행위로 바꾸는 의미 이동이 있습니다.,translation/Translation_Dungeon_AllyName.csv,101,undeadPriest,description,"He ended his life in honor of his god. However, his soul was not welcomed into heaven and is now bound as an undead wandering around the earth. What is the god he believed in doing to his soul?",彼は神を敬いその一生を終えた。しかしその魂は天に迎えられることは無く、地上を徘徊するアンデッドとして縛られている。彼が信じた神はいったい何をしているのか。,他为了敬畏神而结束了自己的生命。 然而，他的灵魂并没有受到天堂的欢迎，而是被束缚成了亡灵，在人间游荡。 他信仰的神在做什么？,prior-translation-issue
+TQ-0047,meaning-review-candidate,translation-issue,high,yes,yes,0.6867,"최초의 아인에게는 하나의 뿔이 주어졌다. 그것은 하늘을 찌르는 의지의 상징이다. 굳은 결의는 굳건한 한 자루의 창과 같아, 굳이 말로 하지 않아도 드러났다.","최초의 아인에게는 하나의 뿔이 주어졌다. 그것은 하늘을 찌르려는 의지의 상징이다. 말하지 않아도, 그 고집스러운 하나의 뿔로 결의를 드러냈다.",원문의 single horn과 stubborn single horn을 창으로 바꾸어 의미가 변했다.,translation/Translation_Dungeon_AllyName.csv,105,FirstHorn,description,"The first demihuman was given a single horn. It is a symbol of its will to pierce the heavens. Even without speaking, it demonstrated its determination with that stubborn single horn.",一人目の亜人には一本の角が与えられた。それは天貫く意思の象徴。不退転の覚悟は頑強なる一本槍にて、語らずとも示されていた。,第一个亚人被赋予了独角。 它象征着通天彻地的意志。无言地彰显着坚定不移的决心。,prior-translation-issue
+TQ-0048,meaning-review-candidate,translation-issue,medium,yes,yes,0.9677,다섯 번째 아인에게는 연주할 다섯 개의 선율이 주어졌다. 마지막 아인은 개성보다는 집합에서 가치를 찾았다. 다수가 된 그는 스스로를 '아인'이라 부르는 것을 그만두었다.,다섯 번째 아인에게는 연주할 다섯 개의 화음이 주어졌다. 마지막 아인은 개성보다는 집합에서 가치를 찾았다. 다수가 된 그는 스스로를 아인이라 부르는 것을 그만두었다.,chords를 선율로 옮겨 핵심 음악 용어가 달라졌다.,translation/Translation_Dungeon_AllyName.csv,109,FifthHarmony,description,"The fifth demihuman was given five chords to play. The last demihuman found value in accumulation rather than individuality. When it became the dominant one, it quit calling itself a ""demi"".",五人目の亜人には五線の奏が与えられた。最後の亜人は個ではなく集積することに価値を見出した。多数派となった亜人は、自らを亜と名乗ることを辞めた。,第五个亚人被赋予了五线谱上的音乐。最后一个亚人发现了集体演奏比单打独斗更有价值。成为多数派的亚人，不再认为自己是亚了。,prior-translation-issue
+TQ-0053,meaning-review-candidate,translation-issue,high,yes,yes,0.9691,기분이 좋을 때는 다른 사람이 꿀단지에 손가락을 1개 넣어 꿀을 맛보는 것을 허락해 준다.,기분이 좋을 때는 다른 사람이 꿀단지에 손가락을 넣어 꿀을 맛보는 것을 허락해 준다.,영문 fingers는 복수형인데 한국어에 원문에 없는 수량 1개가 추가되었다.,translation/Translation_Dungeon_AllyName.csv,138,A14_2_HoneyPotBear,description,"When in a good mood, it allows others to dip their fingers into its honey pot and have a taste.",機嫌が良い時は、ハチミツの壺に指を入れて舐めることを許してくれる。,心情好的时候，它愿意让别人用手指从它的观众蘸取蜂蜜品尝。,prior-translation-issue
+TQ-0055,meaning-review-candidate,translation-issue,.96,yes,yes,0.9524,정화 슬라임이 흐린 점액을 정화했습니다. 깔끔한 걸 꽤 좋아하는 모양입니다.,정화 슬라임이 탁한 점액을 정화했습니다. 깔끔한 걸 꽤 좋아하는 모양입니다.,Muddy는 흐린보다 탁한이 문맥상 정확하다.,translation/Translation_Dungeon_BattleLog.csv,34,Purifying_sentence,name,The Purification Slime has purified your Muddy Mucus. It seems to like cleanliness.,あなたの濁った粘液を浄化している。綺麗好きなようだ。,净化史莱姆正在净化你库存中浑浊的粘液。它似乎很喜欢干净。,prior-translation-issue
+TQ-0056,meaning-review-candidate,translation-issue,high,yes,yes,0.9524,화염 드레이크가 용의 술을 채워 단숨에 들이켰다. ...만족스러운 모양이다!,화염 드레이크가 용의 술을 받아 단숨에 들이켰다. ...만족스러운 모양이다!,‘채워’는 take를 잘못 옮긴 의미 오류.,translation/Translation_Dungeon_BattleLog.csv,61,DrinkDragonsLiquor_sentence,name,The Fire Drake took the Dragon's Liquor and gulped it down. ...it looks satisfied!,あなたの竜の酒を奪い飲み干した。満足げだ...！,火龙把龙之酒一饮而尽。甚是满意……！,prior-translation-issue
+TQ-0062,meaning-review-candidate,translation-issue,high,yes,yes,0.1538,도시에 소문난 쓰레기 저택.,누군가 왜 이렇게 많은 물건을 필요로 할까?,한국어가 일본어·중문 의미를 따르지만 영어 원문의 질문을 반영해야 한다.,translation/Translation_Dungeon_DungeonName.csv,9,A3Dungeon1,description,Why would someone need this much stuff?,都内で噂のゴミ屋敷。,城中有名的垃圾屋。,prior-translation-issue
+TQ-0063,meaning-review-candidate,translation-issue,high,yes,yes,0.1667,쓰레기 저택,수집광의 집,hoarder의 집이라는 원문이 쓰레기 저택으로 의미가 바뀌었다.,translation/Translation_Dungeon_DungeonName.csv,9,A3Dungeon1,name,Hoarder's House,ゴミ屋敷,垃圾屋,prior-translation-issue
+TQ-0064,meaning-review-candidate,translation-issue,high,yes,yes,0.5926,역전의 모험가조차 신발을 시험하게 만드는 험난한 길.,숙련된 여행자의 신발조차 시험하는 험난한 길.,boots를 모험가로 바꾸어 원문의 주어와 의미가 달라졌다.,translation/Translation_Dungeon_DungeonName.csv,12,A4Dungeon1,description,Hard roads that are a test even to traveled boots.,旅慣れた靴ですら試されるような険しい道。,崎岖的道路甚至对老道的旅行者来说也是一种考验。,prior-translation-issue
+TQ-0065,meaning-review-candidate,translation-issue,high,yes,yes,0.8772,한때 아름다웠던 정원은 이제 괴물들에게 유린당했다.,한때 아름다웠던 채소밭은 이제 마물들에게 유린당했다.,garden을 일반 정원으로 옮겼고 monsters의 기준 용어인 마물도 반영되지 않았다.,translation/Translation_Dungeon_DungeonName.csv,27,A10Dungeon1,description,A once beautiful garden that's now run over with monsters,かつては美しかった庭は、今では魔物に蹂躙されている。,曾经美丽的菜园现在到处游荡着魔兽。,prior-translation-issue
+TQ-0066,meaning-review-candidate,translation-issue,0.99,yes,yes,0.9910,산악 지대를 관통하는 오래된 찻길입니다. 이 산의 주인이 뿜어내는 엄청난 영압이 온몸으로 느껴집니다.,산악 지대를 관통하는 오래된 길입니다. 이 산의 주인이 뿜어내는 엄청난 영압이 온몸으로 느껴집니다.,영문 pathways는 길/통로 의미인데 현재 번역의 ‘찻길’은 tea road로 의미가 어긋납니다.,translation/Translation_Dungeon_DungeonName.csv,34,A12Dungeon2,description,Ancient pathways go through the mountainous land. You can feel the immense spiritual pressure that comes from the Lord of these mountains.,古道は山岳を貫き、山の主からの霊圧が肌で感じられる。,古老的山道穿行于这片山岳之地，你可以感受到，源自这片山之主的巨大灵压。,prior-translation-issue
+TQ-0067,meaning-review-candidate,translation-issue,0.99,yes,yes,0.9429,"좋아, 스킬에 대해 알아보자. 강력한 공격은 에너지를 소모하지.","좋아, 스킬에 대해 알아보자. 강력한 공격은 에너지를 소모한다.",영문 consume energy는 에너지를 소모한다는 뜻인데 현재 번역은 ‘소모하지’로 부정되어 의미가 반대입니다.,translation/Translation_Dungeon_DungeonName.csv,51,training_roomD,description,"Alright, let's learn about skills. Powerful attacks consume energy.",よし、スキルを伝授しよう。エナジーを消費する分、強力な攻撃ができるぞ。,好，现在教你这项技能。虽然会消耗能量，但能发动更加强力的攻击。,prior-translation-issue
+TQ-0068,meaning-review-candidate,translation-issue,0.95,yes,yes,0.7778,물속 괴물의 습격,물의 마물의 습격,"영문 Water Monster는 물의 마물이라는 의미이며, 현재 번역은 물속에 있는 괴물로 의미가 이동했다. 기준서의 Monster=마물 원칙에 따라 수정이 필요하다.",translation/Translation_Dungeon_DungeonName.csv,71,waterMonsterAttack,name,Water Monster Attack,水の魔物の襲撃,水怪袭击,prior-translation-issue
+TQ-0069,meaning-review-candidate,translation-issue,0.99,yes,yes,0.3125,망가진 나무 문 너머에는 치열한 전투의 흔적이 남은 커다란 홀이 이어진다. 공기 중에는 여전히 씁쓸한 피비린내가 맴돈다.,쇠 냄새가 나는 피비린내가 여전히 공기 중에 맴돈다.,"영문 coppery smell은 피의 금속성·쇠 냄새를 뜻하는데, 현재 번역의 ‘씁쓸한’은 의미가 다르다.",translation/Translation_Dungeon_DungeonName.csv,87,guardianDungeon2,description,Past the damaged wooden door are halls that hosted a great battle. The coppery smell of blood still lingers in the air.,壊れた木の扉の先には、激しい戦いの痕跡が残ったままの大きなホールが広がっている。血の鉄臭さが、未だに空気中に漂っている。,破损的木门后，是一片曾上演激烈战斗的大厅。空气中仍弥漫着血腥的铁锈味。,prior-translation-issue
+TQ-0072,meaning-review-candidate,translation-issue,high,yes,yes,0.8933,"마법으로 생명체의 마음을 지배하는 것은 때로는 길들이는 것보다 쉽습니다. 위험한 기술이긴 하지만, 사냥꾼의 무기고에 들어갈 자격은 충분합니다.","마법으로 생명체의 마음을 지배하는 것은 때로는 길들이는 것보다 쉽습니다. 위험한 기술이긴 하지만, 사냥꾼의 무기 중 하나입니다.",in a hunter's arsenal은 자격이 있다는 뜻이 아니라 사냥꾼이 가진 수단 중 하나라는 뜻이다.,translation/Translation_Dungeon_DungeonName.csv,130,hunterClassAdvanced,description,"Using magic to dominate a creature's mind is sometimes easier than taming. This is a dangerous skill, but it's in a hunter's arsenal nonetheless.",魔法で獣の心を支配することは、時に手懐けるよりも容易である。この技は危険だが、狩人の武器の一つであることに間違いはない。,利用魔法支配魔物心智，有时比驯服来得更简单。此乃一项危险技艺，但它终究是猎人的技艺之一。,prior-translation-issue
+TQ-0079,meaning-review-candidate,translation-issue,high,yes,yes,0.0000,비틀,딱정벌레,일반 생물명 Beetle을 음역해 의미 전달이 약함,translation/Translation_Dungeon_EnemyName.csv,21,beetle,name,Beetle,ビートル,甲虫,prior-translation-issue
+TQ-0080,meaning-review-candidate,translation-issue,high,yes,yes,0.0000,랫,쥐,일반 생물명 Rat은 자연스러운 한국어 생물명인 쥐가 적절함,translation/Translation_Dungeon_EnemyName.csv,28,rat,name,Rat,ラット,老鼠,prior-translation-issue
+TQ-0081,meaning-review-candidate,translation-issue,high,yes,yes,0.6154,질투의 돌변종,질투 변이체,"Envy Mutant의 mutant는 돌변종이 아니라 변이체/변이종 의미이며, 현재 번역은 원문 의미를 부정확하게 전달함.",translation/Translation_Dungeon_EnemyName.csv,121,envyMutant,name,Envy Mutant,羨望の怪物,嫉妒的怪物,prior-translation-issue
+TQ-0082,meaning-review-candidate,translation-issue,high,yes,yes,0.9610,돌로 만들어진 거인입니다. 강력한 중력 공격을 구사하여 매우 위험합니다.,돌로 만들어진 거인입니다. 강력한 공격을 구사하여 매우 위험합니다.,heavy attacks를 중력 공격으로 오역함. 원문은 무거운/강력한 공격을 뜻하며 gravity(중력)는 없음.,translation/Translation_Dungeon_EnemyName.csv,126,rockGolemB,description,A giant made of rock. Its heavy attacks make it extremely dangerous.,岩でできた巨人。重力の乗った攻撃は非常に危険。,岩石构成的巨人。它沉重的攻击在重力的作用下及其危险。,prior-translation-issue
+TQ-0083,meaning-review-candidate,translation-issue,0.96,yes,yes,0.9072,나비가 풀려났다. 그것은 죽음을 뿌리는 것이야말로 자신의 생명이 해야 할 일임을 깨달았다.,나비가 풀려났다. 죽음을 뿌리는 것이야말로 자신의 생애에서 해야 할 일임을 깨달았다.,"원문의 “what it had to do in its life”는 살아가는 동안 해야 할 일을 뜻하는데, 현재 번역은 “생명이 해야 할 일”로 주체와 의미가 어색하게 변형됨.",translation/Translation_Dungeon_EnemyName.csv,154,hellButterfly,description,The butterfly was released. It realized that sprinkling death was what it had to do in its life.,その蝶は解き放たれた。死を振り撒くことこそが、生涯において為すべきことだと気付いたのだ。,它的蝴蝶被释放出来 它意识到，洒下死亡是它余生的使命。,prior-translation-issue
+TQ-0084,meaning-review-candidate,translation-issue,high,yes,yes,0.9153,공중을 활공하는 거대한 바위. 처음엔 운석인 줄 알았다.,공중을 활공하는 바위들. 처음엔 운석인 줄 알았다.,원문에는 없는 ‘거대한’이 추가되었고 단수처럼 옮겨 의미와 수가 달라졌다.,translation/Translation_Dungeon_EnemyName.csv,155,rockBird,description,Rocks that glide in the air. I thought it was a meteorite.,岩石の質量で滑空してくるんだ。隕石かと思ったよ。,当它岩石的躯体破空而过时，我还以为那是陨石呢。,prior-translation-issue
+TQ-0085,meaning-review-candidate,translation-issue,medium,yes,yes,0.9634,"그 자의 목적은 투쟁인가? 불사의 육체는 지식의 집대성인가? 그것을 구한 이유는 오락이었는가, 아니면 운명의 인도였는가? 말 없는 언데드는 오늘도 잊혀진 신전을 배회한다.","그 자의 목적은 투쟁인가? 불사의 육체는 지식의 집대성인가? 그것을 추구한 이유는 오락이었는가, 아니면 숙명의 결과였는가? 말 없는 언데드는 오늘도 잊혀진 신전을 배회한다.","‘구한 이유’는 문맥상 ‘추구한 이유’가 더 정확하며, destiny는 기준서상 ‘운명’보다 ‘숙명’으로 구분한다.",translation/Translation_Dungeon_EnemyName.csv,163,undeadPriest,description,Is that person's purpose a struggle? Is their immortal body the culmination of their knowledge? Was it entertainment or the result of destiny? The silent undead roams the forgotten temple today.,かの者の目的は闘争か。不死身の体は知識の集大成か。それを求めた理由は娯楽だったのか、それとも運命の導きか。ものを言わぬアンデッドは今日も忘れられた神殿を徘徊する。,斗争是舵手的目的吗？ 不朽之躯是知识的巅峰吗？ 寻找它的原因是娱乐，还是命运的指引？ 如今，无言的亡灵在被遗忘的神庙中游荡。,prior-translation-issue
+TQ-0086,meaning-review-candidate,translation-issue,high,yes,yes,0.9848,"그들이 짓밟은 대지는 허무로 돌아갔고, 그 일격은 신마저 꿰뚫을 기세였다. 신들조차 두려워했다고 전해지는 끔찍한 마물.","그것이 짓밟은 대지는 허무로 돌아갔고, 그 일격은 신마저 꿰뚫을 기세였다. 신들조차 두려워했다고 전해지는 끔찍한 마물.",단수 대명사인 it을 ‘그들이’로 옮겨 주체가 복수로 바뀌었다.,translation/Translation_Dungeon_EnemyName.csv,164,titan,description,"The land it treaded on returned to nothingness, and its blow had the momentum to pierce the gods. A terrifying monster that even the gods are said to have feared.",踏み荒らした大地は無へと帰り、その一撃は神をも穿たん。神も恐れたとされるおそろしい魔物。,他们践踏过的大地归于虚无，他们的打击甚至刺穿了众神。 连众神都惧怕的可怕魔物。,prior-translation-issue
+TQ-0087,meaning-review-candidate,translation-issue,high,yes,yes,0.8916,말랑말랑하고 다리가 많은 이형의 존재다. 끔찍한 악마 같은 모습을 하고 있다.,말랑말랑하고 다리가 많은 흉물이다. 끔찍한 마물 같은 모습을 하고 있다.,"abomination을 ‘이형의 존재’, monster를 ‘악마’로 옮겨 두 핵심 의미가 어긋났다.",translation/Translation_Dungeon_EnemyName.csv,167,variantOctopus,description,It is a soft and multi-legged abomination. It looks like a terrifying monster.,軟体で多足の異形だ。恐ろしい悪魔のような見た目をしている。,它是一种身体柔软的多足异形。 它有着可怕的恶魔般的外表。,prior-translation-issue
+TQ-0088,meaning-review-candidate,translation-issue,high,yes,yes,0.9655,속성 마법과 파편의 폭풍으로 적을 압도하는 하피. 그 파편은 매우 위험하다.,바람 속성 마법과 파편의 폭풍으로 적을 압도하는 하피. 그 파편은 매우 위험하다.,wind magic가 누락되어 단순 속성 마법으로 번역됨,translation/Translation_Dungeon_EnemyName.csv,196,A13_3_ShardHarpy,description,A harpy that overwhelms its enemies with wind magic and a storm of shards. Its shards are extremely dangerous.,風属性の魔法と破片の嵐で敵を圧倒するハーピー。その破片は非常に危険。,哈比用风系魔法和碎片风暴压倒敌人。 它的碎片非常危险。,prior-translation-issue
+TQ-0089,meaning-review-candidate,translation-issue,high,yes,yes,0.9474,진짜 마법서와 구별할 수 없을 정도로 완벽한 의사소통 및 위장 능력을 지녔다. 가까이 다가오는 자에게 강력한 마법을 난사한다.,진짜 마법서와 구별할 수 없을 정도로 완벽한 위장 능력을 지녔다. 가까이 다가오는 자에게 강력한 마법을 난사한다.,mimicry를 의사소통으로 오역하여 의미가 추가·변경됨,translation/Translation_Dungeon_EnemyName.csv,197,A13_4_SpellbookBeetle,description,A Beetle with such perfect mimicry that it is indistinguishable from a real magic book. It unleashes powerful magic on anyone who gets close to it.,本物の魔法書と見分けがつかないほどの完璧な擬態能力を持つ。近づく者に強力な魔法を放つ。,拥有完美的模仿能力，与真正的魔导书毫无区别。 向靠近它的人释放强大的魔法。,prior-translation-issue
+TQ-0091,meaning-review-candidate,translation-issue,0.95,yes,yes,0.2857,물뿌리기,물보라,Splash는 물뿌리기보다 물보라/물의 튀김을 뜻한다. 일본어·중국어도 공격명으로 물보라 계열 의미다.,translation/Translation_Dungeon_EnemySkillName.csv,18,Splash,name,Splash,スプラッシュ,喷水,prior-translation-issue
+TQ-0092,meaning-review-candidate,translation-issue,0.94,yes,yes,0.8571,산바람,산들바람,Breeze는 산바람이 아니라 산들바람/미풍이다. 중국어 微风과도 일치한다.,translation/Translation_Dungeon_EnemySkillName.csv,33,Breeze,name,Breeze,そよ風,微风,prior-translation-issue
+TQ-0094,meaning-review-candidate,translation-issue,high,yes,yes,0.0000,수인검,물의 칼날,영문 Water Blade와 대조하면 수인검은 물 속성의 칼날이라는 의미를 전달하지 못하므로 의미 번역이 필요하다.,translation/Translation_Dungeon_EnemySkillName.csv,162,WaterBlade,name,Water Blade,水刃,水刃,prior-translation-issue
+TQ-0095,meaning-review-candidate,translation-issue,medium,yes,yes,0.2500,환변자재,변화무쌍,현재 표현은 한국어에서 통용되지 않고 원문의 변화무쌍한 뜻을 명확히 전달하지 못한다.,translation/Translation_Dungeon_EnemySkillName.csv,205,Phantasmagoric,name,Phantasmagoric,変幻自在,变幻莫测,prior-translation-issue
+TQ-0098,meaning-review-candidate,translation-issue,high,yes,yes,0.6154,흙으로 부자연스럽게 메워진 벽을 발견했다. 토속 마법을 사용해 벽을 조사해 보자.,흙 마법을 사용해 벽을 조사해 보자.,Earth magic을 ‘토속 마법’으로 옮기면 의미가 달라진다. 흙/대지 계열 마법으로 번역해야 한다.,translation/Translation_Dungeon_SentenceOnUnlock.csv,16,unnatural_wall,description,You find a wall that is unnaturally covered in dirt. Let's use earth magic to examine the wall.,不自然に土で埋められた壁を発見した。 土魔法を使って壁を調べてみよう。,你发现一堵被泥土遮掩的墙。使用土系魔法检查墙壁吧。,prior-translation-issue
+TQ-0099,meaning-review-candidate,translation-issue,high,yes,yes,0.1333,길을 잃다,어디로 가야 하지?,Where Should I Go?의 질문 의미가 ‘길을 잃다’로 바뀌었다.,translation/Translation_Dungeon_SentenceOnUnlock.csv,25,valleyDeep,name,Where Should I Go?,迷いそうだ,看来我迷路了,prior-translation-issue
+TQ-0102,meaning-review-candidate,translation-issue,high,yes,yes,0.6667,가습 획득량,먼지 획득량,가습은 Dust의 의미와 맞지 않는 명백한 번역 오류.,translation/Translation_Effect_Single.csv,51,dust_get_amount,name,Dust gain,ダスト獲得量,粉尘获得量,prior-translation-issue
+TQ-0103,meaning-review-candidate,translation-issue,high,yes,yes,0.9254,나태는 모든 선행의 근원이다. 대기열 슬롯 조합을 해제합니다.,나태는 모든 선행의 근원이다. 대기열 슬롯 조합을 만듭니다.,Make combinations를 조합 해제로 옮겨 원문의 행동 의미가 달라졌다.,translation/Translation_Element_Name.csv,12,parent_sloth,description,Idleness is the root of all goodness. Make combinations of queue slots.,怠惰は善良の根元である。,怠惰是善良的根源。解锁队列插槽组。,prior-translation-issue
+TQ-0104,meaning-review-candidate,translation-issue,high,yes,yes,0.9254,나태는 모든 선행의 근원이다. 대기열 슬롯 조합을 해제합니다.,나태는 모든 선행의 근원이다. 대기열 슬롯 조합을 만듭니다.,Make combinations를 조합 해제로 옮겨 원문의 행동 의미가 달라졌다.,translation/Translation_Element_Name.csv,13,sloth_action,description,Idleness is the root of all goodness. Make combinations of queue slots.,怠惰は善良の根元である。,怠惰是善良的根源。解锁队列插槽组。,prior-translation-issue
+TQ-0105,meaning-review-candidate,translation-issue,high,yes,yes,0.9375,끝부분에 기도하는 성직자의 형상이 조각되어 있다. 마법의 위력을 일시적으로 증폭시킨다.,끝부분에 기도하는 여사제의 형상이 조각되어 있다. 마법의 위력을 일시적으로 증폭시킨다.,priestess는 일반적인 성직자가 아니라 여성 사제이므로 의미가 좁혀져야 합니다.,translation/Translation_Equipment_Name.csv,6,magicWand,description,At its tip is an effigy of a priestess in prayer. Temporarily boosts magical powers.,祈りを込めた女神像がポイント。一時的に魔法の威力をブーストしてくれる。,魔杖顶部是一位正在祈祷的女神像。 瞬时增强魔法的威力。,prior-translation-issue
+TQ-0107,meaning-review-candidate,translation-issue,high,yes,yes,0.6667,정령의 완드,원소의 완드,Elemental은 정령(Spirit)이 아니라 원소/속성을 뜻하므로 이름의 의미가 달라졌다.,translation/Translation_Equipment_Name.csv,29,wandOfMagicT,name,Elemental Wand,エレメンタルワンド,元素魔杖,prior-translation-issue
+TQ-0108,meaning-review-candidate,translation-issue,high,yes,yes,0.2500,마왕성,마족 수도,Capital은 성이 아니라 수도를 뜻한다.,translation/Translation_Folder_Dungeon.csv,15,demon_castle,name,Demon Capital,魔大陸,魔界,prior-translation-issue
+TQ-0109,meaning-review-candidate,translation-issue,high,yes,yes,0.6667,산맥,산,단수 일반명 Mountain을 산맥으로 옮겨 지형 범위가 바뀌었다.,translation/Translation_Folder_Dungeon.csv,25,mountain,name,Mountain,山岳,山岳,prior-translation-issue
+TQ-0110,meaning-review-candidate,translation-issue,high,yes,yes,0.4000,대거리,대로,‘대거리’는 Main Street의 의미가 아니라 다른 단어이므로 ‘대로’로 수정해야 한다.,translation/Translation_Folder_Upgrade.csv,28,main_street,name,Main Street,大通り,大道,prior-translation-issue
+TQ-0112,meaning-review-candidate,translation-issue,high,yes,yes,0.8000,노점상,노점,"Food Stalls는 음식 노점들을 가리키는 장소명이며, ‘노점상’은 노점에서 판매하는 사람을 뜻해 대상이 어긋난다.",translation/Translation_Folder_Upgrade.csv,66,food_stalls,name,Food Stalls,屋台,小吃摊,prior-translation-issue
+TQ-0113,meaning-review-candidate,translation-issue,0.93,yes,yes,0.6000,범죄 도시,악의 도시,범죄 도시는 Evil의 의미를 범죄로 좁혀 옮긴다.,translation/Translation_Folder_Upgrade.csv,125,evilCity,name,Evil City,悪者の都市,罪都,prior-translation-issue
+TQ-0115,meaning-review-candidate,translation-issue,0.96,yes,yes,0.8182,수상한 고기 교환하기,신비한 고기 교환하기,Mysterious는 ‘수상한’보다 ‘신비한/수수께끼의’에 해당합니다.,translation/Translation_Instant_Action_Name.csv,21,exchangeMysteriousMeat,name,Exchange Mysterious Meat,謎肉と交換する,换取神秘肉,prior-translation-issue
+TQ-0116,meaning-review-candidate,translation-issue,0.98,yes,yes,0.8696,근육의 석상 부수기,근육의 남신 석상 부수기,영문 및 일·중문에 있는 남신 의미가 한국어에서 누락되었습니다.,translation/Translation_Instant_Action_Name.csv,23,crushTheStatueOfMuscle,name,Crush Statue of Muscle,筋肉の男神像を砕く,打碎肌肉男神像,prior-translation-issue
+TQ-0118,meaning-review-candidate,translation-issue,high,yes,yes,0.9684,"소량의 희귀 금속에서 최고 품질의 소재만을 정제해 내다니, 정말 사치스럽기 그지없습니다.","소량의 희귀 금속에서 고품질 소재만을 정제해 내다니, 정말 사치스럽기 그지없습니다.",high quality를 최고 품질로 높여 원문보다 최상급 의미가 되었습니다.,translation/Translation_Instant_Action_Name.csv,28,refiningMithril,description,How luxurious it is to refine only high quality materials from a small amount of rare metals.,少量のレアメタルから高品質の素材のみを精製するなんて、なんて贅沢な...。,从本就稀少的稀有金属中提炼出高级素材，太奢侈了...,prior-translation-issue
+TQ-0120,meaning-review-candidate,translation-issue,high,yes,yes,0.7273,예지의 해독,지혜 해독,영문의 wisdom은 지혜이며 현재의 예지는 의미가 달라 원문 의미와 어긋남,translation/Translation_Instant_Action_Name.csv,144,decipherWisdom,name,Decipher Wisdom,叡智を紐解く,启发智慧,prior-translation-issue
+TQ-0124,meaning-review-candidate,translation-issue,high,yes,yes,0.4000,목공예 조각,나무 조각상 조각,목공예는 woodworking 전반을 뜻해 원문의 wooden statues가 누락됨.,translation/Translation_Loop_Action_Name.csv,15,carveWoodenStatue,name,Carve Wooden Statues,木の像を彫る,雕刻木制雕像,prior-translation-issue
+TQ-0125,meaning-review-candidate,translation-issue,high,yes,yes,0.8000,수룡 마석 생성,물 마석 생성,Water를 수룡으로 옮겨 물 속성 마석이라는 원문 의미에서 벗어남,translation/Translation_Loop_Action_Name.csv,54,createWaterMagicStone,name,Create Water Magic Stone,水魔石を作る,制作水魔石,prior-translation-issue
+TQ-0126,meaning-review-candidate,translation-issue,high,yes,yes,0.9530,최대 30 FPS를 활성화하려면 체크하세요. (권장 설정입니다.) 그래픽 카드로 최대 FPS를 직접 설정하려는 경우를 위한 옵션입니다.,최대 30 FPS로 제한하려면 체크하세요. (권장 설정입니다.) 그래픽 카드로 최대 FPS를 직접 설정하려는 경우를 위한 옵션입니다.,“enable a maximum of 30 FPS”는 30 FPS를 활성화한다는 뜻이 아니라 최대 FPS를 30으로 제한한다는 뜻입니다.,translation/Translation_Option_OptionName.csv,19,vsync,description,Check this to enable a maximum of 30 FPS (This is the recommended setting). This an option for those who want to change the maximum FPS with their graphics card.,最大FPSを30に制限します。グラフィックボードの設定で自分でFPSを設定したい場合にはチェックをはずしてください。推奨設定はオンです。,"限制 FPS。 如果您想在图形卡设置中设置自己的 FPS，则可以使用 ""取消限制""。 默认为开启。",prior-translation-issue
+TQ-0129,meaning-review-candidate,translation-issue,high,yes,yes,0.5000,모든 씨앗,어떤 씨앗이든,`Any`를 전체를 뜻하는 `모든`으로 옮겨 선택 대상 의미가 바뀜.,translation/Translation_Other_Name.csv,119,Any_seeds,name,Any seeds,いずれかの種,任意种子,prior-translation-issue
+TQ-0130,meaning-review-candidate,translation-issue,high,yes,yes,0.5455,모든 상자,어떤 상자든,`Any`를 `모든`으로 옮겨 임의의 하나/어떤 대상 의미가 바뀜.,translation/Translation_Other_Name.csv,120,Any_chest,name,Any chest,いずれかのチェスト,任意宝箱,prior-translation-issue
+TQ-0137,meaning-review-candidate,translation-issue,high,yes,yes,0.0000,래치,베기,Slash를 래치로 옮긴 것은 원문의 베기 의미와 맞지 않는다.,translation/Translation_PreferredSkill_Name.csv,5,slash,name,Slash,スラッシュ,斩击,prior-translation-issue
+TQ-0142,meaning-review-candidate,translation-issue,high,yes,yes,0.8571,바람의 부적,바닷바람의 부적,‘Sea Breeze’의 바다 의미가 빠져 ‘바람의 부적’으로 번역되었습니다.,translation/Translation_Resource_Name.csv,28,seaBreezeAmulet,name,Sea Breeze Amulet,潮風の御守り,海风护身符,prior-translation-issue
+TQ-0144,meaning-review-candidate,translation-issue,high,yes,yes,0.8889,그냥 평범한 돌이 아니다. 가공하기 쉬운 특별한 돌이다.,그냥 평범한 돌이 아니다. 가공하기 쉬운 선택받은 돌이다.,chosen one의 선택받았다는 의미가 특별한으로 일반화되어 누락됨.,translation/Translation_Resource_Name.csv,44,stone,description,This is no ordinary stone. This is a chosen one that is easy to process.,ただの石じゃない。加工しやすい、選ばれし石。,不仅仅是块石头，是挑选出来的易于加工的石头。,prior-translation-issue
+TQ-0146,meaning-review-candidate,translation-issue,high,yes,yes,0.5000,"으, 냄새.",으.,원문은 단순한 혐오 감탄사인데 냄새라는 정보를 추가함.,translation/Translation_Resource_Name.csv,53,dung,description,Ew.,うわ。,哕,prior-translation-issue
+TQ-0147,meaning-review-candidate,translation-issue,high,yes,yes,0.8250,대지에 마력을 불어넣은 똥으로 만들어 식물의 건강한 성장을 돕는 비료.,대지 마법으로 힘을 부여한 똥으로 만들어 식물의 건강한 성장을 돕는 비료.,earth magic이 대지 자체에 마력을 넣은 것처럼 읽혀 수식 관계가 불명확함.,translation/Translation_Resource_Name.csv,54,manure,description,Fertilizer made by empowering dung with earth magic to help plants grow healthier.,土の魔力を宿したふんでできた肥料。植物の健やかな成長を助ける。,用土系魔法赋予粪便力量制成的肥料，帮助植物更健康地生长。,prior-translation-issue
+TQ-0148,meaning-review-candidate,translation-issue,high,yes,yes,0.9091,"용의 간은 감기에도 낫지! 조각조각마다, 주름주름마다... 전부 돈이 된다고!","용의 간이 감기를 낫게 하지! 조각조각마다, 주름주름마다... 전부 돈이 된다고!",용의 간이 감기를 낫게 한다는 의미인데 `감기에도 낫지`는 목적어와 서술이 어긋난다.,translation/Translation_Resource_Name.csv,59,dragonLiver,description,"Dragon liver can cure a cold, Every little piece, Every little crease ... money money money by the pound!",ドラゴンの肝で風邪知らず。欠片１つもしわ１本も、金になる！,龙肝可以治感冒，每一小块，每一个小褶皱......都tmd是钱！,prior-translation-issue
+TQ-0149,meaning-review-candidate,translation-issue,high,yes,yes,0.9362,마왕을 쓰기 위해 만들어진 전설의 성검.,마왕을 쓰러뜨리기 위해 만들어진 전설의 성검.,'slay'의 목적이 '쓰다'로 잘못 번역되어 의미가 어긋난다.,translation/Translation_Resource_Name.csv,101,holySword,description,The legendary holy sword made to slay the Demon King.,魔王を討伐するために鍛えられし、伝説の聖剣。,传说中用来斩杀魔王的圣剑,prior-translation-issue
+TQ-0152,meaning-review-candidate,translation-issue,high,yes,yes,0.2222,군고구마,구운 감자,영문 Baked Potato는 감자를 구운 음식인데 한국어가 군고구마로 번역되어 식재료가 바뀌었다.,translation/Translation_Resource_Name.csv,123,bakedPotato,name,Baked Potato,ふかしいも,烤土豆,prior-translation-issue
+TQ-0153,meaning-review-candidate,translation-issue,high,yes,yes,0.5000,독액,독약, Potion을 단순한 액체가 아닌 약으로 번역해야 한다.,translation/Translation_Resource_Name.csv,143,poisonPotion,name,Poison Potion,毒薬液,毒药,prior-translation-issue
+TQ-0158,meaning-review-candidate,translation-issue,high,yes,yes,0.7812,체크된 다음 능력들의 레벨에 등분으로 레벨이 분배됩니다.,체크된 다음 능력들의 레벨에 이 레벨을 균등하게 분배합니다.,영문의 레벨 분배 의미는 전달되지만 ‘등분으로 레벨이 분배’는 부자연스럽고 중복 표현이다.,translation/Translation_Routine_Name.csv,38,main_separate,description,This allocates levels evenly to the levels of the following abilities that have the check mark on.,このレベルは、以下の項目のうち、チェックマークがonになっている項目のレベルに均等に割り振られます。,将等级平均分配给下列选中的使魔。,prior-translation-issue
+TQ-0159,meaning-review-candidate,translation-issue,high,yes,yes,0.8077,의지로 의지의 힘을 빌려 고대 마법진의 비밀을 탐구한다.,의지로 고대 마법진의 비밀을 탐구한다.,"영문은 의지로 고대 마법진의 비밀을 탐구한다는 뜻인데, 한국어에 의지 표현이 중복되어 원문에 없는 의미가 추가되었다.",translation/Translation_Routine_Name.csv,60,willDarkRitual,description,Explore the secrets of the ancient circle with your will.,やる気を灯し、古代の魔法陣の秘奥を探れ。,以你的意志，探索古老仪式的秘密。,prior-translation-issue
+TQ-0161,meaning-review-candidate,translation-issue,high,yes,yes,0.5532,짜! 이걸 찍어 먹어도 배는 안 찬다고!,짜! 이걸 너무 많이 먹으면 혈압이 오른다고!,"영문은 소금을 많이 먹으면 혈압이 오른다는 내용인데, 한국어는 배가 차지 않는다는 다른 의미로 번역됨.",translation/Translation_Routine_Name.csv,89,eatSalt,description,Salty! Too much of this will raise my blood pressure!,しょっぱい！これ舐めてもお腹は膨れないよ！,好咸！这个再怎么说也是吃不饱的！,prior-translation-issue
+TQ-0162,meaning-review-candidate,translation-issue,0.96,yes,yes,0.6909,번식력이 좋아 가난한 가정의 주식으로 자주 쓰인다.,잘 자라서 가난한 가정에서 주식으로 자주 먹는다.,영문은 잘 자란다는 뜻인데 한국어 ‘번식력이 좋아’는 생물의 번식 능력으로 의미가 바뀐다.,translation/Translation_Routine_Name.csv,124,eatBean,description,It grows well and is often eaten by non-wealthy families.,繁殖力が高いので貧しい家庭ではよく主食になる。,它成熟期短，是不富裕家庭的主食。,prior-translation-issue
+TQ-0163,meaning-review-candidate,translation-issue,0.97,yes,yes,0.9302,약이라기보다는 오래된 썩은 물 맛이 난다.,약이라기보다는 오래된 물 맛이 난다.,stale water는 오래된 물이지 썩은 물까지는 아니므로 의미가 과장되었다.,translation/Translation_Routine_Name.csv,130,eatPotion,description,Tastes more like stale water than medicine.,薬というより、古くなった水の味がする。,味道与其说是药不如说是陈水。,prior-translation-issue
+TQ-0167,meaning-review-candidate,translation-issue,high,yes,yes,0.6667,정령의 정수,원소의 정수,Elements를 정령으로 옮겨 영문의 원소 의미가 바뀌었습니다. 일본어·중국어도 원소를 가리키므로 원소의 정수가 적절합니다.,translation/Translation_Routine_Name.csv,164,greed9,name,The Essence of the Elements,元素の神髄,元素精华,prior-translation-issue
+TQ-0171,meaning-review-candidate,translation-issue,high,yes,yes,0.7531,"더 적은 번거로움으로 랭크를 올리고, 그토록 기다려온 영감과 습관 포인트를 수집하세요! (의식 탭에서 활성화/비활성화 가능)","더 많은 나태함으로, 랭크를 올리고 그토록 기다려온 영감과 습관 포인트를 수집하기 위해 왔다 갔다 하는 수고를 줄일 수 있습니다! (의식 탭에서 활성화/비활성화 가능)","영문의 More idleness와 less going back and forth 중 나태함의 의미가 빠지고, 권유형으로 의미가 바뀌었습니다.",translation/Translation_Ruby_Item_Name.csv,20,autoSacredRitual,description,"More idleness, less going back and forth to rank up and collect the so awaited inspiration and habit points! (can be activated/deactivated in ritual tab)",自動的に聖なる儀式を執り行います。,"多一些闲暇，少一些为了排名和收集期待已久的灵感和习惯点数而来回奔波！(可在 ""仪式 ""选项卡中激活/禁用）",prior-translation-issue
+TQ-0172,meaning-review-candidate,translation-issue,high,yes,yes,0.8750,{0} 연 횟수 : {1},{0}을(를) 연 횟수 : {1},열린 횟수라는 원문의 의미가 현재 번역에서 누락되고 문장이 깨져 있음.,translation/Translation_Sentence_All.csv,62,ChestOpenNum_Achi,name,Number of open {0} : {1},{0}を開けた回数 : {1},开启{0}的次数： {1},prior-translation-issue
+TQ-0175,meaning-review-candidate,translation-issue,high,yes,yes,0.8696,{0}이(가) 장착함,{0}이(가) 장착 중,equipped by의 상태·주체 표현이 현재 번역의 `장착함`으로 문법적으로 어긋남.,translation/Translation_Sentence_All.csv,71,EquippedBy,name,equipped by {0},{0}に装備中,{0}装备中,prior-translation-issue
+TQ-0176,meaning-review-candidate,translation-issue,high,yes,yes,0.7857,{0} 속성인 동료 {1},{1} 속성 동료의 {0},원문은 {1} 속성 동료의 {0}이며 현재 번역은 플레이스홀더 관계가 뒤집혀 있음.,translation/Translation_Sentence_All.csv,76,StatusOfAttributeUnit,name,{0} of {1} unit,{1}属性を持つ味方の{0},具有属性{1}的同伴{0},prior-translation-issue
+TQ-0177,meaning-review-candidate,translation-issue,high,yes,yes,0.7692,{0}에게 받는 데미지,{0}이(가) 받는 데미지,Damage taken by {0}의 주체 관계가 현재 `에게`로 반대로 표현됨.,translation/Translation_Sentence_All.csv,77,Damage_taken_by_XXX,name,Damage taken by {0},{0}から受けるダメージ,从{0}受到伤害,prior-translation-issue
+TQ-0178,meaning-review-candidate,translation-issue,high,yes,yes,0.8571,무작위 적 {0}기,무작위 적 {0}마리,적 수량의 단위가 '기'로 잘못 표기됨,translation/Translation_Sentence_All.csv,107,RandomXXEnemies,name,random {0}  enemies,ランダムな敵{0}体,随机{0}个敌人,prior-translation-issue
+TQ-0179,meaning-review-candidate,translation-issue,high,yes,yes,0.9048,{0}이(가) {1} 회복했습니다.,{0}이(가) {1}을(를) 회복했습니다.,{1}을 회복한 목적어 조사가 누락됨,translation/Translation_Sentence_All.csv,117,RecoverAnnounce,name,{0} was recovered {1}.,{0}は{1}回復しました。,{0} 恢复了 {1}。,prior-translation-issue
+TQ-0182,meaning-review-candidate,translation-issue,high,yes,yes,0.8000,"""{0}""을(를) 클리어하면 잠금 해제됩니다.","""{0}""을(를) 클리어하면 이것이 잠깁니다.","영어는 {0}을 클리어하면 이것이 잠긴다는 뜻인데, 한국어는 잠금 해제로 의미가 반전되었습니다.",translation/Translation_Sentence_All.csv,145,UpgradeAction_CompleteCondition,name,"Clearing ""{0}"" locks this.","""{0}""をクリアすると、これがロックされます。",完成 “{0}” 后将锁定此项。,prior-translation-issue
+TQ-0183,meaning-review-candidate,translation-issue,0.99,yes,yes,0.8571,클라우드 로그인이 취소되었습니다.,클라우드 저장이 취소되었습니다.,클라우드 저장이 취소되었다는 원문인데 한국어가 클라우드 로그인 취소로 바뀌어 의미가 달라졌습니다.,translation/Translation_Sentence_All.csv,179,CloudSaveFailure_Save,name,The cloud save has been canceled.,クラウドセーブがキャンセルされました。,云保存已被取消。,prior-translation-issue
+TQ-0187,meaning-review-candidate,translation-issue,medium,yes,yes,0.7895,자원이 부족해 휴식을 취했습니다.,자원이 다 떨어져 휴식을 취했습니다.,ran out of resources는 자원이 모두 소진된 의미이므로 자원이 부족해보다 자원이 다 떨어져가 원문 의미에 정확합니다.,translation/Translation_Sentence_All.csv,229,Resource_Lack_Announce,name,You ran out of resources and took a break.,リソースを使い果たしたので休憩に入りました。,你用光了资源，稍事休息。,prior-translation-issue
+TQ-0190,meaning-review-candidate,translation-issue,high,yes,yes,0.7500,자동 연구 슬롯,자동 조사 슬롯,영어 Auto Examine은 자동 연구가 아니라 자동 조사에 해당하므로 의미가 어긋남,translation/Translation_Slot_Name.csv,10,autoExamineSlot,name,Auto Examine Slot,オート研究スロット,自动研究槽,prior-translation-issue
+TQ-0191,meaning-review-candidate,translation-issue,high,yes,yes,0.6897,"
+- 현재 도전 능력치 -
+","
+- 현재 회차 통계 -
+",Current Run을 도전으로 옮겨 원문의 현재 회차 통계 의미가 바뀌었다.,translation/Translation_Statistics_Name.csv,12,In_this_run,name,"
+- Current Run Stats -
+","
+- この周回内 -
+","
+ - 当前周目统计 - 
+",prior-translation-issue
+TQ-0194,meaning-review-candidate,translation-issue,high,yes,yes,0.9485,서재에서 마법 책을 읽고 초급 마법을 연습합니다. 배우려면 많은 영감이 필요합니다.,어머니의 서재에서 마법 책을 읽고 초급 마법을 연습합니다. 배우려면 많은 영감이 필요합니다.,영문 “her library”의 소유자 정보인 “어머니의”가 한국어에서 누락되었습니다.,translation/Translation_Upgrade_Action_Name.csv,7,mothers_den,description,Read magic books in her library and practice elementary magic. It takes a lot of inspiration to learn.,母の書斎で魔導書を読み、初級魔法を練習する。習得までに多くのひらめきが必要そうだ。,在母亲的书房里阅读魔导书，练习初级魔法。看来我需要很多灵感才能掌握它。,prior-translation-issue
+TQ-0196,meaning-review-candidate,translation-issue,0.96,yes,yes,0.6789,"어머, 좋은 가죽이네. 이런 것도 갖고 있고. 괜찮다면 가죽 세공을 가르쳐 줄까? 대신 가죽을 좀 가져다주렴.","어머, 좋은 가죽이네. 가죽 세공을 가르쳐 주기 좋은 기회구나. 가죽도 좀 가져다주렴.","영어의 가죽 세공을 가르칠 좋은 기회라는 의미가 누락되고, 중간 문장이 다른 의미로 바뀌었다.",translation/Translation_Upgrade_Action_Name.csv,47,A1EventD1,description,"Oh, this is some good leather. This is a good opportunity to teach you about leatherwork. Please bring me some leather as well.",あら、いい革ね。そんな物持っているんだもの。良ければ革細工、教えてあげよっか？代わりに革をいくつか持ってきて頂戴な。,哎呀，这皮革真不错。如果你需要的话，我可以教你怎么加工皮革。作为报酬，给我一些皮革吧。,prior-translation-issue
+TQ-0197,meaning-review-candidate,translation-issue,0.90,yes,yes,0.8539,텐트를 만들려면 가죽을 덧대어 튼튼하게 만들어야 해. 몇 개 만들어 보렴.,텐트를 만들려면 가죽 여러 장을 서로 붙여 튼튼하게 만들어야 해. 몇 개 만들어 보렴.,glue together several leather sheets의 여러 장을 붙인다는 의미가 덧댄다는 뜻으로 약화되었다.,translation/Translation_Upgrade_Action_Name.csv,50,A1EventD4,description,"If you want to make a tent, you have to glue together several leather sheets to make it sturdy. Try making some.",テントを作るなら革を張り合わせて、頑丈にしないとね。いくつか作ってみて。,如果要做帐篷，需要把皮革绑在一起，使其更加坚硬。 试着制作一些吧。,prior-translation-issue
+TQ-0198,meaning-review-candidate,translation-issue,0.98,yes,yes,0.9694,"당신은 아직 아이라 이해하기 어려울 수도 있겠지만, 저 멀리 마왕이라는 사악한 적이 존재합니다. 사람들은 마왕과 맞서 싸우고 있기에, 마을 밖은 안심지대보다 훨씬 위험하답니다.","당신은 아직 아이라 이해하기 어려울 수도 있겠지만, 저 멀리 마왕이라는 사악한 적이 존재합니다. 사람들은 마왕과 맞서 싸우고 있기에, 마을 밖은 마을 안보다 훨씬 위험하답니다.",영어의 Village를 안심지대로 옮겨 장소 의미가 바뀌었다.,translation/Translation_Upgrade_Action_Name.csv,59,A1EventE1,description,"Since you are still a child, this may be difficult for you, but in the distance there is an enemy called the Demon King. It's much more dangerous outside this Village, because people are locked in conflict with the Demon King.",君はまだ子供ですから難しいかもしれませんが、遠くにはわるーい、魔王という敵がいるんですよ。人と魔王は争っているので、外は村の中より危ないんです。,你还是个孩子，所以可能有些难以理解……遥远的地方有一个邪恶的敌人，叫做魔王。 人类与魔王一直在争斗，所以村外要危险得多。,prior-translation-issue
+TQ-0199,meaning-review-candidate,translation-issue,0.99,yes,yes,0.9855,"오년 전, 용사들이 마왕에게 도전했습니다. 당시에는 마왕을 저지하는 데 성공했지만, 마족들의 공격은 여전히 계속되고 있지요.","수년 전, 용사들이 마왕에게 도전했습니다. 당시에는 마왕을 저지하는 데 성공했지만, 마족들의 공격은 여전히 계속되고 있지요.",Many years ago를 오년 전으로 번역해 기간의 의미가 달라졌다.,translation/Translation_Upgrade_Action_Name.csv,60,A1EventE2,description,"Many years ago, the heroes challenged the Demon King. They were able to hold back the Demon King at the time, but the demon attacks still continued.",何年も前、勇者は魔王に挑みました。その時に相手を抑え込むことには成功しましたが、魔族からの攻撃は続いています。,很多年前，勇者们向魔王发起了挑战。虽然他们暂时压制了魔王，但魔族的袭击仍在持续。,prior-translation-issue
+TQ-0200,meaning-review-candidate,translation-issue,high,yes,yes,0.7872,엄마가 토속 마법이 작물 키우는 데 도움이 된대! 하지만 난 토속 마법을 쓸 줄 몰라...,대지 마법이 작물 재배에 도움이 된대! 하지만 난 대지 마법을 쓸 줄 몰라...,earth magic를 토속 마법으로 옮기면 의미가 달라진다. 일본어 土魔法과 중국어 土系魔法도 대지 계열 마법을 가리킨다.,translation/Translation_Upgrade_Action_Name.csv,72,A1EventG3A,description,My mother said that earth magic helps grow crops! But I can't use earth magic...,土魔法が作物の育成に役立つってお母さんが言ってたの！でも、私土属性の適性はないみたい...。,我妈妈告诉我，土魔法对作物成长很有帮助！可惜我没有土魔法适性...,prior-translation-issue
+TQ-0203,meaning-review-candidate,translation-issue,high,yes,yes,0.7324,음? 허브 티에 앤초비 샌드위치라... 잡식성 슬라임보다 일관성 있는 영양을 섭취하게 하는 게 흥미로운 진화를 이끌어내거든... 듣고 있어?,음? 허브 티에 앤초비 샌드위치라... 잡식성 슬라임에게 꾸준히 먹이면 흥미로운 진화가 일어날지도... 듣고 있어?,현재 번역은 feeding 대상과 조건을 바꾸어 의미가 달라졌다.,translation/Translation_Upgrade_Action_Name.csv,83,A1EventG3F,description,"Hmm? Herb tea and anchovy sandwiches...if you feed them consistently to an omnivorous slime, there might be an interesting evolution... Are you listening?",ほう？ハーブティーにアンチョビサンドか、雑食のスライムより、一貫性のある栄養を摂らせた方が興味深い進化をするんだよね。...聞いてる？,嗯？香草茶和鳀鱼三明治... 如果你把它们不停地喂给杂食性的史莱姆，就会发生有趣的进化... 你在听吗？,prior-translation-issue
+TQ-0206,meaning-review-candidate,translation-issue,high,yes,yes,0.9880,"가끔 물건을 팔러 오는 행인들을 빼면, 이 숲을 지나다니는 사람은 드물죠.","가끔 물건을 팔러 오는 행상인들을 빼면, 이 숲을 지나다니는 사람은 드물죠.",peddlers는 행상이므로 행인은 의미 오류다.,translation/Translation_Upgrade_Action_Name.csv,121,A2EventB4,description,"It's rare for someone to travel through the Forest, aside from the peddlers who occasionally come to sell their wares.",森を越えて誰かが来ることなんて珍しいもんさ。定期的に食材の入荷のために行商人が来るくらいかねー。,难得看到有人从森林那头过来呢。也就是定期会有行商为了进货食材而来吧—。,prior-translation-issue
+TQ-0207,meaning-review-candidate,translation-issue,high,yes,yes,0.9355,"버섯이잖아! 오, 제발! 이제 오늘도 일할 준비가 됐어!","버섯이잖아! 오, 이런! 이제 오늘도 일할 준비가 됐어!","Oh, my!를 “오, 제발!”로 옮긴 것은 감탄 의미가 어긋난다.",translation/Translation_Upgrade_Action_Name.csv,124,A2EventC2,description,"It's a Mushroom! Oh, my! Now I'm ready to work today!",それはきのこ！あぁジーザス！きまってきたぜぇぇ今日も働こうか！,是蘑菇！我滴神啊！ 要不今天也去干活吧！,prior-translation-issue
+TQ-0214,meaning-review-candidate,translation-issue,high,yes,yes,0.4691,어느새 이렇게 강해졌구나... 언제든 마왕에 맞설 수 있도록 단단히 각오를 해둬야겠어...!,언제든 마왕에 맞설 준비가 된 것처럼 강해졌구나...!,현재 번역은 준비가 필요하다는 뜻으로 바뀌어 원문의 성취 확인 의미를 반대로 전달한다.,translation/Translation_Upgrade_Action_Name.csv,246,talkNornD,description,You've become so strong...like you're already prepared to stand up to the Demon King at any time!,もうここまで強くなったんだね。いつでも魔王に立ち向かえるように、覚悟の準備をしておくね...！,你已经变得这么强了啊…为了能随时与你一同迎战魔王，我也会时刻做好觉悟的…！,prior-translation-issue
+TQ-0215,meaning-review-candidate,translation-issue,high,yes,yes,0.6667,하수도 청소,배수로 청소,Gutter는 하수도가 아니라 배수로·홈통을 뜻한다.,translation/Translation_Upgrade_Action_Name.csv,256,gutterCleaning,name,Gutter Cleaning,側溝の掃除,清理下水道,prior-translation-issue
+TQ-0216,meaning-review-candidate,translation-issue,medium,yes,yes,0.7347,"그것처럼, 마족들에게도 인간을 해치는 저마다의 피할 수 없는 이유가 있지 않을까 생각하게 됐어.","그것처럼, 마족들도 인간을 해치는 나름의 이유가 있을 수 있겠다고 생각하게 됐어.",“피할 수 없는”은 원문에 없는 의미를 추가한다.,translation/Translation_Upgrade_Action_Name.csv,305,A3EventH5,description,"In the same way, I started wondering what kind of reasons the demons might have to hurt people.",魔族もね、何か受け入れられない理由があって、人間にひどいことしちゃうのかなって思うようになったの。,我开始觉得，魔族也一样是有着什么不被接受的理由，才对人类做出可怕的事情的。,prior-translation-issue
+TQ-0217,meaning-review-candidate,translation-issue,high,yes,yes,0.6804,마족에 대해 알고 싶어. 이유도 모른 채 싸우게 된 것에 대한 억울함은 거기서 오는 게 아닐까 싶거든.,마족에 대해 알고 싶어. 이유도 모른 채 싸운 것을 후회하는 것 같거든.,regret fighting을 억울함으로 바꾸어 감정 의미가 달라졌다.,translation/Translation_Upgrade_Action_Name.csv,306,A3EventH6,description,I want to learn about demons. I regret fighting them without knowing their reasons.,私、魔族のこと知りたい。この悔しさは、理由も分からず喧嘩しちゃうことに対するものだと思うから。,我想了解魔族。就是这种不明所以的无谓争斗，让我如此不甘。,prior-translation-issue
+TQ-0220,meaning-review-candidate,translation-issue,high,yes,yes,0.9496,이 정화 슬라임이 없다면 역병이 창궐할지도 몰라. 만약 하수구에서 그들을 없앤다면 도시 전체에 치명적인 타격이 될 수 있어.,이 정화 슬라임이 없다면 역병이 창궐할지도 몰라. 만약 하수구에서 그것을 제거한다면 도시 전체에 치명적인 타격이 될 수 있어.,단수인 Purification Slime을 “그들”로 바꾸면 지시 대상이 어긋난다.,translation/Translation_Upgrade_Action_Name.csv,325,A3EventI4,description,"Without this Purification Slime, an epidemic could break out. If it is removed from the Sewer, the city could be devastated.",浄化スライムがいなかったら疫病が蔓延してしまうかも。浄化スライムを回収することが都市への攻撃になりうるかもね。,如果没有净化史莱姆，疫病蔓延的后果将不堪设想。那么回收它们反而等同于是对城市发动了攻击。,prior-translation-issue
+TQ-0222,meaning-review-candidate,translation-issue,high,yes,yes,0.9032,"윽, 내게 시주하게. 신께서 축복을 내리실 테니. 윽.","딸꾹, 내게 시주하게. 신께서 축복을 내리실 테니. 딸꾹.",Hic은 딸꾹이므로 “윽”은 의미 오류다.,translation/Translation_Upgrade_Action_Name.csv,332,A3EventA7,description,"Hic, donate to me. The gods will bless you. Hic.",ヒック。私へ寄付しなさい。さすれば神は微笑みますよ。ヒック。,嗝。捐给我钱。神明就会保佑你。嗝。,prior-translation-issue
+TQ-0224,meaning-review-candidate,translation-issue,high,yes,yes,0.6154,어이! 이 앞은 통행금지다. 유감이지만 집으로 돌아가는 게 신상에 좋을걸.,어이! 우린 문 닫았어. 악의는 없지만 집으로 돌아가는 게 좋겠어.,closed를 통행금지로 바꾸어 화자의 상황과 의미가 달라졌다.,translation/Translation_Upgrade_Action_Name.csv,348,A3EventB1,description,"Oy! We're closed. No hard feelings, but it's better if you head back home.",おっと、ここから先は通行止めだ。悪いことは言わねぇ。帰った方が身のためだぜ。,诶，不能再往前走了。别骂娘了，你还是回去吧，就当是为了你好。,prior-translation-issue
+TQ-0225,meaning-review-candidate,translation-issue,high,yes,yes,0.7626,"호오, 그 녀석 소개라고? 아아, 더 말할 필요 없어. 녀석도 나이 먹을 만큼 먹었겠지. 자, 보스에게 인사나 하러 가라고.","호오, 그 녀석에게 자기소개를 하고 싶다고? 아아, 더 말할 필요 없어. 이제 충분히 컸겠지. 자, 보스에게 인사하러 가라고.",that guy에 대한 자기소개를 “그 녀석 소개”로 축약해 의도가 불명확해졌다.,translation/Translation_Upgrade_Action_Name.csv,349,A3EventB2,description,"Hmm, you want to introduce yourself to that guy? Ah, well, say no more. I guess you're old enough. Okay, go greet the boss.",ほう、あいつの紹介か。あー皆まで言うな、坊主。ワルに憧れる歳ってもんだ。ほら、ボスに挨拶してきな。,哦，他介绍的？行了别废话了小子，正是想干坏事的年纪。去，跟老大问个好。,prior-translation-issue
+TQ-0226,meaning-review-candidate,translation-issue,high,yes,yes,0.7031,"마족들은 네 생각보다 훨씬 교활하다. 겉보기만 번지르르한 방어력 따위, 안으로 스며들어 서서히 독처럼 잠식해 들어올걸.","마족들은 네 생각보다 훨씬 교활하다. 도시의 방어력이 있어도, 안으로 침투해 서서히 독처럼 공격해 올 수 있다.",도시 방어력을 “겉보기만 번지르르한 방어력”으로 바꾸어 의미가 달라졌다.,translation/Translation_Upgrade_Action_Name.csv,358,bossEventA4,description,"Demons are more cunning than you'd think. Even with the city's defensive power, the demons can infiltrate and attack from the inside like a slow poison.",奴らは想像以上に狡猾さ。表向きの防衛力を集めたって、内側に侵入してじわじわと毒のように攻撃してくるに違いない。,那些东西比你想象的还要狡猾。即使你明面上做好了防御，他们还是会渗透进来，像毒药一样慢慢腐蚀你。,prior-translation-issue
+TQ-0231,meaning-review-candidate,translation-issue,medium,yes,yes,0.8491,"하아, 오늘도 아무도 제 설교를 들어주지 않았어요. 저한테는 전도사의 자질이 없는 걸까요.","하아, 오늘도 새로운 사람이 제 설교를 들으러 오지 않았어요. 저한테는 전도사의 자질이 없는 걸까요.",anyone new의 “새로운 사람” 의미가 누락됐다.,translation/Translation_Upgrade_Action_Name.csv,379,bishopEventB1,description,"Hmph, I couldn't get anyone new to come listen today. Maybe I'm not any good at this.",はぁ、今日も誰にも布教できなかった。私ってそんなに胡散臭いかなぁ。,唉，今天也没能向任何人传教。我这个人看起来就那么可疑吗？,prior-translation-issue
+TQ-0232,meaning-review-candidate,translation-issue,high,yes,yes,0.9189,옛이야기 하나를 더 해드려도 되겠습니까? 참회록 같은 이야기입니다.,옛이야기 하나를 더 해드려도 되겠습니까? 참회에 관한 이야기입니다.,repentance는 참회에 관한 내용이지 참회록 자체가 아니다.,translation/Translation_Upgrade_Action_Name.csv,398,bishopEventC6,description,May I tell you another old story? It's about repentance.,少し、昔話をしても良いですか？懺悔のようなものです。,能……听我讲一段往事吗？就当作是我的忏悔。,prior-translation-issue
+TQ-0234,meaning-review-candidate,translation-issue,high,yes,yes,0.6737,"부단장과 동료들이 업무를 보좌하고 있으니, 젊은 단장님은 상징적인 역할이 크다고 봐야겠지.","부단장과 동료 기사들이 업무를 보좌하고, 젊은 단장님을 본보기로 우러러보고 있지.",the rest of the knights와 look up to가 누락·축소됐다.,translation/Translation_Upgrade_Action_Name.csv,418,knightEventB4,description,"The Vice Commander and the rest of the knights support her work, and look up to the young Commander as a role model.",業務は副団長や仲間がサポートするし、強く若い団長は象徴としての役割が強いかな。,具体事务有副团长和同伴们支持，强大又年轻的团长作为象征的意义可能更强吧。,prior-translation-issue
+TQ-0235,meaning-review-candidate,translation-issue,high,yes,yes,0.3043,목검으로 이 정도도 못 부수면 말도 안 되죠! 훌륭한 근력 운동이 될 겁니다!,목검으로 석상 몇 개 부쉈다고 실력을 뽐내지 마라! 이 정도쯤은 식은 죽 먹기니 계속해!,현재 번역은 원문의 질책과 격려를 전혀 반영하지 않는다.,translation/Translation_Upgrade_Action_Name.csv,433,knightEventF3,description,Don't go boasting about your skills just because you managed to break a few statues with a wooden sword! This should be a piece of cake; keep at it!,木剣でこのくらい砕けないと話になりませんからね！良い筋力トレーニングになりますよ！,用木剑训练，就得练到能劈开这种硬度的东西才行！这可是绝佳的力量锻炼！,prior-translation-issue
+TQ-0236,meaning-review-candidate,translation-issue,high,yes,yes,0.7059,"마족의 피해를 더는 견디지 못한 이들은 마왕 토벌을 결의했다. 어느 날, 반역의 의지와 함께 전쟁의 신이 선택한 다섯 용사가 모였다.","마족이 초래한 파괴를 더는 견디지 못한 이들은 마왕 토벌을 결의했다. 어느 날, 복수심을 불태우며 영웅으로 선택된 용감한 다섯 사람이 모였다.","현재 번역은 revenge를 반역으로, chosen heroes를 신이 선택한 용사로 바꾸었다.",translation/Translation_Upgrade_Action_Name.csv,437,historyBook3,description,"Those who could not tolerate the destruction wrought by the demons decided to vanquish the Demon King. One day, five brave people chosen as heroes gathered, with a desire for revenge burning in their souls.",魔族の被害に耐えかねた人々は魔王を討伐することを決めた。ある日、反逆の決意と共に戦神に選ばれし五人の勇者が集った。,不堪魔族侵害的人们，最终决意讨伐魔王。 某一日，五位心怀反叛意志、获战神选召的勇者集结在了一起。,prior-translation-issue
+TQ-0244,meaning-review-candidate,translation-issue,medium,yes,yes,0.8421,생선 소금구이 레시피,생선구이 레시피,원문에는 소금이라는 재료가 없으므로 “소금구이”는 의미를 추가한다.,translation/Translation_Upgrade_Action_Name.csv,497,grilledFishRecipe,name,Grilled Fish Recipe,魚の塩焼きのレシピ,盐烤鱼食谱,prior-translation-issue
+TQ-0245,meaning-review-candidate,translation-issue,medium,yes,yes,0.7000,버섯 버터구이 레시피,버섯 소테 레시피,Saute는 조리법명 소테이며 버터구이로 단정할 근거가 없다.,translation/Translation_Upgrade_Action_Name.csv,508,mushroomSauteRecipe,name,Mushroom Saute Recipe,きのこのバター炒めのレシピ,炒蘑菇食谱,prior-translation-issue
+TQ-0246,meaning-review-candidate,translation-issue,high,yes,yes,0.9048,가만둘 수 없어. 당장 소탕하러 가자!,가만둘 수 없어. 당장 파괴하러 가자!,destroy it은 소탕이 아니라 대상을 파괴한다는 의미다.,translation/Translation_Upgrade_Action_Name.csv,512,suppressTheHideoutA,description,I can't allow it to exist. I'll destroy it immediately!,放っておけない。今すぐ制圧しよう。,我不能视而不见。 现在就去清剿山贼。,prior-translation-issue
+TQ-0263,meaning-review-candidate,translation-issue,high,yes,yes,0.7368,돌 쥐어짜기 근력 훈련,돌 근력 훈련,현재 번역은 strength training을 “돌 쥐어짜기”로 구체화해 원문에 없는 동작을 추가한다.,translation/Translation_Upgrade_Action_Name.csv,616,stoneTraining,name,Stone Strength Training,ストーントレーニング,碎石训练,prior-translation-issue
+TQ-0264,meaning-review-candidate,translation-issue,high,yes,yes,0.5714,"여긴 초면인 분이군요? 환영해 드리고 싶지만, 안타깝게도 이 조선소는 이제 끝났습니다.","이 근처 출신은 아니지? 환영하고 싶지만, 유감스럽게도 이 조선소는 끝장났어.","“초면인 분”은 not from around here의 의미가 아니며, 화자의 말투도 바뀌었다.",translation/Translation_Upgrade_Action_Name.csv,617,A4EventA1,description,"You're not from around here, are you? I'd love to welcome you, but I'm afraid this shipyard is finished.",よその者か？歓迎したいところだが、この造船所はもうおしまいだ。,外来人吗？虽然想欢迎你，但这造船厂已经完了。,prior-translation-issue
+TQ-0267,meaning-review-candidate,translation-issue,medium,yes,yes,0.7222,해적이다! 저기다! 모두 전투 준비!,"해적이다! 전원, 전투 준비!","Avast는 “저기다”가 아니라 경계·정지에 가까운 감탄사이며, 현재 표현은 의미가 어긋난다.",translation/Translation_Upgrade_Action_Name.csv,629,A4EventD1,description,Pirates! Avast! Everyone! Ready for battle!,海賊だ！おい！野郎ども！戦闘準備だ！,是海盗！嘿！崽子们！准备战斗！,prior-translation-issue
+TQ-0272,meaning-review-candidate,translation-issue,high,yes,yes,0.8421,우리처럼 사이좋게 지내면 얼마나 좋아! 애초에 같은 인간들을 서로 다른 대륙에 쳐박아 둔 것부터가 말도 안 되는 소리야!,우리처럼 사이좋게 지내면 얼마나 좋아! 애초에 사람들을 서로 다른 땅에서 살게 만든다는 것부터가 말도 안 되는 소리야!,different lands를 “서로 다른 대륙”으로 한정하는 것은 원문보다 의미 범위를 좁힌다.,translation/Translation_Upgrade_Action_Name.csv,687,A5EventD5,description,I wish they could live in harmony like us! It's ridiculous that they force people to live on different lands in the first place!,私たちと仲良く暮らせばいいのに！そもそも、同じ人間を違う大陸に押し込めようとするなんて馬鹿げてるのよ！,明明我们一起好好相处就行了！说到底，明明同样都是人类，却硬要拆开塞到不同大陆去什么的真是太愚蠢了！,prior-translation-issue
+TQ-0273,meaning-review-candidate,translation-issue,high,yes,yes,0.9320,그나저나… 내가 왜 이 숲에서 정신을 잃고 쓰러져 있었지? 마치 악마 같은 꿈을 꾼 것 같았는데…,그나저나… 내가 왜 이 숲에서 정신을 잃고 쓰러져 있었지? 마치 악몽을 꾼 것 같았는데…,nightmare는 악마 같은 꿈이 아니라 악몽이다.,translation/Translation_Upgrade_Action_Name.csv,706,A5EventJ1,description,Anyway...why was I lying unconscious in this forest? It was like I was having some kind of nightmare...,それにしても、何で僕はこの森で行き倒れていたんだっけ...。何か怖い夢でも見たような...。,不过话说回来，我怎么会倒在这林子里来着…总感觉做了场噩梦…,prior-translation-issue
+TQ-0275,meaning-review-candidate,translation-issue,high,yes,yes,0.6667,학원도시 생활은 어떻냐? 이제 이곳보다 거기가 더 살기 편해졌어?,학원도시 생활은 어떻냐? 이제 이곳이 집처럼 느껴지기 시작했느냐?,starting to feel like home을 “거기가 더 살기 편해졌어”로 바꾸어 의미가 달라졌다.,translation/Translation_Upgrade_Action_Name.csv,721,A5EventI2,description,How is it? The Academic City that is. Is it starting to feel like home?,どうだ？学園都市は。もうここよりあちらの方が住みやすいか？,怎么样？学园都市那边。是不是已经比这里住起来更舒服了？,prior-translation-issue
+TQ-0276,meaning-review-candidate,translation-issue,high,yes,yes,0.6596,"…강해지라고는 했다만, 마을 밖에는 여러 사람이 있고 다양한 풍경을 볼 수 있단다.","…강해지라고는 했다만, 마을 밖에는 만날 사람도 많고 볼거리도 많다는 걸 잊지 말거라.",many people to meet와 many sights to see가 누락됐다.,translation/Translation_Upgrade_Action_Name.csv,724,A5EventI5,description,"...but even though I told you to grow stronger, don't forget that there are also many different people to meet and many sights to see outside this Village.",...強くなれとは言ったが、村の外では色々な人がいるし、様々な景色を見ることができる。,…虽说是要你变强。外面的世界很大，人各有各的活法，风景也各不相同。,prior-translation-issue
+TQ-0277,meaning-review-candidate,translation-issue,high,yes,yes,0.6364,"닭고기입니까? 오, 아주 탄탄하게 잘 자란 훌륭한 닭고기군요!","닭고기입니까? 오, 아주 좋은 닭고기군요! 정말 연하네요!",tender를 “탄탄하게 잘 자란”으로 바꾸어 식감 의미가 반대가 됐다.,translation/Translation_Upgrade_Action_Name.csv,735,gourmetChicken1,description,"Some chicken? Oh, it's good chicken! Very tender!",鶏肉ですか。これは、非常に良く引き締まっていて、良い鶏肉ですな！,是鸡肉啊。瞧这纹理相当紧实，确实是上品的鸡肉呢！,prior-translation-issue
+TQ-0278,meaning-review-candidate,translation-issue,high,yes,yes,0.7761,챙이 넓은 모자를 푹 눌러쓴 남자가 유적을 조사하고 있다.,챙이 넓은 모자를 푹 눌러쓴 남자가 유적 발굴 작업을 시작했다.,has set up an excavation은 발굴 작업을 시작했다는 의미이며 현재 번역은 조사 중으로 약화됐다.,translation/Translation_Upgrade_Action_Name.csv,752,A6EventA1,description,A man with a tall hat has set up an excavation of the ruins.,帽子を深くかぶった男が遺跡を調べている。,一个把帽檐压得很低的男人正在遗迹中调查。,prior-translation-issue
+TQ-0280,meaning-review-candidate,translation-issue,high,yes,yes,0.4444,서로 정보나 좀 나누세. 나 역시 유적을 조사하는 입장에서 드래곤이 없는 편이 훨씬 도움이 되니까 말이야.,함께 조사하세. 드래곤이 없다면 내 유적 조사도 더 쉬워질 테니 말이야.,현재 번역은 원문과 무관한 바람 마법 이야기를 삽입했다.,translation/Translation_Upgrade_Action_Name.csv,755,A6EventA4,description,"Let's work together. After all, it would be easier for me to investigate the ruins, if there wasn't a dragon around.",情報共有くらいはしよう。僕も、遺跡を調べるのにドラゴンはいない方が助かるからね。,我们来共享一下情报吧。对我来说，调查遗迹时没有龙的干扰，也能轻松不少。,prior-confirmed-typo
+TQ-0281,meaning-review-candidate,translation-issue,high,yes,yes,0.9359,"생명을 모독하는 모습에 분노한 신은 인류에게 투쟁의 숙명을 심어주었다. 사람들은 서로를 빼앗기 시작했고, 전쟁이 일어났으며, 문명은 멸망했다.","신을 모독한 행위에 분노한 신은 인류에게 투쟁의 숙명을 심어주었다. 사람들은 서로를 빼앗기 시작했고, 전쟁이 일어났으며, 문명은 멸망했다.",blasphemies는 생명 모독이 아니라 신성모독이다.,translation/Translation_Upgrade_Action_Name.csv,764,A6EventC3,description,"Angered by their blasphemies, the gods instilled the destiny of strife in humanity. People began to fight for power, war broke out, and civilization perished.",生命の冒涜に神は怒り、人々に闘争の宿命を植え付けた。人々はお互いに奪い合いを始め、戦争になり、文明は滅びた。,神明被亵渎生命之举触怒，将争斗烙入人类的宿命。自此，人们彼此掠夺，战火不休，终致文明倾覆。,prior-translation-issue
+TQ-0282,meaning-review-candidate,translation-issue,high,yes,yes,0.8591,"사념이 됨으로써 타인은 우리를 관측할 수 없게 된다. 그, 그것으로 된 것이 아닌가. 그 누구도 우리의 마음의 평온을 빼앗아 갈 수 없다.",사념이 됨으로써 타인은 우리를 관측할 수 없게 된다. 그것은 중요하지 않다. 그 누구도 우리의 마음의 평온을 빼앗아 갈 수 없다.,"That matters not를 “그, 그것으로 된 것이 아닌가”로 옮긴 부분은 명백한 의미 오류다.",translation/Translation_Upgrade_Action_Name.csv,767,A6EventD3,description,"Becoming a being of thought, others will no longer be able to perceive  us. That matters not. Nobody will be able to deprive us of our peace of mind.",思念となることで他人から観測されなくなる。それでいいじゃないか。誰も、他人の安寧を奪うことはできなくなる。,成为精神体，便无法再被他人观测。这样不就好了吗。从此，再无人能侵扰他人的安宁。,prior-translation-issue
+TQ-0291,meaning-review-candidate,translation-issue,medium,yes,yes,0.5532,어때? 맛있지? 쫄깃쫄깃한 식감이 아주 일품이라 중독될걸! 사막에 왔으면 역시 이거지!,어때? 맛있지? 육즙 가득한 고기가 중독적이야! 사막에 왔으면 이게 최고의 요리야!,juicy와 best dish가 각각 누락·약화됐다.,translation/Translation_Upgrade_Action_Name.csv,834,A8EventH2,description,"How is it? Is it delicious? The juicy meat is addictive! If you come to the desert, this is the best dish here!",どうだい？うめぇだろ！そのぷりっぷりの身がやみつきになるんだ！やっぱ砂漠に来たらこれだよなぁ！,怎么样？ 好吃吗？ 我对它丰满的肉质上瘾了 这就是你来沙漠的收获,repeated-pair
+TQ-0293,meaning-review-candidate,translation-issue,high,yes,yes,0.7077,댓가는 치러주마. 길드의 의뢰의 연장선이라고 생각하게나.,대가는 지불해 주마. 길드의 의뢰를 연장한 것으로 생각하게나.,“길드의 의뢰의 연장선”은 중복 조사가 있어 문장이 부자연스럽다.,translation/Translation_Upgrade_Action_Name.csv,853,A8EventL4,description,I'll pay you for them. Think of it as an extension of the guild's request.,金は払うのだ。ギルドの依頼の延長線上だと考えてくれたまえ。,你会为此付出代价的 就当是公会要求的延期吧。,prior-translation-issue
+TQ-0294,meaning-review-candidate,translation-issue,high,yes,yes,0.8125,여기에선 말려서 먹는 게 일반적이라면서요! 저도 맛보고 싶어요!,여기에선 말려서 먹는 게 일반적이라면서요? 고마워요!,영문의 감사가 “맛보고 싶어요”로 바뀌고 문장부호 의미도 달라졌다.,translation/Translation_Upgrade_Action_Name.csv,865,A8EventO3,description,It seems that it is common to eat it dried here! Thank you!,ここでは乾燥させて食べるのが一般的だそうですね！お願いしますよ！,我听说这里的枣椰都是晒干了吃的！拜托你了！,prior-translation-issue
+TQ-0296,meaning-review-candidate,translation-issue,high,yes,yes,0.9703,화염 마도서를 읽고 화염 마법을 익힌다. 깨달음을 얻는 데 많은 영감이 필요할 것 같다.,화염 상급 마도서를 읽고 화염 마법을 익힌다. 깨달음을 얻는 데 많은 영감이 필요할 것 같다.,Advanced가 누락되어 상급 마도서라는 의미가 빠졌다.,translation/Translation_Upgrade_Action_Name.csv,875,advancedFireSpellbook,description,Learn new fire magic by reading the Advanced Fire Spellbook. It takes a lot of inspiration to learn.,火の魔導書を読んで火魔法を習得する。習得までに多くのひらめきが必要そうだ。,阅读火之魔导书，学习火魔法。看来我需要很多灵感才能掌握它。,prior-translation-issue
+TQ-0297,meaning-review-candidate,translation-issue,high,yes,yes,0.9697,물의 마도서를 읽고 물 마법을 익힌다. 깨달음을 얻는 데 많은 영감이 필요할 것 같다.,물의 상급 마도서를 읽고 물 마법을 익힌다. 깨달음을 얻는 데 많은 영감이 필요할 것 같다.,Advanced가 누락되어 상급 마도서라는 의미가 빠졌다.,translation/Translation_Upgrade_Action_Name.csv,876,advancedWaterSpellbook,description,Learn new water magic by reading the Advanced Water Spellbook. It takes a lot of inspiration to learn.,水の魔導書を読んで水魔法を習得する。習得までに多くのひらめきが必要そうだ。,阅读水之魔导书，学习水魔法。看来我需要很多灵感才能掌握它。,prior-translation-issue
+TQ-0298,meaning-review-candidate,translation-issue,high,yes,yes,0.7778,수냉 상급 마도서,물의 상급 마도서,“수냉”은 water magic의 의미를 임의로 바꾼 표현이다.,translation/Translation_Upgrade_Action_Name.csv,876,advancedWaterSpellbook,name,Advanced Water Spellbook,水の上級魔導書,高级水魔导书,prior-translation-issue
+TQ-0299,meaning-review-candidate,translation-issue,high,yes,yes,0.9709,바람의 마도서를 읽고 바람 마법을 익힌다. 깨달음을 얻는 데 많은 영감이 필요할 것 같다.,바람의 상급 마도서를 읽고 바람 마법을 익힌다. 깨달음을 얻는 데 많은 영감이 필요할 것 같다.,Advanced가 누락되어 상급 마도서라는 의미가 빠졌다.,translation/Translation_Upgrade_Action_Name.csv,877,advancedWindSpellbook,description,Learn new wind magic by reading the Advanced Wind Spellbook. It takes a lot of inspiration to learn.,風の魔導書を読んで風魔法を習得する。習得までに多くのひらめきが必要そうだ。,阅读风之魔导书，学习风魔法。看来我需要很多灵感才能掌握它。,prior-translation-issue
+TQ-0300,meaning-review-candidate,translation-issue,high,yes,yes,0.7368,질풍 상급 마도서,바람의 상급 마도서,“질풍”은 wind magic의 의미를 임의로 좁힌 표현이다.,translation/Translation_Upgrade_Action_Name.csv,877,advancedWindSpellbook,name,Advanced Wind Spellbook,風の上級魔導書,高级风魔导书,prior-translation-issue
+TQ-0401,meaning-review-candidate,translation-issue,high,yes,yes,0.7792,내게는... 더 이상 너에게 해줄 말이 없다...! 면허개전이다!!,내게는... 더 이상 너에게 해줄 말이 없다...! 최고의 칭호를 주마!,영문의 ultimate title을 면허개전이라는 관용 표현으로 바꾸어 칭호를 수여한다는 의미가 사라졌다.,translation/Translation_Upgrade_Action_Name.csv,1862,A10EventL_Reply5,description,I have...nothing to tell you anymore! I grant you the ultimate title!,もはや私から伝えることなど何もない...！免許皆伝だ！！,我没什么可说的了..！ 你已经拿到了完整的许可证,prior-translation-issue
+TQ-0403,meaning-review-candidate,translation-issue,high,yes,yes,0.8857,북쪽 구역 녀석들은 웬일인지 그 버려진 신전에 대해 입을 열려 하지 않더군. 도둑들이 그곳을 아지트로 삼았다나 뭐라나. 묘한 일이지.,북쪽 구역 녀석들은 웬일인지 그 버려진 신전에 대해 입을 열려 하지 않더군. 도둑들에게 털렸다나 뭐라나. 묘한 일이지.,"robbed by thieves는 도둑들에게 털렸다는 뜻인데, 현재 번역은 도둑들이 그곳을 아지트로 삼았다는 의미로 바뀌었다.",translation/Translation_Upgrade_Action_Name.csv,1902,A10EventT2,description,The guys in the North Area don't want to talk about the abandoned temple for some reason. It was robbed by thieves. ...It's a strange story.,北区画の奴らは、なぜだか廃棄神殿について話したがらねぇ。そこを賊に根城にされたってわけだ。どうにも妙な話だけどな。,出于某种原因，北区的人不愿意谈废物庙的事 那是强盗们的据点 这是个奇怪的故事,prior-translation-issue
+TQ-0404,meaning-review-candidate,translation-issue,high,yes,yes,0.9091,의문의 나와 대화하기 1/16,의문의 남자와 대화하기 1/16,Mysterious Man의 Man을 나로 잘못 옮긴 명백한 오역이다.,translation/Translation_Upgrade_Action_Name.csv,1907,A10EventR_Normal1,name,Talk with Mysterious Man 1/16,謎の男と話す 1/16,与神秘人交谈 1/16,prior-translation-issue
+TQ-0405,meaning-review-candidate,translation-issue,high,yes,yes,0.9091,의문의 나와 대화하기 2/16,의문의 남자와 대화하기 2/16,Mysterious Man의 Man을 나로 잘못 옮긴 명백한 오역이다.,translation/Translation_Upgrade_Action_Name.csv,1908,A10EventR_Normal2,name,Talk with Mysterious Man 2/16,謎の男と話す 2/16,与神秘人交谈 2/16,prior-translation-issue
+TQ-0406,meaning-review-candidate,translation-issue,high,yes,yes,0.9091,의문의 나와 대화하기 3/16,의문의 남자와 대화하기 3/16,Mysterious Man의 Man을 나로 잘못 옮긴 명백한 오역이다.,translation/Translation_Upgrade_Action_Name.csv,1909,A10EventR_Normal3,name,Talk with Mysterious Man 3/16,謎の男と話す 3/16,与神秘人交谈 3/16,prior-translation-issue
+TQ-0407,meaning-review-candidate,translation-issue,high,yes,yes,0.9091,의문의 나와 대화하기 1/16,의문의 남자와 대화하기 1/16,Mysterious Man의 Man을 나로 잘못 옮긴 명백한 오역이다.,translation/Translation_Upgrade_Action_Name.csv,1910,A10EventR_DefeatBoss1,name,Talk with Mysterious Man 1/16,謎の男と話す 1/16,与神秘人交谈 1/16,prior-translation-issue
+TQ-0408,meaning-review-candidate,translation-issue,high,yes,yes,0.9091,의문의 나와 대화하기 2/16,의문의 남자와 대화하기 2/16,Mysterious Man의 Man을 나로 잘못 옮긴 명백한 오역이다.,translation/Translation_Upgrade_Action_Name.csv,1911,A10EventR_DefeatBoss2,name,Talk with Mysterious Man 2/16,謎の男と話す 2/16,与神秘人交谈 2/16,prior-translation-issue
+TQ-0409,meaning-review-candidate,translation-issue,high,yes,yes,0.9091,의문의 나와 대화하기 3/16,의문의 남자와 대화하기 3/16,Mysterious Man의 Man을 나로 잘못 옮긴 명백한 오역이다.,translation/Translation_Upgrade_Action_Name.csv,1912,A10EventR_DefeatBoss3,name,Talk with Mysterious Man 3/16,謎の男と話す 3/16,与神秘人交谈 3/16,prior-translation-issue
+TQ-0410,meaning-review-candidate,translation-issue,high,yes,yes,0.9091,의문의 나와 대화하기 1/16,의문의 남자와 대화하기 1/16,Mysterious Man의 Man을 나로 잘못 옮긴 명백한 오역이다.,translation/Translation_Upgrade_Action_Name.csv,1913,A10EventR_ElementMasterDies1,name,Talk with Mysterious Man 1/16,謎の男と話す 1/16,与神秘人交谈 1/16,prior-translation-issue
+TQ-0411,meaning-review-candidate,translation-issue,high,yes,yes,0.9091,의문의 나와 대화하기 2/16,의문의 남자와 대화하기 2/16,Mysterious Man의 Man을 나로 잘못 옮긴 명백한 오역이다.,translation/Translation_Upgrade_Action_Name.csv,1914,A10EventR_ElementMasterDies2,name,Talk with Mysterious Man 2/16,謎の男と話す 2/16,与神秘人交谈 2/16,prior-translation-issue
+TQ-0412,meaning-review-candidate,translation-issue,high,yes,yes,0.9091,의문의 나와 대화하기 3/16,의문의 남자와 대화하기 3/16,Mysterious Man의 Man을 나로 잘못 옮긴 명백한 오역이다.,translation/Translation_Upgrade_Action_Name.csv,1915,A10EventR_ElementMasterDies3,name,Talk with Mysterious Man 3/16,謎の男と話す 3/16,与神秘人交谈 3/16,prior-translation-issue
+TQ-0425,meaning-review-candidate,translation-issue,high,yes,yes,0.9828,"오오, 정말 감사합니다! 입시세도 내야 해서 이번엔 적자도 각오하고 있었거든요. 정말 고맙고 살았습니다.","오오, 정말 감사합니다! 입장세도 내야 해서 이번엔 적자도 각오하고 있었거든요. 정말 고맙고 살았습니다.",entrance tax는 입장세인데 입시세로 잘못 번역되었다.,translation/Translation_Upgrade_Action_Name.csv,2020,A11EventCommonA1,description,"Oh, thanks so much! I still need to pay the entrance tax, so I expected to be in the red this time. Thank you for all your help.",ああこんなにも、なんとお礼をしていいか。入市税も払わなければならないので、赤字も覚悟していたんです...。ありがとうございます助かりましたよ。,哦，我该怎么感谢你们呢？ 我们还得交市政税，所以我们已经做好了亏本的准备...... 非常感谢，你们帮了大忙。,repeated-syllable
+TQ-0470,meaning-review-candidate,translation-issue,high,yes,yes,0.9452,이 마을에선 이 모든 조건을 충족해야 존경받을 수 있지... 마물을 해치웠다고 해도 대장장이로서는 아직 반품도 안 된 풋내기야! 으하하하!,이 마을에선 이 모든 조건을 충족해야 존경받을 수 있지... 마물을 해치웠다고 해도 대장장이로서는 아직 풋내기야! 으하하하!,amateur를 반품도 안 된 풋내기로 옮긴 것은 의미가 맞지 않다.,translation/Translation_Upgrade_Action_Name.csv,2285,talkOldSmithA,description,"In this village, a person needs to fulfill all of those requirements to be respected... Even though you can defeat the monsters, you're still an amateur as a smith! Gahaha!",この村じゃあそれらを満たした奴が尊敬される...。魔物を倒せたところで、鍛冶師としては半人前よ！ガハハ！,在这个村子里，符合这些条件的人都会受到尊敬... 如果你能打败魔物，那你只是半个铁匠！ 哈哈,repeated-syllable|rare-repeated-token
+TQ-0472,meaning-review-candidate,translation-issue,high,yes,yes,0.9451,"하지만 걱정 말게, 미숙한 자들을 위해 우리가 대신 대장장일 해주고 있으니. 장비가 필요하다면 대장장이를 찾아가 보라고. 내 아는 대장장이 몇 명을 소개해 주마.","하지만 걱정 말게, 미숙한 자들을 위해 우리가 대신 장비를 만들어 주고 있으니. 장비가 필요하다면 대장장이를 찾아가 보라고. 내 아는 대장장이 몇 명을 소개해 주마.",forge for the inexperienced는 미숙한 자들을 위해 장비를 제작한다는 뜻인데 현재 번역은 대장장이 일을 대신한다는 의미로 어색하게 바뀌었다.,translation/Translation_Upgrade_Action_Name.csv,2286,talkOldSmithA,description,"But don't worry, we forge for the inexperienced. If you want any equipment, just ask a smith. I'll tell you about some of the smiths I know.",だが安心しな。未熟者たちのためにワシたちが鍛冶をしてやっている。欲しい武器でもあるんなら鍛冶屋に行くと良い。いくつか知り合いの鍛冶屋を教えてやるから、行ってみな。,不过别担心 我们是为没有经验的人打铁的。 如果你想要什么武器，可以去找铁匠 我会告诉你一些我认识的铁匠，去找他们吧。,repeated-syllable|rare-repeated-token
+TQ-0492,meaning-review-candidate,translation-issue,high,yes,yes,0.9508,그렇다면 용님께 공헌물이라도 바쳐보는 건 어떨까? 어쩌면 이 근처의 산이 흉흉해진 것도 가라앉을지 모르니 말이야.,그렇다면 용님께 공물이라도 바쳐보는 건 어떨까? 어쩌면 이 근처가 흉흉해진 것도 가라앉을지 모르니 말이야.,offering은 제물·공물인데 공헌물은 문맥상 의미가 어긋난다.,translation/Translation_Upgrade_Action_Name.csv,2356,A12TalkFarmer,description,"If that's the case, could you bring an offering to The Dragon? Maybe that will calm things down around here.",だとしたら、竜種様にお供え物でも持ってってくれねぇか？もしかすっと、山が荒れてるのも収まるかもしんないからね。,如果是的话，你能给龙种大师带点祭品吗？ 也许它能让龙山不再那么恶劣。,repeated-syllable|rare-repeated-token
+TQ-0495,meaning-review-candidate,translation-issue,medium,yes,yes,0.9655,저는 이 일족에게 태어나 용과 계약을 맺고 마을을 지켜야 할 사명을 지니고 있습니다. 하지만 며칠 전 성인식은 실패로 끝나고 말았지요.,저는 이 일족에게 태어나 용과 계약을 맺고 마을을 지켜야 할 사명을 지니고 있습니다. 하지만 성인식은 실패로 끝나고 말았지요.,영문에는 며칠 전이라는 정보가 없는데 현재 번역이 임의로 추가했다.,translation/Translation_Upgrade_Action_Name.csv,2405,A12TalkBHG3,description,"I was born into this clan with the mission to protect this village by forming a contract with The Dragon. However, the coming-of-age ceremony ended in failure.",私はこの一族に生まれ、竜種様と契約してこの里を守っていく使命があります。しかし先日の成人の儀は失敗に終わってしまいました。,我生来就属于这个家族，承担着与龙族签订的守护这个村庄的使命。但是，成人礼还是失败了。,repeated-syllable
+TQ-0574,meaning-review-candidate,translation-issue,high,yes,yes,0.7808,"이것으로 아르카나 포럼을 폐막합니다! 관계자 여러분과 관람해 주신 모든 분들께, 소소한 트러블은 있었지만 정말 고생 많으셨고 감사드립니다!","이것으로 아르카나 포럼을 폐막합니다! 관계자 여러분과 관람해 주신 모든 분들께 진심으로 감사드리며, 정말 고생 많으셨습니다!","en은 관계자와 관람객에게 감사를 전하고 그들의 노고를 치하하는 내용인데, 현재 번역은 “소소한 트러블”이라는 원문에 없는 의미를 덧붙이고 감사 대상과 문장 관계가 어긋난다.",translation/Translation_Upgrade_Action_Name.csv,3162,A13Competition_GA16,description,"That concludes the Arcana Forum! I would like to thank all the people involved and those who viewed the event, and thank you very much for all the trouble you went through!",以上でアルカナフォーラム、閉幕です！各関係者の方々、ご覧になってくださった方々、トラブルもありましたが、大変ありがとうございました！,那我们就结束奥术论坛了！感谢所有参与的人，还有观看的人，非常感谢你们所付出的努力！,repeated-syllable|term-conflict
+TQ-0581,meaning-review-candidate,translation-issue,high,yes,yes,0.9524,"도저히 제대로 안 움직이는 부분이 있었는데, 마침 그때 그 녀석이 나타났지. 스스로를 '해방자'라고 부르더라고.","도저히 제대로 안 움직이는 부분이 있었는데, 마침 그때 그 녀석이 나타났지. 스스로를 ‘해방자들’이라고 부르더라고.",en의 Liberators는 복수형인데 현재 번역은 단수형 “해방자”다.,translation/Translation_Upgrade_Action_Name.csv,3223,A13AfterCompetition_GB4,description,"There were parts that just didn't work right, and that's when he showed up. He called himself ""Liberators"".",どうしてもうまく動かない部分があってな、そこにちょうどアイツが現れたんだ。自分のことを「解放者」とは名乗っていたが。,有些地方就是无法正常运转，就在这时，那个人出现了。他自称为“解放者”。,repeated-syllable
+TQ-0591,meaning-review-candidate,translation-issue,high,yes,yes,0.9773,덩굴이 얽혀 있는 작고 소박한 빵집. 안에서 흘러나오는 참을 수 없는 냄새가 아니었다면 쉽게 지나칠 뻔했다. 창너머로 노부부가 파이를 손질하는 모습이 보인다.,덩굴이 얽혀 있는 작고 소박한 빵집. 안에서 흘러나오는 참을 수 없는 냄새가 아니었다면 쉽게 지나칠 뻔했다. 창너머로 노부인이 파이를 손질하는 모습이 보인다.,en은 old woman 단수인데 현재 번역은 “노부부”로 인물 수와 성별·관계가 바뀌었다.,translation/Translation_Upgrade_Action_Name.csv,3321,A13_EvilWitch,description,"A tiny, unassuming bakery covered with a tangle of ivy. Easily missable if not for the irresistable smell coming from within. Through the window, an old woman can be seen tending to a pie.",蔦の絡まる小さな、地味なパン屋。店内から漂ってくるたまらない匂いがなければ、簡単に見逃してしまうだろう。窓越しに、年老いた女性がパイの手入れをしているのが見える。,这是一个充满藤蔓的小小面包店。如果不是那诱人的香气，你可能会很容易地错过它。透过窗户，可以看到一位年迈的女性正在制作派。,repeated-syllable|rare-repeated-token
+TQ-0008,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9977,"            수호자는 아스랄 세계에 등장하는 특별한 유형의 던전이자 적입니다.
+
+            입장하려면 열쇠가 필요합니다. 열쇠는 수호자를 처치했을 때만 소모됩니다. 열쇠는 이용 가능한 각 수호자마다 시간당 1개씩 증가합니다. 열쇠는 현재 랭크에 따라 상한이 있으므로, 어둠의 의식을 수행하거나 환생하면 각 유형별로 1개를 제외한 모든 열쇠를 잃게 됩니다.
+(""옵션"" 아래의 ""어둠의 의식 창""에서 현재 보유한 열쇠 개수를 표시하는 확인 기능을 활성화할 수 있습니다)
+
+[수호자의 파멸]
+            클리어한 업그레이드/다음 행동마다 수호자를 상대로 1%의 능력치 보너스를 얻습니다. 파멸은 환생 시 초기화됩니다. 아스랄 세계나 아카식 레코드에서 완료한 행동은 환생에 의해 초기화되지 않으므로 항상 수호자의 파멸 효과를 제공합니다.
+","            수호자는 아스트랄 세계에 등장하는 특별한 유형의 던전이자 적입니다.
+
+            입장하려면 열쇠가 필요합니다. 열쇠는 수호자를 처치했을 때만 소모됩니다. 열쇠는 이용 가능한 각 수호자마다 시간당 1개씩 증가합니다. 열쇠는 현재 랭크에 따라 상한이 있으므로, 어둠의 의식을 수행하거나 환생하면 각 유형별로 1개를 제외한 모든 열쇠를 잃게 됩니다.
+(""옵션"" 아래의 ""어둠의 의식 창""에서 현재 보유한 열쇠 개수를 표시하는 확인 기능을 활성화할 수 있습니다)
+
+[수호자의 파멸]
+            클리어한 업그레이드/다음 행동마다 수호자를 상대로 1%의 능력치 보너스를 얻습니다. 파멸은 환생 시 초기화됩니다. 아스트랄 세계나 아카식 레코드에서 완료한 행동은 환생에 의해 초기화되지 않으므로 항상 수호자의 파멸 효과를 제공합니다.
+",기준서의 Astral 표기인 아스트랄과 달리 아스랄로 표기된 철자 오류가 행 안에서 2회 확인됩니다.,other/YC_HelpSection.csv,8,guardian,Explanation,"            Guardians are a special type of Dungeon and enemy that appears in the Astral World.
+
+            You need a Key to enter. It is only consumed when a guardian is defeated. Keys are increased by one each hour, for each available guardian. Keys are capped by current rank, so you will lose all but 1 key of each type when you perform the Dark Ritual or Reincarnate.  
+(""Dark Ritual Window"" under ""Options"" enables a confirmation that displays the current number of keys held)
+
+[Guardian's Bane]
+            You get 1% bonus stats against guardians for each Upgrade/Next Action cleared. Bane resets when you Reincarnate. Actions completed on the Astral World or Akashic Records are not reset by reincarnation and thus always give Guardian's Bane.
+","ガーディアンはアストラル界に現れる特別な敵です。
+挑むには固有の「鍵」が必要で、クリアしたタイミングで消費されます。
+鍵は1時間に1つ獲得できますが、上限があり、上限はランクの数値と同じ数になります。
+なので、闇の儀式や転生を実行してランクが0になる前に使い切ると良いでしょう。（オプションで闇の儀式の前の確認画面の表示を有効にすることができます。）
+
+ガーディアンの足枷 : それぞれのアップグレードアクションをクリアするたびに、自分の全ステータスに1%の倍率がかかります(ガーディアンとの戦闘時のみ)。倍率は転生の際にリセットされます。","监护人是出现在星体世界中的特殊敌人。
+
+您需要一个键才能输入。只有在击败监护人时才消耗。
+每个可用的监护人每小时恢复一次钥匙。
+钥匙由当前等级限制，因此，当您执行深色仪式或转世时，您将失去每种类型的全部键。
+（“选项”下的“深色仪式窗口”实现了一个确认，该确认显示当前数字键）
+
+Guardian's Bane：您将获得每次升级/下一个动作的监护人的1％奖金统计数据。转世时祸根重置。",prior-confirmed-typo
+TQ-0009,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9813,"아는 것이 힘!
+
+            조우하고 처치한 몬스터의 정보를 확인할 수 있습니다. 이 정보는 모든 몬스터의 가능한 드랍 아이템과 드랍 확률을 보여주며, 능력치에 따라 동적으로 업데이트됩니다. 몬스터로부터 첫 번째 연구 드랍을 얻을 때까지는 얻을 때까지 처치할 때마다 증가하는 연구 드랍 확률 곱셈 보너스를 받게 됩니다. [총 처치 횟수] 옆에서 버프 효과를 확인할 수 있습니다.
+","아는 것이 힘!
+
+            조우하고 처치한 몬스터의 정보를 확인할 수 있습니다. 이 정보는 모든 몬스터의 가능한 드랍 아이템과 드랍 확률을 보여주며, 능력치에 따라 동적으로 업데이트됩니다. 몬스터로부터 첫 번째 연구 드랍을 얻을 때까지 처치할 때마다 증가하는 연구 드랍 확률 곱셈 보너스를 받게 됩니다. [총 처치 횟수] 옆에서 버프 효과를 확인할 수 있습니다.
+",“얻을 때까지는 얻을 때까지”가 명백히 중복되어 문장이 깨집니다. 중복된 첫 구절을 삭제했습니다.,other/YC_HelpSection.csv,19,bestiary,Explanation,"Knowledge is power!
+
+            You can see information from the monsters you've encountered and defeated. This information shows all possible drops and their chances of any monster, updating dynamically depending on your stats. Until you get the first drop of research from a monster you’ll get a multiplicative bonus to Research Drop Chance that grows, with every kill, until you get it. You can see the buff effect besides [Total defeats].
+",出会ったモンスターの情報を確認できます。,您可以从遇到和击败的怪物中看到信息。,prior-confirmed-typo
+TQ-0010,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9995,"질투하는 마음의 힘을 최대한 활용하세요!
+
+           용량 이 가득 찼을 때 획득한 모든 죄악은 '불만'으로 변환됩니다. 불만은 질투의 루틴을 해제하고 업그레이드하는 데 사용할 수 있는 자원입니다. 질투를 해제하면 수호자 이후의 가디언으로부터 죄악을 드롭으로 획득할 수 있게 됩니다.
+[마지막 환생 이후의 시간]과 [총 경험치]가 드롭 확률에 배율을 적용합니다.
+
+           질투에는 각각 다른 보너스를 제공하는 21개의 서로 다른 루틴이 있으며, '루틴 레벨' 100에 도달하면 루틴의 효과가 점차 감소합니다. 이 루틴 레벨은 환생 시 초기화됩니다.
+
+           시작 시 질투의 루틴 3개가 해제되어 있습니다. 첫 번째 이후의 다른 루틴은 10의 불만이 소모됩니다.
+
+          선형적으로 증가하는 양의 불만을 소모하여 해제된 루틴의 '질투 레벨'을 업그레이드할 수 있습니다. 특정 루틴의 질투 레벨은 속도에 지수적인 영향을 미칩니다. 질투 루틴의 질투 레벨은 절대 잃지 않습니다.
+
+           질투에는 신체, 창의성, 카리스마의 3가지 전략 유형이 있으며, 각 전략에는 7개의 서로 다른 루틴이 있습니다. '다음 전략'은 언제든지 변경할 수 있으며 다음 어둠의 의식이나 환생 때 적용됩니다. 현재 전략에 있는 루틴의 효과는 2배가 됩니다. 선택되지 않은 전략의 루틴 속도에는 마지막 어둠의 의식 또는 환생 이후의 시간이 곱해집니다. 즉, 현재 전략의 루틴은 더 강력하지만 빠르게 성장하지는 않습니다.
+
+           질투의 또 다른 강력한 요소는 상점에서 구매할 수 있는 업그레이드입니다. 21개의 루틴 전체에서 보유한 총 루틴 레벨에 따라 21개의 질투 업그레이드 각각이 보너스를 제공합니다. 총 레벨이 20,000을 넘으면 각 업그레이드의 효과가 점차 감소하기 시작합니다.
+","질투하는 마음의 힘을 최대한 활용하세요!
+
+           용량이 가득 찼을 때 획득한 모든 죄악은 '불만'으로 변환됩니다. 불만은 질투의 루틴을 해제하고 업그레이드하는 데 사용할 수 있는 자원입니다. 질투를 해제하면 수호자 이후의 가디언으로부터 죄악을 드롭으로 획득할 수 있게 됩니다.
+[마지막 환생 이후의 시간]과 [총 경험치]가 드롭 확률에 배율을 적용합니다.
+
+           질투에는 각각 다른 보너스를 제공하는 21개의 서로 다른 루틴이 있으며, '루틴 레벨' 100에 도달하면 루틴의 효과가 점차 감소합니다. 이 루틴 레벨은 환생 시 초기화됩니다.
+
+           시작 시 질투의 루틴 3개가 해제되어 있습니다. 첫 번째 이후의 다른 루틴은 10의 불만이 소모됩니다.
+
+          선형적으로 증가하는 양의 불만을 소모하여 해제된 루틴의 '질투 레벨'을 업그레이드할 수 있습니다. 특정 루틴의 질투 레벨은 속도에 지수적인 영향을 미칩니다. 질투 루틴의 질투 레벨은 절대 잃지 않습니다.
+
+           질투에는 신체, 창의성, 카리스마의 3가지 전략 유형이 있으며, 각 전략에는 7개의 서로 다른 루틴이 있습니다. '다음 전략'은 언제든지 변경할 수 있으며 다음 어둠의 의식이나 환생 때 적용됩니다. 현재 전략에 있는 루틴의 효과는 2배가 됩니다. 선택되지 않은 전략의 루틴 속도에는 마지막 어둠의 의식 또는 환생 이후의 시간이 곱해집니다. 즉, 현재 전략의 루틴은 더 강력하지만 빠르게 성장하지는 않습니다.
+
+           질투의 또 다른 강력한 요소는 상점에서 구매할 수 있는 업그레이드입니다. 21개의 루틴 전체에서 보유한 총 루틴 레벨에 따라 21개의 질투 업그레이드 각각이 보너스를 제공합니다. 총 레벨이 20,000을 넘으면 각 업그레이드의 효과가 점차 감소하기 시작합니다.
+",명백한 한국어 오타 또는 단위/띄어쓰기 누락을 영문 의미에 맞게 바로잡음.,other/YC_HelpSection.csv,38,envy,Explanation,"Make the most of the power of your envious thoughts!
+
+           Any Sin gained while your capacity is full will be transformed into “Complaints”. Complaints are a resource that can be spent to unlock and upgrade Envy’s Routines. Unlocking Envy also enables you to get Sin as drops from Defender or later Guardians.
+[Time From Last Reincarnation] and [Total Exp] multiplies the drop chance.
+
+           Envy has 21 different Routines that each give different bonuses, when reaching “Routine Level” 100 Routines will give diminishing returns. This Routine Level resets with Reincarnation.
+
+           At the start you’ll have Three of Envy’s Routines unlocked. Any other Routine, after the first, will cost 10 Complaints.
+
+          You can upgrade an unlocked Routine’s “Envy Level” by spending a linearly increasing amount of complaints. Envy Level of a given Routine has an exponential effect on its speed. You’ll never lose the Envy Level of any of Envy’s Routine.
+
+           Envy has 3 types of Strategy: Body, Creativity and Charisma, and each Strategy has 7 different Routines. You can change your “Next Strategy"" anytime and it will be set at the next Dark Ritual or Reincarnation. The effects of Routines in the Current Strategy are doubled. Speed of Routines in not chosen Strategies is multiplied by the time since the last Dark Ritual or Reincarnation. In other words, the Routines in the Current Strategy are stronger, but won't grow as fast.
+
+           Another powerful part of Envy is its upgrades, which can be bought in the Shop. Every one of Envy’s 7 upgrades gives bonuses depending on the total Routine Level you have across the 21 Routines. After 20000 total levels each upgrade will start to have diminishing returns.
+","羨望の力を最大限利用しよう！
+「嫉妬」をアンロックすると、擁護者以降のガーディアンからSinがドロップするようになります。
+(転生後の時間)と(合計経験値)はドロップ率に影響を与えます。
+
+上限を超えたSinは”不満""ヘと変換されます。
+不満は”嫉妬レベル""を上昇させるのに使用します。
+嫉妬レベルはそれぞれのルーティンのスピードに倍率をかけます。
+二つ目以降のルーティンは、習慣を割り当てるのに嫉妬レベルが1以上である必要があります。
+
+嫉妬は3種類の""戦略""を持ちます：「身体」「創造性」「カリスマ」
+それぞれの戦略には固有のルーティンがあります。
+あなたはいつでも次回の戦略を変更することができ、それは闇の儀式の際に現在の戦略へと設定されます。
+現在選択中のルーティンの効果は2倍になります。
+それ以外の戦略のルーティンのスピードは、闇の儀式後の時間により倍率がかかります。
+つまり、現在の戦略のルーティンは強力に働くが、成長が遅いことを意味します。
+ルーティンレベル(普通のレベル)は転生時にリセットされますが、いくつかのコンテンツに倍率をかけます(ショップにて開放できます)。嫉妬レベルは転生後も引き継ぎます。
+レベル100を過ぎると能力の成長が減衰する項目があります。
+
+[Sinドロップチャンスの倍率]
+- 経験値が多いほどドロップ率が上がります。
+- 時間が経過するほどドロップ率が上がります。
+- 時間の倍率は10日を境に上昇量が減衰します。
+
+[嫉妬レベル上昇のためのコスト]
+- 二つ目以降のルーティンは、最初に10の不満を必要とします。","充分利用您嫉妒的想法！
+
+解锁嫉妒使您能够从捍卫者或后来的监护人中脱下罪恶。
+（上次转世的时间）和（Total Exp）乘以下降的机会。
+
+超过上限的罪恶转换为“投诉”。
+投诉用于提高每个嫉妒水平。
+嫉妒级别乘以每个例程的速度。
+2个或更高版本的例程需要1个或更羡慕的级别来分配您的习惯。
+
+嫉妒有3种类型的策略：身体，创造力和魅力。
+每个策略都包含一些例程。
+您可以随时更改下一个策略，并将在下一个黑暗仪式设置。
+例程在当前策略中的影响加倍。
+其他策略中的常规速度乘以上次黑暗仪式的时间。
+换句话说，当前策略中的例程更强，但不会那么快。
+例行级别（正常水平）将在转世时重置，但乘以一些内容（可以在商店中解锁）。嫉妒级别在轮回时并未重置。
+100级后，一些效果的回报降低。
+
+[罪恶掉落几率乘数]。
+- 经验越多，掉落率越高。
+- 时间越长，掉落率越高。
+- 时间乘数在 10 天后会逐渐减少。
+
+[提高嫉妒等级的代价］
+- 第二个及以后的套路最初需要 10 次挫折。",prior-confirmed-typo
+TQ-0011,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9985,"더욱 게으르게!
+
+           자동 습관 할당(AHA)을 사용하면 사용하지 않는 습관 포인트를 루틴에 자동으로 할당하는 템플릿을 만들 수 있습니다. 잠긴 루틴은 해제될 때까지 AHA에서 무시됩니다.
+
+           습관 포인트는 10초마다 할당됩니다.새로운 AHA 템플릿을 활성화하면 즉시 할당됩니다.
+
+           템플릿을 비활성화하면 AHA에 의해 할당된 모든 습관 포인트는 제거되지만, 수동으로 할당된 포인트는 제거되지 않습니다.
+
+          ""수동으로 변환""을 누르면 AHA가 할당한 습관 포인트가 수동으로 할당된 습관 포인트로 간주되도록 전환됩니다.
+","더욱 게으르게!
+
+           자동 습관 할당(AHA)을 사용하면 사용하지 않는 습관 포인트를 루틴에 자동으로 할당하는 템플릿을 만들 수 있습니다. 잠긴 루틴은 해제될 때까지 AHA에서 무시됩니다.
+
+           습관 포인트는 10초마다 할당됩니다. 새로운 AHA 템플릿을 활성화하면 즉시 할당됩니다.
+
+           템플릿을 비활성화하면 AHA에 의해 할당된 모든 습관 포인트는 제거되지만, 수동으로 할당된 포인트는 제거되지 않습니다.
+
+          ""수동으로 변환""을 누르면 AHA가 할당한 습관 포인트가 수동으로 할당된 습관 포인트로 간주되도록 전환됩니다.
+",명백한 한국어 오타 또는 단위/띄어쓰기 누락을 영문 의미에 맞게 바로잡음.,other/YC_HelpSection.csv,41,sloth_routine,Explanation,"Even lazier!
+
+           Auto Habit Allocation (AHA) enables you to create a template that automatically assigns unused Habit Points to routines. Locked Routines will be ignored by AHA until the Routines are unlocked.
+
+           Habits Points are assigned every 10 seconds. They are immediately assigned when you activate a new AHA template.
+
+           Disabling a template will remove all Habit Points allocated by AHA, but not manually allocated points.
+
+          Pressing ""Convert to Manual"" will convert AHA allocated Habit Points to be considered manually allocated Habit Points.
+","自動習慣割り振り（Auto habit allocationを略してAHA）
+ルーティンに習慣を割り振る動作を自動化します。闇の儀式などで数が増減する習慣をあらかじめ決めておいたルーティンに自動で割り振ります。
+設定はできても、ロックされているルーティンには習慣を割り振ることはできません。
+スロットを変更したタイミングと、それ以降10秒に1度習慣の状態が更新され、余っている習慣を設定したとおりに割り振ります。
+スロットをオフにすると、怠惰によって割り振られた習慣は全て外されます。
+「手動割り振り」ボタンを押すと、怠惰によって割り振られた習慣を手動で割り振ったものに変更します。","汽车习惯分配（AHA）
+
+aha使您可以创建一个模板，该模板自动为例程分配了免费习惯。锁定的例程将被AHA忽略，直到例程解锁为止。
+
+习惯每10秒分配一次。激活新的AHA模板时，它们会立即分配。
+
+禁用模板将消除由AHA分配的习惯，但不会手动分配的习惯。
+
+按下“转换为手动”将将AHA分配习惯转换为手动分配的习惯。",prior-confirmed-typo
+TQ-0020,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9886,"- [ 수정 ] 능력치 계산 방식 (자세한 내용은 기타 -> 공지사항 참조)
+- [ 수정 ] UI (버튼 크기, 헤더 크기)
+- [ 수정 ] 번역 업데이트 (공지사항, 행동, 도감, 아이템)
+- [ 수정 ] 용의 마을 던전 클리어 후 오프라인 던전이 해제되지 않던 문제
+- [ 수정 ] 파티 템플릿을 불러올 때 두 번째 장비가 잘못된 슬롯에 들어가던 문제
+- [ 수정 ] 삭제된 두 번째 장비가 포함된 파티 템플릿을 불러올 때 해당 슬롯이 일시적으로 비활성화되던 문제
+- [ 수정 ] 아스트랄 World에서 무한 구매가 너무 많이 발생하여 발생하던 오류","- [ 수정 ] 능력치 계산 방식 (자세한 내용은 기타 -> 공지사항 참조)
+- [ 수정 ] UI (버튼 크기, 헤더 크기)
+- [ 수정 ] 번역 업데이트 (공지사항, 행동, 도감, 아이템)
+- [ 수정 ] 용의 마을 던전 클리어 후 오프라인 던전이 해제되지 않던 문제
+- [ 수정 ] 파티 템플릿을 불러올 때 두 번째 장비가 잘못된 슬롯에 들어가던 문제
+- [ 수정 ] 삭제된 두 번째 장비가 포함된 파티 템플릿을 불러올 때 해당 슬롯이 일시적으로 비활성화되던 문제
+- [ 수정 ] 아스트랄 월드에서 무한 구매가 너무 많이 발생하여 발생하던 오류","한국어 문장 중 ""아스트랄 World""에 영어 단어가 혼입되었다. 동일한 고유명 표기를 한국어로 정리해 ""아스트랄 월드""로 수정한다.",other/yc_version_list.csv,86,1.9.1,name,"- [ Modify ] Stats calculation (Other -> Announcements for details)
+- [ Modify ] UI (Button sizes, header size)
+- [ Modify ] Translation updates (Announcements, Actions, Bestiary, Items)
+- [ Fix ] Offline Dungeons not unlocking after a DV dungeon is cleared
+- [ Fix ] Loading party templates put 2nd Equipment in the wrong slots
+- [ Fix ] Loading party templates with deleted 2nd Equipment temporarily disabled the slot
+- [ Fix ] Errors caused by too many infinite purchases in Astral World.","- [ Modify ] ベースの計算方法の変更 (詳細はゲーム内のお知らせへ)
+- [ Modify ] UI (ボタンやヘッダーのサイズ)
+- [ Fix ] 竜の里のダンジョンのオフラインボーナス
+- [ Fix ] 第二装備をパーティテンプレートから上書きした際に誤った箇所にロードされるバグ
+- [ Fix ] 削除した第二装備をパーティテンプレートから呼び出すとそのスロットが一時的に使用不可になるバグ
+- [ Fix ] アストラルワールドで購入回数がオーバーフローする問題",,prior-confirmed-typo
+TQ-0023,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9444,동료의 마법 방어력이 10% 증가합니다. 효과는 중곱으로 적용됩니다.,동료의 마법 방어력이 10% 증가합니다. 효과는 곱적용됩니다.,중곱은 오타성 표현이며 다른 동일한 叠乘 문장의 곱적용과도 불일치한다.,translation/Translation_Additional_Effect_Name.csv,17,mdef_base,description,,,该同伴魔法防御提升10%。效果叠乘。,prior-confirmed-typo
+TQ-0032,safe-typo-candidate,confirmed-typo,높은 확신,yes,yes,0.9688,"""{0}""을(를) 부섭니다.
+""{1}""을(를) 획득합니다.","""{0}""을(를) 부숩니다.
+""{1}""을(를) 획득합니다.",‘부섭니다’는 ‘부숩니다’의 철자 오류다.,translation/Translation_Alchemy_Sentence.csv,10,BeforeReplaceOrb,name,"You're going to smash ""{0}"".
+You will obtain ""{1}""","""{0}""を砕きます。
+""{1}""を入手します。","将砸碎""{0}""
+来获得""{1}""",prior-confirmed-typo
+TQ-0033,safe-typo-candidate,confirmed-typo,0.99,yes,yes,0.9925,<b><i>이아리가 성검을 휘둘렀을 때 그와 비슷한 힘을 뿜어냈었지. 그녀라면 날 도와줄 수지도 몰라.  </i></b>,<b><i>이아리가 성검을 휘둘렀을 때 그와 비슷한 힘을 뿜어냈었지. 그녀라면 날 도와줄 수도 몰라.  </i></b>,문장 끝의 `도와줄 수지도 몰라`는 명백한 철자 오류이며 `도와줄 수도 몰라`가 맞음.,translation/Translation_Announcement_All.csv,19,C1EventA5_You_AnnounceH,name,"When Iari wielded the Holy Sword she exuded a power similar to it, maybe she can help me.  ",イアリが聖剣を振るった時、刻印に似た力を放っていた。彼女なら助けてくれるかもしれない。,伊阿莉挥舞圣剑时散发出的力量与此相似，如果是她的话也许能帮助我。,prior-confirmed-typo
+TQ-0038,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9942,"주 사용하던 팔을 잃고 쇠락한 전사. 하지만 한쪽 팔만으로도웬만한 검사보다 강하다. 무슨 수를 써서라도 아내를 구하고자 하며, 그 소망을 아들에게 맡겼다.","주 사용하던 팔을 잃고 쇠락한 전사. 하지만 한쪽 팔만으로도 웬만한 검사보다 강하다. 무슨 수를 써서라도 아내를 구하고자 하며, 그 소망을 아들에게 맡겼다.",‘팔만으로도웬만한’에서 단어 사이 공백이 누락된 명백한 오타.,translation/Translation_Dungeon_AllyName.csv,10,npcD,description,"A warrior who has lost his dominant arm and is in decline. However, even with just one arm, he is stronger than most swordsmen. He wants to rescue his wife at all costs. He entrusted this desire to his son.",利き腕を失い、衰えた戦士。しかし片腕でも並の剣士よりも強い。何としても母を救出したい。その想いは息子に託した。,一个失去惯用手，日渐衰落的战士。但即使如此，他依然比绝大多数剑士要强。他决定不惜一切代价救出他的妻子，并把愿望托付给他的儿子。,prior-confirmed-typo
+TQ-0041,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9808,배운 대로 성실하게 수행하는 일벌레다. 똑같은 동작을 1미리 오차도 없이 반복해 낼 수 있다.,배운 대로 성실하게 수행하는 일벌레다. 똑같은 동작을 1밀리 오차도 없이 반복해 낼 수 있다.,단위 표기에서 미터법 접두사 milli-는 ‘밀리’가 맞으므로 ‘1미리’는 명백한 표기 오류입니다.,translation/Translation_Dungeon_AllyName.csv,47,rockGolem,description,It is a workaholic that faithfully performs what it is taught. It can perform the same action without a millimeter of deviation repeatedly.,教えたことは忠実にこなす仕事人。同じ動作を一ミリのズレなく再現できる。,尽忠职守的工人，能毫厘不差地做出同样的动作。,prior-confirmed-typo
+TQ-0042,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9931,"정령의 샘은 그가 살기에 더나은 곳처럼 보였지만, 정착하자마자 샘에 술을 흘리기 시작했다. 그것이 정령들이 그를 혐오하는 이유다.","정령의 샘은 그가 살기에 더 나은 곳처럼 보였지만, 정착하자마자 샘에 술을 흘리기 시작했다. 그것이 정령들이 그를 혐오하는 이유다.",‘더 나은’은 관형사 ‘더’와 형용사 ‘나은’을 띄어 써야 합니다.,translation/Translation_Dungeon_AllyName.csv,53,elderTreant,description,"The Spirit Spring seemed like a comfortable place for it to live, but as soon as it settled there, its wine started dripping into the spring. That is why the spirits hate it.",精霊の泉が住みやすい環境だったので、住むと同時にワインを泉に垂れ流していた。だから精霊から嫌われている。,精灵之泉对它来说是个宜居的好地方，但他住在那里的同时也把酒倒进了精灵之泉。 这就是精灵们讨厌他的原因。,prior-confirmed-typo
+TQ-0043,safe-typo-candidate,confirmed-typo,high,yes,yes,0.5714,와이버른,와이번,고유명 Wyvern의 표기가 와이버른으로 잘못되었다.,translation/Translation_Dungeon_AllyName.csv,58,wyvern,name,Wyvern,ワイバーン,飞龙,prior-confirmed-typo
+TQ-0049,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9767,"""어떤 힘든 일이 있더라도 떳떳하게 살아가는 거야. ...그게 살아가는 유일한 방법이지. ...곤란한 일이 생기면 나한테 와. 언제든 곁에 있어 줄 테니까. 외로운 늑대라도 가끔은 누군가의 품에 기롭고 싶을 때가 있는 법이거든...""","""어떤 힘든 일이 있더라도 떳떳하게 살아가는 거야. ...그게 살아가는 유일한 방법이지. ...곤란한 일이 생기면 나한테 와. 언제든 곁에 있어 줄 테니까. 외로운 늑대라도 가끔은 누군가에게 기대고 싶을 때가 있는 법이거든...""",`기롭고`는 문맥상 `기대고`의 명백한 오타다.,translation/Translation_Dungeon_AllyName.csv,111,mudWolf,description,"""No matter how hard things get, let's live our lives proudly. ...that's the only way to live. ...if you get in trouble, just come to me. I'll always be there for you. Even a lone wolf sometimes needs someone...""",どんな辛いことがあっても、泥臭く生きて行こうや。...それが俺たちの生き様ってもんよ。...困ったら俺に相談しな。いつだって愚痴くらいは付き合ってやるよ。一匹狼にだってよ、たまには誰かに寄り添ってもらいたくなる時もあるもんさ...。,不管生活多么艰辛，也要有尊严地活下去... 这就是我们的生存方式... 有困难就找我商量。 我会一直陪着你，至少可以发发牢骚。即使是一匹独狼也有需要陪伴的时候...,prior-confirmed-typo
+TQ-0050,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9639,"속전에 따르면, 독으로 죽은 사람은 구울이 된다고 한다. 그리고 그 시체가 불타거나 마물의 먹이가 되면 해골이 된다고 한다. 이에 대해 물어보자 스켈레톤 워라이언은 너무 부끄러운지 대답을 피했다. 꽤나 민감한 문제인 듯하다.","속설에 따르면, 독으로 죽은 사람은 구울이 된다고 한다. 그리고 그 시체가 불타거나 마물의 먹이가 되면 해골이 된다고 한다. 이에 대해 물어보자 스켈레톤 워리어는 너무 부끄러운지 대답을 피했다. 꽤나 민감한 문제인 듯하다.",`속전`은 문맥상 `속설`의 오타이고 `워라이언`은 명칭 철자 오류다.,translation/Translation_Dungeon_AllyName.csv,114,skeletonWarrior,description,"According to popular belief, when a person dies of poison, they become a ghoul. Then, when the body is burned or preyed upon by demons, it becomes a skeleton. When asked about it, the Skeleton Warrior seemed to be too embarrassed to answer. It seems to be a delicate issue.",通説によると、毒などで死んだ腐乱した死体がグールになり、焼き尽くされたり魔物に捕食されて肉体を失った死体がスケルトンになるらしい。スケルトンウォーリアーに真実を尋ねると、恥ずかしそうにうつむいて答えてくれない。デリケートな問題のようだ。,根据通常的说法，因中毒或其他原因死亡的腐烂尸体会变成食尸鬼，而被烧死或被恶魔捕食后失去身体的尸体则会变成骷髅。 当我们向骷髅战士询问真相时，他一脸尴尬和沮丧，没有回答。 这似乎是一件微妙的事情。,prior-confirmed-typo
+TQ-0051,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9822,가까이 있으면 마음이 차분해진다. 마치 성스러운 기운을 뿜어내는 것만 같다. 이 새끼는 언젠가 큰물건이 될 것 같은 예감이 든다. 정성껏 잘 키워보자.,가까이 있으면 마음이 차분해진다. 마치 성스러운 기운을 뿜어내는 것만 같다. 이 새끼는 언젠가 큰 인물이 될 것 같은 예감이 든다. 정성껏 잘 키워보자.,"`큰물건`은 이 문맥의 `big deal`을 잘못 붙인 표현으로, `큰 인물`이 자연스럽다.",translation/Translation_Dungeon_AllyName.csv,116,sacredBirdChicks,description,Being near it is soothing. It's as if it's radiating a Sacred Aura. I have a feeling that this chick will be a big deal one day. Let's make sure to take good care of it.,近くにいると癒される。まるで聖なる気でも振り撒いているようだ。いずれこの子は大物になる！...ような気がする。手塩に掛けて大切に育てよう。,当你靠近它时，能感受到治愈的力量。 就好像它在播撒神圣的光辉一样。 此子必成大事... 我有这样的预感。 一定要好好培养它。,prior-confirmed-typo
+TQ-0052,safe-typo-candidate,confirmed-typo,high,yes,yes,0.8750,화이어 드레이크,파이어 드레이크,`화이어`는 Fire의 일반적인 외래어 표기인 `파이어`의 오기다.,translation/Translation_Dungeon_AllyName.csv,127,fireDrake,name,Fire Drake,ファイアードレイク,火龙,prior-confirmed-typo
+TQ-0070,safe-typo-candidate,confirmed-typo,1.00,yes,yes,0.3514,커튼이 닫힌 창문 너머로는 먼투성이 방이 나타난다. 방 안의 커다란 침대에서 묵직한 코고는 소리가 들려온다.,먼지투성이 방이 나타난다.,‘먼투성이’는 ‘먼지투성이’의 명백한 오탈자다.,translation/Translation_Dungeon_DungeonName.csv,89,guardianDungeon4,description,Past the window with closed curtains is a dusty chamber. Heavy snoring originates from the oversized bed therein.,閉じられたカーテンの窓の先には、埃っぽい部屋が広がっている。中にある大きなベッドからは、重たいいびきが聞こえてくる。,垂闭的窗帘后方，是一间布满尘埃的房间。里面那张巨大的床上传来了沉重的鼾声。,prior-confirmed-typo
+TQ-0071,safe-typo-candidate,confirmed-typo,high,yes,yes,0.8852,이 시련을 극복하면 1인실의 검사로 인정받게 될 것이다.,이 시련을 극복하면 숙련된 검사로 인정받게 될 것이다.,`1인실`은 문자 혼입이며 journeyman swordsman의 의미와 맞지 않는다.,translation/Translation_Dungeon_DungeonName.csv,103,swordClassAdvanced,description,Overcoming this challenge will cement you as a journeyman swordsman.,この試練を乗り越えれば、君は一人前の剣士として認められるだろう。,若能战胜老师，你便会被承认为一名合格的剑士。,prior-confirmed-typo
+TQ-0090,safe-typo-candidate,confirmed-typo,0.99,yes,yes,0.8889,입맛다기,입맛다시기,한국어 표기 자체가 잘못되어 있다. Licking His Lips는 입맛다시기/입맛을 다시다 의미이며 현재 표기 입맛다기는 오타다.,translation/Translation_Dungeon_EnemySkillName.csv,13,LickingHisLips,name,Licking His Lips,舌舐めずりをしている,舔了舔嘴唇,prior-confirmed-typo
+TQ-0093,safe-typo-candidate,confirmed-typo,high,yes,yes,0.1429,끝없는 바늘,빙결의 쌍송곳니,‘쌍니모’는 ‘쌍송곳니’로 보이는 명백한 문자 혼입·오타다. 영문 Dual Fangs와 일문·중문 의미도 두 개의 송곳니를 가리킨다.,translation/Translation_Dungeon_EnemySkillName.csv,70,EndlessNeedles,name,Endless Needles,エンドレスニードレス,无尽之针,prior-confirmed-typo
+TQ-0096,safe-typo-candidate,confirmed-typo,high,yes,yes,0.6154,관니의 촉수,관통하는 촉수,‘관니의’는 명백한 문자·철자 오류이며 Piercing의 의미도 반영해 ‘관통하는’으로 수정한다.,translation/Translation_Dungeon_EnemySkillName.csv,277,PiercingTentacles,name,Piercing Tentacles,貫く触手,穿刺触手,prior-confirmed-typo
+TQ-0097,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9831,혼자하는 여행은 거침없고 편안하다. 앞으로 나아가자.,혼자 하는 여행은 거침없고 편안하다. 앞으로 나아가자.,띄어쓰기 오류: 보조 용언이 아닌 관형어 구성의 ‘혼자 하는’은 띄어 쓴다.,translation/Translation_Dungeon_SentenceOnUnlock.csv,13,lostlornForestDeep2,description,Traveling alone is smooth and comfortable. Let's move on.,一人旅はスムーズで快適だ。先へ進もう。,独自旅行舒适而顺利。继续前进吧。,prior-confirmed-typo
+TQ-0100,safe-typo-candidate,confirmed-typo,high,yes,yes,0.8750,화이어 드레이크,파이어 드레이크,Fire의 일반적인 한국어 표기 ‘파이어’와 달리 ‘화이어’로 표기되었다.,translation/Translation_Dungeon_SentenceOnUnlock.csv,31,A12Dungeon3_Unlock,name,Fire Drake,ファイアードレイク,火龙,prior-confirmed-typo
+TQ-0101,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9825,아직 멀었어. 그 수준을 뛰어넘었다는 걸 보여다오.,아직 멀었어. 그 수준을 뛰어넘었다는 걸 보여 다오.,‘보여 다오’의 띄어쓰기 오류.,translation/Translation_Dungeon_SentenceOnUnlock.csv,33,hermitsHouseB_Unlock,description,Still not enough. Show me you've gone beyond that level.,もっとだ。この程度は越えて見せろよ。,不够。告诉我你不止这点本事。,prior-confirmed-typo
+TQ-0106,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9895,충격에 강한 가죽 재질로 만들어져 가볍고 튼튼하다. 모험가들에게 큰 인기를끄는 갑옷.,충격에 강한 가죽 재질로 만들어져 가볍고 튼튼하다. 모험가들에게 큰 인기를 끄는 갑옷.,‘인기를끄는’은 조사 뒤 띄어쓰기가 누락된 명백한 오타입니다.,translation/Translation_Equipment_Name.csv,7,adventurersArmor,description,Resistant to impact. Lightweight because it is made of leather. It is a popular armor for adventurers.,衝撃への耐性がある。革製なので軽量で、冒険者に人気の鎧。,可以抵抗冲击。 皮革制成的轻便盔甲深受冒险者的喜爱。,prior-confirmed-typo
+TQ-0119,safe-typo-candidate,confirmed-typo,high,yes,yes,0.7000,맨드드래곤 최대치+,맨드라고라 최대치+,Mandragora를 옮기는 과정에서 '드래곤'이 혼입된 명백한 문자·표기 오류입니다.,translation/Translation_Instant_Action_Name.csv,67,mandragora,name,Mandragora Max+,マンドラゴラ 最大値+,曼德拉草 上限提升,prior-confirmed-typo
+TQ-0122,safe-typo-candidate,confirmed-typo,high,yes,yes,0.8000,가죽 무연하기,가죽 무두질하기,무연하기는 명백한 오타/잘못된 표현이며 tan pelt는 가죽을 무두질하는 뜻임.,translation/Translation_Loop_Action_Name.csv,9,tanning,name,Tan Pelt,皮をなめす,鞣制兽皮,prior-confirmed-typo
+TQ-0138,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9375,독수리의 형상: 얼리 트러스트,독수리의 형상: 얼리 스러스트,Thrust의 음역이 트러스트로 잘못 표기되었다.,translation/Translation_PreferredSkill_Name.csv,17,earlyThrust,name,Eagle Form : Early Thrust,鷲の型：アーリースラスト,鹫之型：迅捷突刺,prior-confirmed-typo
+TQ-0139,safe-typo-candidate,confirmed-typo,high,yes,yes,0.8000,마그마 밤,마그마 봄,Bomb의 음역은 봄이며 밤은 명백한 문자 오류다.,translation/Translation_PreferredSkill_Name.csv,23,magmaBomb,name,Magma Bomb,マグマボム,熔岩爆裂,prior-confirmed-typo
+TQ-0140,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9831,모든 존재를 앞으로 나아게 만드는 근본적인 힘입니다.,모든 존재를 앞으로 나아가게 만드는 근본적인 힘입니다.,‘나아게’는 ‘나아가게’의 명백한 철자 오류입니다.,translation/Translation_Resource_Name.csv,18,will,description,The core force that drives all beings forward.,全ての存在を前へ進ませる根源的な力。,驱动万物前进的核心力量。,prior-confirmed-typo
+TQ-0150,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9836,화염 마력이깃들어 의지대로 움직일 수 있는 금속 의수.,화염 마력이 깃들어 의지대로 움직일 수 있는 금속 의수.,'마력이깃들어'는 명백한 띄어쓰기 오류다.,translation/Translation_Resource_Name.csv,103,artificialArm,description,A metal arm imbued with fire magic to make it act as a movable prosthetic.,火の魔力が宿る金属製の義手で、意志に応じて動く。,被注入火魔法的金属手臂，使其成为可运作的假肢。,prior-confirmed-typo
+TQ-0154,safe-typo-candidate,confirmed-typo,0.99,yes,yes,0.9945,"교회, 책, 조상 등 어디서나 볼 수 있었던 운명의 성스러운 상징이 당신의 모든 행동을 옭아맵니다.
+등에 새겨진 그 자리에서부터 둔한 통증이 온몸으로 스며듭니다.","교회, 책, 조각상 등 어디서나 볼 수 있었던 운명의 성스러운 상징이 당신의 모든 행동을 옭아맵니다.
+등에 새겨진 그 자리에서부터 둔한 통증이 온몸으로 스며듭니다.",`조상`은 문맥상 statues를 잘못 옮긴 명백한 오타/누락이며 `조각상`이 맞다.,translation/Translation_Resource_Name.csv,179,markOfGoddess,description,"The holy symbol of destiny you’ve seen on everything from churches, books to statues inhibits your every action,
+A dull ache permeates from its spot, carved into your back.","教会や本、彫像など、あらゆる場所で目にしてきた運命の聖なる象徴が、あなたのあらゆる行動を阻んでいる。
+背中に刻まれたその場所から、鈍い痛みが全身に染みる。","那个你曾在教堂、书籍乃至雕像上随处可见的命运圣徽，正束缚着你的每一个举动，
+一种钝痛从它所在的位置蔓延开来——那圣徽就镌刻在你的背上。",prior-confirmed-typo
+TQ-0157,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9831,자기자신을 한 차원 더 밀어붙이는 에너지를 기릅니다.,자기 자신을 한 차원 더 밀어붙이는 에너지를 기릅니다.,자기자신은 띄어쓰기 오류이며 표준 표기는 자기 자신이다.,translation/Translation_Routine_Name.csv,8,staminaCap,description,Energy to push oneself further.,自分自身をより前に進めるエナジー。,驱动自身更进一步的能量。,prior-confirmed-typo
+TQ-0166,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9677,이제 혼이고 싶지 않아...,이제 혼자이고 싶지 않아...,영문 I Don’t Want to Be Alone Anymore...의 의미는 맞지만 현재 혼이고는 명백한 오타입니다.,translation/Translation_Routine_Name.csv,163,greed8,name,I Don't Want to Be Alone Anymore...,もう一人になりたくない…,更多使魔,prior-confirmed-typo
+TQ-0168,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9855,흔들리지 마라. 그 임무는 오직 너치만 수행할 수 있는 것이다.,흔들리지 마라. 그 임무는 오직 너만 수행할 수 있는 것이다.,"너치만은 문자 혼입으로 보이는 명백한 오타이며, 영문의 yours and yours alone에 맞게 너만으로 고칩니다.",translation/Translation_Routine_Name.csv,174,greed_guardian2,description,"Never waver, your duty is yours and yours alone.",流されるな、その義務は、君だけのものだ。,勿随波逐流，你的义务是只属于你一个人的。,prior-confirmed-typo
+TQ-0174,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9735,"{0}
+
+{1} x {2} = {3}
+지금 어둠의 의식을 거행하면 {4}(와)과 {5}을(를) 얻습니다.","{0}
+
+{1} x {2} = {3}
+지금 어둠의 의식을 거행하면 {4}와 {5}을(를) 얻습니다.",플레이스홀더 뒤에 조사와 접속사가 중복된 명백한 문자 오류.,translation/Translation_Sentence_All.csv,69,CrystalConverterDescription,name,"{0}
+
+{1} x {2} = {3}
+If you perform Dark Ritual now, you'll get {4} and {5}.","{0}
+
+{1} x {2} = {3}
+今闇の儀式を実行すると{4}と{5}を獲得できます。","{0}
+
+{1} x {2} = {3}
+现在执行黑暗仪式，将可以得到{4}和{5}。",prior-confirmed-typo
+TQ-0180,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9688,{0}이(가) 술에 취해 적과 아분을 구분하지 못했습니다.,{0}이(가) 술에 취해 적과 아군을 구분하지 못했습니다.,'아분'은 '아군'의 명백한 문자 오류,translation/Translation_Sentence_All.csv,122,DrunkFumbleInBase,name,{0} was drunk and couldn't distinguish enemies from allies.,{0}は酔っぱらっていて敵と味方の区別が付かなかった。,{0}喝醉了，无法区分敌人和同伴。,prior-confirmed-typo
+TQ-0181,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9697,{0}이(가) 혼란에 빠져 적과 아분을 구분하지 못했습니다.,{0}이(가) 혼란에 빠져 적과 아군을 구분하지 못했습니다.,'아분'은 '아군'의 명백한 문자 오류,translation/Translation_Sentence_All.csv,124,ConfusedToAttackIncorrectTargetInBase,name,{0} was confused and couldn't distinguish enemies from allies.,{0}は混乱していて敵と味方の区別が付かなかった。,{0}陷入了混乱，无法区分敌人和同伴。,prior-confirmed-typo
+TQ-0186,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9885,<b><i>훈련을 시작하자. 그리고 아버지의말에 귀를 기울여라.</i></b>,<b><i>훈련을 시작하자. 그리고 아버지의 말에 귀를 기울여라.</i></b>,아버지의말은 명백한 띄어쓰기 오류이므로 아버지의 말로 수정합니다.,translation/Translation_Sentence_All.csv,228,Start_Announce,name,Start training. And listen to your father.,トレーニングを始めよう。まずは、父の言うことを聞いてみよう。, 让我们开始培训。首先，让我们问我父亲怎么说。  ,prior-confirmed-typo
+TQ-0188,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9867,"현재  필터링을 편집 중입니다. 적용하려면 ""편집 종료""를 누르세요.","현재 필터링을 편집 중입니다. 적용하려면 ""편집 종료""를 누르세요.",현재와 필터링 사이에 불필요한 이중 공백이 있습니다.,translation/Translation_Sentence_All.csv,240,AllyManualFilterAnnounceOn,name,"You're editing filtering now. Press ""Exit Editing"" to apply it.",現在{0}のフィルタリングを編集しています。「編集終了」を押すと完了できます。,正在编辑{0}过滤器。点击“编辑完成”来应用它。,prior-confirmed-typo
+TQ-0195,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9873,"어머, 직접 사냥을 다니는 거니?! 정말 기견하구나! 이 마을에는 사냥꾼이 별로 없거든... 힘 좋은 사나이들은 다들 벌목꾼이 되어 버리니까.","어머, 직접 사냥을 다니는 거니?! 정말 대견하구나! 이 마을에는 사냥꾼이 별로 없거든... 힘 좋은 사나이들은 다들 벌목꾼이 되어 버리니까.",‘기견하구나’는 명백한 철자 오류이며 문맥상 ‘대견하구나’가 맞음.,translation/Translation_Upgrade_Action_Name.csv,30,A1EventA2,description,"Oh, you hunt by yourself?! I wonder just how strong you are! There aren't many hunters in this village...most of the strong men become lumberjacks.",あら、自分で狩りに行くのね。なんてたくましいのかしら！この村、狩人は少ないからねぇ。力のある男は木こりになっちゃうし。,哦？你是自己去打猎的？真不容易啊！村里没有多少猎人，强壮的男人们都去当伐木工了。,prior-confirmed-typo
+TQ-0201,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9818,"정말 고마워. 네 말이 맞어, 토속 마법이 없어도 그냥 평범하게 기르면 되는 거였어! 기운이 나네!","정말 고마워. 네 말이 맞아, 토속 마법이 없어도 그냥 평범하게 기르면 되는 거였어! 기운이 나네!",맞어는 맞아의 명백한 철자 오류다.,translation/Translation_Upgrade_Action_Name.csv,73,A1EventG4A,description,"Thank you so much. You're right, even if we don't have earth magic, we can just grow herbs normally! I feel better now!",こんなにたくさん、ありがとう。そうだよね、土魔法が無くても、普通に育成すればいいんだもん！元気出たよ！,谢谢你！你说得对，即使没有土魔法，也能用普通方法种植香草！ 我感觉好多了！,prior-confirmed-typo
+TQ-0205,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9318,"너도이제 어엿한 벌목꾼이구나! 좋아, 지금부터는 마을에서 직접 장작을 팔아도 좋다!","너도 이제 어엿한 벌목꾼이구나! 좋아, 지금부터는 직접 장작을 팔아도 좋다!","너도이제는 명백한 띄어쓰기 오류이고, 영문에 없는 “마을에서”도 제거해야 한다.",translation/Translation_Upgrade_Action_Name.csv,115,A2EventA4,description,"You're a full-fledged lumberjack! Alright, from now on, you can sell your firewood!",お前さんも一人前の木こりだな！よし、これからは直接村で薪を売却しても良いぞ！,你现在正式成为一个合格的伐木工了！ 好了，从现在起你可以在村子里自己贩卖柴火了！,prior-translation-issue
+TQ-0209,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9211,"미안하지만 지금은 좀 바빠! 행상인이 드디어 도착해서 재료 손질이 조금 늦어졌거든. 미안하지만 지금은 바빠! 아니면... 네가 좀 도와줄래? (루틴 > 에너 지원에서 ""화염 마력 상한 확장""의 레벨을 올려야 할 것이다.)","미안하지만 지금은 바빠! 행상인이 드디어 도착해서 재료 손질이 조금 늦어졌거든. 아니면... 네가 좀 도와줄래? (루틴 > 에너지에서 ""화염 마력 상한 확장""의 레벨을 올려야 할 것이다.)","“에너 지원”은 에너지의 명백한 문자 분리 오류이며, 중복된 사과 문장도 영문에 없다.",translation/Translation_Upgrade_Action_Name.csv,146,A2EventF1,description,"Sorry, but I'm busy right now! The peddler finally arrived, but I'm running a little behind. Or, maybe you could help me? ((Go to Routine > Energy and level up ""Fire Cap Extension"".))","行商人さんがやっと着いてね。ちょっと仕込みが遅れてるんだ。悪いけど今は忙しいよ！それとも何だ？あんた、手伝ってくれるかい？（ルーティン > エナジーにて""火魔力上限拡張""のレベルを上げる必要があるだろう。）","虽然路上有事耽搁，但行商终于到了。抱歉，我现在忙起来了！还是说，你能帮我做点事？ (需要去 例程 > 能量中提高""火魔力上限提升""的等级。)",prior-translation-issue
+TQ-0210,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9870,일하고 싶어지면 언제든 말해! 내 자네의 요리 스승이 되어줄 테니까!,일하고 싶어지면 언제든 말해! 내가 자네의 요리 스승이 되어줄 테니까!,“내 자네의”는 문장 성분이 잘못 결합된 명백한 오류다.,translation/Translation_Upgrade_Action_Name.csv,150,A2EventF5,description,"If you ever want to work, just ask! I'll be your culinary teacher!",働きたかったらいつでも言いな！あんたの料理の先生になったげるよ！,你想工作的话，随时告诉我！我就是你的烹饪师傅！,prior-confirmed-typo
+TQ-0212,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9931,나도 너에게 큰기대를 걸고 있단다. '칭호'는 네 실력을 증명해 줄 테니 목표로 삼도록 해라. 졸업으로 가는 지름길이기도 하니까.,나도 너에게 큰 기대를 걸고 있단다. '칭호'는 네 실력을 증명해 줄 테니 목표로 삼도록 해라. 졸업으로 가는 지름길이기도 하니까.,큰기대는 명백한 띄어쓰기 오류다.,translation/Translation_Upgrade_Action_Name.csv,212,talkTeacherA4,description,"I have high hopes for you too. A ""title"" will prove your ability, so please make it your goal to obtain one. It's also a shortcut to graduation.",君にも期待していますよ。「タイトル」を得れば実力の証明になりますから、目標にしてください。卒業への近道でもありますしね。,"我也对你寄予厚望。获得 ""称号 ""是你能力的证明，所以要把它作为你的目标。 这也是毕业的捷径。",prior-confirmed-typo
+TQ-0213,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9846,렇군요. 마왕을 쓰러뜨리고 싶다면 강해질 필요가 있습니다.,그렇군요. 마왕을 쓰러뜨리고 싶다면 강해질 필요가 있습니다.,첫 글자 “렇군요”는 명백한 문자 누락이다.,translation/Translation_Upgrade_Action_Name.csv,215,talkTeacherB1,description,"I see. If you want to defeat the Demon King, you need to become stronger.",なるほど、魔王を倒したいのであれば強くなる必要がありますね。,我明白了，如果你想打败魔王，就必须变得更强。,prior-confirmed-typo
+TQ-0227,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9861,이 약초들은 어디서 난 거야? 잡초 더헤서 골라낸 건가? 엄청 끈질기네! 마음에 드는걸! 네가 직접 약초를 기르는 법을 알려주지.,이 약초들은 어디서 난 거야? 잡초 더해서 골라낸 건가? 엄청 끈질기네! 마음에 드는걸! 네가 직접 약초를 기르는 법을 알려주지.,“더헤서”는 더해서의 명백한 철자 오류다.,translation/Translation_Upgrade_Action_Name.csv,369,bossEventD3,description,Where did you get these Herbs? Did you sort through the Weeds? You're so persistent! I love it! But I'll teach you how to grow your own herbs.,このハーブはどこで手に入れたんだ？雑草からかき分けたのか？根気強いねぇ！気に入った！とっておきのハーブ育成法を教えてやるよ。,你从哪儿弄来这些草药的？ 你从杂草里挑出来的？ 你真有毅力，我喜欢！但我得教给你最好的草药种植方法。,prior-confirmed-typo
+TQ-0228,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9895,혹시 이거 들어봤어? 세상 어딘가에 맨드드라고라라는 일종의 잡초가 존재한다는 모양이야.,혹시 이거 들어봤어? 세상 어딘가에 맨드라고라라는 일종의 잡초가 존재한다는 모양이야.,맨드드라고라는 맨드라고라의 명백한 중복 오타다.,translation/Translation_Upgrade_Action_Name.csv,371,bossEventE1,description,"Have you heard of this? It seems that somewhere in the world, there is a type of Weed called Mandragora.",お前は知っているか？マンドラゴラっていう草が世の中には存在してるらしい。,这世上有一种草叫曼德拉草，你听说过吗？ ,prior-confirmed-typo
+TQ-0229,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9925,"그 만병통치약 자체가 전설 속에서나 나오는 물건인데, 하물며 재료가 맨드드라고라라니… 정말 실제로 만들 수나 있는 걸까.","그 만병통치약 자체가 전설 속에서나 나오는 물건인데, 하물며 재료가 맨드라고라라니… 정말 실제로 만들 수나 있는 걸까.",맨드드라고라는 맨드라고라의 명백한 중복 오타다.,translation/Translation_Upgrade_Action_Name.csv,373,bossEventE3,description,"Although, the Elixir made from Mandragora is only mentioned in legends, so I wonder if it can really be made.",ただでさえ伝説レベルのエリクサーなのに、材料がマンドラゴラだなんて、本当に現実の物なのかねぇ。,灵药本身就已经是传说中的存在，居然还要用曼德拉草作为材料，也不知道是否真有这一回事。,prior-confirmed-typo
+TQ-0230,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9940,"하지만 맨드드라고라 역시 일종의 풀이라면, 나도 평생에 한 번쯤은 그 향을 맡아보고 싶어. 헤헤헤, 약초보다 훨씬 더 환상적인 기분을 느낄 수 있겠지.","하지만 맨드라고라 역시 일종의 풀이라면, 나도 평생에 한 번쯤은 그 향을 맡아보고 싶어. 헤헤헤, 약초보다 훨씬 더 환상적인 기분을 느낄 수 있겠지.",맨드드라고라는 맨드라고라의 명백한 중복 오타다.,translation/Translation_Upgrade_Action_Name.csv,374,bossEventE4,description,"But if Mandragora is a type of Weed, I'd like to smell it at least once. Hehehe, I bet it would make me feel even better than Herbs do.",でも草なら香りを嗅いでみたいな。へへへ。きっとハーブよりいい気分になれるぜ。,既然都是草，也想闻闻曼德拉草的味道啊。 嘿嘿嘿。肯定比草药还要带劲。,prior-confirmed-typo
+TQ-0238,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9881,"커대한 현상을 일으키기 위해서는 많은 마력이 필요하므로, 마력을 체내에 보유할 수 있는 '최대 저축량'이 많을수록 더욱 강력한 마술을 구사할 수 있다.","거대한 현상을 일으키기 위해서는 많은 마력이 필요하므로, 마력을 체내에 보유할 수 있는 '최대 저축량'이 많을수록 더욱 강력한 마술을 구사할 수 있다.",커대한은 거대한의 명백한 철자 오류다.,translation/Translation_Upgrade_Action_Name.csv,458,magicBook4,description,"Since a large amount of magical energy is required to generate a large phenomenon, the higher your ""Magical Cap"", the more powerful magic you will be able to perform.",大きな現象を発生させるためには多くの魔力が必要なため、魔力を体内に保持できる「最大貯蓄量」が多いほど強力な魔術を行使することができる。,要引发规模越宏大的现象，所需魔力的需求量就越大。因此，体内能够容纳的“魔力上限”越高，就能使用更为强力的魔法。,prior-confirmed-typo
+TQ-0240,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9821,"크으, 뭘 좀 아는군! 그럴 각 돼 있다면 내 제자로 삼아주지! 함께 사나이의 길을 극복해 보자고!","크으, 뭘 좀 아는군! 그럴 각오가 돼 있다면 내 제자로 삼아주지! 함께 사나이의 길을 극복해 보자고!",“각 돼”는 각오가 돼의 명백한 누락이다.,translation/Translation_Upgrade_Action_Name.csv,492,cookEventB2,description,"You know what I mean! If you're ready, I'll make you my disciple! Let's learn together!",おうおう分かってるな！それだけの覚悟があるなら弟子にしてやる！一緒に男を極めようぜ！,好样的你很懂嘛！既然有这份觉悟，我就收你为徒！ 我们一起穷尽男人之道吧！,prior-confirmed-typo
+TQ-0248,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9939,"아버지가 선물로 사파이어 보석을 주셨다. 날 지켜줄 테니 항상 지니고 다니라고 하셨다. 분명 걱정하고 계실 테니, 앞으로는 편지를주 자주 써야겠다.","아버지가 선물로 사파이어 보석을 주셨다. 날 지켜줄 테니 항상 지니고 다니라고 하셨다. 분명 걱정하고 계실 테니, 앞으로는 편지를 자주 써야겠다.",편지를주 자주는 명백한 문자·띄어쓰기 오류다.,translation/Translation_Upgrade_Action_Name.csv,559,readSistersDiary,description,"My father gave me a Sapphire gem as a gift. He told me to keep it with me because it would protect me. I'm sure he's worried about me, so I'll try to write letters frequently.",お父さんから、サファイアの宝石をプレゼントされた。きっと身を守ってくれるから絶えず持っていなさいと言う。心配だろうし、頻繁に手紙くらいは出そうと思う。,父亲赠予我一颗蓝宝石，嘱咐我说：它一定会保护你，所以要一直带在身边。他一定会担心吧，我想我该多寄些信回去。,prior-confirmed-typo
+TQ-0249,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9697,풍채 좋은 남와 대화 1/14,풍채 좋은 남자와 대화 1/14,남와는 남자의 명백한 누락이다.,translation/Translation_Upgrade_Action_Name.csv,576,talkFatman1,name,Talk with Fat Man 1/14,ふくよかな男と話す 1/14,与丰满的男人交谈 1/14,prior-confirmed-typo
+TQ-0250,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9697,풍채 좋은 남와 대화 2/14,풍채 좋은 남자와 대화 2/14,남와는 남자의 명백한 누락이다.,translation/Translation_Upgrade_Action_Name.csv,577,talkFatman2,name,Talk with Fat Man 2/14,ふくよかな男と話す 2/14,与丰满的男人交谈 2/14,prior-confirmed-typo
+TQ-0251,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9697,풍채 좋은 남와 대화 3/14,풍채 좋은 남자와 대화 3/14,남와는 남자의 명백한 누락이다.,translation/Translation_Upgrade_Action_Name.csv,578,talkFatman3,name,Talk with Fat Man 3/14,ふくよかな男と話す 3/14,与丰满的男人交谈 3/14,prior-confirmed-typo
+TQ-0252,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9697,풍채 좋은 남와 대화 4/14,풍채 좋은 남자와 대화 4/14,남와는 남자의 명백한 누락이다.,translation/Translation_Upgrade_Action_Name.csv,579,talkFatman4,name,Talk with Fat Man 4/14,ふくよかな男と話す 4/14,与丰满的男人交谈 4/14,prior-confirmed-typo
+TQ-0253,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9697,풍채 좋은 남와 대화 5/14,풍채 좋은 남자와 대화 5/14,남와는 남자의 명백한 누락이다.,translation/Translation_Upgrade_Action_Name.csv,580,talkFatman5,name,Talk with Fat Man 5/14,ふくよかな男と話す 5/14,与丰满的男人交谈 5/14,prior-confirmed-typo
+TQ-0254,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9697,풍채 좋은 남와 대화 6/14,풍채 좋은 남자와 대화 6/14,남와는 남자의 명백한 누락이다.,translation/Translation_Upgrade_Action_Name.csv,581,talkFatman6,name,Talk with Fat Man 6/14,ふくよかな男と話す 6/14,与丰满的男人交谈 6/14,prior-confirmed-typo
+TQ-0255,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9697,풍채 좋은 남와 대화 7/14,풍채 좋은 남자와 대화 7/14,남와는 남자의 명백한 누락이다.,translation/Translation_Upgrade_Action_Name.csv,582,talkFatman7,name,Talk with Fat Man 7/14,ふくよかな男と話す 7/14,与丰满的男人交谈 7/14,prior-confirmed-typo
+TQ-0256,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9697,풍채 좋은 남와 대화 8/14,풍채 좋은 남자와 대화 8/14,남와는 남자의 명백한 누락이다.,translation/Translation_Upgrade_Action_Name.csv,583,talkFatman8,name,Talk with Fat Man 8/14,ふくよかな男と話す 8/14,与丰满的男人交谈 8/14,prior-confirmed-typo
+TQ-0257,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9697,풍채 좋은 남와 대화 9/14,풍채 좋은 남자와 대화 9/14,남와는 남자의 명백한 누락이다.,translation/Translation_Upgrade_Action_Name.csv,584,talkFatman9,name,Talk with Fat Man 9/14,ふくよかな男と話す 9/14,与丰满的男人交谈 9/14,prior-confirmed-typo
+TQ-0258,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9714,풍채 좋은 남와 대화 10/14,풍채 좋은 남자와 대화 10/14,남와는 남자의 명백한 누락이다.,translation/Translation_Upgrade_Action_Name.csv,585,talkFatman10,name,Talk with Fat Man 10/14,ふくよかな男と話す 10/14,与丰满的男人交谈 10/14,prior-confirmed-typo
+TQ-0259,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9714,풍채 좋은 남와 대화 11/14,풍채 좋은 남자와 대화 11/14,남와는 남자의 명백한 누락이다.,translation/Translation_Upgrade_Action_Name.csv,586,talkFatman11,name,Talk with Fat Man 11/14,ふくよかな男と話す 11/14,与丰满的男人交谈 11/14,prior-confirmed-typo
+TQ-0260,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9714,풍채 좋은 남와 대화 12/14,풍채 좋은 남자와 대화 12/14,남와는 남자의 명백한 누락이다.,translation/Translation_Upgrade_Action_Name.csv,591,talkFatman13,name,Talk with Fat Man 12/14,ふくよかな男と話す 12/14,与丰满的男人交谈 12/14,prior-confirmed-typo
+TQ-0261,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9589,안타깝게도 그 상인이 묵던 여관에 화재가 발생했어요. 놀랍게도 방들이 몽골화마에 휩싸였는데도 부상자는 단 한 명도 없었다고 하네요.,안타깝게도 그 상인이 묵던 여관에 화재가 발생했어요. 놀랍게도 많은 방이 화마에 휩싸였는데도 부상자는 단 한 명도 없었다고 하네요.,몽골화마는 명백한 문자 혼입·오류다.,translation/Translation_Upgrade_Action_Name.csv,604,A4EventG4,description,"Unfortunately, the inn where the merchant stayed was hit by a fire. Amazingly, even though many rooms caught fire, no one was injured.",そして不幸にも、商人が泊まる旅の宿が火事に見舞われてしまった。しかし驚くことに、全焼の規模なのに誰一人として負傷者はいなかったらしい。,后来不幸的是，那商人住的旅店真的遭了火灾。可神奇的是，旅店都烧成废墟了，却没有任何人受伤。,prior-confirmed-typo
+TQ-0265,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9925,제 이야기 좀 들어보시겠습니까? 해 때문입니다. 해적들이 바다를 엉망으로 휘저어 놓아서 뱃사람들이 전부 떠나버렸거든요.,제 이야기 좀 들어보시겠습니까? 해적 때문입니다. 해적들이 바다를 엉망으로 휘저어 놓아서 뱃사람들이 전부 떠나버렸거든요.,“해 때문입니다”는 해적의 일부가 누락된 명백한 오류다.,translation/Translation_Upgrade_Action_Name.csv,618,A4EventA2,description,Will you hear me out? It's pirates. The pirates are ravaging the seas and all the sailors have gone and left.,話を聞いてくれるか。海賊だよ。海賊が海を荒らしまくるもんで、船乗りはみんな辞めて出て行っちまった。,愿意听我说说吗？是海盗。海盗在海上肆虐，船工水手们全都跑光不干了。,prior-translation-issue
+TQ-0266,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9425,너스레는 여기서 뭐 하는 거냐? 내 배에 타겠다고!? 해적이 무섭지도 않은가 보지?,여기서 뭐 하는 거냐? 내 배에 타겠다고!? 해적이 무섭지도 않은가 보지?,“너스레는”은 “너는”의 명백한 문자 오류다.,translation/Translation_Upgrade_Action_Name.csv,622,A4EventB2,description,What're you doing here? You wanna board my ship!? You're not afraid of the pirates?,何だお前は？俺の船に乗せろだぁ！？海賊が怖くねぇのか？,你这家伙干什么的？想要搭我的船！？不怕海盗吗？,prior-translation-issue
+TQ-0268,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9932,"...하지만 뱃사람들이 워낙 고집불통이어야지. ""우리 동네에 그런 수상한 조직은 필요없어!""라고 고성을 지르며 쫓아내 버렸지 뭐 야.","...하지만 뱃사람들이 워낙 고집불통이어야지. ""우리 동네에 그런 수상한 조직은 필요없어!""라고 고성을 지르며 쫓아내 버렸지 뭐야.",뭐 야는 뭐야의 명백한 띄어쓰기 오류다.,translation/Translation_Upgrade_Action_Name.csv,641,A4EventE7,description,"...but sailors are a stubborn lot. They shouted, ""There's no need for a suspicious organization like that around here!"" and chased them out of town.",船乗りっていうのは頑固でな、そんな得体のしれない組織は必要ねぇって、街ぐるみで追っ払っちまったのさ。,水手嘛，都很固执。他们觉得“这儿不需要这种来路不明的破组织”，直接给人家轰出城去了。,prior-confirmed-typo
+TQ-0271,safe-typo-candidate,confirmed-typo,high,yes,yes,0.7478,인간들은 정말 구제불능이야! 맨날들 자기들끼리 싸워대잖아! 싸우는 게 삶의 낙이기라도 한 모양이지!,인간들은 정말 구제불능이야! 맨날 자기들끼리 싸워대잖아! 싸우는 게 너희를 살아 있게 하는 건지도 모르겠네!,"맨날들은 맨날의 명백한 중복·띄어쓰기 오류이고, “삶의 낙”은 원문 의미를 바꾼다.",translation/Translation_Upgrade_Action_Name.csv,686,A5EventD4,description,Humans are so stupid! They're always fighting with each other! Maybe fighting is what keeps you alive!,人間って本当にバカよね！いつも人間同士で争ってるじゃない！争いが生きがいなんじゃないかしら！,人类真是笨蛋呢！总是在同类里面打来打去不是吗！难道争斗就是你们活着的意义吗！,prior-translation-issue
+TQ-0274,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9231,탐험가과 대화하기 4/4,탐험가와 대화하기 4/4,탐험가과는 조사의 명백한 오류다.,translation/Translation_Upgrade_Action_Name.csv,709,A5EventJ4,name,Talk with Explorer 4/4,探検家と話す 4/4,与探险家交谈 4/4,prior-confirmed-typo
+TQ-0279,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9903,"여기에 온 목적이 설마… 드래곤인가? 설마 드래곤을 쓰러뜨릴 생각이라니, 꽤 담이 크군그래.","여기에 온 목적이 설마… 드래곤인가? 설마 드래곤을 쓰러뜨릴 생각이라니, 꽤 담이 크군 그래.",군그래는 군 그래의 명백한 띄어쓰기 오류다.,translation/Translation_Upgrade_Action_Name.csv,754,A6EventA3,description,You're here for...the dragon? I'm amazed that you would have the courage to fight a dragon.,君の目的は...、ドラゴンか。驚いた、まさかドラゴンを倒そうだなんて、勇気があるんだね。,你的目标……是龙吗。不敢相信，居然打算屠龙，胆量不小啊。,prior-confirmed-typo
+TQ-0283,safe-typo-candidate,confirmed-typo,high,yes,yes,0.8182,곰팡슨 일기 1/3,곰팡이 핀 일기 1/3,곰팡슨은 곰팡이 핀의 명백한 오타다.,translation/Translation_Upgrade_Action_Name.csv,784,A6EventI1,name,Moldy Diary 1/3,カビの生えた日記 1/3,霉变的日记 1/3,prior-confirmed-typo
+TQ-0284,safe-typo-candidate,confirmed-typo,high,yes,yes,0.8182,곰팡슨 일기 2/3,곰팡이 핀 일기 2/3,곰팡슨은 곰팡이 핀의 명백한 오타다.,translation/Translation_Upgrade_Action_Name.csv,785,A6EventI2,name,Moldy Diary 2/3,カビの生えた日記 2/3,霉变的日记 2/3,prior-confirmed-typo
+TQ-0285,safe-typo-candidate,confirmed-typo,high,yes,yes,0.8182,곰팡슨 일기 3/3,곰팡이 핀 일기 3/3,곰팡슨은 곰팡이 핀의 명백한 오타다.,translation/Translation_Upgrade_Action_Name.csv,786,A6EventI3,name,Moldy Diary 3/3,カビの生えた日記 3/3,霉变的日记 3/3,prior-confirmed-typo
+TQ-0286,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9910,"조심하는 게 좋을 겁니다. 사막은 시야가탁 트여 있어서, 마물들이 먹이를 찾기도 그만큼 쉬우니까요.","조심하는 게 좋을 겁니다. 사막은 시야가 탁 트여 있어서, 마물들이 먹이를 찾기도 그만큼 쉬우니까요.",시야가탁은 시야가 탁의 명백한 띄어쓰기 오류다.,translation/Translation_Upgrade_Action_Name.csv,798,A8EventB5,description,"You be careful, now. The desert is wide open, which makes it easier for monsters to find their prey.",君も気を付けてね。砂漠は見通しが良いけど、それは魔物からしても獲物を見つけやすいってことだから。,你们一定要小心 沙漠非常开阔，但这也意味着魔物更容易找到猎物。,prior-confirmed-typo
+TQ-0295,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9828,"나도 사막의 백성이다. 은인을 매몰차게 대하고 싶지 않으니, 제발 두 다시는 내 앞에 얼굴을 비치지 마라.","나도 사막의 백성이다. 은인을 매몰차게 대하고 싶지 않으니, 제발 다시는 내 앞에 얼굴을 비치지 마라.",두 다시는은 다시는의 명백한 분리·중복 오류다.,translation/Translation_Upgrade_Action_Name.csv,874,A8EventQ4,description,"I am also of the desert people. I don't want to dishonor myself in front of my benefactor, so please don't show your face to me again.",俺も砂漠の民だ。恩人を無下にはしたくない。だから二度と、俺の前に顔を出さないでくれ。,我也是沙漠人。我不想对我的恩人不敬。所以再也不要在我面前露面了。,prior-confirmed-typo
+TQ-0402,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9796,"고맙군, 돈 쓸 줄 아는 사람은 마음에 든단 말이야. 당신에게 우리 신의 가저가 있기를.","고맙군, 돈 쓸 줄 아는 사람은 마음에 든단 말이야. 당신에게 우리 신의 가호가 있기를.",가저는 가호의 명백한 철자 오류다.,translation/Translation_Upgrade_Action_Name.csv,1867,A10EventM5,description,"Thanks, I like people who pay. May you be blessed by our god.",毎度あり、金払いが良い奴は好きだぜ。お前さんに神の御加護のあらんことを。,每一次，我都喜欢有好报的人 上帝保佑你，我的朋友,prior-confirmed-typo
+TQ-0423,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9920,한 여성이 쓰러진 남성을 간호하고 있다. 그녀는 어쩔 줄 몰라 하며 주변을 두리리번거리며 도움을 청하는 것 같다.,한 여성이 쓰러진 남성을 간호하고 있다. 그녀는 어쩔 줄 몰라 하며 주변을 두리번거리며 도움을 청하는 것 같다.,두리리번거리는 명백한 철자 오류다.,translation/Translation_Upgrade_Action_Name.csv,1998,A11Eventkey6,description,A woman is caring for a man who collapsed. She is looking around helplessly and appears to be seeking assistance.,倒れた男性を、女性が介抱している。女性はオロオロと周辺を見回しており、助けを求めているように見えた。,一名妇女正在照顾一名晕倒的男子。 女人摇摇晃晃地环顾四周，似乎在寻求帮助。,repeated-syllable|rare-repeated-token
+TQ-0460,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9782,"오! 와줬구나. 전직 대장장이한테 이야기는 들었어? 아유, 부끄럽네... 난 아직도 초보야. 검과 방우 만드는 법을 배우려 제자로 들어갔지만, 스승님들의 경지에는 아직 한 끗치 미치지 못하는 것 같더라고.","오! 와줬구나. 전직 대장장이한테 이야기는 들었어? 아유, 부끄럽네... 난 아직도 초보야. 검과 방어구 만드는 법을 배우려 제자로 들어갔지만, 스승님들의 경지에는 아직 한 끗도 미치지 못하는 것 같더라고.",방우와 한 끗치는 각각 방어구와 한 끗도라는 명백한 오타다.,translation/Translation_Upgrade_Action_Name.csv,2272,talkRepairsmithB,description,"Oh! I'm so glad you've come. Did you talk to the Former Swordsmith? It's embarrassing...I'm still such a novice. I tried to become a disciple of swords and armor, but it seems I'm still a step behind the masters.",おお！来てくれたのか。元ソードスミスさんに話を聞いて来た？かーっ、恥ずかしい。俺はまだ未熟者だよ。剣や防具、一通り弟子入りしてみたんだが、師匠たちには一歩劣るようでなあ。,哦，你终于来了。你是来找前铸剑师说话的吗？哎呀，真不好意思。我还不成熟，虽说学习过剑和盔甲的铸造，但还是比不上师傅的技术。,repeated-syllable|rare-repeated-token
+TQ-0466,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9492,"이봐, 꼬마야. 넌 아직 대장장이를 시작하기엔 이참.","이봐, 꼬마야. 넌 아직 대장장이를 시작하기엔 이르다.",이참은 문맥상 이르다의 명백한 오타다.,translation/Translation_Upgrade_Action_Name.csv,2283,talkOldSmithA,description,"Hey, kid. You're not ready to start smithing yet.",なんだぁヒョッコ。お前にゃあ鍛冶は早いな。,你好啊，孩子。你还太年轻，不适合打铁。,repeated-syllable
+TQ-0478,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9851,"검장인이 필요하다면 수리 장인에게 가보세요. 아, 저는 걱정하지 마세요. 기술을 전수하는 데 집중하려고 대장장이는 그만뒀거든요. 수리 장인은 제 제잡니다. 실력은 제가 보증하지요.","검장인이 필요하다면 수리 장인에게 가보세요. 아, 저는 걱정하지 마세요. 기술을 전수하는 데 집중하려고 대장장이는 그만뒀거든요. 수리 장인은 제 제자입니다. 실력은 제가 보증하지요.",제잡니다는 제자입니다의 명백한 철자 오류다.,translation/Translation_Upgrade_Action_Name.csv,2311,talkSwordsmithA,description,"If you need a swordsmith, go ask the Repairsmith. Oh, don't worry about me. I've quit smithing to focus on passing on my skills. The Repairsmith is my apprentice. I guarantee his ability.",剣の鍛冶ならリペアスミスの方へ行ってくれ。ああ、心配しなくていいよ。僕は鍛冶を辞めて、技術の継承に専念しているんだ。リペアスミスも、僕の弟子さ。腕は保証するよ。,如果你想铸剑，就去修理匠那里吧。不用担心我，我已经不做铁匠了，现在在专心传授我的技艺。修理匠也是我的学徒，我可以为他的技术担保。,repeated-syllable
+TQ-0512,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9558,정의라고? 꽤나 훌륭한 신념이군. 순수하고 곧곧해…. 그런 중심이 있으니 너는 꺾이지 않는 거겠지.,정의라고? 꽤나 훌륭한 신념이군. 순수하고 곧고 정직해…. 그런 중심이 있으니 너는 꺾이지 않는 거겠지.,"“곧곧해”는 명백한 철자 오류이며, en의 pure and honest 의미에 맞게 “곧고 정직해”로 수정한다.",translation/Translation_Upgrade_Action_Name.csv,2598,C6TalkSigurdB4Justice,description,Justice? That is quite admirable. Pure and honest... It is the core principle that makes you unbreakable.,正義か。随分と立派なものだな。純粋で、愚直で...。その芯があるからこそ、お前は折れないんだろうな。,正义？多么值得尊敬的信念啊。纯粹，固执...正是有了这份信念，你才无坚不摧。,repeated-syllable
+TQ-0522,safe-typo-candidate,confirmed-typo,high,yes,yes,0.8941,"고마워! 저기, 보, 보기야 말았겠지만…. 이 꽃, 정말 아끼는 거거든. 에헤헤.","고마워! 저기, 보긴 봤겠지만…. 이 꽃, 정말 아끼는 거거든. 에헤헤.","“보, 보기야 말았겠지만”은 문장 내부의 명백한 문자 중복·누락 오류다.",translation/Translation_Upgrade_Action_Name.csv,2717,A3EventAPTalkNorn5,description,"Thank you! Well, I guess you saw it... I treasure this flower. Tee-hee.",ありがとう！その、見られちゃったよね...。この花、大切にしてるんだ。えへへ。,谢谢！哦，你应该是看到了...。这花，我可是珍爱有加啊。嘿嘿。,repeated-syllable
+TQ-0532,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9844,"대표이신 와이즈그로브 선생님은 위대한 마법사이신데도, 말단 연구원인 우리에게 늘 털털하고 친절하게 대 대해 주시거든.","대표이신 와이즈그로브 선생님은 위대한 마법사이신데도, 말단 연구원인 우리에게 늘 털털하고 친절하게 대해 주시거든.",“대 대해”는 명백한 중복 오타다.,translation/Translation_Upgrade_Action_Name.csv,2844,A13Chore_T6,description,"The representative, Dr. Wisegrove, is a great magician, but he is also very friendly to the researchers at the end of the line.",代表者のワイズグローブ先生は偉大な魔法使いだが、それでいて末端の研究員にも気さくに接してくださる。,代表人维斯格罗夫先生是一位伟大的魔法师，但他依然能够平易近人地对待基层的研究员。,repeated-syllable|rare-repeated-token
+TQ-0587,safe-typo-candidate,confirmed-typo,high,yes,yes,0.9756,어떤 마법을 우연히 보고는 기사단을 때때치고 이리로 왔대! 특이하지 않아?,어떤 마법을 우연히 보고는 기사단을 때려치고 이리로 왔대! 특이하지 않아?,“때때치고”는 명백한 철자 오류이며 문맥상 “때려치고”가 맞다.,translation/Translation_Upgrade_Action_Name.csv,3285,A13_FiliArcanaForum2,description,"He quit the knighthood and came here after he saw some magic! That's strange, isn't it?",何でも、ある魔法を一目見て、騎士団やめてこっちに来たんだって！変わってるわよね！,他放弃骑士团，独自一人跑来这里，因为他看了一眼魔法！这是什么情况？,repeated-syllable|rare-repeated-token

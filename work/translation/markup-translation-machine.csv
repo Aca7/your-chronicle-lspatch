@@ -1,0 +1,1316 @@
+source_file,source_category,row_number,key,field,en,ja,zh,ko,context_json
+other/YC_AnnounceSection.csv,other,2,welcome,Explanation,"<b>""You have lived your whole life in this small village with your father.
+Will anything ever change?
+Let's start off by talking to your father.""</b>
+
+Use the ""Get Motivated!"" Instant Action to gain ""Destiny"" a single time.
+Use the ""Rest"" Loop Action to recover ""Action"" points continuously.
+
+There are several options to learn more details:
+1) Hover the mouse over various areas and read the tooltips that appear.
+2) Click the [?] button next to ""Main Menu"" in the top left of the screen to open the full Help section.
+3) Use one of these external resources:
+
+a) <u><i><link=""https://discord.gg/FVmvGSFjDG"">Official Discord</link></i></u>
+b) <u><i><link=""https://anotherchronicle.fandom.com/wiki/Another_Chronicle_Wiki"">Community driven Wiki</link></i></u>
+c) <u><i><link=""https://steamcommunity.com/profiles/76561198083514395/myworkshopfiles/?section=guides&appid=1546320"">A detailed guide for new players by the player IV(Pear)</link></i></u>
+
+This game features 3 types of the save functions:
+
+1) Cloud Save (Steam only)
+The game will automatically save your data once every 5 minutes and just before the game is closed. It will be submitted to the server once you exit the game. You can save manually in the ""Other"" tab.
+2) Save
+The game automatically saves your data locally once every minute. You can also manually save on the ""Other"" tab. There is an option to turn off the auto-save function in ""Option"" tab.
+3) Export Save
+Your save file is exported as a .txt file. You can find this option on ""Other"" tab. When you use Export Save, you will get a free ""bronze chest"" (Limited to once every 20 hours) With exported saves, you can keep multiple versions of your save file.
+
+Normally, Cloud save will be the most recent save. It is recommend that you use all the save options available to you to ensure that you don't lose your data.","<b>""小さな村で、これまでずっと父親と暮らしていた。
+これから何かが変わるのだろうか？
+まずは父親に話を聞いてみよう。""</b>
+
+
+「やる気を出す」ことで「運命」を得られます。
+その際消費した「アクション」は「休憩」することで回復できます。
+
+ゲーム内でヒントを見ることができます。
+詳しい説明はヘルプセクションにあります。
+(メインメニューの横の[?]マークをクリック)
+
+<u><i><link=""https://discord.gg/FVmvGSFjDG"">Official Discord</link></i></u>
+<u><i><link=""https://anotherchronicle.fandom.com/wiki/Another_Chronicle_Wiki"">Community driven Wiki</link></i></u>
+<u><i><link=""https://steamcommunity.com/profiles/76561198083514395/myworkshopfiles/?section=guides&appid=1546320"">Very good steam guide by the player pear / IV</link></i></u>
+
+このゲームには3種類のセーブ方法があります。
+1) クラウドセーブ
+ゲームを閉じる直前と、5分間に1度自動的にセーブされます。そして、ゲームを終了した後にサーバーに送信されます。「その他」タブから手動でセーブを行うこともできます。
+2) セーブ
+5分間に1度自動的にセーブされます。「オプション」タブで自動保存の機能をオフにできます。「その他」タブから手動でセーブを行うこともできます。
+3) ファイルにセーブ
+「その他」タブからセーブデータをテキストファイルに出力できます。セーブを行うと20時間に1回アイテム「ブロンズチェスト」を入手できます。
+
+通常、クラウドセーブが最新のものとなります。クラウドセーブとファイルにセーブを併用することを推奨します。","<b>“您和父亲一起生活在这个小村庄里。
+有什么会改变吗？
+让我们从与父亲交谈开始。” </b>
+
+使用“动力！”即时行动一次获得“命运”。
+使用“休息”循环操作连续恢复“动作”点。
+
+有几种选择更多详细信息的选项：
+1）将鼠标悬停在各个区域上，并读取出现的工具提示。
+2）单击屏幕左上角的“主菜单”旁边的[？]按钮以打开完整的帮助部分。
+3）使用以下外部资源之一：
+
+a）<u> <i> <link =“ https://discord.gg/fvmvgsfjdg”>官方Discord </link> </i> </u>
+b）<u> <i> <link =“ https://anotherchronicle.fandom.com/wiki/wiki/another_chronicle_wiki”>社区驱动的wiki wiki </link> </i> </i> </u>
+c）<u> <i> <link =“ https://steamcommunity.com/profiles/76561198083514395/myworkshopfiles/?section = Guide = guide＆appid = 1546320”> players players the New Players of the New Players the New Players a players players iv（Pear（Pear）iv（Pear）</link（Pear）</link（Pear）</ > </i> </u>
+
+该游戏具有三种类型的保存功能：
+
+1）云保存（仅蒸汽）
+游戏将每5分钟以及游戏关闭之前自动保存一次数据。退出游戏后，它将提交给服务器。您可以在“其他”选项卡中手动保存。
+2）保存
+该游戏每分钟自动在本地保存您的数据。您也可以手动保存在“其他”选项卡上。可以在“选项”选项卡中关闭自动保存功能的选项。
+3）出口保存
+您的保存文件被导出为.txt文件。您可以在“其他”选项卡上找到此选项。当您使用导出保存时，您将获得一个免费的“青铜箱”（每20小时一次限制每20小时一次），可以保存保存的多个版本。
+
+通常，云保存将是最新的保存。建议您使用所有可用的保存选项，以确保您不会丢失数据。","<b>""당신은 평생을 아버지와 함께 이 작은 마을에서 살아왔습니다.
+언젠가 변화가 찾아올까요?
+먼저 아버지와 대화를 나눠봅시다.""</b>
+
+'의욕 내기!' 즉시 행동을 사용하여 '운명'을 단 한 번 획득하세요.
+'휴식' 루프 행동을 사용하여 '행동' 포인트를 지속적으로 회복하세요.
+
+자세한 내용을 알아보는 방법은 다음과 같습니다:
+1) 다양한 영역에 마우스를 올려 나타나는 툴팁을 읽어보세요.
+2) 화면 좌측 상단의 '메인 메뉴' 옆에 있는 [?] 버튼을 클릭하여 전체 도움말 섹션을 여세요.
+3) 다음 외부 리소스 중 하나를 활용하세요:
+
+a) <u><i><link=""https://discord.gg/FVmvGSFjDG"">공식 디스코드</link></i></u>
+b) <u><i><link=""https://anotherchronicle.fandom.com/wiki/Another_Chronicle_Wiki"">커뮤니티 위키</link></i></u>
+c) <u><i><link=""https://steamcommunity.com/profiles/76561198083514395/myworkshopfiles/?section=guides&appid=1546320"">플레이어 IV(Pear)가 작성한 상세한 뉴비 가이드</link></i></u>
+
+이 게임은 3가지 종류의 저장 기능을 지원합니다:
+
+1) 클라우드 저장 (스팀 전용)
+게임이 5분마다 그리고 종료 직전에 데이터를 자동으로 저장합니다. 게임을 종료하면 서버에 데이터가 전송됩니다. '기타' 탭에서 수동으로 저장할 수도 있습니다.
+2) 저장
+게임이 1분마다 로컬에 데이터를 자동으로 저장합니다. '기타' 탭에서 수동으로 저장할 수도 있습니다. '옵션' 탭에서 자동 저장 기능을 끌 수 있는 옵션이 있습니다.
+3) 저장 내보내기
+저장 파일이 .txt 파일로 내보내기 됩니다. 이 옵션은 '기타' 탭에서 확인할 수 있습니다. 저장 내보내기를 사용하면 무료 '청동 상자'를 획득할 수 있습니다 (20시간마다 1회 제한). 내보낸 저장을 통해 여러 버전의 저장 파일을 보관할 수 있습니다.
+
+일반적으로 클라우드 저장이 가장 최근의 저장 파일입니다. 데이터 손실을 방지하기 위해 가능한 모든 저장 옵션을 활용하는 것을 권장합니다.","{""ID(Don't change the order)"":""welcome""}"
+other/YC_AnnounceSection.csv,other,7,version2_1_0,Explanation,"Thank you for playing Your Chronicle, we are Samurai Games!
+
+<b>It's taken longer than we anticipated, but we are very happy to announce that we have updated the offline bonus!</b>
+
+This change is intended to improve the playability of the mobile version of the game and to improve the balance between online and offline play. In the original offline bonus, you would manually choose which Loop Action and Dungeon to work offline. However, in the new Offline Bonus, the most recently selected Loop Action and Dungeon will automatically the ones that generate offline resources, etc.
+
+<b>As part of this change, the ""Sloth"" feature has been overhauled:</b>
+
+1. The old offline bonuses for ""loop"" and ""dungeon"" have been removed.
+
+2. The new offline bonus loop is automatically unlocked, so ""Upgrade doppleganger"" has been removed. ""Summon doppleganger"" will continue to function as before.
+
+3. The offline bonus now reflects your sloth settings to more faithfully reproduce your online progress. This should work for most actions, with some exceptions for things such as event dungeons.
+
+4. Part of reproducing progress more faithfully means the new offline bonus for dungeons will grant experience to equipment.
+
+5. Sloth is no longer linked to shortcut slots. Instead, it uses independent sloth queues for Dungeon, Loop, and Other. The hotkey ""Q"" can be used to add actions to these queues.
+
+6. A new overlay feature has been added to make simple adjustments to sloth. You can open and close it with the hotkey ""O"".
+
+
+<b>Solved problems with skill timing:</b>
+
+In the process of introducing offline bonuses to dungeons, we have eliminated the issues that arise when allies and enemies use their skills at the same time.
+
+This fixed the problem of skills doing zero damage, but also affected the technique with Brain Domination that has been used for so long.
+
+After careful consideration, we decided to replicate the technique. From now on, after defeating the boss, it will summon allies to the back instead of the front. When the boss dies, all of the summoned allies will also die. Any skill should work for this, as long as the interval is slower than summon.
+
+
+<b>Elimination of dungeon interval skipping due to sloth:</b>
+
+Previously, sloth was implemented as feature to automate shortcut clicks.
+
+As a result, operations that could be performed manually by the player could be automated and dungeon intervals could be skipped.
+
+The remade sloth is implemented as a feature to automatically process content.
+
+As a result, queue separation and offline bonuses are now possible, but dungeon intervals are not ignored.
+
+Due to this change, the base dungeon interval with sloth has been reduced from 3 seconds to 1 second.
+
+
+<b>Offline Bonus:</b>
+
+""Offline Enemy Number"" in previous versions has been changed to reflect the remake of the offline bonus.
+
+The value gained from Offline Bonus will decay over time.
+
+The base value of Offline Bonus is reduced to 50% for the first day offline, 40% for the second day, 30% for the third day, 20% the fourth day, and 10% for 5 days or longer.
+
+Additive modification will make it take longer for the value to diminish to the minimum value. For example, ""+1"" means it will take +1 hour longer.
+
+Multiplicative modification increases the maximum value obtained from offline bonus (50% by default).
+
+Further details can be found in the help section.
+
+
+<b>Shortcut Slots:</b>
+
+Shortcut slots are no longer used for Sloth or sloth templates. Instead, they will now function as actual shortcuts!
+
+Because the limited number of shortcut slots was one of the reasons for purchasing a sloth template slot in previous versions, we are resetting sloth template slots to their initial state and refunding rubies. If you wish to repurchase them, you can.
+
+In a future update, we plan to allow shortcuts to perform sacred and dark rituals with shortcuts. We also plan to implement a shortcut template.
+
+
+<b>Restrictions on Quest Multiplier for Rubies:</b>
+
+When quest reward multipliers are increased, rubies rewarded are also multiplied. With high multipliers, it was possible to obtain a large number of rubies.
+
+Your Chronicle was designed so that, by playing the game longer, you can obtain rubies without having to pay for them. One of the ways to get rubies is by doing quests, but we did not anticipate that the multiplier for quests would affect the amount of rubies you could get. If the balance of rubies earned is disrupted, it could affect the operation of the game itself.
+
+We are very sorry, but we will limit the quest multiplier for ruby rewards.
+
+Specifically, the game will continue to function as before until the multiplier reaches 5x, after which it will be capped at 5x.
+
+In addition, the ""Quest Reward Bonus"" in Shop will be returned to its original state, and you will receive ruby tickets for the full amount. (You can repurchase it if you choose)
+
+We apologize for any inconvenience caused by our lack of foresight. We hope you will understand.
+
+
+<B>Although the update was much later than we had anticipated, we are happy to have successfully released v2.1.0!</B>
+
+We would like to thank everyone who played the test version, made suggestions and bug reports, kept the Discord community going, and all Your Chronicle players!
+
+We will continue to do our best to make Your Chronicle interesting, and we look forward to working with you!","Your Chronicleをプレイしていただきありがとうございます。Samurai Gamesです。
+
+予想していたよりも時間がかかってしまいましたが、新オフラインボーナスを作成しました！
+これは以前より指摘のあった、オンライン放置とオフライン放置のパワーバランスに加えて、モバイル版におけるプレイ感を向上させることを目的としています。
+以前のオフラインボーナスでは、ループアクションとダンジョンは別画面でオフラインで機能するものを一つ選ぶ仕様でした。
+しかし新オフラインボーナスでは、最後に選択したループアクションとダンジョンが、オフラインの間に獲得したであろうリソースなどを再現する仕組みとなっています。
+それに伴い怠惰もリメイクされています。
+
+
+[ 仕様に変更のあった機能 ]
+・ループアクション
+以前のループアクションのオフラインボーナスは廃止となり、より忠実にオフラインの間の進捗を再現する新オフラインボーナスに統合されました。
+・ダンジョン
+以前のダンジョンのオフラインボーナスは廃止となり、より忠実にオフラインの間の進捗を再現する新オフラインボーナスに統合されました。
+一部のイベントダンジョンを除き、ほとんどのダンジョンにオフラインボーナスが適応されます。
+・怠惰
+怠惰はリメイクされ、ショートカットスロットと連動しない形となり、また新オフラインボーナスが反映されるようになりました。
+ダンジョン、ループアクション、それ以外のコンテンツはキューと呼ばれる異なる設定に登録することができ、それぞれ独立して動作させることができます。
+""Q""キーで怠惰キューにコンテンツを登録することができます。
+怠惰オーバーレイという、どんな画面からでも怠惰の設定を変更できる機能が追加されました。画面上の”怠惰”ボタンを押すか、”O""キーを押すことで開閉することができます。
+v2.0までのバージョンの怠惰スロット、怠惰テンプレートの内容との互換性はありません。
+・ドッペルゲンガー
+ループアクションのオフラインボーナスが最初から解放されることにより、ドッペルゲンガー強化は廃止となります。
+ドッペルゲンガー召喚はこれまで通り機能します。
+・装備
+新オフラインボーナスではダンジョンでの進捗をそのまま再現するため、装備への経験値も入ります。
+
+
+[ 同士討ちの解消 ]
+ダンジョンにオフラインボーナスを導入する過程で、味方と敵が同時にスキルを使用する状況が無くなりました。
+これによりいくつかの不具合が修正されたのですが、ブレインドミネーションを使用したテクニックもそのうちの一つだと考えられます。
+検討を重ねた結果、この度はこのテクニックを存続させることにいたしました。
+これからは、当該のボスを一度倒した後は、ボスはモンスターを自分の後ろに召喚するのではなく、前に召喚するようになります。
+ボスを失った敵は味方は全滅するという仕様上、召喚の以前のテクニックは存続いたします。
+
+
+[ 怠惰によるダンジョンのインターバルスキップの廃止について ]
+以前の怠惰は「クリックを自動化する機能」として実装されていました。
+その結果プレイヤーが手動で行える操作については自動化することができ、ダンジョンのインターバルをスキップできていました。
+リメイクされた怠惰は「コンテンツを繋げ、自動化する機能」として実装されています。
+その結果キューの分離やオフラインボーナスが可能になりましたが、ダンジョンのインターバルは反映されています。
+この仕様の変更により、「怠惰起動中はダンジョンのベースのインターバルを3秒から1秒にする」という調整がされています。
+この1秒という数字はベースの数字のため、ダンジョンリセットのスピードへの倍率も反映されます。
+
+
+[ オフラインボーナスへの倍率について ]
+以前のバージョンの""オフラインボーナスの敵の数""への倍率はオフラインボーナスのリメイクに伴い変更されました。
+オフラインボーナスの敵の数(加算) => オフラインボーナスへの加算倍率
+オフラインボーナスの敵の数(乗算) => オフラインボーナスへの乗算倍率
+
+オフラインボーナスで得られる報酬は、時間が経つにつれその上昇量が減衰します。
+1日目に50%、2日目に40%、3日目に30%、4日目に20%、5日目以降は10%かかります。
+
+加算倍率は、オフラインボーナスが減衰するのにかかる時間を延ばします。加算倍率+1は1時間延ばすことを意味します。
+もしも加算倍率が+24あった場合減衰するのが24時間遅くなるため、
+1日と6時間以内は50%, 2日と12時間以内は40%, 3日と18時間以内は30％、5日以内は20％、6日目以降は10%となります。
+乗算倍率はオフラインボーナスの最大倍率を増やします(一日目50%の50%という部分です)
+詳細はヘルプセクションに記載されています。
+
+[ ショートカットについて ]
+ショートカットは怠惰に使用されない形となり、本来の意味のショートカットの機能となりました。
+その結果怠惰テンプレートでショートカットの内容を保存しない状況となっているため、今後のアップデートでショートカットテンプレートを実装する予定です。
+以前のバージョンにおいては怠惰テンプレートスロットを購入する理由の一つがショートカットのテンプレート機能であったことを踏まえて、以前怠惰テンプレートを購入されているプレイヤーの方には、ルビーチケットを送らせていただいております。
+また、アップデートで聖なる儀式や闇の儀式などをショートカットに登録する機能を追加する予定です。
+
+
+[ クエストのルビーへの倍率の制限について ]
+クエストの倍率を上げると、報酬で出現するルビーにも倍率がかかるため、非常に高い倍率を利用した場合は多くのルビーを入手することが可能でした。
+Your Chronicleはゲームを長くプレイすることで、課金することなくルビーを入手できるというデザインがされています。
+クエストからルビーが得られるというのもその一種なのですが、クエストへの倍率がルビー獲得量へ影響するという事態を想定できておりませんでした。
+ルビー獲得量のバランスが崩れてしまうとゲーム運営そのものへの影響が懸念されます。
+大変申し訳ないのですが、クエストのルビーへの倍率のみ制限させていただきます。
+具体的には、倍率5倍までは以前通り機能し、それ以降は5倍が反映されるというものになります。
+また、ショップの""クエスト報酬アップ""は未購入状態へ戻し、その分のルビーチケットをお送りいたします。
+私の見通しの甘さにより、ご不便をおかけして申し訳ございません。ご理解いただけると幸いです。
+
+
+予想していたよりもアップデートが大幅に遅れてしまいましたが、無事にv2.1.0をリリースできたことを嬉しく思います。
+テスト版をプレイしてくれた方、提案やバグ報告をしてくれた方、Discordコミュニティを盛り上げてくれた方、そして全てのYour Chronicleプレイヤーの方に感謝いたします！
+今後もYour Chronicleをおもしろくできるよう、全力を尽くしてまいりますので、どうぞよろしくお願いいたします！","感谢您扮演编年史，我们是武士游戏！
+
+<b>花费的时间比我们预期的要长，但是我们很高兴地宣布我们已经更新了离线奖金！</b>
+
+此更改旨在提高游戏的移动版本的可玩性，并提高在线和离线游戏之间的平衡。在原始的离线奖金中，您将手动选择脱机行动和地牢。但是，在新的离线奖金中，最近选择的Loop Action和Dungeon将自动生成离线资源等。
+
+<b>作为此更改的一部分，“懒惰”功能已大修：</b>
+
+1.删​​除了“环”和“地牢”的旧离线奖金。
+
+2.新的离线奖励循环自动解锁，因此“升级多普尔格纳”已被删除。 “召唤Doppleganger”将继续像以前一样运作。
+
+3.离线奖金现在反映了您的懒惰设置，以更忠实地复制您的在线进度。对于大多数操作，这应该适用于大多数动作，除了事件地下城等事物外。
+
+4.更忠实地再现进度的一部分意味着地牢的新离线奖金将为设备授予经验。
+
+5.懒惰不再与快捷插槽相关。取而代之的是，它使用独立的懒惰队列作为地牢，循环和其他。热键“ Q”可用于将动作添加到这些队列中。
+
+6.已添加了一项新的覆盖功能，以对懒惰进行简单调整。您可以用热键“ O”打开并关闭它。
+
+
+<b>用技能计时解决问题：</b>
+
+在向地下城引入离线奖金的过程中，我们消除了同时使用其技能时出现的问题。
+
+这解决了零损伤的技能问题，但也影响了已经使用了很长时间的大脑统治技术。
+
+经过仔细的考虑，我们决定复制该技术。从现在开始，在击败老板之后，它将召集盟友向后而不是前线。当老板去世时，所有被召唤的盟友也将死亡。只要间隔比召唤慢，任何技能都应有效。
+
+
+<b>消除由于懒惰而导致的地牢间隔：</b>
+
+以前，懒惰被实现为自动化快捷键点击的功能。
+
+结果，可以自动执行可以手动执行的操作可以自动化，并且可以跳过地牢间隔。
+
+重塑懒惰被实现为自动处理内容的功能。
+
+结果，现在可以进行队列分离和离线奖金，但地牢间隔不容忽视。
+
+由于这种变化，带有懒惰的基本地牢间隔已从3秒减少到1秒。
+
+
+<b>离线奖金：</b>
+
+先前版本中的“离线敌人号码”已更改，以反映离线奖金的翻拍。
+
+离线奖金获得的价值会随着时间的推移而衰减。
+
+离线奖金的基本价值在第一天的离线降至50％，第二天为40％，第三天30％，第四天20％，5天或更长时间的10％。
+
+添加剂修改将使值降低到最小值所需的时间更长。例如，“ +1”意味着它将需要+1小时。
+
+乘法修改增加了从离线奖金获得的最大值（默认情况下为50％）。
+
+可以在“帮助”部分中找到更多详细信息。
+
+
+<b>快捷插槽：</b>
+
+快捷插槽不再用于懒惰或懒惰模板。相反，它们现在将充当实际快捷方式！
+
+由于快捷插槽数量有限是购买懒惰模板插槽的原因之一，因此我们正在将懒惰模板插槽重置为其初始状态并退还红宝石。如果您想回购它们，可以。
+
+在将来的更新中，我们计划允许快捷方式使用快捷方式执行神圣和黑暗的仪式。我们还计划实施快捷模板。
+
+
+<b>对红宝石的任务乘数的限制：</b>
+
+当Quest奖励乘数增加时，奖励的红宝石也会倍增。使用高乘数，可以获得大量红宝石。
+
+您的编年史的设计是，通过玩游戏更长的时间，您就可以获取红宝石而无需为它们付费。获取红宝石的方法之一是执行任务，但是我们预计任务的乘数会影响您可能获得的红宝石量。如果赚取的红宝石的平衡被中断，它可能会影响游戏本身的操作。
+
+我们非常抱歉，但是我们将限制Ruby Rewards的任务乘数。
+
+具体而言，该游戏将继续像以前一样运行，直到乘数达到5倍，之后将其上限为5倍。
+
+此外，商店中的“任务奖励奖金”将返回其原始状态，您将获得全部金额的Ruby门票。 （如果选择的话，可以回购）
+
+对于由于缺乏远见而造成的任何不便，我们深表歉意。希望您能理解。
+
+
+<b>尽管更新比我们预期的要晚得多，但我们很高兴成功发布了v2.1.0！</b>
+
+我们要感谢每个玩过测试版本，提出建议和错误报告，使Discord社区以及您所有的编年史玩家的人！
+
+我们将继续尽力使您的编年史变得有趣，我们期待与您合作！","Your Chronicle을 플레이해 주셔서 감사합니다. 저희는 사무라이 게임즈입니다!
+
+<b>예상보다 시간이 더 걸렸지만, 오프라인 보상 시스템을 업데이트하게 되었다는 기쁜 소식을 전해드립니다!</b>
+
+이번 변경은 게임의 모바일 버전 플레이 가시성을 높이고 온라인과 오프라인 플레이 간의 균형을 개선하기 위한 것입니다. 기존 오프라인 보상에서는 오프라인 상태에서 진행할 루프 행동과 던전을 수동으로 선택해야 했습니다. 하지만 새로운 오프라인 보상에서는 가장 최근에 선택한 루프 행동과 던전이 자동으로 오프라인 리소스 등을 생성하는 역할을 하게 됩니다.
+
+<b>이 변경 사항의 일환으로 '나태' 기능이 개편되었습니다:</b>
+
+1. '루프'와 '던전'의 기존 오프라인 보상이 제거되었습니다.
+
+2. 새로운 오프라인 보상 루프가 자동으로 해제되므로 '도플갱어 업그레이드'가 제거되었습니다. '도플갱어 소환'은 이전과 같이 계속 작동합니다.
+
+3. 이제 오프라인 보상에 나태 설정이 반영되어 온라인 진행도를 더욱 충실하게 재현합니다. 이벤트 던전 등 일부 예외를 제외한 대부분의 행동에 적용됩니다.
+
+4. 진행도를 더 충실하게 재현한다는 것의 일환으로, 새로운 던전 오프라인 보상은 장비에 경험치를 부여합니다.
+
+5. 나태가 더 이상 단축키 슬롯과 연동되지 않습니다. 대신 던전, 루프, 기타를 위한 독립적인 나태 대기열을 사용합니다. 'Q' 단축키를 사용하여 이 대기열에 행동을 추가할 수 있습니다.
+
+6. 나태를 간단하게 조정할 수 있는 새로운 오버레이 기능이 추가되었습니다. 'O' 단축키로 열고 닫을 수 있습니다.
+
+
+<b>스킬 타이밍 문제 해결:</b>
+
+던전에 오프라인 보상을 도입하는 과정에서 아들과 적이 동시에 스킬을 사용할 때 발생하는 문제를 해결했습니다.
+
+이로 인해 스킬이 0의 데미지를 주던 문제가 해결되었지만, 오랫동안 사용되어 온 정신 지배 기술에도 영향을 미쳤습니다.
+
+신중한 검토 끝에 해당 기술을 재현하기로 결정했습니다. 이제부터 보스를 처치한 후, 보스는 앞쪽이 아닌 뒤쪽에 아들을 소환하게 됩니다. 보스가 죽으면 소환된 모든 아들도 함께 사망합니다. 소환 주기보다 간격이 느리기만 하다면 어떤 스킬이든 작동할 것입니다.
+
+
+<b>나태로 인한 던전 간격 건너뛰기 제거:</b>
+
+기존에 나태는 단축키 클릭을 자동화하는 기능으로 구현되었습니다.
+
+그 결과 플레이어가 수동으로 수행할 수 있는 작업이 자동화되어 던전 간격을 건너뛸 수 있었습니다.
+
+새롭게 제작된 나태는 콘텐츠를 자동으로 처리하는 기능으로 구현되었습니다.
+
+그 결과 대기열 분리와 오프라인 보상이 가능해졌지만, 던전 간격은 무시되지 않습니다.
+
+이 변경으로 인해 나태 사용 시 기본 던전 간격이 3초에서 1초로 단축되었습니다.
+
+
+<b>오프라인 보상:</b>
+
+오프라인 보상 개편을 반영하여 이전 버전의 '오프라인 적 수'가 변경되었습니다.
+
+오프라인 보상에서 얻는 값은 시간이 지남에 따라 감소합니다.
+
+오프라인 보상의 기본값은 첫째 날 오프라인 시 50%, 둘째 날 40%, 셋째 날 30%, 넷째 날 20%, 5일 이상은 10%로 감소합니다.
+
+가산 수정자를 사용하면 값이 최소값으로 줄어드는 데 걸리는 시간이 늘어납니다. 예를 들어 '+1'은 +1시간이 더 걸린다는 의미입니다.
+
+곱셈 수정자는 오프라인 보상에서 얻는 최대값(기본 50%)을 증가시킵니다.
+
+자세한 내용은 도움말 섹션에서 확인할 수 있습니다.
+
+
+<b>단축키 슬롯:</b>
+
+단축키 슬롯이 더 이상 나태나 나태 템플릿에 사용되지 않습니다. 대신 이제 실제 단축키로 작동합니다!
+
+이전 버전에서는 제한된 단축키 슬롯 수가 나태 템플릿 슬롯을 구매하는 이유 중 하나였기 때문에, 나태 템플릿 슬롯을 초기 상태로 재설정하고 루비를 환불해 드립니다. 원하시는 경우 다시 구매하실 수 있습니다.
+
+향후 업데이트에서는 단축키를 통해 성스러운 의식과 어둠의 의식을 수행할 수 있도록 지원할 계획입니다. 또한 단축키 템플릿도 구현할 계획입니다.
+
+
+<b>루비의 퀘스트 배율 제한:</b>
+
+퀘스트 보상 배율이 증가하면 보상으로 주어지는 루비도 함께 곱해집니다. 높은 배율을 사용하면 다량의 루비를 획득할 수 있었습니다.
+
+Your Chronicle은 게임을 더 오래 플레이함으로써 과금 없이도 루비를 얻을 수 있도록 설계되었습니다. 루비를 얻는 방법 중 하나는 퀘스트를 수행하는 것이지만, 퀘스트 배율이 획득 가능한 루비 양에 영향을 미칠 것으로는 예상하지 못했습니다. 획득하는 루비의 균형이 무너지면 게임 운영 자체에 영향을 미칠 수 있습니다.
+
+대단히 죄송하지만, 루비 보상에 대한 퀘스트 배율을 제한하고자 합니다.
+
+구체적으로는 배율이 5배에 도달할 때까지는 이전과 같이 작동하며, 그 이후에는 5배로 상한이 적용됩니다.
+
+또한 상점의 '퀘스트 보상 보너스'가 원래 상태로 되돌아치며, 전체 금액에 해당하는 루비 티켓을 받게 됩니다. (원하시는 경우 다시 구매하실 수 있습니다)
+
+저희의 선견지명 부족으로 인해 불편을 끼쳐드려 진심으로 사과드립니다. 너른 양해 부탁드립니다.
+
+
+<B>예상보다 훨씬 늦은 업데이트였지만, 성공적으로 v2.1.0을 출시하게 되어 기쁩니다!</B>
+
+테스트 버전을 플레이해주시고, 제안과 버그 제보를 보내주시며, 디스코드 커뮤니티를 지켜주신 모든 Your Chronicle 플레이어 여러분께 감사드립니다!
+
+앞으로도 Your Chronicle을 흥미진진하게 만들기 위해 최선을 다할 것이며, 여러분과 함께해 나아가기를 기대합니다!","{""ID(Don't change the order)"":""version2_1_0""}"
+other/YC_HelpSection.csv,other,16,additional_effect,Explanation,"[Physical formation]
+<size=19><sprite=""AdditionalEffects"" name=""penetrate_p""></size> Penetrate ...
+This increases the ally’s physical/magical attack by 50%. When the ally defeats the enemy, it attacks the next enemy for 5% of extra damage.
+<size=19><sprite=""AdditionalEffects"" name=""guard_break_p""></size> Guard Break ...
+The ally ignores 50% of the enemy´s physical/magical defense.
+<size=19><sprite=""AdditionalEffects"" name=""def_p""></size> Toughness ...
+This increases the ally's physical defense by 50%. 
+
+[Magical formation]
+<size=19><sprite=""AdditionalEffects"" name=""aoe_m""></size> AoE ...
+This increases the ally’s physical/magical attack by 50%. When the ally attacks the enemy, it attacks other enemies for 5% of the original attack.
+<size=19><sprite=""AdditionalEffects"" name=""drain_m""></size> Drain ...
+When the ally attacks the enemy, the ally recovers hp for 5% of that damage. 
+<size=19><sprite=""AdditionalEffects"" name=""mdef_m""></size> Blessing ...
+This increases the ally's magical defense by 50%.
+
+[Friendly formation]
+<size=19><sprite=""AdditionalEffects"" name=""luck_f""></size> Luck ...
+When the ally defeats the enemy, the research drop chance increases by 5%.
+<size=19><sprite=""AdditionalEffects"" name=""collect_f""></size> Collection ...
+When the ally defeats the enemy, the resource drop chance increases by 5%. Special drops such as chests are not affected by this ability.
+<size=19><sprite=""AdditionalEffects"" name=""attach_atk_f""></size> Atk-Attachment ...
+The ally increases physical/magical attack by 50% of the next ally when it attacks. 
+<size=19><sprite=""AdditionalEffects"" name=""attach_def_f""></size> Def-Attachment ...
+The ally increases physical/magical defense by 50% of the next ally when it attacks. 
+
+[Etc]
+<size=19><sprite=""AdditionalEffects"" name=""maxhp_base""></size> Hp+ ...
+This increases the ally's hp by 10%.
+<size=19><sprite=""AdditionalEffects"" name=""atk_base""></size> PAtk+ ...
+This increases the ally's physical attack by 10%. 
+<size=19><sprite=""AdditionalEffects"" name=""def_base""></size> PDef+ ...
+This increases the ally's physical defense by 10%. 
+<size=19><sprite=""AdditionalEffects"" name=""matk_base""></size> MAtk+ ...
+This increases the ally's magical attack by 10%.
+<size=19><sprite=""AdditionalEffects"" name=""mdef_base""></size> MDef+ ...
+This increases the ally's magical defense by 10%.
+<size=19><sprite=""AdditionalEffects"" name=""maintain_formation""></size> Maintenance ...
+This increases the duration of the current formation by 0.5s when the ally attacks. 
+<size=19><sprite=""AdditionalEffects"" name=""recover_formation""></size> Rebuilding ...
+This decreases the cooltime of all formation by 0.5s when the ally attacks. 
+<size=19><sprite=""AdditionalEffects"" name=""power_weapon""></size> Power-Weapon ...
+This increases the ally’s physical/magical attack by 5% x (the number of Weapon attribute of the current party).
+<size=19><sprite=""AdditionalEffects"" name=""power_fire""></size> Power-Fire ...
+This increases the ally’s physical/magical attack by 5% x (the number of Fire attribute of the current party). 
+<size=19><sprite=""AdditionalEffects"" name=""power_water""></size> Power-Water ...
+This increases the ally’s physical/magical attack by 5% x (the number of Water attribute of the current party). 
+<size=19><sprite=""AdditionalEffects"" name=""power_wind""></size> Power-Wind ...
+This increases the ally’s physical/magical attack by 5% x (the number of Wind attribute of the current party). 
+<size=19><sprite=""AdditionalEffects"" name=""power_earth""></size> Power-Earth ...
+This increases the ally’s physical/magical attack by 5% x (the number of Earth attribute of the current party). 
+<size=19><sprite=""AdditionalEffects"" name=""power_thunder""></size> Power-Thunder ...
+This increases the ally’s physical/magical attack by 10% x (the number of Thunder attribute of the current party). 
+<size=19><sprite=""AdditionalEffects"" name=""power_ice""></size> Power-Ice ...
+This increases the ally’s physical/magical attack by 10% x (the number of Ice attribute of the current party). 
+<size=19><sprite=""AdditionalEffects"" name=""power_light""></size> Power-Light ...
+This increases the ally’s physical/magical attack by 10% x (the number of Light attribute of the current party). 
+<size=19><sprite=""AdditionalEffects"" name=""power_dark""></size> Power-Dark ...
+This increases the ally’s physical/magical attack by 10% x (the number of Dark attribute of the current party). ","[物理陣形]
+<size=19><sprite=""AdditionalEffects"" name=""penetrate_p""></size> 貫通 ...
+威力を50%上昇させます。もしもこの攻撃で敵を倒したら、余剰ダメージの5%を次の敵に与えます。
+<size=19><sprite=""AdditionalEffects"" name=""guard_break_p""></size> ガードブレイク ...
+攻撃する際、敵の物理防御/魔法防御を50%下げます。二つ発揮した場合は75%下げます。
+<size=19><sprite=""AdditionalEffects"" name=""def_p""></size> 堅牢 ...
+物理防御が50%上昇します。二つ発揮した場合は125%上昇します。
+
+[魔法陣形]
+<size=19><sprite=""AdditionalEffects"" name=""aoe_m""></size> 全体攻撃 ...
+威力を50%上昇させます。攻撃するとき、同時に他の敵にも5%の威力で攻撃します。
+<size=19><sprite=""AdditionalEffects"" name=""drain_m""></size> ドレイン ...
+敵に与えたダメージ5%分HPを回復します。二つ発揮した場合10%回復します。
+<size=19><sprite=""AdditionalEffects"" name=""mdef_m""></size> 加護 ...
+魔法防御が50%上昇します。二つ発揮した場合は125%上昇します。
+
+[友愛陣形]
+<size=19><sprite=""AdditionalEffects"" name=""luck_f""></size> 幸運 ...
+この攻撃で敵を倒した場合リサーチのドロップ率が5%上昇します。二つ発揮した場合は10%上昇します。
+<size=19><sprite=""AdditionalEffects"" name=""collect_f""></size> 収集 ...
+この攻撃で敵を倒した場合リソースのドロップ率が5%上昇します。二つ発揮した場合は10%上昇します。チェストなど特別なドロップはこの能力によって影響されません。
+<size=19><sprite=""AdditionalEffects"" name=""attach_atk_f""></size> 攻撃付加 ...
+次の味方の物理攻撃・魔法攻撃を50%上昇させます。二つ発揮した場合は125%上昇します。
+<size=19><sprite=""AdditionalEffects"" name=""attach_def_f""></size> 防御付加 ...
+次の味方の物理防御・魔法防御を50%上昇させます。二つ発揮した場合は125%上昇します。
+
+[Etc]
+<size=19><sprite=""AdditionalEffects"" name=""maxhp_base""></size> HP+ ...
+自身のHPを10%上昇させます。二つ発揮した場合は21%上昇します。
+<size=19><sprite=""AdditionalEffects"" name=""atk_base""></size> PAtk+ ...
+自身の物理攻撃を10%上昇させます。二つ発揮した場合は21%上昇します。
+<size=19><sprite=""AdditionalEffects"" name=""def_base""></size> PDef+ ...
+自身の物理防御を10%上昇させます。二つ発揮した場合は21%上昇します。
+<size=19><sprite=""AdditionalEffects"" name=""matk_base""></size> MAtk+ ...
+自身の魔法攻撃を10%上昇させます。二つ発揮した場合は21%上昇します。
+<size=19><sprite=""AdditionalEffects"" name=""mdef_base""></size> MDef+ ...
+自身の魔法防御を10%上昇させます。二つ発揮した場合は21%上昇します。
+<size=19><sprite=""AdditionalEffects"" name=""maintain_formation""></size> 陣形維持 ...
+攻撃した際、現在の陣形の持続時間を0.5秒増加させます。二つ発揮した場合は1秒増加させます。
+<size=19><sprite=""AdditionalEffects"" name=""recover_formation""></size> 陣形回復 ...
+攻撃した際、全ての陣形のクールダウンを0.5秒減少させます。二つ発揮した場合は1秒減少させます。
+<size=19><sprite=""AdditionalEffects"" name=""power_weapon""></size> 武器の力 ...
+パーティ内の武器属性の数x5%の威力倍率がかかります。この効果が複数発揮した場合は乗算的に働きます。
+<size=19><sprite=""AdditionalEffects"" name=""power_fire""></size> 火の力 ...
+パーティ内の火属性の数x5%の威力倍率がかかります。この効果が複数発揮した場合は乗算的に働きます。
+<size=19><sprite=""AdditionalEffects"" name=""power_water""></size> 水の力 ...
+パーティ内の水属性の数x5%の威力倍率がかかります。この効果が複数発揮した場合は乗算的に働きます。
+<size=19><sprite=""AdditionalEffects"" name=""power_wind""></size> 風の力 ...
+パーティ内の風属性の数x5%の威力倍率がかかります。この効果が複数発揮した場合は乗算的に働きます。
+<size=19><sprite=""AdditionalEffects"" name=""power_earth""></size> 土の力 ...
+パーティ内の土属性の数x5%の威力倍率がかかります。この効果が複数発揮した場合は乗算的に働きます。
+<size=19><sprite=""AdditionalEffects"" name=""power_thunder""></size> 雷の力 ...
+パーティ内の雷属性の数x10%の威力倍率がかかります。この効果が複数発揮した場合は乗算的に働きます。
+<size=19><sprite=""AdditionalEffects"" name=""power_ice""></size> 氷の力 ...
+パーティ内の氷属性の数x10%の威力倍率がかかります。この効果が複数発揮した場合は乗算的に働きます。
+<size=19><sprite=""AdditionalEffects"" name=""power_light""></size> 光の力 ...
+パーティ内の光属性の数x10%の威力倍率がかかります。この効果が複数発揮した場合は乗算的に働きます。
+<size=19><sprite=""AdditionalEffects"" name=""power_dark""></size> 闇の力 ...
+パーティ内の闇属性の数x10%の威力倍率がかかります。この効果が複数発揮した場合は乗算的に働きます。","[物理阵型]
+<size=19><sprite=""AdditionalEffects"" name=""penetrate_p""></size> 穿透 ...
+攻击力增加 50%。 如果这次攻击杀死了一名敌人，多余伤害的 5%会施加给下一名敌人。
+<size=19><sprite=""AdditionalEffects"" name=""guard_break_p""></size> 破防 ...
+攻击时，降低敌人 50%的物理/魔法防御。效果叠乘。
+<size=19><sprite=""AdditionalEffects"" name=""def_p""></size> 坚固 ...
+物理防御增加 50%。 效果叠乘。
+
+[魔法阵型]
+<size=19><sprite=""AdditionalEffects"" name=""aoe_m""></size> 范围攻击 ...
+攻击力增加 50%。同伴攻击某个敌人时，其他敌人会受到该攻击的 5% 。
+<size=19><sprite=""AdditionalEffects"" name=""drain_m""></size> 吸收 ...
+当同伴攻击敌人时，该同伴受到伤害值 5% 的生命值回复。效果叠加。
+<size=19><sprite=""AdditionalEffects"" name=""mdef_m""></size> 祝福 ...
+魔法防御增加 50%。 效果叠乘。
+
+[友爱阵型]
+<size=19><sprite=""AdditionalEffects"" name=""luck_f""></size> 幸运 ...
+当同伴击败敌人时，研究掉落概率增加 5% 。效果叠加。
+<size=19><sprite=""AdditionalEffects"" name=""collect_f""></size> 收集 ...
+当同伴击败敌人时，资源掉落率增加 5%。 效果叠加。 特殊掉落物 （例如宝箱）不受此能力影响。
+<size=19><sprite=""AdditionalEffects"" name=""attach_atk_f""></size> 攻击附加 ...
+使下一个同伴的物理/魔法攻击提高当前伙伴的 50%。效果叠乘。
+<size=19><sprite=""AdditionalEffects"" name=""attach_def_f""></size> 防御附加 ...
+使下一个同伴的物理/魔法防御提高当前伙伴的 50%。效果叠乘。
+
+[Etc]
+<size=19><sprite=""AdditionalEffects"" name=""maxhp_base""></size> 生命增益 ...
+同伴生命值提升 10%。 效果叠乘。
+<size=19><sprite=""AdditionalEffects"" name=""atk_base""></size> 物攻增益 ...
+同伴物理攻击提升 10%。 效果叠乘。
+<size=19><sprite=""AdditionalEffects"" name=""def_base""></size> 物防增益 ...
+同伴物理防御提升 10%。 效果叠乘。
+<size=19><sprite=""AdditionalEffects"" name=""matk_base""></size> 魔攻增益 ...
+同伴魔法攻击提升 10%。 效果叠乘。
+<size=19><sprite=""AdditionalEffects"" name=""mdef_base""></size> 物防增益 ...
+同伴魔法防御提升 10%。 效果叠乘。
+<size=19><sprite=""AdditionalEffects"" name=""maintain_formation""></size> 维持阵型 ...
+攻击时，当前阵型的持续时间增加 0.5 秒。 效果叠加。
+<size=19><sprite=""AdditionalEffects"" name=""recover_formation""></size> 阵型恢复 ...
+攻击时，所有阵型的冷却时间缩短 0.5 秒。效果叠加。
+<size=19><sprite=""AdditionalEffects"" name=""power_weapon""></size> 武器加护 ...
+攻击力增加 5% x (当前队伍武器属性总和)。效果叠乘。
+<size=19><sprite=""AdditionalEffects"" name=""power_fire""></size> 火之加护 ...
+攻击力增加 5% x (当前队伍火属性总和)。效果叠乘。
+<size=19><sprite=""AdditionalEffects"" name=""power_water""></size> 水之加护 ...
+攻击力增加 5% x (当前队伍水属性总和)。效果叠乘。
+<size=19><sprite=""AdditionalEffects"" name=""power_wind""></size> 风之加护 ...
+攻击力增加 5% x (当前队伍风属性总和)。效果叠乘。
+<size=19><sprite=""AdditionalEffects"" name=""power_earth""></size> 土之加护 ...
+攻击力增加 5% x (当前队伍土属性总和)。效果叠乘。
+<size=19><sprite=""AdditionalEffects"" name=""power_thunder""></size> 雷之加护 ...
+攻击力增加 10% x (当前队伍雷属性总和)。效果叠乘。
+<size=19><sprite=""AdditionalEffects"" name=""power_ice""></size> 冰之加护 ...
+攻击力增加 10% x (当前队伍冰属性总和)。效果叠乘。
+<size=19><sprite=""AdditionalEffects"" name=""power_light""></size> 光之加护 ...
+攻击力增加 10% x (当前队伍光属性总和)。效果叠乘。
+<size=19><sprite=""AdditionalEffects"" name=""power_dark""></size> 暗之加护 ...
+攻击力增加 10% x (当前队伍暗属性总和)。效果叠乘。","[물리 진형]
+<size=19><sprite=""AdditionalEffects"" name=""penetrate_p""></size> 관통 ...
+아군의 물리/마법 공격력을 50% 증가시킵니다. 아군이 적을 처치하면 추가 피해의 5%만큼 다음 적을 공격합니다.
+<size=19><sprite=""AdditionalEffects"" name=""guard_break_p""></size> 가드 브레이크 ...
+아군이 적의 물리/마법 방어력을 50% 무시합니다.
+<size=19><sprite=""AdditionalEffects"" name=""def_p""></size> 맷집 ...
+아군의 물리 방어력을 50% 증가시킵니다.
+
+[마법 진형]
+<size=19><sprite=""AdditionalEffects"" name=""aoe_m""></size> 광역 ...
+아군의 물리/마법 공격력을 50% 증가시킵니다. 아군이 적을 공격할 때, 원래 공격력의 5%로 다른 적들을 공격합니다.
+<size=19><sprite=""AdditionalEffects"" name=""drain_m""></size> 흡혈 ...
+아군이 적을 공격할 때, 해당 피해량의 5%만큼 HP를 회복합니다.
+<size=19><sprite=""AdditionalEffects"" name=""mdef_m""></size> 축복 ...
+아군의 마법 방어력을 50% 증가시킵니다.
+
+[우애 진형]
+<size=19><sprite=""AdditionalEffects"" name=""luck_f""></size> 행운 ...
+아군이 적을 처치할 때, 연구 드롭 확률이 5% 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""collect_f""></size> 수집 ...
+아군이 적을 처치할 때, 리소스 드롭 확률이 5% 증가합니다. 상자와 같은 특수 드롭은 이 능력의 영향을 받지 않습니다.
+<size=19><sprite=""AdditionalEffects"" name=""attach_atk_f""></size> 공격 부착 ...
+공격 시 다음 아군의 물리/마법 공격력을 자신의 50%만큼 증가시킵니다.
+<size=19><sprite=""AdditionalEffects"" name=""attach_def_f""></size> 방어 부착 ...
+공격 시 다음 아군의 물리/마법 방어력을 자신의 50%만큼 증가시킵니다.
+
+[기타]
+<size=19><sprite=""AdditionalEffects"" name=""maxhp_base""></size> HP+ ...
+아군의 HP를 10% 증가시킵니다.
+<size=19><sprite=""AdditionalEffects"" name=""atk_base""></size> PAtk+ ...
+아군의 물리 공격력을 10% 증가시킵니다.
+<size=19><sprite=""AdditionalEffects"" name=""def_base""></size> PDef+ ...
+아군의 물리 방어력을 10% 증가시킵니다.
+<size=19><sprite=""AdditionalEffects"" name=""matk_base""></size> MAtk+ ...
+아군의 마법 공격력을 10% 증가시킵니다.
+<size=19><sprite=""AdditionalEffects"" name=""mdef_base""></size> MDef+ ...
+아군의 마법 방어력을 10% 증가시킵니다.
+<size=19><sprite=""AdditionalEffects"" name=""maintain_formation""></size> 유지 ...
+아군이 공격할 때 현재 진형의 지속 시간이 0.5초 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""recover_formation""></size> 재구축 ...
+아군이 공격할 때 모든 진형의 재사용 대기시간이 0.5초 감소합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_weapon""></size> 무기의 힘 ...
+현재 파티의 무기 속성 수 x 5%만큼 아군의 물리/마법 공격력이 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_fire""></size> 화염의 힘 ...
+현재 파티의 화염 속성 수 x 5%만큼 아군의 물리/마법 공격력이 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_water""></size> 물의 힘 ...
+현재 파티의 물 속성 수 x 5%만큼 아군의 물리/마법 공격력이 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_wind""></size> 바람의 힘 ...
+현재 파티의 바람 속성 수 x 5%만큼 아군의 물리/마법 공격력이 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_earth""></size> 대지의 힘 ...
+현재 파티의 대지 속성 수 x 5%만큼 아군의 물리/마법 공격력이 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_thunder""></size> 번개의 힘 ...
+현재 파티의 번개 속성 수 x 10%만큼 아군의 물리/마법 공격력이 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_ice""></size> 얼음의 힘 ...
+현재 파티의 얼음 속성 수 x 10%만큼 아군의 물리/마법 공격력이 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_light""></size> 빛의 힘 ...
+현재 파티의 빛 속성 수 x 10%만큼 아군의 물리/마법 공격력이 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_dark""></size> 어둠의 힘 ...
+현재 파티의 어둠 속성 수 x 10%만큼 아군의 물리/마법 공격력이 증가합니다.","{""ID"":""additional_effect"",""Parent ID"":""skill""}"
+other/YC_HelpSection.csv,other,17,wrath_additional_effect,Explanation,"[Etc]
+<size=19><sprite=""AdditionalEffects"" name=""formation_effect_p""></size> Reinforce-Physical ...
+When included in the party, increases the effect of Physical formation by 5%. (Such as Physical Attack +20%, Physical Defense +20%, etc.)
+If two are active, the effect increases by 10%. When increased by 10%, +20% * 1.1 = +22%.
+
+<size=19><sprite=""AdditionalEffects"" name=""formation_effect_m""></size> Reinforce-Magical ...
+When included in the party, increases the effect of Magical formation by 5%. (Such as Magical Attack +20%, Magical Defense +20%, etc.)
+If two are active, the effect increases by 10%. When increased by 10%, +20% * 1.1 = +22%.
+
+<size=19><sprite=""AdditionalEffects"" name=""formation_effect_f""></size> Reinforce-Friendly ...
+When included in the party, increases the effect of Friendly formation by 5%. (Such as Research Drop Chance +10%, etc.)
+If two are active, the effect increases by 10%. When increased by 10%, +10% * 1.1 = +11%.
+
+<size=19><sprite=""AdditionalEffects"" name=""additional_effect_p""></size> Echo-Physical ...
+When included in the party, increases the multiplier of AdditionalEffects that activate only when Physical formation is active by 1%.
+For example, if there are 3 Echo-Physical in the party and the attacking ally has 5 Penetrate, the attack multiplier becomes (1.5 * 1.03) ^ 5 = 8.8.
+
+<size=19><sprite=""AdditionalEffects"" name=""additional_effect_m""></size> Echo-Magical ...
+When included in the party, increases the multiplier of AdditionalEffects that activate only when Magical formation is active by 1%.
+For example, if there are 3 Echo-Magical in the party and the attacking ally has 5 AoE, the attack multiplier becomes (1.5 * 1.03) ^ 5 = 8.8.
+
+<size=19><sprite=""AdditionalEffects"" name=""additional_effect_f""></size> Echo-Friendly ...
+When included in the party, increases the multiplier of AdditionalEffects that activate only when Friendly formation is active by 1%.
+For example, if there are 3 Echo-Friendly in the party and the attacking ally has 5 Atk-Attachment, the attack multiplier becomes (1.5 * 1.03) ^ 5 = 8.8.","[Etc]
+<size=19><sprite=""AdditionalEffects"" name=""formation_effect_p""></size> 増強-物理 ...
+パーティに編成時、物理陣形の効果を5％上昇させます。(物理攻撃+20%、物理防御+20%などです)
+二つ発揮した場合は10%上昇します。10%上昇した場合、+20% * 1.1 = +22%となります。
+
+<size=19><sprite=""AdditionalEffects"" name=""formation_effect_m""></size> 増強-魔法 ...
+パーティに編成時、魔法陣形の効果を5％上昇させます。(魔法攻撃+20%、魔法防御+20%などです)
+二つ発揮した場合は10%上昇します。10%上昇した場合、+20% * 1.1 = +22%となります。
+
+<size=19><sprite=""AdditionalEffects"" name=""formation_effect_f""></size> 増強-友愛 ...
+パーティに編成時、友愛陣形の効果を5％上昇させます。(リサーチドロップ率+10%などです)
+二つ発揮した場合は10%上昇します。10%上昇した場合、+10% * 1.1 = +11%となります。
+
+<size=19><sprite=""AdditionalEffects"" name=""additional_effect_p""></size> 反響-物理 ...
+パーティに編成時、物理陣形が有効なときにのみ発揮される付加効果の倍率を1％上昇させます。
+例えば反響-物理がパーティに3つあり、攻撃している味方が貫通を5つ所持している場合、攻撃倍率は (1.5 * 1.03) ^ 5 ≒ 8.8となります。 
+
+<size=19><sprite=""AdditionalEffects"" name=""additional_effect_m""></size> 反響-魔法 ...
+パーティに編成時、魔法陣形が有効なときにのみ発揮される付加効果の倍率を1％上昇させます。
+例えば反響-魔法がパーティに3つあり、攻撃している味方が全体攻撃を5つ所持している場合、攻撃倍率は (1.5 * 1.03) ^ 5 ≒ 8.8となります。 
+
+<size=19><sprite=""AdditionalEffects"" name=""additional_effect_f""></size> 反響-友愛 ...
+パーティに編成時、友愛陣形が有効なときにのみ発揮される付加効果の倍率を1％上昇させます。
+例えば反響-友愛がパーティに3つあり、攻撃している味方が攻撃付加を5つ所持している場合、攻撃倍率は (1.5 * 1.03) ^ 5 ≒ 8.8となります。 ","[Etc]
+<size=19><sprite=""AdditionalEffects"" name=""formation_effect_p""></size> 强化-物理 ...
+编入队伍时，物理阵型的效果提升5%。(例如物理攻击+20%，物理防御+20%等)
+若同时触发两个，则效果提升10%。当提升10%时，+20% * 1.1 = +22%。
+
+<size=19><sprite=""AdditionalEffects"" name=""formation_effect_m""></size> 强化-魔法 ...
+编入队伍时，魔法阵型的效果提升5%。(例如魔法攻击+20%，魔法防御+20%等)
+若同时触发两个，则效果提升10%。当提升10%时，+20% * 1.1 = +22%。
+
+<size=19><sprite=""AdditionalEffects"" name=""formation_effect_f""></size> 强化-友方 ...
+编入队伍时，友爱阵型的效果提升5%。(例如资源掉落率+10%等)
+若同时触发两个，则效果提升10%。当提升10%时，+10% * 1.1 = +11%。
+
+<size=19><sprite=""AdditionalEffects"" name=""additional_effect_p""></size> 回响-物理 ...
+编入队伍时，使仅在物理阵型生效时触发的附加效果倍率提升1%。
+例如队伍中有3个回响-物理，且进行攻击的队友拥有5个穿透时，攻击倍率为 (1.5 * 1.03) ^ 5 = 8.8。
+
+<size=19><sprite=""AdditionalEffects"" name=""additional_effect_m""></size> 回响-魔法 ...
+编入队伍时，使仅在魔法阵型生效时触发的附加效果倍率提升1%。
+例如队伍中有3个回响-魔法，且进行攻击的队友拥有5个范围攻击时，攻击倍率为 (1.5 * 1.03) ^ 5 = 8.8。
+
+<size=19><sprite=""AdditionalEffects"" name=""additional_effect_f""></size> 回响-友方 ...
+编入队伍时，使仅在友爱阵型生效时触发的附加效果倍率提升1%。
+例如队伍中有3个回响-友方，且进行攻击的队友拥有5个攻击附加时，攻击倍率为 (1.5 * 1.03) ^ 5 = 8.8。","[Etc]
+<size=19><sprite=""AdditionalEffects"" name=""formation_effect_p""></size> 강화-물리 ...
+파티에 편성 시, 물리 진형의 효과가 5% 증가합니다. (물리 공격력 +20%, 물리 방어력 +20% 등)
+2개가 발휘될 경우 효과가 10% 증가합니다. 10% 증가 시, +20% * 1.1 = +22%가 됩니다.
+
+<size=19><sprite=""AdditionalEffects"" name=""formation_effect_m""></size> 강화-마법 ...
+파티에 편성 시, 마법 진형의 효과가 5% 증가합니다. (마법 공격력 +20%, 마법 방어력 +20% 등)
+2개가 발휘될 경우 효과가 10% 증가합니다. 10% 증가 시, +20% * 1.1 = +22%가 됩니다.
+
+<size=19><sprite=""AdditionalEffects"" name=""formation_effect_f""></size> 강화-우애 ...
+파티에 편성 시, 우애 진형의 효과가 5% 증가합니다. (연구 드랍률 +10% 등)
+2개가 발휘될 경우 효과가 10% 증가합니다. 10% 증가 시, +10% * 1.1 = +11%가 됩니다.
+
+<size=19><sprite=""AdditionalEffects"" name=""additional_effect_p""></size> 메아리-물리 ...
+파티에 편성 시, 물리 진형이 활성화되었을 때만 발휘되는 부가 효과의 배율이 1% 증가합니다.
+예를 들어 파티에 메아리-물리가 3개 있고 공격 중인 아군이 관통을 5개 보유한 경우, 공격 배율은 (1.5 * 1.03) ^ 5 = 8.8이 됩니다.
+
+<size=19><sprite=""AdditionalEffects"" name=""additional_effect_m""></size> 메아리-마법 ...
+파티에 편성 시, 마법 진형이 활성화되었을 때만 발휘되는 부가 효과의 배율이 1% 증가합니다.
+예를 들어 파티에 메아리-마법이 3개 있고 공격 중인 아군이 광역을 5개 보유한 경우, 공격 배율은 (1.5 * 1.03) ^ 5 = 8.8이 됩니다.
+
+<size=19><sprite=""AdditionalEffects"" name=""additional_effect_f""></size> 메아리-우애 ...
+파티에 편성 시, 우애 진형이 활성화되었을 때만 발휘되는 부가 효과의 배율이 1% 증가합니다.
+예를 들어 파티에 메아리-우애가 3개 있고 공격 중인 아군이 공격 부착을 5개 보유한 경우, 공격 배율은 (1.5 * 1.03) ^ 5 = 8.8이 됩니다.","{""ID"":""wrath_additional_effect"",""Parent ID"":""skill""}"
+other/YC_HelpSection.csv,other,18,type_skill,Explanation,"            Some allies and Skills have Elemental Attributes, these attributes can have effects on their combat strength depending on the situation. When attacking with a Skill the attacker can end up doing more or less damage depending on the element of the target. If the attacking Skill or the target have multiple elements the effect is multiplicative.
+
+<size=19><sprite=""Attributes"" name=""fire""></size> Fire… Strong against Wind and weak against Water.
+
+<size=19><sprite=""Attributes"" name=""wind""></size> Wind… Strong against Earth and weak against Fire.
+
+<size=19><sprite=""Attributes"" name=""water""></size> Water… Strong against Fire and weak against Earth.
+
+<size=19><sprite=""Attributes"" name=""earth""></size> Earth… Strong against Water and weak against Wind.
+
+<size=19><sprite=""Attributes"" name=""thunder""></size> Thunder… Strong against Wind, Water and Fire and weak against Earth.
+
+<size=19><sprite=""Attributes"" name=""ice""></size> Ice… Strong against Wind, Water and Earth and weak against Fire.
+
+<size=19><sprite=""Attributes"" name=""light""></size> Light… Strong against Dark and weak against Water.
+
+<size=19><sprite=""Attributes"" name=""dark""></size> Dark… Strong against Water, Fire and Earth and weak against Light.
+","味方やスキルの中には属性を持つものがあります。スキルで攻撃する場合、対象の持っている属性によってダメージが増減します。攻撃するスキルや対象が複数の属性を持っている場合、その効果は乗算となります。
+
+<size=19><sprite=""Attributes"" name=""fire""></size> 火… 風に対して強く、水に対して弱くなります。
+
+<size=19><sprite=""Attributes"" name=""wind""></size> 風… 土に対して強く、火に対して弱くなります。
+
+<size=19><sprite=""Attributes"" name=""water""></size> 水… 火に対して強く、土に対して弱くなります。
+
+<size=19><sprite=""Attributes"" name=""earth""></size> 土… 水に対して強く、風に対して弱くなります。
+
+<size=19><sprite=""Attributes"" name=""thunder""></size> 雷… 風、水、火に対して強く、土に対して弱くなります。
+
+<size=19><sprite=""Attributes"" name=""ice""></size> 氷… 風、水、土に対して強く、火に対して弱くなります。
+
+<size=19><sprite=""Attributes"" name=""light""></size> 光… 闇に対して強く、水に対して弱くなります。
+
+<size=19><sprite=""Attributes"" name=""dark""></size> 闇… 水、火、土に対して強く、光に対して弱くなります。","            有些盟友和技能具有元素属性，这些属性会根据情况影响其战斗力。在使用技能攻击时，攻击者可能会根据目标的元素造成或多或少的伤害。如果攻击技能或目标有多个元素，则效果是乘法的。
+
+<size=19><sprite=""Attributes"" name=""fire""></size> 火......对风很强，对水很弱。
+
+<size=19><sprite=""Attributes"" name=""wind""></size> 风......对土强，对火弱。
+
+<size=19><sprite=""Attributes"" name=""water""></size> 水......对火强，对土弱。
+
+<size=19><sprite=""Attributes"" name=""earth""></size> 土......对水强，对风弱。
+
+<size=19><sprite=""Attributes"" name=""thunder""></size> 雷......对风、水、火强，对地弱。
+
+<size=19><sprite=""Attributes"" name=""ice""></size> 冰......对风、水和土较强，对火较弱。
+
+<size=19><sprite=""Attributes"" name=""light""></size> 光......对暗属性强，对水属性弱。
+
+<size=19><sprite=""Attributes"" name=""dark""></size> 暗...对水、火、土强，对光弱。","일부 아군과 스킬은 속성을 가지고 있으며, 이러한 속성은 상황에 따라 전투력에 영향을 미칩니다. 스킬로 공격할 때 공격자는 대상의 속성에 따라 피해량이 늘어나거나 줄어들 수 있습니다. 공격 스킬이나 대상이 여러 속성을 가지고 있는 경우, 그 효과는 중첩(곱적용)됩니다.
+
+<size=19><sprite=""Attributes"" name=""fire""></size> 불… 바람에 강하고 물에 약합니다.
+
+<size=19><sprite=""Attributes"" name=""wind""></size> 바람… 땅에 강하고 불에 약합니다.
+
+<size=19><sprite=""Attributes"" name=""water""></size> 물… 불에 강하고 땅에 약합니다.
+
+<size=19><sprite=""Attributes"" name=""earth""></size> 땅… 물에 강하고 바람에 약합니다.
+
+<size=19><sprite=""Attributes"" name=""thunder""></size> 번개… 바람, 물, 불에 강하고 땅에 약합니다.
+
+<size=19><sprite=""Attributes"" name=""ice""></size> 얼음… 바람, 물, 땅에 강하고 불에 약합니다.
+
+<size=19><sprite=""Attributes"" name=""light""></size> 빛… 어둠에 강하고 물에 약합니다.
+
+<size=19><sprite=""Attributes"" name=""dark""></size> 어둠… 물, 불, 땅에 강하고 빛에 약합니다.","{""ID"":""type_skill"",""Parent ID"":""skill""}"
+other/YC_HelpSection.csv,other,39,wrath,Explanation,"Wrath is an ability that allows you to spend <b>Wrath Points</b> obtained by defeating enemies to gain various benefits, such as increasing the stats of your Allies and unlocking new passive skills.
+
+[ Wrath Points and Wrath EXP ]
+When you defeat an enemy, you obtain that enemy's <b>Wrath EXP</b>.
+You also obtain the <b>Wrath EXP</b> of the Ally who defeated the enemy.
+Every time 1000 Wrath EXP is accumulated, it is converted into <b>Wrath Points</b>.
+
+[ Using Wrath Points ]
+When you open the Wrath enhancement screen, a total of nine <b>Personalities</b> will be displayed.
+Each Personality has a level, and you can increase its level by spending Wrath Points.
+
+The cost required to increase a level rises each time the level increases.
+Since this cost is shared across all Personalities, increasing the level of any one Personality will also increase the cost of the others.
+
+If you reset all levels, you can regain half of the Wrath Points you have spent so far.
+By using <b>Wrath Point+</b>, you can regain all of the Wrath Points you have spent so far.
+
+Additionally, by using an <b>Auto Wrath Slot</b>, acquired Wrath Points can be automatically allocated to the Personality you have set.
+
+[ Personalities and Abilities ]
+There are nine types of Personalities.
+Their abilities differ depending on whether the Ally is:
+- Player
+- An Ally obtained from a regular dungeon
+- An Ally obtained from a Guardian
+Here we introduce the abilities of Allies obtained from regular dungeons.
+The abilities of the Player and Guardian Allies are also based on these.
+Please check the Wrath enhancement page in-game for more details.
+
+<b>Affection</b>
+Increases the multiplier of passive skills that Allies originally have.
+Passive skills added by Equipment or Wrath are not included.
+
+<b>Devotion</b>
+Increases the multiplier at which passive skills take effect even when the Ally is not in the party.
+After reaching 100%, the multiplier to passive skills increases instead.
+
+<b>Idealism</b>
+When assigned to a quest squad, increases the multiplier of the quest complete effect.
+
+<b>Principle</b>
+When assigned to a quest squad, increases the multiplier of quest speed.
+
+<b>Righteousness</b>
+Increases the damage multiplier during battle.
+An additional effect can also be obtained at Lv100.
+
+<b>Integrity</b>
+Increases damage reduction during battle.
+An additional effect can also be obtained at Lv100.
+
+<b>Passion</b>
+Increases action speed during battle.
+However, the damage multiplier and damage reduction will decrease.
+
+<b>Expectation</b>
+Unlocks a new passive skill.
+Its values change depending on the level of this Personality.
+
+<b>Hope</b>
+Unlocks a new passive skill.
+Its values change depending on the level of this Personality.
+
+The effects of Personalities increase more slowly after Lv100. However, Passion always increases more slowly regardless of level.
+
+[ Stress ]
+<b>Stress</b> accumulates automatically depending on the Personality levels of your Allies.
+
+Before reaching the limit, multipliers such as <b>Sacred Ritual</b> will increase.
+After reaching the limit, multipliers such as <b>Inspiration Gain</b> will increase.
+
+Immediately after Wrath is unlocked, these are the only two Stress effects available.
+However, additional Stress effects can be unlocked through other content such as Pride.
+
+The amount of Stress gained per second is the sum of the square roots of the total levels of each Personality across all Allies.
+Therefore, rather than specializing all Allies into a single Personality, strengthening multiple Personalities evenly will result in a greater increase in Stress.
+
+The maximum amount of Stress is 10,000,000.","憤怒とは、敵を倒して得られる <b>憤怒ポイント</b> を使い、味方の能力値を上昇させたり、新しいパッシブスキルを解禁したりできる能力です。
+
+[ 憤怒ポイントと憤怒EXP ]
+敵を倒すと、その敵の <b>憤怒EXP</b> を入手できます。
+また、敵を倒した味方の <b>憤怒EXP</b> も入手できます。
+憤怒EXPは1000貯まるごとに <b>憤怒ポイント</b> に変換されます。
+
+[ 憤怒ポイントの使用について ]
+憤怒の強化画面を開くと、合計9つの<b>性格</b>が表示されます。
+各性格にはレベルがあり、憤怒ポイントを消費することでレベルを上昇させることができます。
+
+レベルを上昇させるためのコストは、レベルが上がるたびに増加します。
+このコストはすべての性格で共通のため、どれか一つの性格のレベルを上げると、他の性格のコストも上昇します。
+
+レベルをすべてリセットすると、これまでに使用した憤怒ポイントの半分を再び入手できます。
+<b>憤怒ポイント+</b>を使用すると、これまでに使用した憤怒ポイントすべてを再び入手できます。
+
+また、<b>オート憤怒スロット</b>を使用すると、獲得した憤怒ポイントを設定した性格へ自動で割り振ることができます。
+
+[ 性格と能力 ]
+性格は9種類存在します。
+その能力は、
+- プレイヤー
+- 一般的なダンジョンで入手できる味方
+- 守護者から入手できる味方
+によって異なります。
+
+ここでは一般的なダンジョンで入手できる味方の能力を紹介します。
+主人公や守護者から入手できる味方の能力も、これをベースに設定されています。
+詳しくは実際の憤怒の強化ページをご覧ください。
+
+<b>愛情</b>
+味方が元々持っているパッシブスキルの倍率が上昇します。装備や憤怒から追加されるパッシブスキルは含みません。
+
+<b>責任感</b>
+パーティに編成していない場合でも、パッシブスキルが発揮する倍率が上昇します。
+100％に到達した後は、代わりにパッシブスキルへの倍率が上昇します。
+
+<b>理想</b>
+クエストの部隊に編成すると、クエストのコンプリートエフェクトの倍率が上昇します。
+
+<b>美意識</b>
+クエストの部隊に編成すると、クエストのスピードの倍率が上昇します。
+
+<b>正義</b>
+戦闘時のダメージ倍率が上昇します。
+また、Lv100で付加効果を獲得できます。
+
+<b>誠実</b>
+戦闘時のダメージ軽減率が上昇します。
+また、Lv100で付加効果を獲得できます。
+
+<b>情熱</b>
+戦闘時の行動スピードが上昇します。
+ただし、ダメージ倍率とダメージ軽減率は減少します。
+
+<b>期待</b>
+新たなパッシブスキルを解禁します。
+その能力値は、この性格のレベルによって変化します。
+
+<b>希望</b>
+新たなパッシブスキルを解禁します。
+その能力値は、この性格のレベルによって変化します。
+
+性格の効果はLv100を超えると上昇量が鈍化します。ただし、情熱の効果はレベルに関係なく常に上昇量が鈍化していきます。
+
+[ ストレス ]
+味方の性格レベルに応じて、自動的に<b>ストレス</b>が蓄積していきます。
+
+上限に達するまでは<b>聖なる儀式</b>などの倍率が上昇し、
+上限に達した後は<b>ひらめきの獲得量</b>などの倍率が上昇します。
+
+憤怒が解禁された直後は、ストレスによる効果はこの2種類のみですが、
+傲慢などの他コンテンツから、ストレスの効果をさらに解禁することができます。
+
+1秒間に増加するストレス量は、全味方の各性格レベルの合計値の√の総和です。
+そのため、すべての味方を1つの性格に特化させるよりも、複数の性格を満遍なく強化したほうがストレスの上昇量は大きくなります。
+
+ストレスの上限は10,000,000です。","愤怒是一种能力。通过击败敌人获得的 <b>愤怒点</b> 可以用来获得各种效果，例如提升同伴的能力值、解锁新的被动技能等。
+
+[ 愤怒点与愤怒经验 ]
+击败敌人时，可以获得该敌人的 <b>愤怒经验</b>。
+同时，也会获得击败该敌人的同伴的 <b>愤怒经验</b>。
+每累计 1000 愤怒经验，就会转换为 <b>愤怒点</b>。
+
+[ 愤怒点的使用 ]
+打开愤怒强化界面后，会显示共 9 种<b>性格</b>。
+每种性格都有等级，可以通过消耗愤怒点来提升等级。
+
+提升等级所需的消耗会随着等级提高而增加。
+由于该消耗在所有性格之间是共享的，因此提升任意一种性格的等级时，其它性格的消耗也会提高。
+
+如果重置所有等级，可以重新获得至今为止消耗的愤怒点的一半。
+使用 <b>愤怒点+</b> 时，可以重新获得至今为止消耗的全部愤怒点。
+
+此外，使用 <b>自动愤怒槽</b> 后，可以将获得的愤怒点自动分配到设定的性格。
+
+[ 性格与能力 ]
+性格共有 9 种。
+其能力会根据同伴的来源而有所不同：
+- 玩家
+- 在普通地下城获得的同伴
+- 从守护者获得的同伴
+
+这里介绍的是在普通地下城获得的同伴的能力。
+玩家和守护者同伴的能力也以此为基础进行设定。
+详情请查看游戏中的愤怒强化页面。
+
+<b>爱意</b>
+提高同伴原本拥有的被动技能倍率。
+不包括通过装备或愤怒获得的被动技能。
+
+<b>奉献</b>
+即使未编入队伍，也会提高被动技能生效时的倍率。
+当达到 100% 后，将改为提高被动技能本身的倍率。
+
+<b>理想主义</b>
+编入任务队伍时，提高任务完成效果的倍率。
+
+<b>原则</b>
+编入任务队伍时，提高任务速度的倍率。
+
+<b>正义</b>
+提高战斗时的伤害倍率。
+此外，在 Lv100 时可以获得附加效果。
+
+<b>正直</b>
+提高战斗时的伤害减免率。
+此外，在 Lv100 时可以获得附加效果。
+
+<b>激情</b>
+提高战斗时的行动速度。
+但伤害倍率和伤害减免率会下降。
+
+<b>期待</b>
+解锁新的被动技能。
+其能力值会根据该性格的等级发生变化。
+
+<b>希望</b>
+解锁新的被动技能。
+其能力值会根据该性格的等级发生变化。
+
+性格的效果在 Lv100 之后提升幅度会变慢。不过，激情的效果在所有等级下提升幅度都会变慢。
+
+[ 压力 ]
+根据同伴的性格等级，<b>压力</b>会自动累积。
+
+在达到上限之前，<b>圣之仪式</b> 等效果的倍率会提升。
+达到上限之后，则会提升 <b>灵感获取量</b> 等倍率。
+
+在刚解锁愤怒时，压力效果只有这两种。
+但可以通过傲慢等其他内容进一步解锁新的压力效果。
+
+每秒增加的压力值为：
+所有同伴的各性格等级总和的平方根之和。
+
+因此，与其让所有同伴专精于一种性格，不如均衡提升多种性格，这样可以获得更多的压力增长。
+
+压力的上限为 10,000,000。","분노는 적을 처치하여 얻는 <b>분노 포인트</b>를 소모하여 아군의 능력치를 높이고 새로운 패시브 스킬을 해제할 수 있는 능력입니다.
+
+[ 분노 포인트와 분노 EXP ]
+적을 처치하면 해당 적의 <b>분노 EXP</b>를 획득합니다.
+또한 적을 처치한 아군의 <b>분노 EXP</b>도 획득합니다.
+분노 EXP가 1000 쌓일 때마다 <b>분노 포인트</b>로 변환됩니다.
+
+[ 분노 포인트 사용하기 ]
+분노 강화 화면을 열면 총 9개의 <b>성격</b>이 표시됩니다.
+각 성격에는 레벨이 있으며, 분노 포인트를 소모하여 레벨을 올릴 수 있습니다.
+
+레벨을 올리는 데 필요한 비용은 레벨이 오를 때마다 증가합니다.
+이 비용은 모든 성격에 공유되므로, 어느 한 성격의 레벨을 올리면 다른 성격의 비용도 함께 증가합니다.
+
+모든 레벨을 초기화하면 지금까지 사용한 분노 포인트의 절반을 돌려받을 수 있습니다.
+<b>분노 포인트+</b>를 사용하면 지금까지 사용한 분노 포인트를 전부 돌려받을 수 있습니다.
+
+또한 <b>오토 분노 슬롯</b>을 사용하면 획득한 분노 포인트가 설정한 성격에 자동으로 할당됩니다.
+
+[ 성격과 능력 ]
+성격에는 9종류가 있습니다.
+그 능력은 아군이 다음 중 어디에 해당하는지에 따라 달라집니다.
+- 플레이어
+- 일반 던전에서 획득한 아군
+- 수호자에게서 획득한 아군
+
+여기서는 일반 던전에서 획득한 아군의 능력을 소개합니다.
+주인공과 수호자 아군의 능력도 이를 바탕으로 설정되어 있습니다.
+자세한 내용은 게임 내 분노 강화 페이지를 확인해 주세요.
+
+<b>애정</b>
+아군이 원래 가지고 있는 패시브 스킬의 배율이 증가합니다.
+장비나 분노로 추가된 패시브 스킬은 포함되지 않습니다.
+
+<b>헌신</b>
+파티에 편성되어 있지 않아도 패시브 스킬이 발휘되는 배율이 증가합니다.
+100%에 도달한 후에는 대신 패시브 스킬 자체의 배율이 증가합니다.
+
+<b>이상주의</b>
+퀘스트 부대에 편성 시, 퀘스트 완료 효과의 배율이 증가합니다.
+
+<b>원칙</b>
+퀘스트 부대에 편성 시, 퀘스트 속도의 배율이 증가합니다.
+
+<b>정의</b>
+전투 중 피해 배율이 증가합니다.
+Lv100에 도달하면 추가 효과를 얻을 수 있습니다.
+
+<b>청렴</b>
+전투 중 피해 감소량이 증가합니다.
+Lv100에 도달하면 추가 효과를 얻을 수 있습니다.
+
+<b>열정</b>
+전투 중 행동 속도가 증가합니다.
+단, 피해 배율과 피해 감소량은 감소합니다.
+
+<b>기대</b>
+새로운 패시브 스킬을 해제합니다.
+능력치 수치는 이 성격의 레벨에 따라 변화합니다.
+
+<b>희망</b>
+새로운 패시브 스킬을 해제합니다.
+능력치 수치는 이 성격의 레벨에 따라 변화합니다.
+
+성격의 효과는 Lv100을 넘으면 증가 폭이 완만해집니다. 단, 열정은 레벨에 상관없이 항상 증가 폭이 완만해집니다.
+
+[ 스트레스 ]
+아군의 성격 레벨에 따라 <b>스트레스</b>가 자동으로 축적됩니다.
+
+한계에 도달하기 전에는 <b>성스러운 의식</b> 등의 배율이 증가합니다.
+한계에 도달한 후에는 <b>영감 획득량</b> 등의 배율이 증가합니다.
+
+분노가 해제된 직후에는 이 두 가지 스트레스 효과만 사용할 수 있습니다.
+하지만 오만 등의 다른 콘텐츠를 통해 추가 스트레스 효과를 해제할 수 있습니다.
+
+초당 증가하는 스트레스량은 모든 아군의 각 성격 레벨 합계의 제곱근을 모두 더한 값입니다.
+따라서 모든 아군을 하나의 성격에 몰아주기보다, 여러 성격을 골고루 강화하는 것이 스트레스 증가량에 더 유리합니다.
+
+스트레스의 최댓값은 10,000,000입니다.","{""ID"":""wrath"",""Parent ID"":""routine""}"
+other/YC_HelpSection.csv,other,52,steam_guide,Explanation,"<u><i><link=""https://steamcommunity.com/profiles/76561198083514395/myworkshopfiles/?section=guides&appid=1546320"">Very good steam guide by the player pear / IV</link></i></u>","<u><i><link=""https://steamcommunity.com/profiles/76561198083514395/myworkshopfiles/?section=guides&appid=1546320"">Very good steam guide by the player pear / IV</link></i></u>","<u><i><link=""https://steamcommunity.com/profiles/76561198083514395/myworkshopfiles/?section=guides&appid=1546320"">非常好的蒸汽指南。</link></i></u>","<u><i><link=""https://steamcommunity.com/profiles/76561198083514395/myworkshopfiles/?section=guides&appid=1546320"">플레이어 pear / IV가 작성한 매우 유용한 스팀 가이드</link></i></u>","{""ID"":""steam_guide"",""Parent ID"":""external""}"
+other/YC_HelpSection.csv,other,53,discord,Explanation,"<u><i><link=""https://discord.gg/FVmvGSFjDG"">Official Discord</link></i></u>","<u><i><link=""https://discord.gg/FVmvGSFjDG"">Official Discord</link></i></u>","<u><i><link=""https://discord.gg/FVmvGSFjDG"">官方Discord</link></i></u>","<u><i><link=""https://discord.gg/FVmvGSFjDG"">공식 디스코드</link></i></u>","{""ID"":""discord"",""Parent ID"":""external""}"
+translation/Translation_Announcement_All.csv,translation,11,C1EventA3_You_AnnounceF,name,"<b><i>Due to the past between spearman and my father, training under him ends only in tragedy. </i></b>",<b><i>槍使いと父の因縁のため、彼のもとでの修行は悲劇にしかならない。</i></b>,<b><i>由于长枪手与我父亲之间的过往，在他门下修行只会是场惨烈的悲剧。</i></b>,"<b><i>창술사와 내 아버지 사이의 악연 때문에, 그 밑에서 수련하는 것은 비극으로 끝날 뿐이다. </i></b>","{""id"":""C1EventA3_You_AnnounceF""}"
+translation/Translation_Announcement_All.csv,translation,12,C1EventA4_You_AnnounceF,name,"<b><i>If only I could find another apprentice for him, someone in the village with a burning desire to become stronger. </i></b>",<b><i>彼のために別の弟子が見つかればよいのだが。強くなりたいと思う者が、この村に一人でもいれば。</i></b>,<b><i>但愿我能为他再找一个徒弟——如果这个村里还有人渴望变强。哪怕只有一个。</i></b>,<b><i>그를 위해 다른 제자를 찾아낼 수만 있다면 좋을 텐데. 마을에서 강해지고 싶은 열망을 가진 누군가를 말이다. </i></b>,"{""id"":""C1EventA4_You_AnnounceF""}"
+translation/Translation_Announcement_All.csv,translation,13,C1EventA5_You_AnnounceF,name,<b><i>What about Norn's bullies? I remember one of them using a spear... </i></b>,<b><i>ノルンのいじめっこたちはどうだろうか？槍を使っていたやつがいた気がする…。</i></b>,<b><i>欺负诺恩的那群坏小子怎么样？我记得其中一个好像用过长枪……</i></b>,<b><i>노른을 괴롭히던 녀석들은 어떨까? 그중 한 명이 창을 썼던 것 같은데... </i></b>,"{""id"":""C1EventA5_You_AnnounceF""}"
+translation/Translation_Announcement_All.csv,translation,14,C1EventA3_You_AnnounceG,name,"<b><i>In my previous lives I've done the adventurer guild's bidding, cleaning up one Liberator caused mess after the other.</i></b>",<b><i>今まではギルドの言いなりになって、解放者が引き起こした事件を片付けてきた。</i></b>,<b><i>至今为止我都一直听从公会的安排，清理着那些解放者制造的种种事件的混乱。</i></b>,<b><i>지나간 생에서 나는 모험가 길드의 하라는 대로 해방자가 저지른 엉망진창 뒷수습을 해왔다.</i></b>,"{""id"":""C1EventA3_You_AnnounceG""}"
+translation/Translation_Announcement_All.csv,translation,15,C1EventA4_You_AnnounceG,name,"<b><i>If I stay away from the guild, perhaps I can infiltrate the Liberators myself? </i></b>",<b><i>もしギルドから距離を置けば、もっと違った形で解放者に近付けるかもしれない。</i></b>,<b><i>如果我不去加入公会，说不定能以另一种形式和解放者接触？</i></b>,"<b><i>길드와 거리를 둔다면, 어쩌면 내 손으로 직접 해방자에 잠입할 수 있지 않을까? </i></b>","{""id"":""C1EventA4_You_AnnounceG""}"
+translation/Translation_Announcement_All.csv,translation,16,C1EventA5_You_AnnounceG,name,"<b><i>I met a suspicious person in Academic City's Battle Tournament, could they be my key into the Liberators? </i></b>",<b><i>学園都市の闘技大会で怪しい人物に出会った。あの人が解放者への鍵となるのだろうか？</i></b>,<b><i>我在学院都市的武斗大会上遇到了一个可疑的人，那个人会成为接触解放者的关键吗？</i></b>,<b><i>학원 도시의 투기 대회에서 수상한 인물을 만났다. 그 사람이 해방자로 향하는 열쇠가 될 수 있을까? </i></b>,"{""id"":""C1EventA5_You_AnnounceG""}"
+translation/Translation_Announcement_All.csv,translation,17,C1EventA3_You_AnnounceH,name,"<b><i>This brand has persisted through my reincarnations, even though it's sealed, it's still eating away at me.  </i></b>",<b><i>刻印が転生してもなお残り続けている。封印されてはいるが、それでもまだ浸食されている。</i></b>,<b><i>这个印记伴随我轮回转世，即便被封印，却依然侵蚀着我的身心。</i></b>,"<b><i>이 각인은 환생을 거듭해도 사라지지 않아. 봉인되어 있긴 하지만, 여전히 날 갉아먹고 있지.</i></b>","{""id"":""C1EventA3_You_AnnounceH""}"
+translation/Translation_Announcement_All.csv,translation,18,C1EventA4_You_AnnounceH,name,"<b><i>I won't be able to hold it off much longer, I need to find a way to get rid of it.  </i></b>",<b><i>もう長くは持ちこたえられない。どうにかして取り除く方法を見つけなければ。</i></b>,<b><i>我已经撑不住多久了，必须找到去除它的方法。</i></b>,<b><i>더 이상 버티기 힘들다. 어떻게든 이걸 없앨 방법을 찾아야 해.  </i></b>,"{""id"":""C1EventA4_You_AnnounceH""}"
+translation/Translation_Announcement_All.csv,translation,19,C1EventA5_You_AnnounceH,name,"<b><i>When Iari wielded the Holy Sword she exuded a power similar to it, maybe she can help me.  </i></b>",<b><i>イアリが聖剣を振るった時、刻印に似た力を放っていた。彼女なら助けてくれるかもしれない。</i></b>,<b><i>伊阿莉挥舞圣剑时散发出的力量与此相似，如果是她的话也许能帮助我。</i></b>,<b><i>이아리가 성검을 휘둘렀을 때 그와 비슷한 힘을 뿜어냈었지. 그녀라면 날 도와줄 수지도 몰라.  </i></b>,"{""id"":""C1EventA5_You_AnnounceH""}"
+translation/Translation_Dungeon_BattleLog.csv,translation,64,FatherSpeaksToSpearman1_sen,name,"Father: You have grown quite hideous, Swift Spearman. I thought you were an honorable man who aspired to great heights as a warrior...",</b>父は話し掛ける。<b>「随分と醜くなったものだな、神速の槍使いよ。お前は武人として高みを目指す...。そういう人間だと思っていたぞ。」, </b>父亲对他说。<b>“神速长枪手，你真是变得相当不堪了啊。你应该是个追求武艺巅峰的人，我曾这么认为。”,"</b>아버지가 말을 건다.<b>「제법 흉측해졌구나, 신속의 창병이여. 무인으로서 높은 경지를 바라보던... 그런 사나이인 줄 알았건만.」","{""id"":""FatherSpeaksToSpearman1_sen""}"
+translation/Translation_Dungeon_BattleLog.csv,translation,65,FatherSpeaksToSpearman2_sen,name,"Father: ...but now look at you. You lost your humanity, crave power, and are crazed for battle... Are those not the aspects of the monsters you detest so much?",</b>父は話し掛ける。<b>「それがどうだ。人としての尊厳を失い、力を渇望し、戦いに狂う...。お前の忌み嫌う、魔物の諸相そのものではないか。」,</b>父亲对他说。<b>“……但现在呢？丧失为人的尊严，只渴望力量，沉溺于战斗……这跟你所憎恨的魔物有何区别？”,"</b>아버지: <b>…하지만 지금의 넌 어떤가. 인간성을 잃고, 힘을 갈구하며, 전투에 미쳐 있지 않나…. 그게 네가 그토록 혐오하던 괴물들의 모습과 무엇이 다르단 말이냐?","{""id"":""FatherSpeaksToSpearman2_sen""}"
+translation/Translation_Dungeon_BattleLog.csv,translation,66,FatherSpeaksToSpearman3_sen,name,Father: ...but we were once friends. I will take care of you in your final moments...and fulfill the promise I made to you that day.,</b>父は話し掛ける。<b>「...だが、昔は共に歩んだ仲だ。お前の最期は看取ってやる。...あの日の約束を、ここで果たそう。」,</b>父亲对他说。<b>“……但终究曾是并肩作战的战友。让我来送你一程吧……昔日的约定，在此了结。”,</b>아버지가 말을 건다. <b>「…하지만 우리는 한때 친구였다. 네 마지막을 내가 지켜주마… 그리고 그날 너와 했던 약속을 여기서 지키겠노라。」,"{""id"":""FatherSpeaksToSpearman3_sen""}"
+translation/Translation_Dungeon_BattleLog.csv,translation,99,demonKingC_talk,name,<b>Do nothing.</b>,<b>何もしない。</b>,<b>什么也不做。</b>,<b>아무것도 하지 않는다.</b>,"{""id"":""demonKingC_talk""}"
+translation/Translation_Other_Name.csv,translation,199,Effect_Summary_Label,name,<u>Effect Summary</u>,<u>効果一覧</u>,<u>效果列表</u>,<u>효과 요약</u>,"{""id"":""Effect_Summary_Label""}"
+translation/Translation_Other_Name.csv,translation,388,emptyShortcut,name,<alpha=#AA>Empty Shortcut Slot<alpha=#FF>,<alpha=#44>空のショートカットスロット<alpha=#AA>,<alpha=#44>空快捷槽 <alpha=#AA>。,<alpha=#AA>빈 단축키 슬롯<alpha=#FF>,"{""id"":""emptyShortcut""}"
+translation/Translation_Other_Name.csv,translation,397,onReincarnationIsReleased,name,<i><b>Reincarnation has been released. You can do it in Ritual screen.</b></i>,<i><b>転生が解放されました。儀式タブで行えます。</b></i>,<i><b>转生已解锁，您可以在 “仪式 ”界面执行。</b></i>,<i><b>환생이 해제되었습니다. 의식 화면에서 진행할 수 있습니다.</b></i>,"{""id"":""onReincarnationIsReleased""}"
+translation/Translation_Resource_Name.csv,translation,16,movement,description,"""Your freedom to travel to different places.""
+""Movement"" is a resource required to unlock facilities in the Academic City. There are limited ways to acquire movement. Use movement wisely to unlock them.","「どこへ行くかはあなたの自由」
+“ムーブメント”とは、学園都市の施設を解放するために必要なリソースです。
+ムーブメントは獲得方法が限られています。ムーブメントをうまく使って、学園都市の施設を解放しましょう。
+","<i>""去哪里是你的自由""</i>
+""移动力""是解锁学园都市设施所需的资源。获取 ""移动力"" 的途径有限。请谨慎使用。","<i>""어디로 갈지는 당신의 자유""</i>
+'이동력'은 학술 도시의 시설을 해제하는 데 필요한 자원입니다. 이동력을 얻을 수 있는 방법은 한정되어 있습니다. 현명하게 사용하여 시설을 해제하세요.","{""id"":""movement""}"
+translation/Translation_Ruby_Item_Name.csv,translation,42,shortcutTemplate,description,"This template can save shortcut slots.
+<color=#FF4646>[NOTE]
+- This is not a shortcut slot.
+- The function to load a shortcut template is not a function to execute all registered shortcuts at once, but a function to load the saved shortcut slots into the current shortcut slots. </color>","ショートカットスロットを保存できるテンプレートです。
+<color=#FF4646>【注意】
+- ショートカットスロットではありません。
+- ショートカットテンプレートをロードする機能は、登録したショートカットを一斉に実行する機能ではなく、ショートカットスロットにロードする機能です。</color>","用于保存快捷键槽的模板。
+<color=#FF4646>[NOTE]
+- 这不是快捷键槽。
+- 读取快捷键模板并不会一次性执行所有已注册快捷键的内容，而是将模板中保存的快捷键内容覆盖到快捷键槽上。 </color>","단축키 슬롯을 저장할 수 있는 템플릿입니다.
+<color=#FF4646>[참고]
+- 단축키 슬롯 자체가 아닙니다.
+- 단축키 템플릿 불러오기 기능은 등록된 모든 단축키를 한 번에 실행하는 기능이 아니라, 저장된 단축키 슬롯을 현재 단축키 슬롯에 불러오는 기능입니다. </color>","{""id"":""shortcutTemplate""}"
+translation/Translation_Sentence_All.csv,translation,151,LastLoginOther_SaveAvailable,name,"Player Name: {0}
+Total Play Time: {1}
+Last Played: {2}
+<color=#FF4646>* Auto Save will be overwritten.</color>","プレイヤー名：{0}
+総プレイ時間：{1}
+最終プレイ：{2}
+<color=#FF4646>※オートセーブは上書きされます。</color>","上次登录：{0}
+{1}之前
+<color=#ff4646> *自动保存被覆盖。 </color>","플레이어 이름: {0}
+총 플레이 시간: {1}
+마지막 플레이: {2}
+<color=#FF4646>* 자동 저장 데이터가 덮어씌워집니다.</color>","{""id"":""LastLoginOther_SaveAvailable"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,153,NewGameConfirmationAfterSecond_Save,name,"Do you really want to start from the beginning?
+<color=#FF4646>* Auto Save will be overwritten.</color>","本当に最初から始めますか？
+<color=#FF4646>※オートセーブは上書きされます。</color>","你确定要重头开始吗？
+<color=#ff4646> *自动保存被覆盖。 </color>","정말 처음부터 시작하시겠습니까?
+<color=#FF4646>* 자동 저장 데이터가 덮어씌워집니다.</color>","{""id"":""NewGameConfirmationAfterSecond_Save"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,155,OtherLoadConfirmation_Save,name,"Do you want to load the game?
+<color=#FF4646>* Auto Save will be overwritten.</color>","ロードしますか？
+<color=#FF4646>※オートセーブは上書きされます。</color>","你确定要读取吗？
+<color=#ff4646> *自动保存被覆盖。 </color>","게임을 불러오시겠습니까?
+<color=#FF4646>* 자동 저장이 덮어씌워집니다.</color>","{""id"":""OtherLoadConfirmation_Save"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,156,LoadFromFilePopUp_Save,name,"Load from save file
+<color=#FF4646>* Auto Save will be overwritten.</color>","セーブファイルからロード
+<color=#FF4646>※オートセーブは上書きされます。</color>","从保存文件加载
+<color=#ff4646> *自动保存被覆盖。 </color>","세이브 파일에서 불러오기
+<color=#FF4646>* 자동 저장 데이터가 덮어씌워집니다.</color>","{""id"":""LoadFromFilePopUp_Save"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,157,LastLoginBackup_SaveInavailable,name,"Backups are a feature to prepare for situations where auto-saving fails, such as if the game crashes.
+If there are no issues, select “Click to Start” in the center of the screen to begin the game from the auto-save.
+Backups occur automatically every 10 minutes while the game is running.
+
+Player Name: {0}
+Total Play Time: {1}
+Last Played: {2}
+<color=#FF4646>* Auto Save will be overwritten.</color>","バックアップは、ゲームがクラッシュするなどしてオートセーブが機能しない場合に備えるための機能です。
+問題がなければ、画面中央の「Click to Start」を選択してオートセーブからゲームを開始してください。
+バックアップはゲーム起動中、10分ごとに自動的に行われます。
+
+プレイヤー名：{0}
+総プレイ時間：{1}
+最終プレイ：{2}
+<color=#FF4646>※オートセーブは上書きされます。</color>","备份是为游戏崩溃或自动保存失效时预备的功能。如果一切正常，请选择屏幕中央的 ""单击开始""，从自动保存开始游戏。游戏运行时，每 5 分钟将自动执行一次备份。
+
+备份日期：{0}
+{1}之前
+<color=#FF4646> *自动保存被覆盖。 </color>","백업은 게임 크래시 등 자동 저장이 실패하는 상황에 대비하기 위한 기능입니다.
+문제가 없다면 화면 중앙의 '클릭하여 시작'을 선택하여 자동 저장된 지점에서 게임을 시작하세요.
+백업은 게임 실행 중 10분마다 자동으로 이루어집니다.
+
+플레이어 이름: {0}
+총 플레이 시간: {1}
+마지막 플레이: {2}
+<color=#FF4646>* 자동 저장이 덮어씌워집니다.</color>","{""id"":""LastLoginBackup_SaveInavailable"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,158,LongestBackup,name,"Backups are a feature to prepare for situations where auto-saving fails, such as if the game crashes.
+If there are no issues, select “Click to Start” in the center of the screen to begin the game from the auto-save.
+Backups occur automatically every 10 minutes while the game is running.
+The longest backup will only update the backup if it has the longest total playtime.
+
+Player Name: {0}
+Total Play Time: {1}
+Last Played: {2}
+<color=#FF4646>* Auto Save will be overwritten.</color>","バックアップは、ゲームがクラッシュするなどしてオートセーブが機能しない場合に備えるための機能です。
+問題がなければ、画面中央の「Click to Start」を選択してオートセーブからゲームを開始してください。
+バックアップはゲーム起動中、10分ごとに自動的に行われます。
+最長のバックアップは、総プレイ時間が最長の場合のみバックアップを更新します。
+
+プレイヤー名：{0}
+総プレイ時間：{1}
+最終プレイ：{2}
+<color=#FF4646>※オートセーブは上書きされます。</color>","备份功能用于应对自动保存失败的情况，例如游戏崩溃时。
+若无异常，请点击屏幕中央的“点击开始”按钮，从自动保存点继续游戏。
+游戏运行期间每10分钟会自动执行一次备份。
+最长备份仅在满足以下条件时更新：该备份拥有最长的累计游戏时长。
+
+玩家名称：{0}
+总游戏时间：{1}
+上次游玩：{2}
+<color=#FF4646> *自动保存被覆盖。 </color>","백업은 게임 크래시 등 자동 저장이 실패하는 상황에 대비하기 위한 기능입니다.
+문제가 없다면 화면 중앙의 '클릭하여 시작'을 선택하여 자동 저장된 지점에서 게임을 시작하세요.
+백업은 게임 실행 중 10분마다 자동으로 이루어집니다.
+가장 긴 백업은 총 플레이 시간이 가장 긴 경우에만 갱신됩니다.
+
+플레이어 이름: {0}
+총 플레이 시간: {1}
+마지막 플레이: {2}
+<color=#FF4646>* 자동 저장이 덮어씌워집니다.</color>","{""id"":""LongestBackup"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,200,DarkMagicCircle_Announce1,name,<b><i>You touched the magic circle.</i></b>,魔法陣に触れてみた...。,你触摸了魔法阵...,<b><i>마법진을 건드렸습니다.</i></b>,"{""id"":""DarkMagicCircle_Announce1"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,201,DarkMagicCircle_Announce2,name,<b><i>Dark Ritual has been released.</i></b>,闇の儀式が解放された。,黑暗仪式已开放,<b><i>어둠의 의식이 해제되었습니다.</i></b>,"{""id"":""DarkMagicCircle_Announce2"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,208,MothersDen_Announce1,name,<b><i>Mothers Library is dusty and appears to have been abandoned for many years.</i></b>,<b><i>母の書斎は埃っぽく、何年もの間放置されていたであろうことが窺えた。</i></b>,<b> <i>母亲的书房满是尘土，可以看出已经荒置了很多年。 </i> </b>,"<b><i>어머니의 서재는 먼지가 쌓여 있으며, 오랫동안 방치되었던 것 같다.</i></b>","{""id"":""MothersDen_Announce1"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,209,MothersDen_Announce2,name,<b><i>You can now access Astral Worlds.</i></b>,<b><i>アストラル界にアクセスできるようになった。</i></b>,<b> <i>你现在可以访问精神世界了。 </i> </b>,<b><i>이제 아스트랄 세계에 접근할 수 있습니다.</i></b>,"{""id"":""MothersDen_Announce2"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,210,GoToTheTown_Announce1,name,<b><i>You got out of the house! Shaking your legs like a newborn deer!</i></b>,<b><i>緊張のあまり、生まれたての小鹿のように足を震わせながら家を出た。</i></b>,<b> <i>你离开了家。紧张得像一只新生小鹿，颤颤巍巍。 </i> </b>,<b><i>집 밖으로 나왔다! 태어난 지 얼마 안 된 아기 사슴처럼 다리가 후들거린다! </i></b>,"{""id"":""GoToTheTown_Announce1"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,211,GoToTheTown_Announce2,name,"<b><i>It's a small village, but you can see a church and a general store.</i></b>",<b><i>見渡すと、小さな村だが教会や雑貨屋が立ち並んでいる。</i></b>,<b> <i>放眼望去，虽是一个小镇，教堂和杂货店等房屋鳞次栉比。 </i> </b>,<b><i>작은 마을이지만 교회와 잡화점이 보인다.</i></b>,"{""id"":""GoToTheTown_Announce2"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,212,StudyInChurch_Announce1,name,<b><i>You can now use the facilities of the church.</i></b>,<b><i>教会の施設を利用できるようになった。</i></b>,<b> <i>你现在可以使用教堂设施。 </i> </b>,<b><i>이제 교회의 시설을 이용할 수 있습니다.</i></b>,"{""id"":""StudyInChurch_Announce1"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,213,StudyInChurch_Announce2,name,<b><i>Sacred Ritual has been released.</i></b>,<b><i>聖なる儀式が解放された。</i></b>,<b> <i>神圣仪式已开放。 </i> </b>,<b><i>신성 의식이 해제되었습니다.</i></b>,"{""id"":""StudyInChurch_Announce2"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,216,C1EventA3_You_AnnounceAB,name,"<b><i>After I couldn't defeat the Demon King, I heard someone's voice. When I listened to that voice, my vision turned white, and when I looked around, I was here.</i></b>",<b><i>魔王を倒しきれなかった後に、自分は誰かの声を聞いた。その声に身を任せると、視界が真っ白になり、気付くとここにいた。</i></b>,<b> <i>在我无法击败魔王后，我听到了某人的声音。当我聆听那个声音时，我的视野变成了一片纯白，当我能看清的时候，我就在这里了。 </i> </b>,"<b><i>마왕을 쓰러뜨리지 못한 후, 나는 누군가의 목소리를 들었다. 그 목소리에 귀를 기울이자 시야가 하얗게 변했고, 주위를 둘러보자 이곳에 와 있었다.</i></b>","{""id"":""C1EventA3_You_AnnounceAB"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,217,C1EventA3_You_AnnounceC,name,<b><i>There is a Holy Sword in this world. And the bearer is chosen by the god of destiny.</i></b>,<b><i>この世には聖剣が存在する。そして、その担い手が運命の神によって選ばれる。</i></b>,<b> <i>这个世上存在一把圣剑。命运之神会选出它的承载者。 </i> </b>,<b><i>이 세상에는 성검이 존재한다. 그리고 그 소유자는 운명의 신이 선택한다.</i></b>,"{""id"":""C1EventA3_You_AnnounceC"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,218,C1EventA3_You_AnnounceD,name,<b><i>I challenged the Demon King many times in pursuit of a better result. Maybe if I move more efficiently or if I make different choices.</i></b>,<b><i>何度も魔王へ挑み、違う結末を追い求めていた。色々な選択を試すには、より効率よく周回する必要があった。</i></b>,<b> <i>我不断向魔王发起挑战，追求着不同的结局。为了尝试更多的选择，有必要追求更高的效率。 </i> </b>,<b><i>더 나은 결과를 찾아 마왕에게 몇 번이고 도전했다. 더 효율적으로 움직이거나 다른 선택을 했다면 어땠을까.</i></b>,"{""id"":""C1EventA3_You_AnnounceD"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,219,C1EventA3_You_AnnounceE,name,<b><i>I was able to win a tournament in an academic city. It shows that no one is stronger than me in that city.</i></b>,<b><i>学園都市のトーナメントで優勝することができた。それは、あの都市で自分より強い者はいないということを示す。</i></b>,<b> <i>我在学院都市的武斗大会中获得了冠军。这个城市里没有人比我更强了。 </i> </b>,<b><i>학원 도시의 토너먼트에서 우승할 수 있었다. 그 도시에서 나보다 강한 자는 없다는 증거다.</i></b>,"{""id"":""C1EventA3_You_AnnounceE"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,220,C1EventA4_You_AnnounceAB,name,<b><i>...Such a memory remains. Was it all a dream? ...That should not be. What is engraved in the soul remains.</i></b>,<b><i>そんな記憶が残っている。全ては夢だったのだろうか？...そんなはずはない。魂に刻み込まれたものは残っている。</i></b>,<b> <i>留下了这样的记忆。这一切都是一场梦吗？ ...这不可能。刻在我灵魂深处的东西依然存在着。 </i> </b>,<b><i>...그런 기억이 남아 있다. 이 모든 게 꿈이었을까? ...그럴 리가 없다. 영혼에 새겨진 것은 사라지지 않는다.</i></b>,"{""id"":""C1EventA4_You_AnnounceAB"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,221,C1EventA4_You_AnnounceC,name,"<b><i>Having ""redoed"" many times I had located the Holy Sword. But what if its chosen bearer was someone else?<b><i>",<b><i>何度も”やり直し”ている自分は聖剣に辿り着いた。だがもし、神によって選ばれた聖剣の使い手が別にいたら？</i></b>,<b> <i>经历了无数次的重来，我终于到达了圣剑所在。但是，如果神把圣剑交予了别人，我该怎么办？ </i> </b>,"<b><i>수없이 ""다시하기""를 거친 끝에 성검의 위치를 찾아냈다. 하지만 그곳의 선택받은 소유자가 다른 사람이었다면 어땠을까?<b><i>","{""id"":""C1EventA4_You_AnnounceC"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,222,C1EventA4_You_AnnounceD,name,"<b><i>Suddenly, it came to me! If I ignore Norn and leave the village without her, I'll pass through the Forest much quicker.</i></b>",<b><i>ふと思いついた。ノルンを置いて村を出たら、最短で森を抜けることができるのでは？</i></b>,<b> <i>我突然想起来。如果我把诺恩留在村里，自己走，可以用最快的速度穿过森林吗？ </i> </b>,"<b><i>문득 깨달았다! 노른을 무시하고 그녀 없이 마을을 떠나면, 훨씬 더 빠르게 숲을 통과할 수 있을 것이다.</i></b>","{""id"":""C1EventA4_You_AnnounceD"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,223,C1EventA4_You_AnnounceE,name,<b><i>There should be nothing impossible for me. I have accumulated knowledge and experience. I should be ...more greedy.</i></b>,<b><i>そんな自分には不可能はないはずだ。蓄積された知識と、経験がある。もっと欲張っても良いはずだ。</i></b>,<b> <i>这对我来说不可能。我积累了足够的知识和经验。我应该…更加贪婪。 </i> </b>,<b><i>나에게 불가능한 것은 없다. 지식과 경험이 쌓여 있다. 나는 ...더 탐욕스러워져야 한다.</i></b>,"{""id"":""C1EventA4_You_AnnounceE"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,224,C1EventA5_You_AnnounceAB,name,<b><i>Be sure to save my mother. Your Willful Revenge is firmly engraved here.</i></b>,<b><i>必ず母を救ってみせる。反逆の意思は、しっかりとここに刻まれている。</i></b>,<b> <i>一定要拯救您的母亲。叛乱将在这里牢固地雕刻。 </i> </b>,<b><i>반드시 어머니를 구하자. 너의 확고한 복수심이 이곳에 깊이 새겨져 있다.</i></b>,"{""id"":""C1EventA5_You_AnnounceAB"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,225,C1EventA5_You_AnnounceC,name,"<b><i>Will, that have another ending? Such ... If there is a good future, I will aim for it.</i></b>",<b><i>そうしたらまた別の結末を迎えるのだろうか。そんな、...少しでもいい未来があるなら、それを目指してみようと思う。</i></b>,<b> <i>那么，它会达到另一个结局吗？这样的...如果有美好的未来，我将以目标为目标。 </i> </b>,"<b><i>의지여, 다른 결말이 존재할까? 그런... 더 나은 미래가 있다면, 그것을 향해 나아가겠어.</i></b>","{""id"":""C1EventA5_You_AnnounceC"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,226,C1EventA5_You_AnnounceD,name,"<b><i>Once again, I will set off on a journey, in the place of my father, to rescue my kidnapped mother from the Demon King...but this time without Norn.</i></b>",<b><i>母を奪われ、父に代わって母を取り戻す旅だ。この旅に、ノルンは必要ない。足手まといだ。</i></b>,<b> <i>又一次，踏上了代表父亲找回被魔王绑架的母亲的旅程。这一旅程不需要诺恩。有我就够了。 </i> </b>,"<b><i>아버지의 뒤를 이어, 마왕에게 납치된 어머니를 구하기 위해 다시 한번 여정을 떠난다... 하지만 이번에는 노른 없이.</i></b>","{""id"":""C1EventA5_You_AnnounceD"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,227,C1EventA5_You_AnnounceE,name,"<b><i>Norn, Iari, Fenia, and mother and ...father. I wanted to believe in a better ending. Will it happen if no one loses it.</i></b>",<b><i>ノルン、イアリ、フェニア、そして、母さんと、父さん。誰一人として欠けることなく進んだ先に、より良い結末があると信じてみようと思う。</i></b>,<b> <i> norn，Iri，Phenia和母亲和父亲。我会相信没有人失踪的更好的结局。 </i> </b>,"<b><i>노른, 이아리, 페니아, 그리고 어머니와... 아버지. 더 나은 결말을 믿고 싶었다. 아무도 잃지 않는다면 그게 가능해질까.</i></b>","{""id"":""C1EventA5_You_AnnounceE"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,228,Start_Announce,name,<b><i>Start training. And listen to your father.</i></b>,<b><i>トレーニングを始めよう。まずは、父の言うことを聞いてみよう。</i></b>,<b> <i>让我们开始培训。首先，让我们问我父亲怎么说。 </i> </b>,<b><i>훈련을 시작하자. 그리고 아버지의말에 귀를 기울여라.</i></b>,"{""id"":""Start_Announce"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,246,ThisHasEffectsAboutLockedContents,name,<color=#828282>(This has effects about locked contents.)</color>,<color=#828282>(これは解禁されていないコンテンツに関わる効果を持っています。)</color>,<color=#828282>（这里有与尚未开放内容相关的效果。）</color>,<color=#828282>(잠긴 콘텐츠와 관련된 효과가 있습니다.)</color>,"{""id"":""ThisHasEffectsAboutLockedContents"",""Notes"":""""}"
+translation/Translation_Tutorial_Name.csv,translation,5,introduction_instant,name,"Click (or tap) ""Get Motivated!"" in the ""Instant Action"" column to gain ""Destiny"" by using your ""Action"" points.","""Instant Action""の中にある""やる気を出す""をクリック(またはタップ)して""運命""を獲得しましょう。(""アクション""を消費します)",点击 <i>即时行动</i> 列表中的 <i>获得动力！</i>，消耗<i>行动</i>获得<i>命运</i>。,"<i>""즉시 행동""</i>란에서 <i>""동기 부여!""</i>를 클릭(또는 탭)하여 <i>""행동""</i> 점수를 소모하고 <i>""운명""</i>을 획득하세요.","{""id"":""introduction_instant""}"
+translation/Translation_Tutorial_Name.csv,translation,6,introduction_loop,name,"Click (or tap) ""Rest"" in the ""Loop Action"" column to continually restore action points. ""Rest"" will stay selected when you click ""Get Motivated!"" again.","""休憩""をして常にアクションを回復させましょう。""休憩""は""やる気を出す""を実行した後も継続します。",点击 <i>循环行动</i> 列表的 <i>休息</i> 以恢复行动点。当您单击 <i>获得动力！</i> 时，<i>休息</i>将维持被选中的状态。,"<i>""순환 행동""</i>란의 <i>""휴식""</i>을 클릭(또는 탭)하여 행동 점수를 지속해서 회복하세요. <i>""동기 부여!""</i>를 다시 클릭해도 <i>""휴식""</i>은 선택된 상태로 유지됩니다.","{""id"":""introduction_loop""}"
+translation/Translation_Tutorial_Name.csv,translation,7,introduction_instant2,name,"Great! Let's keep using ""Get Motivated"".","いいですね！このまま”やる気を出す""を続けましょう。",很好！让我们继续使用 <i>获得动力！</i>。,"좋습니다! 계속해서 <i>""동기 부여!""</i>를 사용해 봅시다.","{""id"":""introduction_instant2""}"
+translation/Translation_Tutorial_Name.csv,translation,8,introduction_upgrade,name,"Select ""Talk with Father"" in the ""Upgrade Action"" column.
+
+Upgrade Actions are the key to progressing through the story.","""Upgrade Action""の中にある""父と話す""を選択しましょう。
+Upgrade Actionがストーリーを進める鍵となります。","在 <i>升级行动</i> 列表选择 <i>与父亲交谈</i> 吧。
+
+升级行动是推进故事的关键。","<i>""업그레이드 행동""</i>란에서 <i>""아버지와 대화""</i>를 선택하세요.
+
+업그레이드 행동은 스토리를 진행하기 위한 열쇠입니다.","{""id"":""introduction_upgrade""}"
+translation/Translation_Tutorial_Name.csv,translation,9,introduction_next,name,"""Next Action"" is a kind of Upgrade Action that has a particularly large impact on the storyline.
+
+If you're stuck, check to see if there are any ""Upgrade Actions"" or ""Next Actions"" that have not been cleared.","""Next Action""は、特にストーリーに大きな影響を与えるアップグレードアクションです。
+迷ったらUpgrade/Next Actionの中にクリアしていないものがないか確認してみましょう。","<i>下一步行动</i> 是一类对故事影响特别大的升级行动。
+
+如果卡关了，请检查是否有未完成的 <i>升级行动</i> 或 <i>下一步行动</i>。","<i>""다음 행동""</i>은 스토리라인에 특히 큰 영향을 미치는 일종의 업그레이드 행동입니다.
+
+막히는 부분이 있다면 클리어하지 않은 <i>""업그레이드 행동""</i>이나 <i>""다음 행동""</i>이 있는지 확인해 보세요.","{""id"":""introduction_next""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,17,writingAboutDarkRitual,description,"""Perform that ritual whenever possible if you want to be strong. The feeling of weakness is only temporary.""
+In the cave where I found the dark magic circle, such words were left behind, as if they had been dug up by something.","""強くなりたければ、可能な限りこの儀式を執り行うべきだ。儀式の直後は弱くなったと感じるが、それは一時的なものだ。""
+闇の魔法陣を発見した洞窟には、硬い何かで懸命に刻まれたような、そんな言葉が残されていた。 ","<i>“想要变得更强的话，就尽可能地执行这个仪式吧。仪式后的虚弱只是暂时的。”</i>
+你在发现黑暗魔法阵的洞穴岩壁上找到了这段文字，好像是用什么坚硬的东西刻上去的。","<i>""강해지고 싶다면 가능한 한 이 의식을 거행하도록 해라. 의식 직후의 무력감은 일시적일 뿐이다.""</i>
+어둠의 마법진을 발견한 동굴 벽면에는 마치 무언가로 악착같이 파낸 듯한 글귀가 남아 있었다.","{""id"":""writingAboutDarkRitual"",""cost"":"""",""effect"":""Exp : 1K"","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,61,A1EventE3,description,"People are terrified of the demons attacking small villages and kidnapping. ""If you don't become a good child, the demons will come!"" Have your parents ever said that?",魔族の人攫いや、小さい村への攻撃に人々は恐怖しています。良い子にしないと魔族が来るぞ！と親に言われたことあるでしょう？,"人们惧怕魔族袭击村庄、绑架村民。<i>""你再不听话魔族就要来把你抓走了。"" </i>你父母这么吓唬过你吧？","사람들은 마족이 작은 마을을 습격해 사람들을 납치하는 것에 공포를 느낍니다. <i>""말 안 들으면 마족이 잡아간다!""</i> 부모님께 이런 말을 들어본 적이 있겠지요?","{""id"":""A1EventE3"",""cost"":""Gold : -120 (0 / 10)"",""effect"":""Destiny max : +5.0\nSacred Ritual : +10.0%"","""":"""",""Notes"":""""}"
