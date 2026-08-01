@@ -1,0 +1,30 @@
+{
+  "release": "pc-ko-20260801",
+  "name": "Steam PC 스킬 값 중앙정렬 패치 2026-08-01",
+  "source_release": "pc-ko-20260730",
+  "base_version": "Your Chronicle 2.7.13",
+  "patch_type": "incremental",
+  "install_target": "YourChronicle_Data/sharedassets1.assets",
+  "github_release_asset": {
+    "file": "your-chronicle-pc-ko-skill-center-20260801.assets",
+    "sha256": "f5c6ed9b66abc0745d577e4c22d090f3545507a6620c84b1d34fb2868018bf89"
+  },
+  "pc_template_skill_value_components": [
+    16253,
+    19358,
+    16254,
+    19359
+  ],
+  "mobile_template_components_not_targeted": [
+    16252,
+    19357,
+    16255,
+    19360
+  ],
+  "verified": {
+    "local_alignment_fields": true,
+    "steam_file_sha256_match": true,
+    "headers_unchanged": true,
+    "other_pc_assets_unchanged": true
+  }
+}

@@ -33,3 +33,7 @@ work/device-captures/
 work/translation/releases/yc-2.7.13-ko-v1.003-ko-universal/*.apk
 work/translation/releases/yc-2.7.13-ko-v1.004/your-chronicle-2.7.13-ko-overwrite-universal-signed.apk
 work/translation/releases/yc-2.7.13-ko-v1.004-ko-universal/*.apk
+
+# Build output from the small AssetsTools helper.
+work/tools/pc_scene_labels_assets_tools/bin/
+work/tools/pc_scene_labels_assets_tools/obj/
