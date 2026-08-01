@@ -1,0 +1,31 @@
+{
+  "release": "v1.004",
+  "game_version": "2.7.13",
+  "source_release": "work/translation/releases/yc-2.7.13-ko-v1.003",
+  "changes": [
+    "mobile translation review corrections applied to 8 workbook cells",
+    "PC translation and PC scene changes excluded",
+    "created a single-APK overwrite variant for GitHub distribution"
+  ],
+  "abi": "arm64-v8a",
+  "github_release_artifacts": {
+    "your-chronicle-2.7.13-ko-overwrite-universal-signed.apk": {
+      "package": "com.SamuraiGames.YourChronicle",
+      "sha256": "2c2ab7115de26ead5d4a5c2afdcb5fc5e39641bc1976cc82ae9b3e3787af72b3"
+    },
+    "your-chronicle-2.7.13-ko-universal-signed.apk": {
+      "package": "com.SamuraiGames.YourChronicle.ko",
+      "sha256": "42c4da630795f2e6c762f1fe8e291b205c336d0d15dfdeb6c2812cf4793df710"
+    }
+  },
+  "technical_split_pair": {
+    "your-chronicle-2.7.13-full-ko-signed.apk": "e40c1616dded285535c7eb7d9ed86a5d91c6105544b51c95a3f6592d41348807",
+    "split_config.arm64_v8a-ko-signed.apk": "a2c9ef4d0090ab29aff3c0f1880253243b0cb25ae88ce189314a51c0680573df"
+  },
+  "validation": {
+    "apksigner_v1_v2_v3": true,
+    "zipalign_4": true,
+    "package_and_abi_verified": true,
+    "translation_cells_verified_in_both_single_apk_variants": 8
+  }
+}

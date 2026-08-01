@@ -31,3 +31,5 @@ work/device-captures/
 
 # GitHub's 100 MB repository file limit; publish this universal APK as a release asset.
 work/translation/releases/yc-2.7.13-ko-v1.003-ko-universal/*.apk
+work/translation/releases/yc-2.7.13-ko-v1.004/your-chronicle-2.7.13-ko-overwrite-universal-signed.apk
+work/translation/releases/yc-2.7.13-ko-v1.004-ko-universal/*.apk
