@@ -76,7 +76,9 @@ def encode_text_asset(plain: str, key: bytes | None, name: str) -> str:
 
 
 def rewrite_csv(text: str, edits: list[dict[str, str]], source_file: str) -> tuple[str, int]:
-    table = list(csv.reader(text.splitlines()))
+    from io import StringIO
+
+    table = list(csv.reader(StringIO(text, newline="")))
     if not table:
         raise RuntimeError(f"empty TextAsset for {source_file}")
     headers = table[0]
@@ -104,8 +106,6 @@ def rewrite_csv(text: str, edits: list[dict[str, str]], source_file: str) -> tup
         override = SPECIAL_OVERRIDES.get((target_name(source_file), edit.get("key", ""), edit["field"]))
         table[row_index][target_index] = override if override is not None else value
         changed += 1
-
-    from io import StringIO
 
     output = StringIO()
     csv.writer(output, lineterminator="\n").writerows(table)
