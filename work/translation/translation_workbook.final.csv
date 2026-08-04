@@ -1328,9 +1328,9 @@ Tier10 效果 x10，消耗 x100.00（效率 1/10）
 이번 변경으로 불편을 드려 죄송하며, 너른 양해를 부탁드립니다.
 
 [ 숙명 정보 ]
-기존에는 '숙명 전환(루프 액션)'을 통해 운명 300,000을 숙명 1개로 변환했습니다.
-버전 2.5.6에서는 이 루프 액션이 삭제되었으며, 이제 운명이 상한을 초과할 경우 시스템이 자동으로 운명을 숙명으로 변환합니다.
-루프 액션 효과 같은 배율 보정이 적용되지 않는 점을 고려하여, 운명 70,000당 숙명 1이 생성되도록 변환율이 조정되었습니다.
+기존에는 '숙명 전환(반복 행동)'을 통해 운명 300,000을 숙명 1개로 변환했습니다.
+버전 2.5.6에서는 이 반복 행동이 삭제되었으며, 이제 운명이 상한을 초과할 경우 시스템이 자동으로 운명을 숙명으로 변환합니다.
+반복 행동 효과 같은 배율 보정이 적용되지 않는 점을 고려하여, 운명 70,000당 숙명 1이 생성되도록 변환율이 조정되었습니다.
 자동 변환은 '숙명 전환(업그레이드 액션)'을 완료한 이후부터 활성화됩니다.
 숙명 전환은 숙명을 사용하는 일부 액션이 등장할 때 함께 나타납니다.
 
@@ -1355,9 +1355,9 @@ Tier10 效果 x10，消耗 x100.00（效率 1/10）
 5. 능력치: +100% → +200%
 
 군청의 보주
-1. 즉시 액션, 루프 액션, 던전 효과: +2% → +5%
-2. 즉시 액션, 루프 액션, 던전 효과: +4% → +10%
-3. 즉시 액션, 루프 액션, 던전 효과: +6% → +15%
+1. 즉시 액션, 반복 행동, 던전 효과: +2% → +5%
+2. 즉시 액션, 반복 행동, 던전 효과: +4% → +10%
+3. 즉시 액션, 반복 행동, 던전 효과: +6% → +15%
 
 황금의 보주
 1. 능력치: +10% → +30%
@@ -3308,7 +3308,7 @@ other/YC_HelpSection.csv,other,40,sloth_action,Explanation,"Get rewarded for you
 
            나태는 게임 내의 행동, 던전 및 기타 콘텐츠를 미리 등록하고 자동화할 수 있는 기능입니다. 이를 통해 복잡한 행동 순서를 쉽게 수행할 수 있습니다.
 
-           나태에 액세스하면 [던전], [루프], [기타]의 3가지 서로 다른 대기열을 이용할 수 있습니다. 던전과 루프 행동은 각각 해당하는 대기열에만 할당할 수 있습니다. 모든 대기열은 선택적으로 템플릿 로드, 폭식, 탐욕, 즉시 행동 활성화, 업그레이드 및 다음 행동을 수용할 수 있습니다.
+           나태에 액세스하면 [던전], [루프], [기타]의 3가지 서로 다른 대기열을 이용할 수 있습니다. 던전과 반복 행동은 각각 해당하는 대기열에만 할당할 수 있습니다. 모든 대기열은 선택적으로 템플릿 로드, 폭식, 탐욕, 즉시 행동 활성화, 업그레이드 및 다음 행동을 수용할 수 있습니다.
 
            세 가지 대기열은 서로 독립적으로 작동할 수도 있고, 동시에 모두 작동할 수도 있습니다.
 
@@ -4751,7 +4751,7 @@ other/yc_version_list.csv,other,25,2.5.5,name,"- [ Modify ] Optimized Envy.
 - [ Fix ] 환생 시 대량의 해제 로그가 표시되지 않도록 수정 (이번 업데이트 시점에 이미 해제된 콘텐츠는 제외)
 - [ Fix ] 소환된 적이 전리품을 2배로 드롭하던 버그 수정
 - [ Fix ] 나태에서 일부 업그레이드 액션이 한 번에 실행되지 않던 문제 수정
-- [ Fix ] 조건을 만족하지 않는 루프 액션이 나태에서 실행되던 버그 수정
+- [ Fix ] 조건을 만족하지 않는 반복 행동이 나태에서 실행되던 버그 수정
 - [ Fix ] 완료되지 않은 업그레이드 액션이 나태에 등록되던 버그 수정
 - [ Fix ] 연금술 오프라인 보너스 동작 수정","{""version"":""2.5.5"",""date"":""2025-7-6""}"
 other/yc_version_list.csv,other,26,2.5.4,name,- [ Fix ] Bug that makes Auto Eat Slot unusable.,"- [ Fix ] オートイートスロットが使えなくなるバグの修正
@@ -5044,7 +5044,7 @@ other/yc_version_list.csv,other,60,2.2.1,name,"- [ Event ] Mimic Harvest Festiva
 - [ Fix ] 无法执行循环操作的错误。
 (乘数过高时调整速度）","- [ Event ] 미믹 수확제 (2023/12/11~2023/12/17)
 - [ Fix ] 도움말 섹션 및 통계 수정
-- [ Fix ] 루프 액션이 실행되지 않던 버그 수정
+- [ Fix ] 반복 행동이 실행되지 않던 버그 수정
 (배율이 너무 높을 경우 속도를 조절하세요)","{""version"":""2.2.1"",""date"":""2023-12-7""}"
 other/yc_version_list.csv,other,61,2.2.0,name,"- [ Add ] New Area
 - [ Add ] New Element
@@ -5067,7 +5067,7 @@ other/yc_version_list.csv,other,61,2.2.0,name,"- [ Add ] New Area
 - [ Add ] 중국어 버전 추가
 - [ Add ] 오프라인 보상에 자동 소환/레벨업 추가
 - [ Add ] 세이브 데이터 자동 백업 추가
-- [ Modify ] 루프 액션의 간격 배율 사양 변경
+- [ Modify ] 반복 행동의 간격 배율 사양 변경
 (간격에 배율이 적용되더라도 진행 효과/비용에 의해 증가/감소하는 자원량은 일정하게 유지됩니다.)","{""version"":""2.2.0"",""date"":""2023-12-4""}"
 other/yc_version_list.csv,other,62,2.1.12,name,"- [ Modify ] Information on dark rituals
 - [ Fix ] Bug when registering Sacred Ritual to Sloth.","- [ Modify ] 闇の儀式上の情報
@@ -5690,7 +5690,7 @@ other/yc_version_list.csv,other,100,1.7.2,name,"- [ Add ] Stats page in Statisti
 - [ Modify ] 일부 섹션의 스크롤 속도 변경
 - [ Balance ] 플레이어(You)에게 무기 속성 추가
 - [ Balance ] 특정 캐릭터에게 바람 속성 추가
-- [ Balance ] 마법사 일과에 새로운 루프 액션 효과 추가
+- [ Balance ] 마법사 일과에 새로운 반복 행동 효과 추가
 - [ Balance ] 영감 획득 계수에 따라 영감 드롭량 스케일링
 - [ Fix ] 일과 스탯 배율 수정
 - [ Fix ] 어둠의 의식 시간 배율 수정
@@ -5777,7 +5777,7 @@ other/yc_version_list.csv,other,103,1.6.5,name,"- Add Pin function(WIP). Right c
 - いくつかのバグの修正。
 (詳細はDiscordをご覧ください。)",,"- 고정(Pin) 기능 추가 (작업 중). 우클릭으로 콘텐츠를 고정할 수 있습니다.
 - 진행 중인 소대에서 현재 멤버를 제외하는 기능 추가.
-- 마지막 루프 액션 및 던전 저장.
+- 마지막 반복 행동 및 던전 저장.
 - 추가 효과 설명을 도움말 섹션으로 이동.
 - 툴팁에 추가 효과 이름 표시 옵션 추가.
 - 장비 자동 해제 기능(자동 장착 기능) 추가.
@@ -5893,7 +5893,7 @@ Edit : Reverted the feature and added upgrades for them.
 - AHA 수동 할당 기능 추가.
 - 비용 강조 표시 및 관련 옵션 추가.
 - 1인 던전 기능 변경.
-- 루프 액션 기능 변경.
+- 반복 행동 기능 변경.
 - 게임 성능 최적화.
 - 버그 및 오탈자 수정.","{""version"":""1.6.0"",""date"":""""}"
 other/yc_version_list.csv,other,109,1.5.2,name,"- Fixed some bugs.
@@ -7227,7 +7227,7 @@ translation/Translation_Dungeon_EnemyName.csv,translation,53,student3,descriptio
 translation/Translation_Dungeon_EnemyName.csv,translation,54,student4,name,Lofarr,ロヴァル,洛法尔,로발,"{""id"":""student4""}"
 translation/Translation_Dungeon_EnemyName.csv,translation,54,student4,description,"He is pretty capable, but not too invested in the tournament. He seems to know his limits.",かなりの実力者だが、勝利に執着はしないようだ。自分の実力を客観視できている。,实力超群却无胜负欲的战士。总能理性评估自身实力。,상당한 실력자이지만 대회에는 큰 집착이 없는 것 같습니다. 자신의 한계를 잘 알고 있는 듯합니다.,"{""id"":""student4""}"
 translation/Translation_Dungeon_EnemyName.csv,translation,55,student5,name,Fili,フィーリ,菲力,필리,"{""id"":""student5""}"
-translation/Translation_Dungeon_EnemyName.csv,translation,55,student5,description,"Energetic and proud, this witch has great ambitions. Watch out for her magic!",大きな野望を抱いている魔法使い。溌溂としていてプライドが高い。それは自惚れではない。彼女の魔法には注意が必要だ。,胸怀宏大野心的魔法师。 性格洒脱，自尊心强，但绝非自负。——注意她的魔法！,커다란 야망을 품은 쾌활하고 프라이드 높은 마녀. 그녀의 마법을 조심하라!,"{""id"":""student5""}"
+translation/Translation_Dungeon_EnemyName.csv,translation,55,student5,description,"Energetic and proud, this witch has great ambitions. Watch out for her magic!",大きな野望を抱いている魔法使い。溌溂としていてプライドが高い。それは自惚れではない。彼女の魔法には注意が必要だ。,胸怀宏大野心的魔法师。 性格洒脱，自尊心强，但绝非自负。——注意她的魔法！,커다란 야망을 품은 쾌활하고 자존심이 강한 마녀. 그녀의 마법을 조심하라!,"{""id"":""student5""}"
 translation/Translation_Dungeon_EnemyName.csv,translation,56,student6,name,Iari,イアリ,伊阿莉,이아리,"{""id"":""student6""}"
 translation/Translation_Dungeon_EnemyName.csv,translation,56,student6,description,The fiery sword prodigy. She only just entered school but was already appointed as the Knight Commander.,正義感に燃える赤髪の剣士。入学したてだが、すでに騎士団長に任命されている。,正义感爆燃的红发剑士。刚进入学校就被任命为骑士团长。,열정적인 검술 천재. 입학한 지 얼마 되지 않았지만 벌써 기사단장으로 임명되었다.,"{""id"":""student6""}"
 translation/Translation_Dungeon_EnemyName.csv,translation,57,student7,name,Ottar,オッタル,奥塔,오타르,"{""id"":""student7""}"
@@ -8537,7 +8537,7 @@ translation/Translation_Folder_Instant.csv,translation,19,mineral_max_plus,name,
 translation/Translation_Folder_Instant.csv,translation,19,mineral_max_plus,description,,,,,"{""id"":""mineral_max_plus""}"
 translation/Translation_Folder_Instant.csv,translation,20,material_max_plus,name,Material Max+,素材最大値+,素材  上限提升,소재 최대치+,"{""id"":""material_max_plus""}"
 translation/Translation_Folder_Instant.csv,translation,20,material_max_plus,description,,,,,"{""id"":""material_max_plus""}"
-translation/Translation_Folder_Instant.csv,translation,21,food_max_plus,name,Food Max+,食物最大値+,食物  上限提升,식품 최대치+,"{""id"":""food_max_plus""}"
+translation/Translation_Folder_Instant.csv,translation,21,food_max_plus,name,Food Max+,食物最大値+,食物  上限提升,식료품 최대치+,"{""id"":""food_max_plus""}"
 translation/Translation_Folder_Instant.csv,translation,21,food_max_plus,description,,,,,"{""id"":""food_max_plus""}"
 translation/Translation_Folder_Instant.csv,translation,22,cuisine_max_plus,name,Cuisine Max+,料理最大値+,料理  上限提升,요리 최대치+,"{""id"":""cuisine_max_plus""}"
 translation/Translation_Folder_Instant.csv,translation,22,cuisine_max_plus,description,,,,,"{""id"":""cuisine_max_plus""}"
@@ -8573,7 +8573,7 @@ translation/Translation_Folder_Resource.csv,translation,10,material,name,Materia
 translation/Translation_Folder_Resource.csv,translation,10,material,description,,,,,"{""id"":""material""}"
 translation/Translation_Folder_Resource.csv,translation,11,seed,name,Seeds,種,种子,씨앗,"{""id"":""seed""}"
 translation/Translation_Folder_Resource.csv,translation,11,seed,description,,,,,"{""id"":""seed""}"
-translation/Translation_Folder_Resource.csv,translation,12,food,name,Food,食物,食物,식량,"{""id"":""food""}"
+translation/Translation_Folder_Resource.csv,translation,12,food,name,Food,食物,食物,식료품,"{""id"":""food""}"
 translation/Translation_Folder_Resource.csv,translation,12,food,description,,,,,"{""id"":""food""}"
 translation/Translation_Folder_Resource.csv,translation,13,cuisine,name,Cuisine,料理,料理,요리,"{""id"":""cuisine""}"
 translation/Translation_Folder_Resource.csv,translation,13,cuisine,description,,,,,"{""id"":""cuisine""}"
@@ -9676,7 +9676,7 @@ translation/Translation_Option_OptionName.csv,translation,29,enableUIForSmallScr
 translation/Translation_Option_OptionName.csv,translation,29,enableUIForSmallScreen,description,For mobile.,for mobile,用于手机。,모바일 기기를 위한 설정입니다.,"{""id"":""enableUIForSmallScreen""}"
 translation/Translation_Option_OptionName.csv,translation,30,forceGuideToPride,name,Guided Pride,傲慢にガイド,傲慢指南,오만 안내,"{""id"":""forceGuideToPride""}"
 translation/Translation_Option_OptionName.csv,translation,30,forceGuideToPride,description,Uncheck this to play Pride without the guide. (The default value is on) You will not be able to complete chronicles that are different from the pride selection.,チェックを外すことで、ガイドなしで傲慢をプレイすることができます。しかし傲慢のプレイ中はほかのクロニクルをクリアできなくなるので注意してください。デフォルトはオンです。,"取消选中该复选框可让您在没有向导的情况下进行傲慢游戏。 但请注意，在玩 ""傲慢 ""时，您将无法完成其他编年史。 默认为打开。",체크를 해제하면 가이드 없이 오만 콘텐츠를 플레이할 수 있습니다. (기본값: 켜짐) 오만 선택과 다른 크로니클은 완료할 수 없게 됩니다.,"{""id"":""forceGuideToPride""}"
-translation/Translation_Option_OptionName.csv,translation,31,usePowerPlus,name,Use Powder+,パウダー+を使用,使用 粉末 +,파우더+ 사용,"{""id"":""usePowerPlus""}"
+translation/Translation_Option_OptionName.csv,translation,31,usePowerPlus,name,Use Powder+,パウダー+を使用,使用 粉末 +,가루+ 사용,"{""id"":""usePowerPlus""}"
 translation/Translation_Option_OptionName.csv,translation,31,usePowerPlus,description,,,,,"{""id"":""usePowerPlus""}"
 translation/Translation_Option_OptionName.csv,translation,32,useAllUsesEverything,name,Setting for Use All,全て使うの設定,使用全部的设置,'모두 사용' 설정,"{""id"":""useAllUsesEverything""}"
 translation/Translation_Option_OptionName.csv,translation,32,useAllUsesEverything,description,"If checked, the ""Use All"" instant action will run until the complete effect is maxed out.
@@ -10144,7 +10144,7 @@ translation/Translation_Other_Name.csv,translation,292,Chest_drop_chance,name,Ch
 translation/Translation_Other_Name.csv,translation,293,Seeds_amount,name,Seeds amount,種ドロップ量,种子掉落数量,씨앗 획득량,"{""id"":""Seeds_amount""}"
 translation/Translation_Other_Name.csv,translation,294,Seeds_chance,name,Seeds chance,種ドロップ率,种子掉落率,씨앗 드롭 확률,"{""id"":""Seeds_chance""}"
 translation/Translation_Other_Name.csv,translation,295,All_instant_action_effect,name,All instant action effect,全インスタントアクション効率,即时行动总效率,모든 즉시 행동 효과,"{""id"":""All_instant_action_effect""}"
-translation/Translation_Other_Name.csv,translation,296,All_loop_action_effect,name,All loop action effect,全ループアクション効率,循环行动总效率,모든 루프 행동 효과,"{""id"":""All_loop_action_effect""}"
+translation/Translation_Other_Name.csv,translation,296,All_loop_action_effect,name,All loop action effect,全ループアクション効率,循环行动总效率,모든 반복 행동 효과,"{""id"":""All_loop_action_effect""}"
 translation/Translation_Other_Name.csv,translation,297,All_dungeon_reward,name,All dungeon reward,全ダンジョン報酬,所有地下城奖励,모든 던전 보상,"{""id"":""All_dungeon_reward""}"
 translation/Translation_Other_Name.csv,translation,298,Dungeon_interval,name,Dungeon interval,ダンジョンインターバル,冒险间隔,던전 간격,"{""id"":""Dungeon_interval""}"
 translation/Translation_Other_Name.csv,translation,299,Dungeon_floor_interval,name,Dungeon floor interval,ダンジョン階層インターバル,冒险波次间隔,던전 층 간격,"{""id"":""Dungeon_floor_interval""}"
@@ -10157,7 +10157,7 @@ translation/Translation_Other_Name.csv,translation,305,EnvyStrategy2,name,Creati
 translation/Translation_Other_Name.csv,translation,306,EnvyStrategy3,name,Charisma,カリスマ,魅力,카리스마,"{""id"":""EnvyStrategy3""}"
 translation/Translation_Other_Name.csv,translation,307,activated_autoDevote,name,Auto devote (will),オートやる気使用,自动贡献意志,자동 헌신(의지),"{""id"":""activated_autoDevote""}"
 translation/Translation_Other_Name.csv,translation,308,enableIndependentLoopAction,name,Summon Doppelganger,ドッペルゲンガー召喚,召唤二重身,도플갱어 소환,"{""id"":""enableIndependentLoopAction""}"
-translation/Translation_Other_Name.csv,translation,309,enableLoopActionOfflineBonus,name,Enable offline bonus of loop action,ループアクションのオフラインボーナスを有効化,为循环操作启用离线奖励,루프 행동 오프라인 보너스 활성화,"{""id"":""enableLoopActionOfflineBonus""}"
+translation/Translation_Other_Name.csv,translation,309,enableLoopActionOfflineBonus,name,Enable offline bonus of loop action,ループアクションのオフラインボーナスを有効化,为循环操作启用离线奖励,반복 행동 오프라인 보너스 활성화,"{""id"":""enableLoopActionOfflineBonus""}"
 translation/Translation_Other_Name.csv,translation,310,Announce_section,name,Announcements,お知らせ,通知。,공지사항,"{""id"":""Announce_section""}"
 translation/Translation_Other_Name.csv,translation,311,Assign_automatically,name,Template from current,現在の習慣から作成,根据当前习惯创建,현재 설정에서 템플릿 생성,"{""id"":""Assign_automatically""}"
 translation/Translation_Other_Name.csv,translation,312,AutoPutInIntoCrystalConvetor,name,Auto put in into Crystal Converter,クリスタルコンバーターへの自動投入,自动输入水晶转换器,크리스탈 컨버터에 자동 투입,"{""id"":""AutoPutInIntoCrystalConvetor""}"
@@ -10200,7 +10200,7 @@ translation/Translation_Other_Name.csv,translation,344,Upgrade_UniqueEquipment,n
 translation/Translation_Other_Name.csv,translation,345,Delete_UniqueEquipment,name,Delete,削除,删除,삭제,"{""id"":""Delete_UniqueEquipment""}"
 translation/Translation_Other_Name.csv,translation,346,SecondaryEquipmentList,name,Secondary Equipment Generator :,第二装備生成：,第二代装备：,보조 장비 생성기 :,"{""id"":""SecondaryEquipmentList""}"
 translation/Translation_Other_Name.csv,translation,347,InputNameOrEffects,name,Input name or effects...,名前や効果を入力...,输入名称或效果...,이름 또는 효과 입력...,"{""id"":""InputNameOrEffects""}"
-translation/Translation_Other_Name.csv,translation,348,PowderInventory,name,Powder Inventory,所持パウダー一覧,持有粉末列表,파우더 인벤토리,"{""id"":""PowderInventory""}"
+translation/Translation_Other_Name.csv,translation,348,PowderInventory,name,Powder Inventory,所持パウダー一覧,持有粉末列表,가루 인벤토리,"{""id"":""PowderInventory""}"
 translation/Translation_Other_Name.csv,translation,349,Reserve_Hardmode,name,Reserve,予約,保留,예약,"{""id"":""Reserve_Hardmode""}"
 translation/Translation_Other_Name.csv,translation,350,Cancel,name,Cancel,キャンセル,取消,취소,"{""id"":""Cancel""}"
 translation/Translation_Other_Name.csv,translation,351,ToReincarnation,name,To Reincarnation,転生へ,转生,환생으로,"{""id"":""ToReincarnation""}"
@@ -10437,7 +10437,7 @@ Samurai Games","안녕하세요,
 즐겁게 플레이해 주세요!
 Samurai Games 드림","{""id"":""thankForMobile""}"
 translation/Translation_Permanent_Resource_Name.csv,translation,20,powderAmountUp,name,Powder+,パウダー+,粉末 +,가루+,"{""id"":""powderAmountUp""}"
-translation/Translation_Permanent_Resource_Name.csv,translation,20,powderAmountUp,description,Doubles the amount of powder you get when you delete your Secondary Equipment by consuming one of this items.  You can change whether or not to use this item from the Equipment List screen.,このアイテムを一つ消費することで、第二装備を削除した際に得られるパウダーの量を2倍にします。装備一覧画面からこのアイテムを使用するかどうかを変更することができます。,"消耗一件此物品后，删除次要装备时获得的粉末数量会翻倍。 您可以在 ""装备列表 ""界面更改是否使用该道具。",이 아이템을 1개 소모하여 보조 장비를 삭제할 때 획득하는 파우더 양을 2배로 늘립니다. 장비 목록 화면에서 이 아이템의 사용 여부를 변경할 수 있습니다.,"{""id"":""powderAmountUp""}"
+translation/Translation_Permanent_Resource_Name.csv,translation,20,powderAmountUp,description,Doubles the amount of powder you get when you delete your Secondary Equipment by consuming one of this items.  You can change whether or not to use this item from the Equipment List screen.,このアイテムを一つ消費することで、第二装備を削除した際に得られるパウダーの量を2倍にします。装備一覧画面からこのアイテムを使用するかどうかを変更することができます。,"消耗一件此物品后，删除次要装备时获得的粉末数量会翻倍。 您可以在 ""装备列表 ""界面更改是否使用该道具。",이 아이템을 1개 소모하여 보조 장비를 삭제할 때 획득하는 가루의 양을 2배로 늘립니다. 장비 목록 화면에서 이 아이템의 사용 여부를 변경할 수 있습니다.,"{""id"":""powderAmountUp""}"
 translation/Translation_Permanent_Resource_Name.csv,translation,21,rubyTicket_autoSummontSlot,name,Ruby ticket,ルビーチケット,红宝石兑换券,루비 티켓,"{""id"":""rubyTicket_autoSummontSlot""}"
 translation/Translation_Permanent_Resource_Name.csv,translation,21,rubyTicket_autoSummontSlot,description,"With version 2.0.0, the price of the ""Auto Summon Slot"" in Shop has been reduced from 10,000 to 2,000 rubies. This Ruby ticket is to credit you for the reduction in price. Thank you for playing Your Chronicle!","バージョン2.0.0より、ショップの""オートサモンスロット""の値段が10000ルビーから2000ルビーに引き下げられました。それに伴い、バージョン2.0.0以前にこのアイテムを購入された方に差額分のルビーチケットをお送りします。いつもYour Chronicleをプレイしていただきありがとうございます！","随着版本 2.0.0 的推出，商店中 ""自动召唤插槽 ""的价格从 10,000 红宝石降至 2,000 红宝石。这张红宝石票将作为您的降价奖励。感谢您玩《你的编年史》！","버전 2.0.0 업데이트에 따라 상점의 '자동 소환 슬롯' 가격이 10,000루비에서 2,000루비로 인하되었습니다. 본 루비 티켓은 가격 인하에 대한 차액 보상입니다. Your Chronicle을 플레이해 주셔서 감사합니다!","{""id"":""rubyTicket_autoSummontSlot""}"
 translation/Translation_Permanent_Resource_Name.csv,translation,22,rubyTicket_autoLevelUpSlot,name,Ruby ticket,ルビーチケット,红宝石兑换券,루비 티켓,"{""id"":""rubyTicket_autoLevelUpSlot""}"
@@ -11940,7 +11940,7 @@ Read item menu for detail.","Exp+ : +1
 ""Exp+""という、一定時間Expのドロップ量を増やす消費アイテムを1つ入手します。
 詳しくはアイテムタブの説明をご覧ください。","一小时内从魔物身上获得的经验值翻倍，可以更快地进行神圣仪式，经验值带来的终局奖励更多！
 
-详情请阅读道具菜单。","1시간 동안 마물에게서 얻는 경험치가 2배가 되어, 신성 의식을 더 빠르게 진행하고 경험치로 인한 런 종료 보너스를 증가시킵니다!
+详情请阅读道具菜单。","1시간 동안 마물에게서 얻는 경험치가 2배가 되어, 신성한 의식을 더 빠르게 진행하고 경험치로 인한 런 종료 보너스를 증가시킵니다!
 
 자세한 내용은 아이템 메뉴를 참조하세요.","{""id"":""expAmountUp""}"
 translation/Translation_Ruby_Item_Name.csv,translation,12,researchAmountUp,name,Research+,リサーチ+,研究 +,연구+,"{""id"":""researchAmountUp""}"
@@ -12132,9 +12132,9 @@ e.g.) If you are using 1 slot in the dungeon queue, 2 slots in the loop action q
 
 例) ダンジョンキューで1スロット、ループアクションキューで2スロット、その他キューで3スロット使っている場合、合計のキューは6つとして計算されます。","增加怠惰队列中可用的插槽数量。 使用的插槽数量是地下城、循环动作和其他队列的总和。
 
-例如：如果您在地下城队列中使用了一个插槽，在循环动作队列中使用了两个插槽，在其他队列中使用了三个插槽，那么队列总数将计算为六个。","나태 대기열에서 사용할 수 있는 슬롯 수를 늘립니다. 사용 중인 슬롯 수는 던전, 루프 액션, 기타 대기열의 합산으로 계산됩니다.
+例如：如果您在地下城队列中使用了一个插槽，在循环动作队列中使用了两个插槽，在其他队列中使用了三个插槽，那么队列总数将计算为六个。","나태 대기열에서 사용할 수 있는 슬롯 수를 늘립니다. 사용 중인 슬롯 수는 던전, 반복 행동, 기타 대기열의 합산으로 계산됩니다.
 
-예) 던전 대기열에서 1슬롯, 루프 액션 대기열에서 2슬롯, 기타 대기열에서 3슬롯을 사용 중인 경우, 총 대기열은 6으로 계산됩니다.","{""id"":""slothQueueSlot""}"
+예) 던전 대기열에서 1슬롯, 반복 행동 대기열에서 2슬롯, 기타 대기열에서 3슬롯을 사용 중인 경우, 총 대기열은 6으로 계산됩니다.","{""id"":""slothQueueSlot""}"
 translation/Translation_Ruby_Item_Name.csv,translation,42,shortcutTemplate,name,Shortcut Template,ショートカットテンプレート,快捷模板,단축키 템플릿,"{""id"":""shortcutTemplate""}"
 translation/Translation_Ruby_Item_Name.csv,translation,42,shortcutTemplate,description,"This template can save shortcut slots.
 [NOTE]
@@ -12277,6 +12277,7 @@ Press ""E"" to examine everything in this page.","強欲は闇の儀式に倍率
 어둠의 의식 후 비용은 초기화되지만 레벨은 유지됩니다.
 
 욕망 : {0} / {1}
+자동 사용 슬롯 : {2}
 
 '조사'를 눌러 레벨을 1 올립니다.
 Shift + 조사를 눌러 모두 조사합니다(모든 연구 소모).
@@ -12626,7 +12627,7 @@ translation/Translation_Sentence_All.csv,translation,180,CalculatingOfflineBonus
 translation/Translation_Sentence_All.csv,translation,181,YouWereOfflineFor,name,You were offline for {0}.,{0}の間オフラインでした。,你在{0}时间内离线。,{0} 동안 오프라인 상태였습니다.,"{""id"":""YouWereOfflineFor"",""Notes"":""""}"
 translation/Translation_Sentence_All.csv,translation,182,Tooltip_Setting,name,You turned hiding tooltip checkmark on in option.,オプションでポップアップを無効にする設定を有効にしました。,启用设置可以禁用使用选项的pop -ups。,옵션에서 툴팁 숨기기 설정이 켜져 있습니다.,"{""id"":""Tooltip_Setting"",""Notes"":""""}"
 translation/Translation_Sentence_All.csv,translation,183,Darkmode_Setting,name,You have to restart the game to apply the changing.,変更を反映するにはスタート画面に戻る必要があります。,为了让修改生效，你需要返回标题画面。,변경 사항을 적용하려면 게임을 재시작해야 합니다.,"{""id"":""Darkmode_Setting"",""Notes"":""""}"
-translation/Translation_Sentence_All.csv,translation,184,PowderPlus_Setting,name,You have changed the setting of Powder+.,パウダー+の設定を変更しました。,粉末+的设置已更改。,파우더+ 설정이 변경되었습니다.,"{""id"":""PowderPlus_Setting"",""Notes"":""""}"
+translation/Translation_Sentence_All.csv,translation,184,PowderPlus_Setting,name,You have changed the setting of Powder+.,パウダー+の設定を変更しました。,粉末+的设置已更改。,가루+ 설정이 변경되었습니다.,"{""id"":""PowderPlus_Setting"",""Notes"":""""}"
 translation/Translation_Sentence_All.csv,translation,185,AssignedAutomatedHabitManually,name,You assigned habits assigned by AHA manually.,怠惰AHAによって割り当てられた習慣を手動割り当てに変更しました。,自动分配习惯已更改为手动分配。,AHA가 할당한 습관을 수동 할당으로 변경했습니다.,"{""id"":""AssignedAutomatedHabitManually"",""Notes"":""""}"
 translation/Translation_Sentence_All.csv,translation,186,AssignedManualHabitAutomatically,name,You set AHA cells based on your current habits.,現在の習慣を、怠惰AHAのスロットに変換しました。,当前已分配的习惯点转化为AHA中的设置,현재 습관을 바탕으로 AHA 슬롯을 설정했습니다.,"{""id"":""AssignedManualHabitAutomatically"",""Notes"":""""}"
 translation/Translation_Sentence_All.csv,translation,187,YouOnlyDungeon,name,Only you can enter this dungeon.,このダンジョンは、あなたしか入れません。,本次冒险，只能由你单独前往。,이 던전에는 혼자서만 입장할 수 있습니다.,"{""id"":""YouOnlyDungeon"",""Notes"":""""}"
@@ -13481,7 +13482,7 @@ translation/Translation_Tutorial_Name.csv,translation,2,introduction_story1,name
 translation/Translation_Tutorial_Name.csv,translation,3,introduction_story2,name,Will anything ever change?,これから何かが変わるのだろうか？,未来会发生变化吗？,과연 무엇이든 바뀔 수 있을까요?,"{""id"":""introduction_story2""}"
 translation/Translation_Tutorial_Name.csv,translation,4,introduction_story3,name,Let's start off by talking to your father.,まずは父親に話を聞いてみよう。,让我们先和父亲谈谈。,먼저 아버지와 대화를 나눠봅시다.,"{""id"":""introduction_story3""}"
 translation/Translation_Tutorial_Name.csv,translation,5,introduction_instant,name,"Click (or tap) ""Get Motivated!"" in the ""Instant Action"" column to gain ""Destiny"" by using your ""Action"" points.","""Instant Action""の中にある""やる気を出す""をクリック(またはタップ)して""運命""を獲得しましょう。(""アクション""を消費します)",点击 即时行动 列表中的 获得动力！，消耗行动获得命运。,"<i>""즉시 행동""</i>란에서 <i>""동기 부여!""</i>를 클릭(또는 탭)하여 <i>""행동""</i> 점수를 소모하고 <i>""운명""</i>을 획득하세요.","{""id"":""introduction_instant""}"
-translation/Translation_Tutorial_Name.csv,translation,6,introduction_loop,name,"Click (or tap) ""Rest"" in the ""Loop Action"" column to continually restore action points. ""Rest"" will stay selected when you click ""Get Motivated!"" again.","""休憩""をして常にアクションを回復させましょう。""休憩""は""やる気を出す""を実行した後も継続します。",点击 循环行动 列表的 休息 以恢复行动点。当您单击 获得动力！ 时，休息将维持被选中的状态。,"<i>""순환 행동""</i>란의 <i>""휴식""</i>을 클릭(또는 탭)하여 행동 점수를 지속해서 회복하세요. <i>""동기 부여!""</i>를 다시 클릭해도 <i>""휴식""</i>은 선택된 상태로 유지됩니다.","{""id"":""introduction_loop""}"
+translation/Translation_Tutorial_Name.csv,translation,6,introduction_loop,name,"Click (or tap) ""Rest"" in the ""Loop Action"" column to continually restore action points. ""Rest"" will stay selected when you click ""Get Motivated!"" again.","""休憩""をして常にアクションを回復させましょう。""休憩""は""やる気を出す""を実行した後も継続します。",点击 循环行动 列表的 休息 以恢复行动点。当您单击 获得动力！ 时，休息将维持被选中的状态。,"<i>""반복 행동""</i>란의 <i>""휴식""</i>을 클릭(또는 탭)하여 행동 점수를 지속해서 회복하세요. <i>""동기 부여!""</i>를 다시 클릭해도 <i>""휴식""</i>은 선택된 상태로 유지됩니다.","{""id"":""introduction_loop""}"
 translation/Translation_Tutorial_Name.csv,translation,7,introduction_instant2,name,"Great! Let's keep using ""Get Motivated"".","いいですね！このまま”やる気を出す""を続けましょう。",很好！让我们继续使用 获得动力！。,"좋습니다! 계속해서 <i>""동기 부여!""</i>를 사용해 봅시다.","{""id"":""introduction_instant2""}"
 translation/Translation_Tutorial_Name.csv,translation,8,introduction_upgrade,name,"Select ""Talk with Father"" in the ""Upgrade Action"" column.
 
@@ -15715,9 +15716,9 @@ translation/Translation_Upgrade_Action_Name.csv,translation,1078,habit2_ar,descr
 translation/Translation_Upgrade_Action_Name.csv,translation,1079,statusAdd2_ar,name,Status+,ステータス+,属性 +,능력치+,"{""id"":""statusAdd2_ar"",""cost"":""Inspiration : -10 (0 / 100)"",""effect"":""Max Hp : +5.0\nPhysical Attack : +5.0\nPhysical Defense : +5.0\nMagical Attack : +5.0\nMagical Defense : +5.0"","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,1079,statusAdd2_ar,description,Gain more stats.,,获得更多基础属性,능력치를 더 얻습니다.,"{""id"":""statusAdd2_ar"",""cost"":""Inspiration : -10 (0 / 100)"",""effect"":""Max Hp : +5.0\nPhysical Attack : +5.0\nPhysical Defense : +5.0\nMagical Attack : +5.0\nMagical Defense : +5.0"","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,1080,enableIndependentLoopAction_ar,name,Summon Doppelganger,ドッペルゲンガー召喚,召唤二重身,도플갱어 소환,"{""id"":""enableIndependentLoopAction_ar"",""cost"":""Inspiration : -10 (0 / 100)"",""effect"":""Summon Doppelganger"","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,1080,enableIndependentLoopAction_ar,description,You will be able to perform a Loop Action while also in a dungeon.,ダンジョンに突入している間にも、ダンジョンから撤退せずにループアクションを実行することが可能になる。,允许二重身在进入地牢时执行循环动作，而无需退出地牢。,던전 탐험 중에도 반복 액션을 수행할 수 있게 됩니다.,"{""id"":""enableIndependentLoopAction_ar"",""cost"":""Inspiration : -10 (0 / 100)"",""effect"":""Summon Doppelganger"","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,1080,enableIndependentLoopAction_ar,description,You will be able to perform a Loop Action while also in a dungeon.,ダンジョンに突入している間にも、ダンジョンから撤退せずにループアクションを実行することが可能になる。,允许二重身在进入地牢时执行循环动作，而无需退出地牢。,던전 탐험 중에도 반복 행동을 수행할 수 있게 됩니다.,"{""id"":""enableIndependentLoopAction_ar"",""cost"":""Inspiration : -10 (0 / 100)"",""effect"":""Summon Doppelganger"","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,1081,enableLoopActionOfflineBonus,name,Upgrade Doppelganger,ドッペルゲンガー強化,二重身强化,도플갱어 강화,"{""id"":""enableLoopActionOfflineBonus"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,1081,enableLoopActionOfflineBonus,description,Doppelganger will perform a Loop Action even while offline.,ドッペルゲンガーがオフラインの間もループアクションをしてくれるようになる。,二重身在离线时也能执行循环动作。,도플갱어가 오프라인 상태에서도 반복 액션을 수행합니다.,"{""id"":""enableLoopActionOfflineBonus"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,1081,enableLoopActionOfflineBonus,description,Doppelganger will perform a Loop Action even while offline.,ドッペルゲンガーがオフラインの間もループアクションをしてくれるようになる。,二重身在离线时也能执行循环动作。,도플갱어가 오프라인 상태에서도 반복 행동을 수행합니다.,"{""id"":""enableLoopActionOfflineBonus"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,1082,infinityAlly1_ar,name,Awaken Blazing Aura,ブレイジングオーラ覚醒,烈焰光环觉醒,타오르는 오라 각성,"{""id"":""infinityAlly1_ar"",""cost"":""Inspiration : -50 (0 / 100)"",""effect"":""Summon Blazing Aura"","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,1082,infinityAlly1_ar,description,An aura that strengthens your body indefinitely with passive skills! (Additive increase to all stats) This is not a unit that can be added to the party or a quest squad.,オーラにより身体を強化する！パーティに編成できないがパッシブスキル（ステータスアップ）が常時発動する。レベルに上限がなく、無限に強化できる。,强化肉体力量的光环！ 无法加入队伍，但被动技能（属性强化）始终处于激活状态。 其等级没有上限，可以无限增强。,패시브 스킬로 신체를 무한히 강화하는 오라입니다! (모든 능력치 합산 증가) 파티나 퀘스트 소대에 편성할 수 있는 유닛이 아닙니다.,"{""id"":""infinityAlly1_ar"",""cost"":""Inspiration : -50 (0 / 100)"",""effect"":""Summon Blazing Aura"","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,1083,pray1_ar,name,Relic,聖遺物,圣遗物,성물,"{""id"":""pray1_ar"",""cost"":""Inspiration : -25 (0 / 100)"",""effect"":""Pray effect : +20.0%"","""":"""",""Notes"":""""}"
@@ -15774,7 +15775,7 @@ translation/Translation_Upgrade_Action_Name.csv,translation,1104,awakenGreed_sin
 translation/Translation_Upgrade_Action_Name.csv,translation,1104,awakenGreed_sin,description,You can use monster research for various bonuses.,モンスターの余剰リサーチを消費して、様々な獲得量を増やせるような気がする...！,你可以通过花费在魔物身上得到的剩余研究点，来增加各种收益！,마물 연구를 통해 다양한 보너스를 얻을 수 있습니다.,"{""id"":""awakenGreed_sin"",""cost"":""Sin : -1 (0 / 7)"",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,1105,instantEffi_sin,name,Instant+,インスタントアクション 効率+,即时行动效率  +,즉시 행동+,"{""id"":""instantEffi_sin"",""cost"":""Sin : -1 (0 / 7)"",""effect"":""All Instant action effect : +50.0%"","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,1105,instantEffi_sin,description,,,,,"{""id"":""instantEffi_sin"",""cost"":""Sin : -1 (0 / 7)"",""effect"":""All Instant action effect : +50.0%"","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,1106,loopEffi_sin,name,Loop+,ループアクション 効率+,循环行动效率  +,루프 행동+,"{""id"":""loopEffi_sin"",""cost"":""Sin : -1 (0 / 7)"",""effect"":""All Loop action effect : +50.0%"","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,1106,loopEffi_sin,name,Loop+,ループアクション 効率+,循环行动效率  +,반복 행동+,"{""id"":""loopEffi_sin"",""cost"":""Sin : -1 (0 / 7)"",""effect"":""All Loop action effect : +50.0%"","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,1106,loopEffi_sin,description,,,,,"{""id"":""loopEffi_sin"",""cost"":""Sin : -1 (0 / 7)"",""effect"":""All Loop action effect : +50.0%"","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,1107,dungeonRewardEffi_sin,name,Dungeon+,ダンジョン 報酬+,冒险奖励 +,던전 보상+,"{""id"":""dungeonRewardEffi_sin"",""cost"":""Sin : -1 (0 / 7)"",""effect"":""Dungeon reward : +50.0%"","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,1107,dungeonRewardEffi_sin,description,,,,,"{""id"":""dungeonRewardEffi_sin"",""cost"":""Sin : -1 (0 / 7)"",""effect"":""Dungeon reward : +50.0%"","""":"""",""Notes"":""""}"
@@ -16777,7 +16778,7 @@ translation/Translation_Upgrade_Action_Name.csv,translation,1596,C5NornEventA9,n
 translation/Translation_Upgrade_Action_Name.csv,translation,1596,C5NornEventA9,description,"Before you know it, the things that matter fall out of your hands.",いつの間にか、大切なものはその手から零れ落ちてるんだ。,"但不知不觉中, 重要的东西就从那人手中溜走了.",어느새 소중한 것들은 손에서 스르륵 빠져나간 뒤다.,"{""id"":""C5NornEventA9"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,1597,C5NornEventA10,name,Demon King 5/5,魔王,魔王 5/5,마왕 5/5,"{""id"":""C5NornEventA10"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,1597,C5NornEventA10,description,"Well then! I won't allow her death to be in vain, so I will survive.",ではな。その死を無駄にしないためにも、私は生き延びさせてもらおう。,"那好吧! 为了不让你白白牺牲, 我会继续活下去.","그럼! 그녀의 죽음이 헛되지 않도록, 난 기꺼이 살아남아 주마.","{""id"":""C5NornEventA10"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,1598,C5NornEventA11,name,Ran away,逃げ出した,他逃走了,도망치다,"{""id"":""C5NornEventA11"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,1598,C5NornEventA11,name,Ran away,逃げ出した,他逃走了,도망침,"{""id"":""C5NornEventA11"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,1598,C5NornEventA11,description,The Demon King ran away again.,魔王は再び逃げ出した。,魔王再次逃走了。,마왕이 다시 도망쳤다.,"{""id"":""C5NornEventA11"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,1599,C5NornEventA12,name,Missed the Demon King,魔王を逃した,魔王逃走了,마왕을 놓치다,"{""id"":""C5NornEventA12"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,1599,C5NornEventA12,description,But you couldn't leave Norn all alone.,しかし、ノルンを放ってはおけなかった。,但是你不能丢下诺恩不管。,하지만 노른을 홀로 내버려 둘 수는 없었다.,"{""id"":""C5NornEventA12"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
@@ -16811,7 +16812,7 @@ translation/Translation_Upgrade_Action_Name.csv,translation,1613,C5NornEventB9,n
 translation/Translation_Upgrade_Action_Name.csv,translation,1613,C5NornEventB9,description,"Do you see where this is going? In the end, it was humans that stole our lives and drove us out of the ""human"" lands.",分かるか？結局は私たちの行き場を奪い、大陸から追い出したのはそちら側なんだよ。,"明白吗? 到头来, 其实是你们夺走了我们的去处, 把我们赶出了大陆.",무슨 말인지 알겠나? 결국 우리의 갈 곳을 빼앗고 대륙에서 쫓아낸 건 너희들이야.,"{""id"":""C5NornEventB9"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,1614,C5NornEventB10,name,Demon King 6/6,魔王,魔王 6/6,마왕 6/6,"{""id"":""C5NornEventB10"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,1614,C5NornEventB10,description,"It's far too late to try to understand one another. All we want is a place where we can feel safe, far away from you.",別に今更分かり合うつもりなんてないさ。せめて、どこか遠くで我々が安心できる場所をくれよ。,"事到如今, 说什么相互理解已经太晚了. 至少, 在远方给我们一个能安心生活的地方吧.",새삼스럽게 서로를 이해할 생각 따윈 없다. 적어도 우리를 안심할 수 있는 어딘가 먼 곳으로 보내다오.,"{""id"":""C5NornEventB10"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,1615,C5NornEventB11,name,Ran away,逃げ出した,他逃走了,도주,"{""id"":""C5NornEventB11"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,1615,C5NornEventB11,name,Ran away,逃げ出した,他逃走了,도망침,"{""id"":""C5NornEventB11"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,1615,C5NornEventB11,description,The Demon King leapt out of the window.,魔王は窓から外へと飛び出した。,魔王从窗户跳了出去。,마왕이 창밖으로 뛰어내렸다.,"{""id"":""C5NornEventB11"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,1616,C5NornEventB12,name,Missed the Demon King,魔王を逃した,魔王逃走了,마왕을 놓치다,"{""id"":""C5NornEventB12"",""cost"":"""",""effect"":""Norn will leave your party."","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,1616,C5NornEventB12,description,"Out of respect for Norn's feelings and the Demon King's story, you didn't try to prevent his escape.",ノルンの気持ちを尊重し、魔王の話を聞いた今、魔王が逃げ出すことを止めることができなかった。,"尊重诺恩的意愿, 也听到了魔王的话, 我无法再阻止他逃跑.","노른의 마음을 존중하고 마왕의 이야기를 들은 지금, 마왕의 도주를 막을 수 없었다.","{""id"":""C5NornEventB12"",""cost"":"""",""effect"":""Norn will leave your party."","""":"""",""Notes"":""""}"
@@ -20530,30 +20531,30 @@ translation/Translation_Upgrade_Action_Name.csv,translation,3435,A14MayorWelcom,
 translation/Translation_Upgrade_Action_Name.csv,translation,3436,A14MayorWelcom,name,Talk with Mayor 3/6,町長と話す 3/6,与市长交谈 3/6,시장과 대화하기 3/6,"{""id"":""A14MayorWelcom"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3436,A14MayorWelcom,description,There's a reason for this... it's a tough situation.,とある理由がございまして……。いやはや世知辛いものです。,这是有原因的......情况很棘手。,"그, 다 피치 못할 사정이 있어서 말입니다……. 참으로 팍팍한 세상이지요.","{""id"":""A14MayorWelcom"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3437,A14MayorWelcom,name,Talk with Mayor 4/6,町長と話す 4/6,与市长交谈 4/6,시장과 대화하기 4/6,"{""id"":""A14MayorWelcom"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3437,A14MayorWelcom,description,"Let me explain the situation. This town has a huge food vault, but monsters have entered it.",状況を説明しましょう。この町には巨大な食料貯蔵庫があるのですが、そこに魔物が入り込んだのです。,我来解释一下情况。这个小镇有一个巨大的食物贮藏库，但是怪物跑了进去。,"상황을 설명해 드리겠습니다. 이 마을에는 커다란 식료품 저장고가 있는데, 그곳에 마물들이 기어들어 왔습니다.","{""id"":""A14MayorWelcom"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3437,A14MayorWelcom,description,"Let me explain the situation. This town has a huge food vault, but monsters have entered it.",状況を説明しましょう。この町には巨大な食料貯蔵庫があるのですが、そこに魔物が入り込んだのです。,我来解释一下情况。这个小镇有一个巨大的食物贮藏库，但是怪物跑了进去。,"상황을 설명해 드리겠습니다. 이 마을에는 커다란 식량 저장고가 있는데, 그곳에 마물들이 기어들어 왔습니다.","{""id"":""A14MayorWelcom"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3438,A14MayorWelcom,name,Talk with Mayor 5/6,町長と話す 5/6,与市长交谈 5/6,시장과 대화하기 5/6,"{""id"":""A14MayorWelcom"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3438,A14MayorWelcom,description,"The vault is divided into three sections: general, high-grade, and special, with the most valuable ingredients kept further inside.",貯蔵庫の中は3つの区画に分かれています。一般・高級・特級、と奥に行くほど貴重な食材が保管されているというわけです。,食物贮藏库分为普通、高级和特级三个部分。最珍贵的食材都放在更里面的地方。,"저장고는 일반, 고급, 특급의 세 구역으로 나뉘어 있으며, 안쪽으로 들어갈수록 더욱 값비싼 식재료가 보관되어 있습니다.","{""id"":""A14MayorWelcom"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3439,A14MayorWelcom,name,Talk with Mayor 6/6,町長と話す 6/6,与市长交谈 6/6,시장과 대화하기 6/6,"{""id"":""A14MayorWelcom"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3439,A14MayorWelcom,description,Please exterminate the monsters before they devour the ingredients inside.,中の食材を魔物が食べ尽くしてしまう前に、退治をお願いします。,请在怪物吃光库存的食材之前消灭它们。,마물들이 안에 있는 식재료를 모조리 먹어치우기 전에 토벌해 주십시오.,"{""id"":""A14MayorWelcom"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3440,A14GoFoodVault,name,Enter the Food Vault,食料貯蔵庫に入る,进入食物贮藏库,식료품 저장고로 들어가기,"{""id"":""A14GoFoodVault"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3440,A14GoFoodVault,name,Enter the Food Vault,食料貯蔵庫に入る,进入食物贮藏库,식량 저장고로 들어가기,"{""id"":""A14GoFoodVault"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3440,A14GoFoodVault,description,,,,,"{""id"":""A14GoFoodVault"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3441,A14VaultKeeper1,name,Food Vault Keeper 1/9,食料貯蔵庫の番人 1/9,食物贮藏库管理员 1/9,식료품 저장고 관리인 1/9,"{""id"":""A14VaultKeeper1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3441,A14VaultKeeper1,name,Food Vault Keeper 1/9,食料貯蔵庫の番人 1/9,食物贮藏库管理员 1/9,식량 저장고 관리인 1/9,"{""id"":""A14VaultKeeper1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3441,A14VaultKeeper1,description,I'm not the one to blame. I'm not at fault.,僕は悪くない。僕は悪くないぞ。,这不能怪我。我没有错。,난 잘못 없어. 내 잘못이 아니라고.,"{""id"":""A14VaultKeeper1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3442,A14VaultKeeper1,name,Food Vault Keeper 2/9,食料貯蔵庫の番人 2/9,食物贮藏库管理员 2/9,식료품 저장고 관리인 2/9,"{""id"":""A14VaultKeeper1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3442,A14VaultKeeper1,name,Food Vault Keeper 2/9,食料貯蔵庫の番人 2/9,食物贮藏库管理员 2/9,식량 저장고 관리인 2/9,"{""id"":""A14VaultKeeper1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3442,A14VaultKeeper1,description,"Sure, it's my job to guard the vault , but I don't have the ability to fight. Plus, I'm not on watch 24/7.",確かに貯蔵庫の番をするのが僕の仕事だ。でも僕に戦える力があるわけじゃない。それに24時間見張っている訳でもない。,当然，守卫食物贮藏库是我的职责，但我没有战斗能力。再说，我也不是全天候看守。,"물론 저장고를 지키는 게 내 일이긴 하지만, 그렇다고 싸울 능력이 있는 건 아니란 말이지. 게다가 24시간 내내 지키고 서 있는 것도 아니잖아.","{""id"":""A14VaultKeeper1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3443,A14VaultKeeper1,name,Food Vault Keeper 3/9,食料貯蔵庫の番人 3/9,食物贮藏库管理员 3/9,식료품 저장고 관리인 3/9,"{""id"":""A14VaultKeeper1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3443,A14VaultKeeper1,name,Food Vault Keeper 3/9,食料貯蔵庫の番人 3/9,食物贮藏库管理员 3/9,식량 저장고 관리인 3/9,"{""id"":""A14VaultKeeper1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3443,A14VaultKeeper1,description,It's not surprising that monsters entered while I wasn't around. Don't you think so?,僕のいない間に魔物が入り込んでしまうのも、しょうがないことだろう。そうは思わないかい？,怪物趁我不在的时候闯入，也是无可奈何的事。你不这么认为吗？,내가 자리를 비운 사이에 마물이 기어들어 온대도 어쩔 수 없는 노릇이지. 그렇게 생각하지 않아?,"{""id"":""A14VaultKeeper1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3444,A14VaultKeeper1,name,Food Vault Keeper 4/9,食料貯蔵庫の番人 4/9,食物贮藏库管理员 4/9,식료품 저장고 관리인 4/9,"{""id"":""A14VaultKeeper1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3444,A14VaultKeeper1,name,Food Vault Keeper 4/9,食料貯蔵庫の番人 4/9,食物贮藏库管理员 4/9,식량 저장고 관리인 4/9,"{""id"":""A14VaultKeeper1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3444,A14VaultKeeper1,description,All I can do now is peek inside and observe the monsters.,今の僕にできるのは、中をちょっと覗いて、魔物の様子を窺うことくらいさ。,我现在能做的就是偷偷观察里面的怪物。,지금 내가 할 수 있는 일이라고는 안을 살짝 훔쳐보며 마물들의 동향을 살피는 것뿐이야.,"{""id"":""A14VaultKeeper1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3445,A14VaultKeeper1,name,Food Vault Keeper 5/9,食料貯蔵庫の番人 5/9,食物贮藏库管理员 5/9,식료품 저장고 관리인 5/9,"{""id"":""A14VaultKeeper1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3445,A14VaultKeeper1,name,Food Vault Keeper 5/9,食料貯蔵庫の番人 5/9,食物贮藏库管理员 5/9,식량 저장고 관리인 5/9,"{""id"":""A14VaultKeeper1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3445,A14VaultKeeper1,description,"Outside the town, monsters like ""normal"" slimes and goblins roam around. It's probably the same in other towns.","町の外には、""普通の""スライムやゴブリンといった魔物がうろうろしているよね。それはほかの町でも同じ感じだろう。",在镇外，像“普通”史莱姆和哥布林这样的怪物四处游荡。其他城镇可能也是如此。,"마을 밖에는 ""흔해 빠진"" 슬라임이나 고블린 같은 마물들이 어슬렁거리잖아. 다른 마을도 아마 비슷하겠지.","{""id"":""A14VaultKeeper1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3446,A14VaultKeeper1,name,Food Vault Keeper 6/9,食料貯蔵庫の番人 6/9,食物贮藏库管理员 6/9,식료품 저장고 관리인 6/9,"{""id"":""A14VaultKeeper1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3446,A14VaultKeeper1,name,Food Vault Keeper 6/9,食料貯蔵庫の番人 6/9,食物贮藏库管理员 6/9,식량 저장고 관리인 6/9,"{""id"":""A14VaultKeeper1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3446,A14VaultKeeper1,description,"Those kinds of monsters must have entered the vault, but when I peeked inside, something worse seems to be happening.",そういった魔物が貯蔵庫に入り込んだはずなんだけど……中を覗いてみると、どうやらよくないことが起きているみたいだ。,这些怪物一定进入了贮藏库，但当我探头进去时，似乎发生了更糟糕的事情。,"그런 마물들이 저장고에 들어간 모양이지만, 안을 살짝 들여다보니 그보다 더 끔찍한 일이 벌어지고 있는 것 같아.","{""id"":""A14VaultKeeper1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3447,A14VaultKeeper1,name,Food Vault Keeper 7/9,食料貯蔵庫の番人 7/9,食物贮藏库管理员 7/9,식량 저장고 문지기 7/9,"{""id"":""A14VaultKeeper1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3447,A14VaultKeeper1,name,Food Vault Keeper 7/9,食料貯蔵庫の番人 7/9,食物贮藏库管理员 7/9,식량 저장고 관리인 7/9,"{""id"":""A14VaultKeeper1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3447,A14VaultKeeper1,description,The monsters... they're all so fat. They've been gorging themselves. It's like they're full of vitality.,魔物がね、みぃ～んな太ってるんだ。ぶくぶくと太りに太っていたよ。なんというか、生命力に満ち溢れているというのかな。,怪物们......一个个都好胖。它们简直胖得发福，该说它们好像充满了生命力吗。,"마물들이 말이야... 전부 엄청 뚱뚱해. 엄청나게 폭식해 대더니 말이지. 뭐랄까, 생명력이 넘쳐흐른다고 해야 할까.","{""id"":""A14VaultKeeper1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3448,A14VaultKeeper1,name,Food Vault Keeper 8/9,食料貯蔵庫の番人 8/9,食物贮藏库管理员 8/9,식량 저장고 문지기 8/9,"{""id"":""A14VaultKeeper1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3448,A14VaultKeeper1,name,Food Vault Keeper 8/9,食料貯蔵庫の番人 8/9,食物贮藏库管理员 8/9,식량 저장고 관리인 8/9,"{""id"":""A14VaultKeeper1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3448,A14VaultKeeper1,description,Getting hit by the thick arms of a fat goblin would definitely hurt more.,太くなったゴブリンの腕で殴られたら一層痛そうだ。,要是被一个大块头哥布林那粗胳膊打到一下，那肯定会很疼。,살이 찐 고블린의 두꺼운 팔에 얻어맞기라도 하면 훨씬 더 아플 거야.,"{""id"":""A14VaultKeeper1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3449,A14VaultKeeper1,name,Food Vault Keeper 9/9,食料貯蔵庫の番人 9/9,食物贮藏库管理员 9/9,식량 저장고 문지기 9/9,"{""id"":""A14VaultKeeper1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3449,A14VaultKeeper1,name,Food Vault Keeper 9/9,食料貯蔵庫の番人 9/9,食物贮藏库管理员 9/9,식량 저장고 관리인 9/9,"{""id"":""A14VaultKeeper1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3449,A14VaultKeeper1,description,"They're not going to leave a perfect feeding ground, so there's no choice but to exterminate them. Please, adventurer, I’m counting on you.",格好の餌場からわざわざ出ていくわけもないし、退治してもらう以外に道はないね。冒険者さん、頼んだよ。,它们不会离开这个完美的觅食地，所以除了消灭它们别无选择。拜托了，冒险者，全靠你了。,"이렇게 완벽한 먹잇감을 두고 알아서 나갈 리도 없으니, 소탕하는 수밖에 없어. 부탁이야, 모험가님. 자네만 믿겠네.","{""id"":""A14VaultKeeper1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3450,A14MayorAfterDungeon2,name,Talk with Mayor,町長と話す,与镇长交谈,시장과 대화하기,"{""id"":""A14MayorAfterDungeon2"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3450,A14MayorAfterDungeon2,description,Thank you for your hard work. The last section is the special-grade vault.,ご苦労さまです。残りは特級貯蔵区画ですね。,感谢您的辛勤工作。只剩下特级贮藏库了。,수고 많으십니다. 마지막 남은 구역은 특급 저장 구역이군요.,"{""id"":""A14MayorAfterDungeon2"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
@@ -20581,15 +20582,15 @@ translation/Translation_Upgrade_Action_Name.csv,translation,3461,A14MayorAfterDu
 translation/Translation_Upgrade_Action_Name.csv,translation,3461,A14MayorAfterDungeon2,description,"I’m terribly sorry, adventurer. As I mentioned, please wait before entering the vault again.",申し訳ない冒険者殿。今の話の通り、貯蔵庫の中に入ることは一旦待っておいてください。,非常抱歉，冒险者。正如我所说，请稍候再进入贮藏库。,"정말 송구합니다, 모험가님. 말씀드린 대로 당분간은 저장고에 다시 들어가는 걸 기다려 주십시오.","{""id"":""A14MayorAfterDungeon2"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3462,A14MayorAfterDungeon2,name,Talk with Mayor,町長と話す,与市长交谈,시장과 대화하기,"{""id"":""A14MayorAfterDungeon2"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3462,A14MayorAfterDungeon2,description,"For now, we have no choice but to convince her.",ひとまず、彼女を説得するしかないようです。,现在，我们别无选择，只能先说服她。,일단은 그녀를 설득하는 수밖에 없는 것 같습니다.,"{""id"":""A14MayorAfterDungeon2"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3463,A14VaultKeeper2,name,Food Vault Keeper 1/5,食料貯蔵庫の番人 1/5,食物贮藏库管理员 1/5,식량 저장고 문지기 1/5,"{""id"":""A14VaultKeeper2"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3463,A14VaultKeeper2,name,Food Vault Keeper 1/5,食料貯蔵庫の番人 1/5,食物贮藏库管理员 1/5,식량 저장고 관리인 1/5,"{""id"":""A14VaultKeeper2"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3463,A14VaultKeeper2,description,"Madam Phat is troublesome, isn’t she? It's impressive that she built the vault, but...",マダム・ファットにも困ったものだね。確かにこの貯蔵庫を建てたのは立派なことだけどさ。,法特夫人真麻烦，不是吗？她建造了这座贮藏库，令人印象深刻，但是......,마담 패트도 참 골칫거리란 말이지. 저장고를 지어준 건 대단한 일이지만 말이야...,"{""id"":""A14VaultKeeper2"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3464,A14VaultKeeper2,name,Food Vault Keeper 2/5,食料貯蔵庫の番人 2/5,食物贮藏库管理员 2/5,식량 저장고 문지기 2/5,"{""id"":""A14VaultKeeper2"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3464,A14VaultKeeper2,name,Food Vault Keeper 2/5,食料貯蔵庫の番人 2/5,食物贮藏库管理员 2/5,식량 저장고 관리인 2/5,"{""id"":""A14VaultKeeper2"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3464,A14VaultKeeper2,description,"By the way, I peeked inside again, and something crazy is happening in the special-grade section.",ところでさっきまた中を覗いたんだけど、特級区画の方じゃすごいことになってたよ。,对了，我又偷看了一下，在特级贮藏区发生了一件疯狂的事。,"그러고 보니 아까 안을 다시 들여다봤는데, 특급 구역 쪽에서 엄청난 일이 벌어지고 있더라고.","{""id"":""A14VaultKeeper2"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3465,A14VaultKeeper2,name,Food Vault Keeper 3/5,食料貯蔵庫の番人 3/5,食物贮藏库管理员 3/5,식량 저장고 문지기 3/5,"{""id"":""A14VaultKeeper2"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3465,A14VaultKeeper2,name,Food Vault Keeper 3/5,食料貯蔵庫の番人 3/5,食物贮藏库管理员 3/5,식량 저장고 관리인 3/5,"{""id"":""A14VaultKeeper2"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3465,A14VaultKeeper2,description,There was a really strong-looking monster sitting there. I wonder if eating so much food changes their body like that?,なんだかものすごく強そうな魔物が鎮座していたんだ。たらふく食べたっていうだけで、ああも身体が変化してしまうのかな？,那里坐着一个看起来非常强壮的怪物，我想知道是吃了这么多食物让它们的身体发生这样的变化的吗？,거기 엄청나게 강해 보이는 마물이 버티고 앉아 있었어. 음식을 너무 많이 먹으면 몸이 저렇게 변하기라도 하는 걸까?,"{""id"":""A14VaultKeeper2"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3466,A14VaultKeeper2,name,Food Vault Keeper 4/5,食料貯蔵庫の番人 4/5,食物贮藏库管理员 4/5,식량 저장고 문지기 4/5,"{""id"":""A14VaultKeeper2"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3466,A14VaultKeeper2,name,Food Vault Keeper 4/5,食料貯蔵庫の番人 4/5,食物贮藏库管理员 4/5,식량 저장고 관리인 4/5,"{""id"":""A14VaultKeeper2"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3466,A14VaultKeeper2,description,"I don’t know what kind of ingredients are stored in the special-grade section, but they must be nutritious for the monsters.",僕は特級区画にどんな食材が保管されているかなんて知らないけど、魔物にとっては栄養たっぷりのものだったりしてね。,我不知道特级贮藏区里存放的是什么食材，但这些食材对怪物来说一定很有营养。,"특급 구역에 대체 어떤 식재료가 보관되어 있는지는 모르겠지만, 마물들한테는 영양 만점인가 봐.","{""id"":""A14VaultKeeper2"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3467,A14VaultKeeper2,name,Food Vault Keeper 5/5,食料貯蔵庫の番人 5/5,食物贮藏库管理员 5/5,식량 저장고 문지기 5/5,"{""id"":""A14VaultKeeper2"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3467,A14VaultKeeper2,name,Food Vault Keeper 5/5,食料貯蔵庫の番人 5/5,食物贮藏库管理员 5/5,식량 저장고 관리인 5/5,"{""id"":""A14VaultKeeper2"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3467,A14VaultKeeper2,description,"We need to hurry, or things might get even worse.",急がないと、もっと大変なことになるかもしれない。,我们得抓紧时间，否则情况可能会更糟。,"서둘러야 해, 자칫하면 더 큰일이 벌어질지도 몰라.","{""id"":""A14VaultKeeper2"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3468,A14EnerEliteSection,name,Enter the Special Section,特級貯蔵区画に入る,进入特级贮藏区,특급 구역 진입,"{""id"":""A14EnerEliteSection"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3468,A14EnerEliteSection,description,I need Madam Phat's permission to enter here.,ここに入るには、マダム・ファットの許可を得る必要があるようだ。,我需要得到法特夫人的允许才能进入这里。,여기에 들어가려면 마담 패트의 허락을 받아야 하는 것 같다.,"{""id"":""A14EnerEliteSection"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
@@ -20674,7 +20675,7 @@ translation/Translation_Upgrade_Action_Name.csv,translation,3507,A14MadameAfterC
 translation/Translation_Upgrade_Action_Name.csv,translation,3508,A14MadameAfterCookingA,name,Madame Phat 7/13,マダム・ファットと話す 7/13,法特夫人 7/13,마담 팻 7/13,"{""id"":""A14MadameAfterCookingA"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3508,A14MadameAfterCookingA,description,I’m not saying it’s cruel to kill the monsters.,魔物を倒すのはかわいそうだとか、そんなことを言うつもりはないわ。,我不是说杀死魔物很残忍。,"마물을 쓰러뜨리는 게 잔인하다느니, 그런 말을 하려는 건 아니에요.","{""id"":""A14MadameAfterCookingA"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3509,A14MadameAfterCookingA,name,Madame Phat 8/13,マダム・ファットと話す 8/13,法特夫人 8/13,마담 팻 8/13,"{""id"":""A14MadameAfterCookingA"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3509,A14MadameAfterCookingA,description,But at least those monsters didn’t attack people once they entered the town. They sneaked into the empty food vault.,でも少なくともあの魔物達は、町に入ってもそのまま人を襲うようなことにはならなかった。無人の食料貯蔵庫に忍び込んだのよ。,但至少那些魔物进入小镇后，并没有攻击人类，它们偷偷溜进了空的食物贮藏库。,하지만 적어도 그 마물들은 마을에 들어와서도 무작정 사람을 공격하진 않았어요. 텅 빈 식량 창고에 숨어들었을 뿐이죠.,"{""id"":""A14MadameAfterCookingA"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3509,A14MadameAfterCookingA,description,But at least those monsters didn’t attack people once they entered the town. They sneaked into the empty food vault.,でも少なくともあの魔物達は、町に入ってもそのまま人を襲うようなことにはならなかった。無人の食料貯蔵庫に忍び込んだのよ。,但至少那些魔物进入小镇后，并没有攻击人类，它们偷偷溜进了空的食物贮藏库。,하지만 적어도 그 마물들은 마을에 들어와서도 무작정 사람을 공격하진 않았어요. 텅 빈 식량 저장고에 숨어들었을 뿐이죠.,"{""id"":""A14MadameAfterCookingA"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3510,A14MadameAfterCookingA,name,Madame Phat 9/13,マダム・ファットと話す 9/13,法特夫人 9/13,마담 팻 9/13,"{""id"":""A14MadameAfterCookingA"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3510,A14MadameAfterCookingA,description,"Maybe they instinctively knew they’d face retaliation if they attacked people, or maybe they just tried to avoid unnecessary conflict.",人を襲えば反撃にあうと本能でわかっていたのか、それとも本当に無駄な争いを避けようとしたのか。,也许它们本能地知道攻击人类会遭到报复，也许它们只是想避免不必要的冲突。,"사람을 공격하면 반격을 받는다는 걸 본능적으로 알았던 걸까요, 아니면 정말로 쓸데없는 싸움을 피하고 싶었던 걸까요.","{""id"":""A14MadameAfterCookingA"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3511,A14MadameAfterCookingA,name,Madame Phat 10/13,マダム・ファットと話す 10/13,法特夫人 10/13,마담 팻 10/13,"{""id"":""A14MadameAfterCookingA"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
@@ -20706,7 +20707,7 @@ translation/Translation_Upgrade_Action_Name.csv,translation,3523,A14MadameAfterC
 translation/Translation_Upgrade_Action_Name.csv,translation,3524,A14MadameAfterCookingB,name,Madame Phat 7/13,マダム・ファットと話す 7/13,法特夫人 7/13,마담 팻 7/13,"{""id"":""A14MadameAfterCookingB"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3524,A14MadameAfterCookingB,description,I’m not saying it’s cruel to kill the monsters.,魔物を倒すのはかわいそうだとか、そんなことを言うつもりはないわ。,我不是说杀死魔物很残忍。,"마물을 쓰러뜨리는 게 잔인하다거나, 그런 소릴 하려는 건 아니야.","{""id"":""A14MadameAfterCookingB"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3525,A14MadameAfterCookingB,name,Madame Phat 8/13,マダム・ファットと話す 8/13,法特夫人 8/13,마담 팻 8/13,"{""id"":""A14MadameAfterCookingB"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3525,A14MadameAfterCookingB,description,But at least those monsters didn’t attack people once they entered the town. They sneaked into the empty food vault.,でも少なくともあの魔物達は、町に入ってもそのまま人を襲うようなことにはならなかった。無人の食料貯蔵庫に忍び込んだのよ。,但至少那些魔物进入小镇后，并没有攻击人类，它们偷偷溜进了空的食物贮藏库。,하지만 적어도 그 마물들은 마을에 들어왔다고 해서 바로 사람을 습격하진 않았어. 사람이 없는 식량 창고에 숨어들었을 뿐이지.,"{""id"":""A14MadameAfterCookingB"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3525,A14MadameAfterCookingB,description,But at least those monsters didn’t attack people once they entered the town. They sneaked into the empty food vault.,でも少なくともあの魔物達は、町に入ってもそのまま人を襲うようなことにはならなかった。無人の食料貯蔵庫に忍び込んだのよ。,但至少那些魔物进入小镇后，并没有攻击人类，它们偷偷溜进了空的食物贮藏库。,하지만 적어도 그 마물들은 마을에 들어왔다고 해서 바로 사람을 습격하진 않았어. 사람이 없는 식량 저장고에 숨어들었을 뿐이지.,"{""id"":""A14MadameAfterCookingB"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3526,A14MadameAfterCookingB,name,Madame Phat 9/13,マダム・ファットと話す 9/13,法特夫人 9/13,마담 팻 9/13,"{""id"":""A14MadameAfterCookingB"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3526,A14MadameAfterCookingB,description,"Maybe they instinctively knew they’d face retaliation if they attacked people, or maybe they just tried to avoid unnecessary conflict.",人を襲えば反撃にあうと本能でわかっていたのか、それとも本当に無駄な争いを避けようとしたのか。,也许它们本能地知道攻击人类会遭到报复，也许它们只是想避免不必要的冲突。,"사람을 공격하면 반격을 받는다는 걸 본능적으로 알았던 걸까, 아니면 정말 쓸데없는 싸움을 피하고 싶었던 걸까.","{""id"":""A14MadameAfterCookingB"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3527,A14MadameAfterCookingB,name,Madame Phat 10/13,マダム・ファットと話す 10/13,法特夫人 10/13,마담 팻 10/13,"{""id"":""A14MadameAfterCookingB"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
@@ -20732,7 +20733,7 @@ translation/Translation_Upgrade_Action_Name.csv,translation,3536,A14Peddler,desc
 translation/Translation_Upgrade_Action_Name.csv,translation,3537,A14Peddler,name,Talk with Peddler 3/5,行商人と話す 3/5,与小贩交谈 3/5,행상인과 대화하기 3/5,"{""id"":""A14Peddler"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3537,A14Peddler,description,"Of course, it’s limited to high-quality goods. The chefs in this town are skilled and constantly honing their craft.",その分、質の良いものに限るがね。この町の料理人はみんな高い技術を持っているし、日々の研鑽も怠らないようだ。,当然，也仅限于高品质的商品。镇上的厨师们个个技艺精湛，不断磨练自己的手艺。,"물론, 그만큼 질 좋은 물건에 한해서지만. 이 마을의 요리사들은 다들 실력이 뛰어난 데다 매일 뼈를 깎는 노력을 하더라고.","{""id"":""A14Peddler"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3538,A14Peddler,name,Talk with Peddler 4/5,行商人と話す 4/5,与小贩交谈 4/5,행상인과 대화하기 4/5,"{""id"":""A14Peddler"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3538,A14Peddler,description,"But recently, it seems the food vault is unavailable, so we haven’t been able to sell much. I wish things would return to normal soon.",ただ、最近は食料貯蔵庫が使えないようだから、めっきり我々の出番はなくなったけどね。早くもとに戻ってほしいところだが。,但最近，食物贮藏库似乎进不去了，所以我们卖不出去多少东西，真希望一切能早日恢复正常。,하지만 최근에는 식량 창고를 쓸 수 없는 모양이라 우리가 나설 일이 싹 사라졌어. 하루빨리 예전으로 돌아갔으면 좋겠는데.,"{""id"":""A14Peddler"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3538,A14Peddler,description,"But recently, it seems the food vault is unavailable, so we haven’t been able to sell much. I wish things would return to normal soon.",ただ、最近は食料貯蔵庫が使えないようだから、めっきり我々の出番はなくなったけどね。早くもとに戻ってほしいところだが。,但最近，食物贮藏库似乎进不去了，所以我们卖不出去多少东西，真希望一切能早日恢复正常。,하지만 최근에는 식량 저장고를 쓸 수 없는 모양이라 우리가 나설 일이 싹 사라졌어. 하루빨리 예전으로 돌아갔으면 좋겠는데.,"{""id"":""A14Peddler"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3539,A14Peddler,name,Talk with Peddler 5/5,行商人と話す 5/5,与小贩交谈 5/5,행상인과 대화하기 5/5,"{""id"":""A14Peddler"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3539,A14Peddler,description,More monster trouble? What a nuisance.,しかし、ここでも魔物被害か。まったく迷惑な話だよ。,是魔物又增多了吗？真是麻烦啊。,그런데 또 마물 피해라니. 정말 귀찮은 소리군.,"{""id"":""A14Peddler"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3540,A14OverfedMan,name,A voice can be heard from inside,民家の中から声が聞こえる,屋内传出声音,집 안에서 목소리가 들려온다.,"{""id"":""A14OverfedMan"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
@@ -20807,13 +20808,13 @@ translation/Translation_Upgrade_Action_Name.csv,translation,3574,A14FoodDirector
 translation/Translation_Upgrade_Action_Name.csv,translation,3574,A14FoodDirector,description,"So, can I count on you?",それじゃあ頼んだよ。,所以，我能指望你吗？,"자, 그럼 부탁하네.","{""id"":""A14FoodDirector"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3575,A14FoodDirector_Royal,name,Food Director 1/3,フードディレクター 1/3,食品总监 1/3,미식 디렉터 1/3,"{""id"":""A14FoodDirector_Royal"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3575,A14FoodDirector_Royal,description,"The Gourmet Festival invites people from outside the town, primarily wealthy individuals.",あーそうそう、グルメフェスタでは町の外から来る人も招くんだ。有り体に言えば主に金持ちを、だな。,美食节邀请的都是镇外的人，主要是有钱人。,"미식 축제에는 마을 외부 사람들, 주로 부유한 이들이 초대됩니다.","{""id"":""A14FoodDirector_Royal"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3576,A14FoodDirector_Royal,name,Food Director 2/3,フードディレクター 2/3,食品总监 2/3,푸드 디렉터 2/3,"{""id"":""A14FoodDirector_Royal"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3576,A14FoodDirector_Royal,name,Food Director 2/3,フードディレクター 2/3,食品总监 2/3,미식 디렉터 2/3,"{""id"":""A14FoodDirector_Royal"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3576,A14FoodDirector_Royal,description,I want to create a luxurious atmosphere for them.,彼らのために高級感のあるもので演出を整えたいと思ってるんだ。,我想为他们准备一场，充满奢华氛围的演出。,그들을 위해 고급스러운 분위기로 연출을 꾸미고 싶거든요.,"{""id"":""A14FoodDirector_Royal"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3577,A14FoodDirector_Royal,name,Food Director 3/3,フードディレクター 3/3,食品总监 3/3,푸드 디렉터 3/3,"{""id"":""A14FoodDirector_Royal"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3577,A14FoodDirector_Royal,name,Food Director 3/3,フードディレクター 3/3,食品总监 3/3,미식 디렉터 3/3,"{""id"":""A14FoodDirector_Royal"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3577,A14FoodDirector_Royal,description,"I came up with a special menu, but I've been having trouble sourcing the ingredients. Can you help me out again?",それで特別なメニューを考えたんだが、なかなか材料が手に入らなくてね。ちょっとまた協力してくれないかい？,我想出了一份特别的菜单，但我在寻找食材上遇到了麻烦，你能再帮我一次吗？,"그래서 특별한 메뉴를 생각해 냈는데, 재료를 구하기가 어렵네요. 이번에도 좀 도와주시겠어요?","{""id"":""A14FoodDirector_Royal"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3578,A14FoodDirector_Royal,name,Royal Tasting Menu,ロイヤルテイスティングのメニュー,皇家品尝菜单,로열 시식 메뉴,"{""id"":""A14FoodDirector_Royal"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3578,A14FoodDirector_Royal,description,,,,,"{""id"":""A14FoodDirector_Royal"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3579,A14FoodDirector_Royal,name,Food Director,フードディレクター,食品总监,푸드 디렉터,"{""id"":""A14FoodDirector_Royal"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3579,A14FoodDirector_Royal,name,Food Director,フードディレクター,食品总监,미식 디렉터,"{""id"":""A14FoodDirector_Royal"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3579,A14FoodDirector_Royal,description,"Hmm, this should be fine. You've been a great help.",ふむ、これでいいだろう。助かったよ。,应该没问题了。你真是帮了我的大忙。,"음, 이 정도면 되겠군요. 큰 도움이 되었어요.","{""id"":""A14FoodDirector_Royal"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3580,A14HeadChef,name,Enter the Great Eatery,大食堂に入る,进入大餐厅,대식당 들어가기,"{""id"":""A14HeadChef"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3580,A14HeadChef,description,There are a lot of customers inside.,たくさんのお客が入っている。,里面有很多客人,안에는 손님들로 붐비고 있다.,"{""id"":""A14HeadChef"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
@@ -20851,9 +20852,9 @@ translation/Translation_Upgrade_Action_Name.csv,translation,3596,A14HeadChef_Aft
 translation/Translation_Upgrade_Action_Name.csv,translation,3596,A14HeadChef_AfterCooking,description,"Great job! Thanks to you, I’ve been able to come up with a new menu.",おお、よくやってくれた！おかげでこっちも新メニューを考えられたよ。,干得好！多亏了你，我才能想出新的菜单。,"오오, 잘해줬어! 덕분에 나도 신메뉴를 생각해 냈다고.","{""id"":""A14HeadChef_AfterCooking"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3597,A14HeadChef_AfterCooking,name,Talk with Head Chef 2/2,料理長と話す 2/2,与厨师长交谈 2/2,요리장과 대화하기 2/2,"{""id"":""A14HeadChef_AfterCooking"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3597,A14HeadChef_AfterCooking,description,"I’ll participate in the Gourmet Festival as promised. By the way, you’ve got some real skills. Would you consider working with us?",約束通りグルメフェスタには出よう。それにしても君はいい腕を持っているな。うちで働かないかい？,我会如约参加美食节的。顺便说一句，你还真有两下子。能考虑和我们合作吗？,"약속대로 미식 축제에는 나가겠어. 그런데 너 솜씨가 아주 좋던데, 우리 가게에서 일해 볼 생각 없나?","{""id"":""A14HeadChef_AfterCooking"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3598,A14FoodDirector_AfterCooking,name,Food Director 1/2,フードディレクター 1/2,食品总监 1/2,푸드 디렉터 1/2,"{""id"":""A14FoodDirector_AfterCooking"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3598,A14FoodDirector_AfterCooking,name,Food Director 1/2,フードディレクター 1/2,食品总监 1/2,미식 디렉터 1/2,"{""id"":""A14FoodDirector_AfterCooking"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3598,A14FoodDirector_AfterCooking,description,Looks like you’ve made an agreement with the head chef of the tavern.,大食堂の料理長と話をつけてくれたようだな。,看来你已经和大餐厅的厨师长达成协议了。,대식당 요리장과 원만히 해결을 본 모양이군.,"{""id"":""A14FoodDirector_AfterCooking"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3599,A14FoodDirector_AfterCooking,name,Food Director 2/2,フードディレクター 2/2,食品总监 2/2,푸드 디렉터 2/2,"{""id"":""A14FoodDirector_AfterCooking"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3599,A14FoodDirector_AfterCooking,name,Food Director 2/2,フードディレクター 2/2,食品总监 2/2,미식 디렉터 2/2,"{""id"":""A14FoodDirector_AfterCooking"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3599,A14FoodDirector_AfterCooking,description,"With this, we’re one step closer to making the Gourmet Festival a success.",これでグルメフェスタの成功にひとつ近づいたよ。,这样一来，我们离美食节的成功又近了一步。,이로써 미식 축제 성공에 한 걸음 더 다가갔어.,"{""id"":""A14FoodDirector_AfterCooking"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3600,A14Baker,name,Signboard,看板,指示牌,간판,"{""id"":""A14Baker"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3600,A14Baker,description,Hefty Loaf available here.,「重いパン」をお求めの方はこちら。,在这里可以买到厚实面包。,'묵직한 빵'을 원하시는 분은 이쪽으로.,"{""id"":""A14Baker"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
@@ -20880,18 +20881,18 @@ translation/Translation_Upgrade_Action_Name.csv,translation,3610,A14Baker,descri
 translation/Translation_Upgrade_Action_Name.csv,translation,3611,A14Baker,name,Talk with Baker 10/13,パン職人と話す 10/13,与面包师交谈 10/13,제빵사와 대화하기 10/13,"{""id"":""A14Baker"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3611,A14Baker,description,"I used to focus and imbue that accumulated power into the bread. But one day, no matter what I did, I just couldn’t do it anymore.",パン作りの際にその溜まったものを込めてやる、というイメージでやってきたのですが、それがある日突然、できなくなってしまいました。,在之前，我可以轻松地集中精力并把积累的魔力注入面包。但突然有一天，无论我怎么做，就是再也做不到了。,"예전에는 정신을 집중해서 그렇게 모인 힘을 빵에 불어넣곤 했죠. 그런데 어느 날부터인가, 무슨 짓을 해도 더 이상 그게 안 되는 거예요.","{""id"":""A14Baker"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3612,A14Baker,name,Talk with Baker 11/13,パン職人と話す 11/13,与面包师交谈 11/13,제빵사와 대화하기 11/13,"{""id"":""A14Baker"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3612,A14Baker,description,"This happened recently, around the time when the monsters got into the food vault. It was a big commotion, so I remember it clearly.",作れなくなったのは最近のことなんです。ちょうど食料貯蔵庫に魔物が入った日あたりからですね。騒動になったので覚えています。,这是最近发生的事，就在怪物们进入食物贮藏库的时候。当时发生了很大的骚动，所以我记得很清楚。,이 일은 최근에 일어났어요. 딱 식량 창고에 마물이 들어갔을 무렵부터요. 큰 소동이 벌어졌던 터라 확실히 기억해요.,"{""id"":""A14Baker"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3612,A14Baker,description,"This happened recently, around the time when the monsters got into the food vault. It was a big commotion, so I remember it clearly.",作れなくなったのは最近のことなんです。ちょうど食料貯蔵庫に魔物が入った日あたりからですね。騒動になったので覚えています。,这是最近发生的事，就在怪物们进入食物贮藏库的时候。当时发生了很大的骚动，所以我记得很清楚。,이 일은 최근에 일어났어요. 딱 식량 저장고에 마물이 들어갔을 무렵부터요. 큰 소동이 벌어졌던 터라 확실히 기억해요.,"{""id"":""A14Baker"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3613,A14Baker,name,Talk with Baker 12/13,パン職人と話す 12/13,与面包师交谈 12/13,제빵사와 대화하기 12/13,"{""id"":""A14Baker"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3613,A14Baker,description,"Maybe it’s due to the shock from the vault incident. I’ve been trying to get enough sleep, but the situation hasn’t changed.",貯蔵庫の件で、精神的にショックがあったのでしょうか。よく眠るようにしていますが、状況は変わりません。,也许是因为贮藏库事件给我的冲击太大了。我近来一直在努力保持充足的睡眠，但情况并没有好转。,창고 사건 때문에 정신적인 충격을 받은 걸까요. 잠을 푹 자려고 노력해 봤지만 상황은 전혀 나아지지 않았어요.,"{""id"":""A14Baker"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3614,A14Baker,name,Talk with Baker 13/13,パン職人と話す 13/13,与面包师交谈 13/13,제빵사와 대화하기 13/13,"{""id"":""A14Baker"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3614,A14Baker,description,"Unfortunately, I’m afraid the Gourmet Festival is off the table. At this rate, it looks like I might have to close the shop...",残念ですが、グルメフェスタの件は諦めてください。そもそも、このままだとこの店も閉めることになりそうですが……。,很遗憾，美食节恐怕是没戏了。照这样下去，我的店也可能要关门了......,안타깝지만 미식 페스티벌은 포기해야 할 것 같아요. 이대로라면 가게 문을 닫아야 할지도 모르겠네요…….,"{""id"":""A14Baker"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3615,A14FoodDirector_Baker,name,Food Director 1/4,フードディレクター 1/4,食品总监 1/4,푸드 디렉터 1/4,"{""id"":""A14FoodDirector_Baker"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3615,A14FoodDirector_Baker,name,Food Director 1/4,フードディレクター 1/4,食品总监 1/4,미식 디렉터 1/4,"{""id"":""A14FoodDirector_Baker"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3615,A14FoodDirector_Baker,description,Did the baker’s participation fall through?,やはりパン屋の参加はダメだったかい？,面包店还是没法参加吗？,빵집의 참가가 무산된 건가?,"{""id"":""A14FoodDirector_Baker"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3616,A14FoodDirector_Baker,name,Food Director 2/4,フードディレクター 2/4,食品总监 2/4,푸드 디렉터 2/4,"{""id"":""A14FoodDirector_Baker"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3616,A14FoodDirector_Baker,name,Food Director 2/4,フードディレクター 2/4,食品总监 2/4,미식 디렉터 2/4,"{""id"":""A14FoodDirector_Baker"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3616,A14FoodDirector_Baker,description,"This is bad... The baker has lost his confidence. Before thinking about the Gourmet Festival, it looks like this town might lose that bakery.",まいったな……。あの職人は自信を失っている。グルメフェスタ云々の前に、この町からあのパン屋がなくなりそうだな。,这下糟了... 面包师失去信心了。抛开美食节不说，这座小镇都可能要失去那家面包店了。,"이거 큰일인데…. 그 제빵사가 자신감을 완전히 잃었어. 미식 페스티벌 어쩌고 하기 전에, 이 마을에서 저 빵집이 사라지게 생겼다고.","{""id"":""A14FoodDirector_Baker"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3617,A14FoodDirector_Baker,name,Food Director 3/4,フードディレクター 3/4,食品总监 3/4,푸드 디렉터 3/4,"{""id"":""A14FoodDirector_Baker"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3617,A14FoodDirector_Baker,name,Food Director 3/4,フードディレクター 3/4,食品总监 3/4,미식 디렉터 3/4,"{""id"":""A14FoodDirector_Baker"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3617,A14FoodDirector_Baker,description,"That would be a huge loss for this town. I don’t know all the details, but I’ve heard “Hefty Loaf” involves magic.",それはこの町にとって非常に損失だ。俺には詳しくはわからないが、「重いパン」は魔法が関係しているらしいな。,这对小镇来说将是巨大的损失。我不知道所有的细节，但我听说“厚实面包”是用魔法做的。,그렇게 된다면 이 마을로서도 엄청난 손실이야. 자세히는 모르겠지만 '묵직한 덩어리 빵'에는 마력이 관련되어 있다고 하더군.,"{""id"":""A14FoodDirector_Baker"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3618,A14FoodDirector_Baker,name,Food Director 4/4,フードディレクター 4/4,食品总监 4/4,푸드 디렉터 4/4,"{""id"":""A14FoodDirector_Baker"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3618,A14FoodDirector_Baker,name,Food Director 4/4,フードディレクター 4/4,食品总监 4/4,미식 디렉터 4/4,"{""id"":""A14FoodDirector_Baker"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3618,A14FoodDirector_Baker,description,Do you know anyone who might know more about it?,君の知り合いに、それについて詳しい人はいないかい？,你认识可能了解的人吗？,혹시 그 일에 대해 잘 알 만한 사람을 알고 있나?,"{""id"":""A14FoodDirector_Baker"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3619,A14EvilWitch1,name,"""Evil"" Witch ",邪悪な(?)魔女,邪恶（？）女巫,"""사악한(?)"" 마녀","{""id"":""A14EvilWitch1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3619,A14EvilWitch1,description,"Oh, what’s up, my cute apprentice?",おやおや、かわいい弟子が何の用だい？,哦，怎么了，我可爱的徒弟？,"어라라, 귀여운 제자가 무슨 일이지?","{""id"":""A14EvilWitch1"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
@@ -20955,9 +20956,9 @@ translation/Translation_Upgrade_Action_Name.csv,translation,3648,A14_MakeHeftyLo
 translation/Translation_Upgrade_Action_Name.csv,translation,3648,A14_MakeHeftyLoaf,description,,,,,"{""id"":""A14_MakeHeftyLoaf"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3649,A14BakerFinishHeftyLoaf,name,Talk with Baker 1/2,パン職人と話す,与面包师交谈,제빵사와 대화하기,"{""id"":""A14BakerFinishHeftyLoaf"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3649,A14BakerFinishHeftyLoaf,description,Thank you! Now I can participate in the Gourmet Festival.,ありがとうございます。これでグルメフェスタに参加することができます。,谢谢你！现在我可以参加美食节了。,감사합니다! 이제 미식 축제에 참가할 수 있게 되었어요.,"{""id"":""A14BakerFinishHeftyLoaf"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3650,A14FoodDirector_AfterBaker,name,Food Director,フードディレクター,食品总监,푸드 디렉터,"{""id"":""A14FoodDirector_AfterBaker"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3650,A14FoodDirector_AfterBaker,name,Food Director,フードディレクター,食品总监,미식 디렉터,"{""id"":""A14FoodDirector_AfterBaker"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3650,A14FoodDirector_AfterBaker,description,"You solved the bakery issue, huh? That was a huge help.",パン屋の件を解決してくれたみたいだな。助かったよ。,你解决了面包店的问题，是吧？真是帮了大忙。,빵집 문제를 해결해 줬다면서? 큰 도움이 되었어.,"{""id"":""A14FoodDirector_AfterBaker"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
-translation/Translation_Upgrade_Action_Name.csv,translation,3651,A14FoodDirector_FinishPrepare,name,Food Director,フードディレクター,食品总监,푸드 디렉터,"{""id"":""A14FoodDirector_FinishPrepare"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
+translation/Translation_Upgrade_Action_Name.csv,translation,3651,A14FoodDirector_FinishPrepare,name,Food Director,フードディレクター,食品总监,미식 디렉터,"{""id"":""A14FoodDirector_FinishPrepare"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3651,A14FoodDirector_FinishPrepare,description,"Thanks to you, the Gourmet Festival is going to be amazing. I really appreciate it.",よし、君のおかげで最高のグルメフェスタになりそうだ。本当にありがとう。,多亏了你，美食节一定会很棒的。真的非常感谢。,너 덕분에 최고의 미식 축제가 될 것 같아. 정말 고마워.,"{""id"":""A14FoodDirector_FinishPrepare"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3652,A14MagicCookingBook,name,Read the Memoir on Magical Cooking,魔法料理についての手記を読む,阅读关于魔法料理的手记,마법 요리 수기 읽기,"{""id"":""A14MagicCookingBook"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"
 translation/Translation_Upgrade_Action_Name.csv,translation,3652,A14MagicCookingBook,description,,,,,"{""id"":""A14MagicCookingBook"",""cost"":"""",""effect"":"""","""":"""",""Notes"":""""}"

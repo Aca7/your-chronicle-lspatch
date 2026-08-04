@@ -35,6 +35,19 @@ RULES: list[tuple[str, list[str], str, str]] = [
     (r"\bMadame Phat\b", ["마담 패트", "마담 팻", "팻 부인"], "마담 팻", "Madame Phat"),
     (r"\bFili\b", ["피리", "필리"], "필리", "Fili"),
     (r"\bOttar\b", ["오탈", "오타르"], "오타르", "Ottar"),
+    (r"^Food$", ["식량"], "식료품", "Food resource category"),
+    (r"^Food Max\+$", ["식품 최대치+"], "식료품 최대치+", "Food Max+"),
+    (r"^Food Director(?: \d+/\d+)?$", ["푸드 디렉터"], "미식 디렉터", "Food Director"),
+    (r"\bFood Vault\b", ["식료품 저장고", "식량 저장소", "식량 창고"], "식량 저장고", "Food Vault facility"),
+    (r"^Enter the Food Vault$", ["식료품 저장고로 들어가기"], "식량 저장고로 들어가기", "Enter the Food Vault"),
+    (r"^Food Vault Keeper \d+/\d+$", ["식료품 저장고 관리인", "식량 저장고 문지기"], "식량 저장고 관리인", "Food Vault Keeper"),
+    (r"^Use Powder\+$", ["파우더+ 사용"], "가루+ 사용", "Use Powder+"),
+    (r"^Powder Inventory$", ["파우더 인벤토리"], "가루 인벤토리", "Powder Inventory"),
+    (r"\bSacred Ritual\b", ["신성 의식"], "신성한 의식", "Sacred Ritual"),
+    (r"\bLoop Actions?\b", ["루프 행동", "루프 액션", "순환 행동", "반복 액션"], "반복 행동", "Loop Action"),
+    (r"^Loop\+$", ["루프 행동+", "루프 액션+"], "반복 행동+", "Loop+"),
+    (r"^Ran away$", ["도망치다", "도주"], "도망침", "Ran away"),
+    (r"^You have changed the setting of Powder\+\.$", ["파우더+ 설정이 변경되었습니다."], "가루+ 설정이 변경되었습니다.", "Powder+ setting"),
 ]
 
 EXACT_FIXES = [
@@ -43,6 +56,11 @@ EXACT_FIXES = [
     (("translation/Translation_Upgrade_Action_Name.csv", "4273", "A15_OttarBattleInsteadOfTournament1", "name"), "오타와", "오타르와", "Ottar 이름 오탈자"),
     (("translation/Translation_Upgrade_Action_Name.csv", "4274", "A15_OttarBattleInsteadOfTournament2", "name"), "오타와", "오타르와", "Ottar 이름 오탈자"),
     (("translation/Translation_Upgrade_Action_Name.csv", "4274", "A15_OttarBattleInsteadOfTournament2", "description"), "뇌추의 오타,", "뇌추의 오타르,", "Ottar 이름 오탈자"),
+    (("translation/Translation_Permanent_Resource_Name.csv", "20", "powderAmountUp", "description"), "획득하는 파우더 양을", "획득하는 가루의 양을", "Powder 용어 통일"),
+    (("translation/Translation_Ruby_Item_Name.csv", "11", "expAmountUp", "description"), "신성 의식", "신성한 의식", "Sacred Ritual 용어 통일"),
+    (("translation/Translation_Dungeon_EnemyName.csv", "55", "student5", "description"), "프라이드 높은", "자존심이 강한", "proud 표현 자연화"),
+    (("translation/Translation_Other_Name.csv", "296", "All_loop_action_effect", "name"), "모든 루프 행동 효과", "모든 반복 행동 효과", "Loop Action 용어 통일"),
+    (("translation/Translation_Sentence_All.csv", "4", "GreedPopup", "name"), "욕망 : {0} / {1}\n\n'조사'", "욕망 : {0} / {1}\n자동 사용 슬롯 : {2}\n\n'조사'", "GreedPopup 슬롯 placeholder 복원"),
 ]
 
 TEXT_FIXES = [
@@ -184,6 +202,18 @@ def main() -> None:
 
     glossary = read_csv(GLOSSARY)
     canonical = {
+        "Food": "식료품",
+        "Food Max+": "식료품 최대치+",
+        "Food Director": "미식 디렉터",
+        "Food Vault": "식량 저장고",
+        "Enter the Food Vault": "식량 저장고로 들어가기",
+        "Food Vault Keeper": "식량 저장고 관리인",
+        "Use Powder+": "가루+ 사용",
+        "Powder Inventory": "가루 인벤토리",
+        "Sacred Ritual": "신성한 의식",
+        "Loop Action": "반복 행동",
+        "Loop+": "반복 행동+",
+        "Ran away": "도망침",
         "Fire Drake": "화염 드레이크",
         "Spearman": "창술사",
         "Swift Spearman": "신속의 창술사",
