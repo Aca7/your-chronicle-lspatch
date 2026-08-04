@@ -11,7 +11,7 @@
 3. 원본 `YourChronicle_Data` 파일을 백업합니다.
 4. ZIP을 게임 실행 파일이 있는 폴더에 그대로 풉니다.
 
-ZIP에는 다음 5개 파일이 들어 있습니다.
+ZIP에는 다음 8개 파일이 들어 있습니다. `.resS` 사이드카 파일도 반드시 함께 덮어써야 합니다.
 
 ```text
 YourChronicle_Data/resources.assets
@@ -19,6 +19,9 @@ YourChronicle_Data/sharedassets0.assets
 YourChronicle_Data/sharedassets1.assets
 YourChronicle_Data/level0
 YourChronicle_Data/level1
+YourChronicle_Data/resources.assets.resS
+YourChronicle_Data/sharedassets0.assets.resS
+YourChronicle_Data/sharedassets1.assets.resS
 ```
 
 ## 수정 내용

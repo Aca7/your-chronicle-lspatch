@@ -180,13 +180,15 @@ var labels = scene switch
         [636] = ("Back", "뒤로"),
     },
     "manifest" => new Dictionary<long, (string Old, string New)>(),
+    "raw-manifest" => new Dictionary<long, (string Old, string New)>(),
     "rect-manifest" => new Dictionary<long, (string Old, string New)>(),
     "int-manifest" => new Dictionary<long, (string Old, string New)>(),
-    _ => throw new ArgumentException("scene must be level0, level1, sharedassets0, sharedassets1, manifest, rect-manifest, or int-manifest"),
+    _ => throw new ArgumentException("scene must be level0, level1, sharedassets0, sharedassets1, manifest, raw-manifest, rect-manifest, or int-manifest"),
 };
 
 var rectPositions = new Dictionary<long, (float Old, float New)>();
 var intFields = new Dictionary<long, (int Offset, int Old, int New)>();
+var rawFields = new Dictionary<long, byte[]>();
 
 if (args.Length == 4)
 {
@@ -221,8 +223,20 @@ if (args.Length == 4)
             intFields.Add(pathId, (offset, oldValue, newValue));
         }
     }
+    else if (scene == "raw-manifest")
+    {
+        foreach (var line in File.ReadLines(args[3]))
+        {
+            if (string.IsNullOrWhiteSpace(line))
+                continue;
+            var fields = line.Split('\t');
+            if (fields.Length != 2)
+                throw new InvalidDataException($"invalid raw manifest line: {line}");
+            rawFields.Add(long.Parse(fields[0], CultureInfo.InvariantCulture), Convert.FromBase64String(fields[1]));
+        }
+    }
     else if (scene != "manifest")
-        throw new ArgumentException("a manifest is only valid with scene=manifest, scene=rect-manifest, or scene=int-manifest");
+        throw new ArgumentException("a manifest is only valid with scene=manifest, scene=raw-manifest, scene=rect-manifest, or scene=int-manifest");
     else
     {
         foreach (var line in File.ReadLines(args[3]))
@@ -244,7 +258,19 @@ var manager = new AssetsManager();
 var instance = manager.LoadAssetsFile(input, false);
 var file = instance.file;
 var changed = 0;
-if (scene == "int-manifest")
+if (scene == "raw-manifest")
+{
+    foreach (var info in file.AssetInfos)
+    {
+        if (!rawFields.TryGetValue(info.PathId, out var raw))
+            continue;
+
+        info.SetNewData(raw);
+        Console.WriteLine($"path={info.PathId} raw bytes={raw.Length}");
+        changed++;
+    }
+}
+else if (scene == "int-manifest")
 {
     foreach (var info in file.GetAssetsOfType(114))
     {

@@ -7,12 +7,13 @@
   "github_release_assets": {
     "full_archive": {
       "file": "your-chronicle-pc-ko-full-20260801.zip",
-      "size": 4465706,
-      "sha256": "910ce32f6b495b746cecfe0a1dc392acdb6f73cd70761eb0934639c96729c9a4"
+      "size": 20664288,
+      "sha256": "311a7c22641d02882ff46f94be56ea2cc51a5d9d63e8d782dd6b3d38ef35ace8"
     },
     "incremental_asset": {
       "file": "your-chronicle-pc-ko-skill-center-20260801.assets",
-      "sha256": "f5c6ed9b66abc0745d577e4c22d090f3545507a6620c84b1d34fb2868018bf89"
+      "size": 3376024,
+      "sha256": "4a7ae3d675c9596f74f3b6572af06301017533f0871089ae94fd02c1c2a8d363"
     }
   },
   "pc_template_skill_value_components": [
@@ -32,5 +33,15 @@
     "steam_file_sha256_match": true,
     "headers_unchanged": true,
     "other_pc_assets_unchanged": true
-  }
+  },
+  "required_files": [
+    "YourChronicle_Data/resources.assets",
+    "YourChronicle_Data/resources.assets.resS",
+    "YourChronicle_Data/sharedassets0.assets",
+    "YourChronicle_Data/sharedassets0.assets.resS",
+    "YourChronicle_Data/sharedassets1.assets",
+    "YourChronicle_Data/sharedassets1.assets.resS",
+    "YourChronicle_Data/level0",
+    "YourChronicle_Data/level1"
+  ]
 }

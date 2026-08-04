@@ -7,7 +7,7 @@
 1. 게임을 종료합니다.
 2. Steam 라이브러리에서 `Your Chronicle`을 우클릭하고 **관리 → 로컬 파일 보기**를 엽니다.
 3. 압축파일을 게임 설치 폴더에 그대로 풉니다.
-4. 다음 5개 파일이 교체되었는지 확인합니다.
+4. 다음 8개 파일이 교체되었는지 확인합니다. `.resS` 사이드카 파일을 빼면 모드가 정상 적용되지 않을 수 있습니다.
 
    ```text
    YourChronicle_Data/resources.assets
@@ -15,6 +15,9 @@
    YourChronicle_Data/sharedassets1.assets
    YourChronicle_Data/level0
    YourChronicle_Data/level1
+   YourChronicle_Data/resources.assets.resS
+   YourChronicle_Data/sharedassets0.assets.resS
+   YourChronicle_Data/sharedassets1.assets.resS
    ```
 
 압축파일에는 위 경로 구조가 포함되어 있으므로, 게임 실행 파일이 있는 폴더를 압축 해제 위치로 선택하면 됩니다.
@@ -27,6 +30,6 @@
 
 - Git 저장소: 패치 코드와 작업 문서
 - GitHub Release 첨부파일: `your-chronicle-pc-ko-full-20260730.zip`
-- ZIP 내용: `YourChronicle_Data` 아래의 PC 한패 파일 5개와 이 안내문
+- ZIP 내용: `YourChronicle_Data` 아래의 PC 한패 파일 8개와 이 안내문
 
 원본 게임 파일, APK, 서명 키, 임시 빌드 산출물은 배포파일에 포함하지 않습니다.
