@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Split the corrected translation workbook into context-rich review batches."""
+"""Split the final translation workbook into context-rich review batches."""
 
 from __future__ import annotations
 
@@ -10,7 +10,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_WORKBOOK = ROOT / "work/translation/translation_workbook.apply-ko.corrected.csv"
+DEFAULT_WORKBOOK = ROOT / "work/translation/translation_workbook.final.csv"
 DEFAULT_CONTEXT = ROOT / "work/translation/translation_context_bible.md"
 DEFAULT_OUTPUT = ROOT / "work/translation/review-batches"
 DEFAULT_MANIFEST = ROOT / "work/translation/translation_review_manifest.csv"

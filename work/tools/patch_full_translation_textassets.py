@@ -14,12 +14,18 @@ import UnityPy
 
 TOOLS = Path(__file__).resolve().parent
 WORKSPACE = TOOLS.parents[1]
-INPUT_ROOT = WORKSPACE / "work/game-text-extracted-final"
-DATA_ROOT = WORKSPACE / "work/your-chronicle-apk/base-extracted/assets/bin/Data"
+INPUT_ROOT = Path(os.environ.get(
+    "YC_TRANSLATION_INPUT_ROOT",
+    str(WORKSPACE / "work/game-text-extracted-final"),
+))
+DATA_ROOT = Path(os.environ.get(
+    "YC_DATA_ROOT",
+    str(WORKSPACE / "work/your-chronicle-apk/base-extracted/assets/bin/Data"),
+))
 MANIFEST = INPUT_ROOT / "manifest.csv"
 DRAFT = Path(os.environ.get(
     "YC_TRANSLATION_DRAFT",
-    str(WORKSPACE / "work/translation/translation_workbook.apply-ko.csv"),
+    str(WORKSPACE / "work/translation/translation_workbook.final.csv"),
 ))
 OUTPUT_ROOT = Path(os.environ.get(
     "YC_FULL_TEXTASSETS_OUTPUT_ROOT",

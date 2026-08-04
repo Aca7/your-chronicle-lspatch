@@ -15,7 +15,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_WORKBOOK = ROOT / "work/translation/translation_workbook.apply-ko.corrected.csv"
+DEFAULT_WORKBOOK = ROOT / "work/translation/translation_workbook.final.csv"
 DEFAULT_OUTPUT = ROOT / "work/translation/pure_typo_candidates.csv"
 KOREAN_TOKEN_RE = re.compile(r"[가-힣]{2,}")
 MIXED_TOKEN_RE = re.compile(r"[가-힣]+[A-Za-z一-鿿ぁ-ゟァ-ヿ]+|[A-Za-z一-鿿ぁ-ゟァ-ヿ]+[가-힣]+")

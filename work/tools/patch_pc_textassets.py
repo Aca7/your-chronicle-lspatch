@@ -19,9 +19,9 @@ import UnityPy
 
 TOOLS = Path(__file__).resolve().parent
 WORKSPACE = TOOLS.parents[1]
-# Use the latest approved workbook. The plain apply-ko.csv predates the
-# approved terminology pass and still contains the old "루틴" labels.
-DEFAULT_WORKBOOK = WORKSPACE / "work/translation/translation_workbook.apply-ko.typo-glossary.csv"
+# Use the one committed final workbook. All PC translation patches must start
+# from this file so intermediate translation branches cannot be selected.
+DEFAULT_WORKBOOK = WORKSPACE / "work/translation/translation_workbook.final.csv"
 ASSET_NAMES = ("resources.assets", "sharedassets0.assets", "sharedassets1.assets")
 # The release workbook predates the final terminology decision for this UI
 # action. Keep the explicit current patch here so PC builds receive the same

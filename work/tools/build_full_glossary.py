@@ -15,7 +15,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[2]
-WORKBOOK = ROOT / "work/translation/translation_workbook.apply-ko.csv"
+WORKBOOK = ROOT / "work/translation/translation_workbook.final.csv"
 DRAFT = ROOT / "work/translation/fantasy_glossary.draft.csv"
 FULL = ROOT / "work/translation/translation_name_memory.full-candidate.csv"
 CONFLICTS = ROOT / "work/translation/fantasy_glossary.conflict-review.csv"

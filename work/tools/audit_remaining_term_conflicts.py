@@ -9,7 +9,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[2]
-WORKBOOK = ROOT / "work/translation/translation_workbook.apply-ko.typo-glossary.csv"
+WORKBOOK = ROOT / "work/translation/translation_workbook.final.csv"
 CSV_OUT = ROOT / "work/translation/fantasy_glossary.remaining-conflicts.csv"
 REPORT_OUT = ROOT / "work/translation/fantasy_glossary.remaining-conflicts.md"
 

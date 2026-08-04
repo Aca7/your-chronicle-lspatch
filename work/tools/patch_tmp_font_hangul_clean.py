@@ -18,8 +18,14 @@ from UnityPy.helpers.TypeTreeNode import TypeTreeNode
 
 
 WORKSPACE = Path(__file__).resolve().parents[2]
-IL2CPP_PATH = WORKSPACE / "work/your-chronicle-apk/split-extracted/lib/arm64-v8a/libil2cpp.so"
-METADATA_PATH = WORKSPACE / "work/your-chronicle-apk/base-extracted/assets/bin/Data/Managed/Metadata/global-metadata.dat"
+IL2CPP_PATH = Path(os.environ.get(
+    "YC_IL2CPP_PATH",
+    str(WORKSPACE / "work/your-chronicle-apk/split-extracted/lib/arm64-v8a/libil2cpp.so"),
+))
+METADATA_PATH = Path(os.environ.get(
+    "YC_METADATA_PATH",
+    str(WORKSPACE / "work/your-chronicle-apk/base-extracted/assets/bin/Data/Managed/Metadata/global-metadata.dat"),
+))
 
 
 def make_node(generator: TypeTreeGenerator) -> TypeTreeNode:
@@ -124,8 +130,15 @@ def load_characters(workbook: Path) -> list[str]:
             characters.extend(
                 character
                 for character in row.get("ko", "")
-                if "가" <= character <= "힣"
+                if (
+                    "가" <= character <= "힣"
+                    or 0x3131 <= ord(character) <= 0x3163
+                    or 0x1100 <= ord(character) <= 0x11FF
+                )
             )
+    # Keep standalone compatibility jamo available for labels, placeholders,
+    # and user-entered text even when the workbook only uses composed syllables.
+    characters.extend(chr(codepoint) for codepoint in range(0x3131, 0x3164))
     return list(dict.fromkeys(characters))
 
 
@@ -136,7 +149,7 @@ def main() -> None:
     destination = Path(os.sys.argv[2])
     workbook = Path(os.environ.get(
         "YC_HANGUL_SOURCE_WORKBOOK",
-        str(WORKSPACE / "work/translation/translation_workbook.apply-ko.csv"),
+        str(WORKSPACE / "work/translation/translation_workbook.final.csv"),
     ))
     font_path = os.environ.get("YC_HANGUL_FONT", "/System/Library/Fonts/AppleSDGothicNeo.ttc")
     font_index = int(os.environ.get("YC_HANGUL_FONT_INDEX", "0"))

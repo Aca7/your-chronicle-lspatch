@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_CANDIDATES = ROOT / "work/translation/pure_typo_candidates.csv"
-DEFAULT_WORKBOOK = ROOT / "work/translation/translation_workbook.apply-ko.corrected.csv"
+DEFAULT_WORKBOOK = ROOT / "work/translation/translation_workbook.final.csv"
 DEFAULT_OUTPUT = ROOT / "work/translation/pure_typo_candidates.validated.csv"
 DEFAULT_REPORT = ROOT / "work/translation/pure_typo_validation_report.md"
 

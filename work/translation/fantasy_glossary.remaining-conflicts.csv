@@ -107,7 +107,7 @@ Smash,name,수동 이름 검토,2,2,부수기 [1] || 스매시 [1],Smash
 The number of the queue slots will be updated after you edit the cells in Sloth.,name,수동 이름 검토,2,2,대기열 슬롯 수는 '나태' 항목의 설정을 변경한 후에 업데이트됩니다. [1] || 대기열 슬롯 수는 나태에서 칸을 편집한 후에 업데이트됩니다. [1],OnQueueSlotNumberChanged || a_onQueueSlotNumberChanged
 This is a token of my appreciation for the nostalgic feelings you've given me.,description,문맥·문장 검토,2,2,잠시나마 그리운 감정을 느끼게 해 준 답례랍니다. [1] || 옛 추억에 젖게 해 준 답례야. [1],A14MadameGetA || A14MadameGetB
 Total Exp,name,수동 이름 검토,2,2,총 경험치 [1] || 획득 경험치 [1],this_exp || total_exp
-Use this to recover squad automatically when it run out of stamina.,description,문맥·문장 검토,2,2,부대의 체력이 바닥났을 때 자동으로 회복합니다. [1] || 퀘스트 중 소대의 체력이 바닥났을 때 자동으로 체력을 회복합니다. [1],autoRecoverSquad || autoRecover_squad
+Use this to recover squad automatically when it run out of stamina.,description,문맥·문장 검토,2,2,소대의 스테미나가 바닥났을 때 자동으로 회복합니다. [1] || 퀘스트 중 소대의 스테미나가 바닥났을 때 자동으로 스테미나를 회복합니다. [1],autoRecoverSquad || autoRecover_squad
 We can understand each other? You're so sweet...and stupid.,description,문맥·문장 검토,2,2,서로를 이해할 수 있다고? 참 다정하기도 하고... 어리석기도 하네. [1] || 서로를 이해한다고? 참 착하고... 어리석은 소리군. [1],C5NornEventB5 || demonKingC7
 We? You took Norn with you... Is she alright?,description,문맥·문장 검토,2,2,우리라니? 노른도 함께 데려갔었잖니… 그 아이는 괜찮은 거냐? [1] || 우리라니? 넌 노른과 함께 갔었잖아... 그 아이는 괜찮니? [1],talkWithFatherC7D || talkWithFatherC7H
 "Well, it turned out all right. Thanks!",description,문맥·문장 검토,2,2,"뭐, 결과가 좋았으니 됐지. 고마워! [1] || 뭐, 결과가 좋았으니 된 거지. 고마워! [1]",A13AfterCompetition_GA4 || A13AfterCompetition_GB4

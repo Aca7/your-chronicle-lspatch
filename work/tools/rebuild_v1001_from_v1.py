@@ -54,7 +54,7 @@ def main() -> None:
     split_root = REBUILD_ROOT / "split"
     data_root = base_root / "assets/bin/Data"
     analysis_root = REBUILD_ROOT / "analysis"
-    text_output = REBUILD_ROOT / "textassets-patched/data"
+    text_output = REBUILD_ROOT / "textassets-patched"
     scene_output = REBUILD_ROOT / "scene-patched/data"
     REBUILD_ROOT.mkdir(parents=True)
     run(["/usr/bin/unzip", "-q", str(BASE_APK), "-d", str(base_root)])
@@ -69,14 +69,20 @@ def main() -> None:
     patch_env = os.environ.copy()
     patch_env.update({
         "YC_DATA_ROOT": str(data_root),
-        "YC_TEXTASSET_OUTPUT_ROOT": str(text_output),
+        "YC_TRANSLATION_INPUT_ROOT": str(WORKSPACE / "work/game-text-extracted-final"),
+        "YC_TRANSLATION_DRAFT": str(WORKSPACE / "work/translation/translation_workbook.final.csv"),
+        "YC_FULL_TEXTASSETS_OUTPUT_ROOT": str(text_output),
     })
     python = os.environ.get("PYTHON", sys.executable)
-    run([python, str(TOOLS / "patch_v1_baseline_textassets.py")], env=patch_env)
-    patched_textassets = list(text_output.iterdir())
-    if len(patched_textassets) != 1:
-        raise RuntimeError(f"expected one patched TextAsset container, found {patched_textassets}")
-    shutil.copy2(patched_textassets[0], data_root / patched_textassets[0].name)
+    run([python, str(TOOLS / "patch_full_translation_textassets.py")], env=patch_env)
+    patched_data = text_output / "data"
+    if not patched_data.is_dir():
+        raise RuntimeError(f"patched TextAsset data directory is missing: {patched_data}")
+    patched_textassets = list(patched_data.iterdir())
+    if not patched_textassets:
+        raise RuntimeError(f"no patched TextAsset containers found in {patched_data}")
+    for patched in patched_textassets:
+        shutil.copy2(patched, data_root / patched.name)
 
     patch_env.update({
         "YC_ANALYSIS_ROOT": str(analysis_root),

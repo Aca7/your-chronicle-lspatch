@@ -1,6 +1,6 @@
 # 판타지 용어 충돌 잔여 검토
 
-대상: `translation_workbook.apply-ko.typo-glossary.csv` 15,050행
+대상: `translation_workbook.final.csv` 15,050행
 
 - 동일 영문·field에 복수 한국어가 남은 그룹: 110개
 - 잔여 발생 행: 312행
