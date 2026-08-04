@@ -19,6 +19,23 @@ WORKSPACE = TOOLS.parents[1]
 ASSET_TOOL = TOOLS / "pc_scene_labels_assets_tools" / "pc_scene_labels_assets_tools.csproj"
 ASSET_FILES = ("level0", "level1", "sharedassets0.assets", "sharedassets1.assets")
 
+# Keep the abbreviated stat labels limited to PC header components. The shared
+# scene translation map intentionally keeps the full Korean names elsewhere.
+PC_HEADER_LABELS = {
+    "level1": {
+        9216: ({"PDEF", "물리 방어", "물·방"}, "물·방"),
+        9221: ({"MATK", "마법 공격", "마·공"}, "마·공"),
+        9249: ({"PATK", "물리 공격", "물·공"}, "물·공"),
+        9723: ({"MDEF", "마법 방어", "마·방"}, "마·방"),
+    },
+    "sharedassets1.assets": {
+        15049: ({"PDEF", "물리 방어", "물·방"}, "물·방"),
+        15104: ({"MATK", "마법 공격", "마·공"}, "마·공"),
+        15347: ({"PATK", "물리 공격", "물·공"}, "물·공"),
+        20033: ({"MDEF", "마법 방어", "마·방"}, "마·방"),
+    },
+}
+
 
 def load_fixed_labels() -> dict[str, str]:
     source = (TOOLS / "patch_level_scene_text.py").read_text(encoding="utf-8")
@@ -52,7 +69,18 @@ def manifest_for(source: Path, labels: dict[str, str], destination: Path) -> int
         if reader.type.name != "MonoBehaviour":
             continue
         current = current_m_text(reader)
-        replacement = labels.get(current) if current is not None else None
+        header_rule = PC_HEADER_LABELS.get(source.name, {}).get(reader.path_id)
+        if header_rule is not None and current not in header_rule[0]:
+            raise RuntimeError(
+                f"unexpected PC header text at {source.name}:{reader.path_id}: {current!r}"
+            )
+        replacement = (
+            header_rule[1]
+            if header_rule is not None and current is not None
+            else labels.get(current)
+            if current is not None
+            else None
+        )
         if replacement is None or replacement == current:
             continue
         encode = lambda value: base64.b64encode(value.encode("utf-8")).decode("ascii")

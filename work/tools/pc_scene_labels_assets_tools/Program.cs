@@ -177,6 +177,7 @@ var labels = scene switch
     },
     "sharedassets0" => new Dictionary<long, (string Old, string New)>
     {
+        [490] = ("中文", "한국어"),
         [636] = ("Back", "뒤로"),
     },
     "manifest" => new Dictionary<long, (string Old, string New)>(),
