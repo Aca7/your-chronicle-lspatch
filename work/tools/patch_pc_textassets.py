@@ -32,6 +32,7 @@ TABLE_NAMES = {
 }
 FONT_NAME = "NotoSansSC-Light SDF"
 ATLAS_NAME = "NotoSansSC-Light SDF Atlas"
+MONOBEHAVIOUR_HEADER_SIZE = 28
 BACKERS_LOCAL_VERSION = 25
 
 import sys
@@ -249,6 +250,12 @@ def unique_object(environment: UnityPy.Environment, type_name: str, name: str):
     return matches[0]
 
 
+def port_mono_payload(source_raw: bytes, target_raw: bytes) -> bytes:
+    if min(len(source_raw), len(target_raw)) < MONOBEHAVIOUR_HEADER_SIZE:
+        raise RuntimeError("font MonoBehaviour payload is too short")
+    return target_raw[:MONOBEHAVIOUR_HEADER_SIZE] + source_raw[MONOBEHAVIOUR_HEADER_SIZE:]
+
+
 def port_font(source: UnityPy.Environment, target: UnityPy.Environment) -> dict[str, int]:
     source_font = unique_object(source, "MonoBehaviour", FONT_NAME)
     target_font = unique_object(target, "MonoBehaviour", FONT_NAME)
@@ -257,9 +264,12 @@ def port_font(source: UnityPy.Environment, target: UnityPy.Environment) -> dict[
     if source_atlas.path_id != target_atlas.path_id:
         raise RuntimeError("font atlas reference changed; refusing raw font payload port")
     source_raw = source_font.get_raw_data()
+    target_raw = target_font.get_raw_data()
+    if source_font.serialized_type.old_type_hash != target_font.serialized_type.old_type_hash:
+        raise RuntimeError("font MonoBehaviour layout changed")
     if source_font.path_id.to_bytes(8, "little", signed=True) in source_raw:
         raise RuntimeError("source font payload contains a stale self reference")
-    target_font.set_raw_data(source_raw)
+    target_font.set_raw_data(port_mono_payload(source_raw, target_raw))
     atlas = target_atlas.read()
     atlas.image = source_atlas.read().image
     atlas.save()

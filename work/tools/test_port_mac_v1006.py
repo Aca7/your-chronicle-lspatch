@@ -5,7 +5,7 @@ from __future__ import annotations
 import unittest
 import struct
 
-from patch_pc_textassets import Table, translate_table
+from patch_pc_textassets import Table, port_mono_payload, translate_table
 from patch_pc_scene_static_text import current_m_text, game_object_path_id
 
 
@@ -18,6 +18,11 @@ class RawReader:
 
 
 class TranslationPortTest(unittest.TestCase):
+    def test_font_port_preserves_current_monobehaviour_header(self) -> None:
+        source = b"S" * 28 + b"font payload"
+        target = b"T" * 28 + b"old payload"
+        self.assertEqual(port_mono_payload(source, target), b"T" * 28 + b"font payload")
+
     def test_tmp_text_and_game_object_are_read_from_current_payload(self) -> None:
         raw = bytearray(100)
         struct.pack_into("<q", raw, 4, 567)

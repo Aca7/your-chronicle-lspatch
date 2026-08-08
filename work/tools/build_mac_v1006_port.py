@@ -47,6 +47,7 @@ from patch_pc_scene_static_text import (  # noqa: E402
 from patch_pc_textassets import (  # noqa: E402
     ATLAS_NAME,
     FONT_NAME,
+    MONOBEHAVIOUR_HEADER_SIZE,
     identity_header,
     language_groups,
     load_overrides,
@@ -226,8 +227,17 @@ def validate_font(source_root: Path, output_root: Path) -> dict[str, int]:
     output_font = next(
         reader for reader in output.objects if reader.type.name == "MonoBehaviour" and str(reader.peek_name()) == FONT_NAME
     )
-    if source_font.get_raw_data() != output_font.get_raw_data():
+    source_raw = source_font.get_raw_data()
+    output_raw = output_font.get_raw_data()
+    if source_raw[MONOBEHAVIOUR_HEADER_SIZE:] != output_raw[MONOBEHAVIOUR_HEADER_SIZE:]:
         raise RuntimeError("ported font payload differs from official v1.006")
+    current_font = next(
+        reader
+        for reader in output.objects
+        if reader.type.name == "MonoBehaviour" and str(reader.peek_name()) == "LiberationSans SDF"
+    )
+    if output_raw[:MONOBEHAVIOUR_HEADER_SIZE] != current_font.get_raw_data()[:MONOBEHAVIOUR_HEADER_SIZE]:
+        raise RuntimeError("ported font kept the stale v1.006 MonoBehaviour script reference")
     if source_font.path_id == output_font.path_id:
         raise RuntimeError("current font object ID was not preserved")
     atlas = next(
@@ -239,7 +249,7 @@ def validate_font(source_root: Path, output_root: Path) -> dict[str, int]:
         raise RuntimeError("ported atlas still points at the clean Chinese atlas stream")
 
     texts = list(load_overrides(OVERRIDES).values()) + fixed_label_values()
-    raw = output_font.get_raw_data()
+    raw = output_raw
     missing = sorted(
         {character for value in texts for character in value if "가" <= character <= "힣"}
         - {character for value in texts for character in value if struct.pack("<I", ord(character)) in raw}
