@@ -45,6 +45,11 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("input_root", type=Path, help="current PC *_Data directory")
     parser.add_argument("output_root", type=Path, help="fresh output directory")
     parser.add_argument("--workbook", type=Path, default=DEFAULT_WORKBOOK)
+    parser.add_argument(
+        "--translation-only",
+        action="store_true",
+        help="skip separate other/*.csv assets whose row layouts may differ by game version",
+    )
     return parser.parse_args()
 
 
@@ -124,6 +129,8 @@ def main() -> None:
     edits_by_source: dict[str, list[dict[str, str]]] = defaultdict(list)
     with args.workbook.open(encoding="utf-8-sig", newline="") as handle:
         for row in csv.DictReader(handle):
+            if args.translation_only and not row["source_file"].startswith("translation/"):
+                continue
             edits_by_source[row["source_file"]].append(row)
 
     environments: dict[str, UnityPy.Environment] = {}
@@ -161,13 +168,16 @@ def main() -> None:
 
     args.output_root.mkdir(parents=True)
     for asset_name, environment in environments.items():
-        environment.save(out_path=str(args.output_root))
         generated = args.output_root / asset_name
-        if not generated.exists():
-            candidates = list(args.output_root.glob(f"{asset_name}*"))
-            if len(candidates) != 1:
-                raise RuntimeError(f"could not locate generated {asset_name}: {candidates}")
-            candidates[0].rename(generated)
+        if changed_by_asset.get(asset_name, 0):
+            environment.save(out_path=str(args.output_root))
+            if not generated.exists():
+                candidates = list(args.output_root.glob(f"{asset_name}*"))
+                if len(candidates) != 1:
+                    raise RuntimeError(f"could not locate generated {asset_name}: {candidates}")
+                candidates[0].rename(generated)
+        else:
+            shutil.copy2(args.input_root / asset_name, generated)
 
         for sidecar in args.input_root.glob(f"{asset_name}.resS"):
             shutil.copy2(sidecar, args.output_root / sidecar.name)

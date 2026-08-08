@@ -73,10 +73,11 @@ def manifest_for(source: Path, labels: dict[str, str], destination: Path) -> int
             continue
         current = current_m_text(reader)
         header_rule = PC_HEADER_LABELS.get(source.name, {}).get(reader.path_id)
+        # Mac and PC use different scene path IDs. A Mac object can reuse a
+        # PC header path ID for an unrelated component, so only apply the
+        # abbreviated PC rule when its expected text is actually present.
         if header_rule is not None and current not in header_rule[0]:
-            raise RuntimeError(
-                f"unexpected PC header text at {source.name}:{reader.path_id}: {current!r}"
-            )
+            header_rule = None
         replacement = (
             header_rule[1]
             if header_rule is not None and current is not None

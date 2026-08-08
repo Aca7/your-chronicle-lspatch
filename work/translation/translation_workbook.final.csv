@@ -4329,7 +4329,40 @@ The headstone is home to a bee colony and seems to be maintained by a pack of sq
 (The Bunny, Forest Guardian
 The headstone is home to a bee colony and seems to be maintained by a pack of squirrels. It is inscribed: ""He was a friend and keeper to the wild, now they maintain his grave and friendship even after he is gone."")","이 묘비에는 꿀벌 군락이 자리 잡고 있으며, 다람쥐 무리가 손수 돌보고 있는 듯하다. 다음과 같이 적혀 있다. ""그는 자연의 친구이자 수호자였다. 그가 떠난 지금도 자연이 그의 무덤과 그 우정을 계속해서 지켜주고 있다.""","{""22"":"""",""id"":""TheBunny"",""Name"":""The Bunny"",""Tier"":""3"",""Subscribed"":""TRUE"",""Eternal"":""FALSE"",""UpgradeKind"":""backer33"",""NextUpgradeKind"":""backer1"",""UpgradeEffect"":""All Stats"",""//日本語概要"":""この墓石にはミツバチの巣が作られ、リスの群れによって手入れがされているようだ。\n「彼は自然の友であり、守り手だった。彼が亡くなった後、今度は自然がその友情と墓を守り続けている。」\n"",""//中文概述"":""这座墓碑成了一群蜜蜂的巢穴，似乎还有一群松鼠一直在打理。\n上面刻着：\n“他曾是森林生灵的朋友与守护者。即使他已经离去，它们仍守护着他的墓碑，以及这份友谊。”\n""}"
 other/backers.csv,other,58,TheBunny,SecondaryEquipmentName,The Queen Bee's Sting,女王蜂の針,蜂后之刺,여왕벌의 침,"{""22"":"""",""id"":""TheBunny"",""Name"":""The Bunny"",""Tier"":""3"",""Subscribed"":""TRUE"",""Eternal"":""FALSE"",""UpgradeKind"":""backer33"",""NextUpgradeKind"":""backer1"",""UpgradeEffect"":""All Stats"",""//日本語概要"":""この墓石にはミツバチの巣が作られ、リスの群れによって手入れがされているようだ。\n「彼は自然の友であり、守り手だった。彼が亡くなった後、今度は自然がその友情と墓を守り続けている。」\n"",""//中文概述"":""这座墓碑成了一群蜜蜂的巢穴，似乎还有一群松鼠一直在打理。\n上面刻着：\n“他曾是森林生灵的朋友与守护者。即使他已经离去，它们仍守护着他的墓碑，以及这份友谊。”\n""}"
-other/yc_version_list.csv,other,2,2.7.13,name,"- [ Modify ] Quest UI
+other/yc_version_list.csv,other,2,2.7.14,name,"- [ Add ] Lock function for Equipment instead of a Pin function
+- [ Add ] Sort function for Equipment
+- [ Add ] Pin function for the mobile UI
+- [ Add ] A dropdown to set Envy's next strategy on the Ritual screen
+- [ Modify ] Cloud Save can now remember user information
+- [ Modify ] Adjusted the button order in the Other tab
+- [ Modify ] Changed the Quest confirmation screen to use an OK button
+- [ Fix ] A bug where the manual filter text was displayed at the start of the game
+- [ Fix ] A bug where the Quest's complete effect was displayed as 0%","- [ Add ] 装備にピン機能の代わりとなるロック機能を追加
+- [ Add ] 装備にソート機能を追加
+- [ Add ] モバイル版UIにピン機能を追加
+- [ Add ] 儀式画面に嫉妬の次の戦略を設定するドロップダウンを追加
+- [ Modify ] クラウドセーブがユーザー情報を記憶できるように修正
+- [ Modify ] その他タブのボタンの並びの修正
+- [ Modify ] クエストの確認画面をOKボタンに修正
+- [ Fix ] ゲーム開始時にマニュアルフィルターの文言が表示されるバグの修正
+- [ Fix ] クエストのコンプリートエフェクトが0%と表示されるバグの修正","- [ Add ] 添加装备的锁定功能
+- [ Add ] 添加装备的排序功能
+- [ Add ] 在移动版界面添加置顶功能
+- [ Add ] “仪式”界面中用于设置“嫉妒”下一步策略的下拉菜单
+- [ Modify ] 云存档现在可以记住用户信息
+- [ Modify ] 调整了“其他”标签页中的按钮排列顺序
+- [ Modify ] 将任务确认界面修改为使用“OK”按钮
+- [ Fix ] 修复游戏开始时显示手动筛选文本的问题
+- [ Fix ] 修复任务完成效果显示为 0% 的问题","- [ Add ] 장비에 핀 기능 대신 잠금 기능 추가
+- [ Add ] 장비 정렬 기능 추가
+- [ Add ] 모바일 UI에 핀 기능 추가
+- [ Add ] 의식 화면에 질투의 다음 전략을 설정하는 드롭다운 추가
+- [ Modify ] 클라우드 저장에서 사용자 정보를 기억하도록 수정
+- [ Modify ] 기타 탭의 버튼 순서 조정
+- [ Modify ] 퀘스트 확인 화면을 확인 버튼으로 변경
+- [ Fix ] 게임 시작 시 수동 필터 문구가 표시되던 문제 수정
+- [ Fix ] 퀘스트 완료 효과가 0%로 표시되던 문제 수정","{""version"":""2.7.14"",""date"":""2026-8-8""}"
+other/yc_version_list.csv,other,3,2.7.13,name,"- [ Modify ] Quest UI
 - [ Add ] Information of supporters (The Bunny)","- [ Modify ] クエストのUIの修正
 - [ Add ] 支援者の方の情報を追加 (The Bunny)","- [ Modify ] 调整任务界面
 - [ Add ] 增加了支持者信息 (The Bunny)","- [ Modify ] 퀘스트 UI 수정

@@ -1,0 +1,28 @@
+{
+  "release": "yc-2.7.14-v1.007",
+  "game_version": "2.7.14",
+  "platform": "mac",
+  "source": "Steam YourChronicle.app/Contents/Resources/Data",
+  "archive": {
+    "file": "your-chronicle-mac-ko-v1.007.zip",
+    "sha256": "b63f71dd45e283138260d00d36e27431e98c22ea97538f8987e6bbb3bffb51b4"
+  },
+  "required_files": [
+    "YourChronicle.app/Contents/Resources/Data/resources.assets",
+    "YourChronicle.app/Contents/Resources/Data/resources.assets.resS",
+    "YourChronicle.app/Contents/Resources/Data/sharedassets0.assets",
+    "YourChronicle.app/Contents/Resources/Data/sharedassets0.assets.resS",
+    "YourChronicle.app/Contents/Resources/Data/sharedassets1.assets",
+    "YourChronicle.app/Contents/Resources/Data/sharedassets1.assets.resS",
+    "YourChronicle.app/Contents/Resources/Data/level0",
+    "YourChronicle.app/Contents/Resources/Data/level1"
+  ],
+  "validation": {
+    "unitypy": "1.25.3",
+    "unity_assets_loaded": true,
+    "version_log_2_7_14_korean": true,
+    "full_text_patch": true,
+    "mac_korean_font_transferred": true,
+    "archive_test": true
+  }
+}
