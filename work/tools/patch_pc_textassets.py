@@ -88,6 +88,18 @@ def encode_text_asset(plain: str, key: bytes | None, name: str) -> str:
     return base64.b64encode(encoded).decode("ascii")
 
 
+def edit_row_index(table: list[list[str]], headers: list[str], edit: dict[str, str], source_file: str) -> int:
+    # Backer rows can be inserted by the game between releases. Use their
+    # stable id instead of a stale extracted row number.
+    if source_file == "other/backers.csv" and "id" in headers:
+        id_index = headers.index("id")
+        matches = [index for index, row in enumerate(table[1:], 1) if len(row) > id_index and row[id_index] == edit["key"]]
+        if len(matches) != 1:
+            raise RuntimeError(f"expected one backer id {edit['key']!r}, found {len(matches)}")
+        return matches[0]
+    return int(edit["row_number"]) - 1
+
+
 def rewrite_csv(text: str, edits: list[dict[str, str]], source_file: str) -> tuple[str, int]:
     from io import StringIO
 
@@ -101,7 +113,7 @@ def rewrite_csv(text: str, edits: list[dict[str, str]], source_file: str) -> tup
         value = edit.get("ko", "")
         if not value.strip():
             continue
-        row_index = int(edit["row_number"]) - 1
+        row_index = edit_row_index(table, headers, edit, source_file)
         if row_index < 0 or row_index >= len(table):
             raise RuntimeError(f"row outside PC TextAsset: {source_file}:{edit['row_number']}")
         group = groups.get(edit["field"])
