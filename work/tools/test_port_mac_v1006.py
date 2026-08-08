@@ -1,0 +1,62 @@
+#!/usr/bin/env python3
+
+from __future__ import annotations
+
+import unittest
+import struct
+
+from patch_pc_textassets import Table, translate_table
+from patch_pc_scene_static_text import current_m_text, game_object_path_id
+
+
+class RawReader:
+    def __init__(self, raw: bytes):
+        self.raw = raw
+
+    def get_raw_data(self) -> bytes:
+        return self.raw
+
+
+class TranslationPortTest(unittest.TestCase):
+    def test_tmp_text_and_game_object_are_read_from_current_payload(self) -> None:
+        raw = bytearray(100)
+        struct.pack_into("<q", raw, 4, 567)
+        struct.pack_into("<I", raw, 88, 4)
+        raw[92:96] = b"PDEF"
+        reader = RawReader(bytes(raw))
+        self.assertEqual(current_m_text(reader), "PDEF")
+        self.assertEqual(game_object_path_id(reader), 567)
+
+    def test_reordered_duplicate_rows_and_current_addition(self) -> None:
+        headers = ["id", "US name", "JP name", "CN name"]
+        source = Table(
+            "[Translation]Test",
+            [headers, ["same", "First", "一", "첫째"], ["same", "Second", "二", "둘째"]],
+            None,
+            None,
+        )
+        target = Table(
+            "[Translation]Test",
+            [headers, ["same", "Second", "二", "中文2"], ["new", "New", "新", "新增"], ["same", "First", "一", "中文1"]],
+            None,
+            None,
+        )
+        overrides = {("[Translation]Test", "new", "name"): "신규"}
+        used: set[tuple[str, str, str]] = set()
+
+        changed, new_rows = translate_table(source, target, overrides, used)
+
+        self.assertEqual((changed, new_rows), (3, 1))
+        self.assertEqual([row[3] for row in target.rows[1:]], ["둘째", "신규", "첫째"])
+        self.assertEqual(used, set(overrides))
+
+    def test_changed_source_requires_review(self) -> None:
+        headers = ["id", "US name", "JP name", "CN name"]
+        source = Table("[Translation]Test", [headers, ["key", "Old", "旧", "이전"]], None, None)
+        target = Table("[Translation]Test", [headers, ["key", "Changed", "変更", "中文"]], None, None)
+        with self.assertRaisesRegex(RuntimeError, "changed source text needs review"):
+            translate_table(source, target, {}, set())
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -19,24 +19,17 @@ WORKSPACE = TOOLS.parents[1]
 ASSET_TOOL = TOOLS / "pc_scene_labels_assets_tools" / "pc_scene_labels_assets_tools.csproj"
 ASSET_FILES = ("level0", "level1", "sharedassets0.assets", "sharedassets1.assets")
 
-# Keep the abbreviated stat labels limited to PC header components. The shared
-# scene translation map intentionally keeps the full Korean names elsewhere.
-PC_HEADER_LABELS = {
-    "level1": {
-        9216: ({"PDEF", "물리 방어", "물·방"}, "물·방"),
-        9221: ({"MATK", "마법 공격", "마·공"}, "마·공"),
-        9249: ({"PATK", "물리 공격", "물·공"}, "물·공"),
-        9723: ({"MDEF", "마법 방어", "마·방"}, "마·방"),
-    },
-    "sharedassets0.assets": {
-        490: ({"中文", "한국어"}, "한국어"),
-    },
-    "sharedassets1.assets": {
-        15049: ({"PDEF", "물리 방어", "물·방"}, "물·방"),
-        15104: ({"MATK", "마법 공격", "마·공"}, "마·공"),
-        15347: ({"PATK", "물리 공격", "물·공"}, "물·공"),
-        20033: ({"MDEF", "마법 방어", "마·방"}, "마·방"),
-    },
+# These labels need the short form only on their named status-header objects.
+# Object names survive client updates; serialized path IDs do not.
+SPECIAL_LABELS = {
+    ("[Text]Def(TMP)", "PDEF"): "물·방",
+    ("[Text]Def(TMP)", "물리 방어"): "물·방",
+    ("[Text]Matk(TMP)", "MATK"): "마·공",
+    ("[Text]Matk(TMP)", "마법 공격"): "마·공",
+    ("[Text]Atk(TMP)", "PATK"): "물·공",
+    ("[Text]Atk(TMP)", "물리 공격"): "물·공",
+    ("[Text]Mdef(TMP)", "MDEF"): "마·방",
+    ("[Text]Mdef(TMP)", "마법 방어"): "마·방",
 }
 
 
@@ -65,26 +58,27 @@ def current_m_text(reader) -> str | None:
         return None
 
 
+def game_object_path_id(reader) -> int | None:
+    raw = reader.get_raw_data()
+    if len(raw) < 12:
+        return None
+    return struct.unpack_from("<q", raw, 4)[0]
+
+
 def manifest_for(source: Path, labels: dict[str, str], destination: Path) -> int:
     environment = UnityPy.load(str(source))
+    game_objects = {
+        reader.path_id: str(reader.peek_name())
+        for reader in environment.objects
+        if reader.type.name == "GameObject"
+    }
     changes: list[str] = []
     for reader in environment.objects:
         if reader.type.name != "MonoBehaviour":
             continue
         current = current_m_text(reader)
-        header_rule = PC_HEADER_LABELS.get(source.name, {}).get(reader.path_id)
-        # Mac and PC use different scene path IDs. A Mac object can reuse a
-        # PC header path ID for an unrelated component, so only apply the
-        # abbreviated PC rule when its expected text is actually present.
-        if header_rule is not None and current not in header_rule[0]:
-            header_rule = None
-        replacement = (
-            header_rule[1]
-            if header_rule is not None and current is not None
-            else labels.get(current)
-            if current is not None
-            else None
-        )
+        object_name = game_objects.get(game_object_path_id(reader), "")
+        replacement = SPECIAL_LABELS.get((object_name, current), labels.get(current))
         if replacement is None or replacement == current:
             continue
         encode = lambda value: base64.b64encode(value.encode("utf-8")).decode("ascii")
