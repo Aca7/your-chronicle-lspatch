@@ -33,6 +33,11 @@ SPECIAL_OVERRIDES = {
     ("[Translation]Status_Name", "maxHp", "name"): "HP",
 }
 
+# The Mac cemetery/backer view reads the English description slot even when
+# the Korean name slot is selected. Keep the approved Korean description in
+# both slots for that one data table.
+DUPLICATE_KO_TO_EN = {("backers", "UpgradeDescription")}
+
 import sys
 
 sys.path.insert(0, str(TOOLS))
@@ -109,7 +114,12 @@ def rewrite_csv(text: str, edits: list[dict[str, str]], source_file: str) -> tup
         while len(table[row_index]) <= target_index:
             table[row_index].append("")
         override = SPECIAL_OVERRIDES.get((target_name(source_file), edit.get("key", ""), edit["field"]))
-        table[row_index][target_index] = override if override is not None else value
+        value = override if override is not None else value
+        table[row_index][target_index] = value
+        if (target_name(source_file), edit["field"]) in DUPLICATE_KO_TO_EN:
+            english_header = group.get("en")
+            if english_header and english_header != target_header:
+                table[row_index][headers.index(english_header)] = value
         changed += 1
 
     output = StringIO()
