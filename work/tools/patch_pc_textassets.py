@@ -36,7 +36,10 @@ SPECIAL_OVERRIDES = {
 # The Mac cemetery/backer view reads the English description slot even when
 # the Korean name slot is selected. Keep the approved Korean description in
 # both slots for that one data table.
-DUPLICATE_KO_TO_EN = {("backers", "UpgradeDescription")}
+DUPLICATE_KO_TO_EN = {
+    ("backers", "UpgradeName"),
+    ("backers", "UpgradeDescription"),
+}
 
 import sys
 

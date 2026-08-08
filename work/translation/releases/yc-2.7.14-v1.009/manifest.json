@@ -1,0 +1,26 @@
+{
+  "release": "yc-2.7.14-v1.009",
+  "game_version": "2.7.14",
+  "platform": "mac",
+  "source": "Steam YourChronicle.app/Contents/Resources/Data",
+  "archive": {
+    "file": "your-chronicle-mac-ko-v1.009.zip",
+    "sha256": "b4f329586e395041c62d1ad210db91cd1c571f11962094e091caffd2b75ec3ae"
+  },
+  "required_files": [
+    "YourChronicle.app/Contents/Resources/Data/resources.assets",
+    "YourChronicle.app/Contents/Resources/Data/resources.assets.resS",
+    "YourChronicle.app/Contents/Resources/Data/sharedassets0.assets",
+    "YourChronicle.app/Contents/Resources/Data/sharedassets0.assets.resS",
+    "YourChronicle.app/Contents/Resources/Data/sharedassets1.assets",
+    "YourChronicle.app/Contents/Resources/Data/sharedassets1.assets.resS",
+    "YourChronicle.app/Contents/Resources/Data/level0",
+    "YourChronicle.app/Contents/Resources/Data/level1"
+  ],
+  "validation": {
+    "unitypy": "1.25.3",
+    "michael_cemetery_translation": true,
+    "mac_korean_font_preserved": true,
+    "archive_test": true
+  }
+}
