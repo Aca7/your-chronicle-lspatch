@@ -23,6 +23,11 @@ WORKSPACE = TOOLS.parents[1]
 # from this file so intermediate translation branches cannot be selected.
 DEFAULT_WORKBOOK = WORKSPACE / "work/translation/translation_workbook.final.csv"
 ASSET_NAMES = ("resources.assets", "sharedassets0.assets", "sharedassets1.assets")
+# The current 2.7.14 client ships backers at version 24, while the running
+# client is selecting a newer cloud table. Equal versions use local data, so
+# 25 is the minimum local version that prevents that overwrite. Preserve a
+# newer official source value if one is supplied later.
+BACKERS_MIN_VERSION = 25
 # The release workbook predates the final terminology decision for this UI
 # action. Keep the explicit current patch here so PC builds receive the same
 # approved label as the latest mobile release.
@@ -100,6 +105,18 @@ def edit_row_index(table: list[list[str]], headers: list[str], edit: dict[str, s
     return int(edit["row_number"]) - 1
 
 
+def patch_backers_version(table: list[list[str]], source_file: str) -> bool:
+    if source_file != "other/backers.csv":
+        return False
+    if not table or not table[0] or not table[0][0].strip().isdigit():
+        raise RuntimeError("backers TextAsset has no numeric version header")
+    current = int(table[0][0])
+    if current >= BACKERS_MIN_VERSION:
+        return False
+    table[0][0] = str(BACKERS_MIN_VERSION)
+    return True
+
+
 def rewrite_csv(text: str, edits: list[dict[str, str]], source_file: str) -> tuple[str, int]:
     from io import StringIO
 
@@ -109,6 +126,7 @@ def rewrite_csv(text: str, edits: list[dict[str, str]], source_file: str) -> tup
     headers = table[0]
     groups, _ = language_groups(headers)
     changed = 0
+    version_changed = patch_backers_version(table, source_file)
     for edit in edits:
         value = edit.get("ko", "")
         if not value.strip():
@@ -139,7 +157,7 @@ def rewrite_csv(text: str, edits: list[dict[str, str]], source_file: str) -> tup
 
     output = StringIO()
     csv.writer(output, lineterminator="\n").writerows(table)
-    return output.getvalue(), changed
+    return output.getvalue(), changed + int(version_changed)
 
 
 def main() -> None:
