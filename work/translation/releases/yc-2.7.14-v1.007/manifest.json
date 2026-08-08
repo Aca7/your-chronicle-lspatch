@@ -5,7 +5,7 @@
   "source": "Steam YourChronicle.app/Contents/Resources/Data",
   "archive": {
     "file": "your-chronicle-mac-ko-v1.007.zip",
-    "sha256": "b63f71dd45e283138260d00d36e27431e98c22ea97538f8987e6bbb3bffb51b4"
+    "sha256": "c2d7cfc1341f680b01ed4b3c314b5de5f0deac053314b518ab6078fe261c9598"
   },
   "required_files": [
     "YourChronicle.app/Contents/Resources/Data/resources.assets",
@@ -23,6 +23,7 @@
     "version_log_2_7_14_korean": true,
     "full_text_patch": true,
     "mac_korean_font_transferred": true,
+    "michael_key_based_patch": true,
     "archive_test": true
   }
 }
