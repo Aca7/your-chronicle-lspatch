@@ -33,6 +33,9 @@ PADDING = 9
 RENDER_MODE = 4169
 ATLAS_SIZE = 8192
 GAP = 1
+ANDROID_POINT_SIZE = 40
+ANDROID_PADDING = 2
+ANDROID_SPREAD = 4.0
 
 
 def make_font_node_from_il2cpp(il2cpp: Path, metadata: Path) -> TypeTreeNode:
@@ -61,6 +64,14 @@ def make_font_node(client_data: Path) -> TypeTreeNode:
         return make_font_node_from_il2cpp(thin, metadata)
 
 
+def make_windows_font_node(client_data: Path) -> TypeTreeNode:
+    metadata = client_data / "il2cpp_data/Metadata/global-metadata.dat"
+    game_assembly = client_data.parent / "GameAssembly.dll"
+    if not metadata.is_file() or not game_assembly.is_file():
+        raise RuntimeError("current Windows IL2CPP files were not found")
+    return make_font_node_from_il2cpp(game_assembly, metadata)
+
+
 def pack_rectangles(sizes: list[tuple[int, int]], width: int, height: int) -> list[tuple[int, int]]:
     positions: list[tuple[int, int]] = []
     x = y = row_height = 0
@@ -77,6 +88,32 @@ def pack_rectangles(sizes: list[tuple[int, int]], width: int, height: int) -> li
         x += rect_width + GAP
         row_height = max(row_height, rect_height)
     return positions
+
+
+def match_glyph_templates(sizes: list[tuple[int, int]], templates: list[dict]) -> list[dict]:
+    """Assign the smallest fitting existing Android glyph cell to each size."""
+    remaining = list(templates)
+    assigned: list[dict | None] = [None] * len(sizes)
+    for index in sorted(range(len(sizes)), key=lambda item: sizes[item][0] * sizes[item][1], reverse=True):
+        width, height = sizes[index]
+        fitting = [
+            template
+            for template in remaining
+            if int(template["m_GlyphRect"]["m_Width"]) >= width
+            and int(template["m_GlyphRect"]["m_Height"]) >= height
+        ]
+        if not fitting:
+            raise RuntimeError(f"current Android TMP atlas has no {width}x{height} glyph cell")
+        selected = min(
+            fitting,
+            key=lambda template: (
+                int(template["m_GlyphRect"]["m_Width"]) * int(template["m_GlyphRect"]["m_Height"]),
+                int(template["m_Index"]),
+            ),
+        )
+        remaining.remove(selected)
+        assigned[index] = selected
+    return [template for template in assigned if template is not None]
 
 
 def glyph_box(font: ImageFont.FreeTypeFont, character: str) -> tuple[int, int, int, int]:
@@ -178,6 +215,35 @@ def render_glyph(
         anchor="ls",
     )
     return distance_field(mask, PADDING - 1), metrics
+
+
+def render_android_glyph(
+    font: ImageFont.FreeTypeFont, character: str
+) -> tuple[Image.Image, dict[str, float]]:
+    left, top, right, bottom = glyph_box(font, character)
+    width = right - left
+    height = bottom - top
+    if width <= 0 or height <= 0:
+        raise RuntimeError(f"Pretendard does not contain required glyph: {character}")
+    mask = Image.new(
+        "L",
+        (width + ANDROID_PADDING * 2, height + ANDROID_PADDING * 2),
+        0,
+    )
+    ImageDraw.Draw(mask).text(
+        (ANDROID_PADDING - left, ANDROID_PADDING - top),
+        character,
+        font=font,
+        fill=255,
+        anchor="ls",
+    )
+    return distance_field(mask, ANDROID_SPREAD), {
+        "m_Width": float(width),
+        "m_Height": float(height),
+        "m_HorizontalBearingX": float(left),
+        "m_HorizontalBearingY": float(-top),
+        "m_HorizontalAdvance": float(font.getlength(character)),
+    }
 
 
 def replace_float(properties: dict, name: str, value: float) -> None:
@@ -370,6 +436,122 @@ def rebuild_pretendard_font(
         "hangul": hangul,
         "point_size": POINT_SIZE,
         "padding": PADDING,
+        "atlas_path_id": atlas_path_id,
+        "material_path_id": material_path_id,
+    }
+
+
+def rebuild_android_pretendard_font(
+    source_asset: Path,
+    destination_asset: Path,
+    node: TypeTreeNode,
+    font_path: Path = FONT_PATH,
+) -> dict[str, int | str]:
+    """Replace only glyph data in the current Android CJK fallback font."""
+    if destination_asset.exists():
+        raise RuntimeError(f"refusing to overwrite output: {destination_asset}")
+    if not source_asset.is_file() or not font_path.is_file():
+        raise RuntimeError("source Android TMP asset or Pretendard font is missing")
+
+    environment = UnityPy.load(str(source_asset))
+    font_reader = next(
+        reader
+        for reader in environment.objects
+        if reader.type.name == "MonoBehaviour" and str(reader.peek_name()) == SOURCE_FONT_NAME
+    )
+    original_header = font_reader.get_raw_data()[:28]
+    font_data = font_reader.parse_as_dict(node=node, check_read=False)
+    atlas_path_id = int(font_data["m_AtlasTextures"][0]["m_PathID"])
+    material_path_id = int(font_data["m_Material"]["m_PathID"])
+    atlas_reader = next(reader for reader in environment.objects if reader.path_id == atlas_path_id)
+    material_reader = next(reader for reader in environment.objects if reader.path_id == material_path_id)
+    original_names = (
+        font_data["m_Name"],
+        str(atlas_reader.peek_name()),
+        str(material_reader.peek_name()),
+    )
+
+    characters = required_characters()
+    source_font = ImageFont.truetype(str(font_path), ANDROID_POINT_SIZE)
+    rendered = [render_android_glyph(source_font, character) for character in characters]
+    character_entries = font_data["m_CharacterTable"]
+    glyph_references: dict[int, int] = {}
+    for entry in character_entries:
+        glyph_index = int(entry["m_GlyphIndex"])
+        glyph_references[glyph_index] = glyph_references.get(glyph_index, 0) + 1
+    glyphs = copy.deepcopy(font_data["m_GlyphTable"])
+    templates = match_glyph_templates(
+        [image.size for image, _ in rendered],
+        [glyph for glyph in glyphs if glyph_references.get(int(glyph["m_Index"])) == 1],
+    )
+    selected_indices = {int(glyph["m_Index"]) for glyph in templates}
+    source_entries = {
+        int(entry["m_GlyphIndex"]): entry
+        for entry in character_entries
+        if int(entry["m_GlyphIndex"]) in selected_indices
+    }
+    kept_characters = [
+        copy.deepcopy(entry)
+        for entry in character_entries
+        if int(entry["m_GlyphIndex"]) not in selected_indices
+    ]
+    glyphs_by_index = {int(glyph["m_Index"]): glyph for glyph in glyphs}
+    atlas = atlas_reader.read()
+    alpha = atlas.image.getchannel("A")
+    new_characters = []
+    for character, (sdf, metrics), template in zip(characters, rendered, templates):
+        glyph_index = int(template["m_Index"])
+        glyph = glyphs_by_index[glyph_index]
+        rect = glyph["m_GlyphRect"]
+        left = int(rect["m_X"])
+        top = int(atlas.m_Height) - int(rect["m_Y"]) - int(rect["m_Height"])
+        alpha.paste(0, (left, top, left + int(rect["m_Width"]), top + int(rect["m_Height"])))
+        x = left + (int(rect["m_Width"]) - sdf.width) // 2
+        top += (int(rect["m_Height"]) - sdf.height) // 2
+        alpha.paste(sdf, (x, top))
+        glyph["m_Metrics"] = metrics
+        glyph["m_Scale"] = 1.0
+        entry = copy.deepcopy(source_entries[glyph_index])
+        entry["m_Unicode"] = ord(character)
+        entry["m_Scale"] = 1.0
+        new_characters.append(entry)
+
+    font_data["m_CharacterTable"] = sorted(
+        kept_characters + new_characters,
+        key=lambda entry: int(entry["m_Unicode"]),
+    )
+    font_data["m_GlyphTable"] = glyphs
+    font_reader.save_typetree(font_data, nodes=node)
+    blank = Image.new("L", alpha.size, 0)
+    atlas.image = Image.merge("RGBA", (blank, blank, blank, alpha))
+    atlas_reader.save_typetree(atlas)
+
+    destination_asset.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix="yc-android-pretendard-", dir=destination_asset.parent) as temp:
+        environment.save(out_path=temp)
+        generated = Path(temp) / source_asset.name
+        if not generated.is_file():
+            raise RuntimeError(f"UnityPy did not create {source_asset.name}")
+        shutil.move(str(generated), destination_asset)
+
+    output = UnityPy.load(str(destination_asset))
+    output_font = next(reader for reader in output.objects if reader.path_id == font_reader.path_id)
+    if output_font.get_raw_data()[:28] != original_header:
+        raise RuntimeError("Android font MonoBehaviour header changed")
+    output_names = (
+        str(output_font.peek_name()),
+        str(next(reader for reader in output.objects if reader.path_id == atlas_path_id).peek_name()),
+        str(next(reader for reader in output.objects if reader.path_id == material_path_id).peek_name()),
+    )
+    if output_names != original_names:
+        raise RuntimeError(f"Android font object names changed: {output_names}")
+    return {
+        "font": original_names[0],
+        "characters": len(font_data["m_CharacterTable"]),
+        "korean_characters": len(characters),
+        "hangul": sum(0xAC00 <= ord(character) <= 0xD7A3 for character in characters),
+        "point_size": ANDROID_POINT_SIZE,
+        "font_path_id": font_reader.path_id,
         "atlas_path_id": atlas_path_id,
         "material_path_id": material_path_id,
     }

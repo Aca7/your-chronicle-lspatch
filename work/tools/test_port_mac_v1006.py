@@ -8,11 +8,13 @@ import tempfile
 from pathlib import Path
 
 from build_android_v1008 import merge_asset, resplit_asset
+from build_mac_v1006_port import EXPECTED_FILES, verify_inputs
+from capture_pc_source_manifest import create_manifest
 from patch_pc_textassets import Table, port_mono_payload, translate_table
 from patch_pc_scene_static_text import current_m_text, game_object_path_id
 from patch_pc_header_alignment import alignment_field
 from patch_party_layout import horizontal_bounds, tmp_alignment_offsets
-from rebuild_pretendard_tmp_font import pack_rectangles, required_characters
+from rebuild_pretendard_tmp_font import match_glyph_templates, pack_rectangles, required_characters
 
 
 class RawReader:
@@ -24,6 +26,24 @@ class RawReader:
 
 
 class TranslationPortTest(unittest.TestCase):
+    def test_desktop_manifest_rejects_cross_platform_build(self) -> None:
+        with self.assertRaisesRegex(RuntimeError, "windows source manifest"):
+            verify_inputs(Path("missing.zip"), Path("missing-data"), {"platform": "macos"}, platform="windows")
+
+    def test_clean_desktop_manifest_records_platform_and_all_assets(self) -> None:
+        with tempfile.TemporaryDirectory() as value:
+            root = Path(value)
+            data = root / "YourChronicle_Data"
+            data.mkdir()
+            for index, name in enumerate(EXPECTED_FILES):
+                (data / name).write_bytes(bytes([index]))
+            release = root / "v1.006.zip"
+            release.write_bytes(b"translation donor")
+            manifest = create_manifest("windows", "2.7.14", data, release)
+            self.assertEqual(manifest["platform"], "windows")
+            self.assertEqual(manifest["game_version"], "2.7.14")
+            self.assertEqual(set(manifest["clean_files"]), set(EXPECTED_FILES))
+
     def test_android_split_round_trip(self) -> None:
         with tempfile.TemporaryDirectory() as value:
             root = Path(value)
@@ -33,8 +53,27 @@ class TranslationPortTest(unittest.TestCase):
             self.assertEqual(merge_asset(root, "level1"), 3)
             self.assertEqual((root / "level1").read_bytes(), original)
 
+    def test_android_split_can_keep_known_good_merged_asset(self) -> None:
+        with tempfile.TemporaryDirectory() as value:
+            root = Path(value)
+            original = bytes(range(256)) * 9000
+            (root / "sharedassets1.assets").write_bytes(original)
+            self.assertEqual(
+                resplit_asset(root, "sharedassets1.assets", keep_merged=True),
+                3,
+            )
+            self.assertEqual((root / "sharedassets1.assets").read_bytes(), original)
+
     def test_pretendard_atlas_packing_wraps_without_overlap(self) -> None:
         self.assertEqual(pack_rectangles([(4, 3), (4, 2), (3, 4)], 8, 10), [(0, 0), (0, 4), (5, 4)])
+
+    def test_android_font_reuses_smallest_fitting_native_cells(self) -> None:
+        templates = [
+            {"m_Index": 1, "m_GlyphRect": {"m_Width": 39, "m_Height": 40}},
+            {"m_Index": 2, "m_GlyphRect": {"m_Width": 40, "m_Height": 41}},
+        ]
+        matched = match_glyph_templates([(39, 41), (39, 40)], templates)
+        self.assertEqual([template["m_Index"] for template in matched], [2, 1])
 
     def test_pretendard_character_source_excludes_corrected_typo_glyphs(self) -> None:
         characters = required_characters()

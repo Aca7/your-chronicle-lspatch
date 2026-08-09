@@ -1,6 +1,6 @@
 # Your Chronicle 한글 패치 v1.008 기준점
 
-2026-08-09에 Steam Mac판 게임 `2.7.14`에서 실행·화면 확인한 Pretendard 한글 패치를 `v1.008` 기준점으로 확정한다.
+2026-08-09에 Steam Mac·Windows판과 Android 게임 `2.7.14`에서 실행·화면 확인한 Pretendard 한글 패치를 `v1.008` 기준점으로 확정한다.
 
 ## 확정 기준
 
@@ -33,5 +33,7 @@
 3. 공식 앱을 보존하기 위해 `.ko` 병행 설치 패키지로 만들었고 설치 APK 바이트 일치를 확인했다.
 4. Steam PC판도 깨끗한 최신 클라이언트의 자산 구조와 IL2CPP 코드를 다시 분석한다.
 5. 대상 버전 원본 해시와 빌드 정보를 source manifest에 기록하고 플랫폼 생성 자산을 서로 입력으로 재사용하지 않는다.
+
+플랫폼별 재현 명령과 금지 사항은 [BUILD_PLATFORMS.md](BUILD_PLATFORMS.md)를 기준으로 한다. Android는 원본 TMP 문자·glyph·used/free rect 구조와 CJK를 유지하고 필요한 슬롯만 한글로 교체한다. Mac/Windows용 전체 폰트 재생성 결과를 Android에 이식하지 않는다.
 
 이 기준점 이후 변경은 `v1.008` 위에 쌓되, 플랫폼별 생성 자산과 릴리스 산출물은 서로 입력으로 재사용하지 않는다.

@@ -79,7 +79,9 @@ def sha256(path: Path) -> str:
     return digest.hexdigest()
 
 
-def verify_inputs(release_zip: Path, current_root: Path, manifest: dict) -> None:
+def verify_inputs(release_zip: Path, current_root: Path, manifest: dict, platform: str = "macos") -> None:
+    if manifest.get("platform") != platform:
+        raise RuntimeError(f"{platform} build requires a {platform} source manifest")
     if sha256(release_zip) != manifest["v1.006_zip_sha256"]:
         raise RuntimeError("official v1.006 ZIP hash mismatch")
     for name, expected in manifest["clean_files"].items():
@@ -273,7 +275,7 @@ def validate_header_alignment(output_root: Path) -> None:
         raise RuntimeError(f"PC headers are not centered: {wrong}")
 
 
-def validate_font(current_root: Path, output_root: Path) -> dict[str, int | float | str]:
+def validate_font(current_root: Path, output_root: Path, node=None) -> dict[str, int | float | str]:
     current = UnityPy.load(str(current_root / "sharedassets0.assets"))
     output = UnityPy.load(str(output_root / "sharedassets0.assets"))
     output_font = next(
@@ -292,7 +294,7 @@ def validate_font(current_root: Path, output_root: Path) -> dict[str, int | floa
     if current_font.path_id != output_font.path_id:
         raise RuntimeError("current font object ID was not preserved")
 
-    font = output_font.parse_as_dict(node=make_font_node(current_root), check_read=False)
+    font = output_font.parse_as_dict(node=node or make_font_node(current_root), check_read=False)
     face = font["m_FaceInfo"]
     if (face["m_FamilyName"], face["m_StyleName"], face["m_PointSize"]) != (
         "Pretendard",
@@ -350,7 +352,7 @@ def validate_font(current_root: Path, output_root: Path) -> dict[str, int | floa
     }
 
 
-def validate_output(source_root: Path, current_root: Path, output_root: Path) -> dict:
+def validate_output(source_root: Path, current_root: Path, output_root: Path, node=None) -> dict:
     missing = [name for name in EXPECTED_FILES if not (output_root / name).is_file()]
     if missing:
         raise RuntimeError(f"output files missing: {missing}")
@@ -362,14 +364,24 @@ def validate_output(source_root: Path, current_root: Path, output_root: Path) ->
     validate_static_labels(output_root)
     validate_header_alignment(output_root)
     validate_party_layout(output_root / "level1", output_root / "sharedassets1.assets")
-    return {"font": validate_font(current_root, output_root)}
+    return {"font": validate_font(current_root, output_root, node=node)}
 
 
-def build(release_zip: Path, current_root: Path, output_root: Path) -> dict:
+def build(
+    release_zip: Path,
+    current_root: Path,
+    output_root: Path,
+    *,
+    manifest_path: Path = SOURCE_MANIFEST,
+    platform: str = "macos",
+    node=None,
+    port_source_font: bool = True,
+) -> dict:
     if output_root.exists():
         raise RuntimeError(f"refusing to overwrite output: {output_root}")
-    manifest = json.loads(SOURCE_MANIFEST.read_text(encoding="utf-8"))
-    verify_inputs(release_zip, current_root, manifest)
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    verify_inputs(release_zip, current_root, manifest, platform=platform)
+    font_node = node or make_font_node(current_root)
     with tempfile.TemporaryDirectory(prefix="yc-mac-v1006-port-") as temp:
         temp = Path(temp)
         with zipfile.ZipFile(release_zip) as archive:
@@ -378,18 +390,25 @@ def build(release_zip: Path, current_root: Path, output_root: Path) -> dict:
         if not source_root.is_dir():
             raise RuntimeError("official v1.006 Data directory not found in ZIP")
         intermediate = temp / "intermediate"
-        asset_stats = port_assets(source_root, current_root, intermediate, OVERRIDES)
+        asset_stats = port_assets(
+            source_root,
+            current_root,
+            intermediate,
+            OVERRIDES,
+            port_source_font=port_source_font,
+        )
         font_asset = temp / "sharedassets0.assets-pretendard"
         font_stats = rebuild_pretendard_font(
             intermediate / "sharedassets0.assets",
             font_asset,
-            current_root,
+            None,
+            node=font_node,
         )
         font_asset.replace(intermediate / "sharedassets0.assets")
         for name in ("level0", "level1"):
             shutil.copy2(current_root / name, intermediate / name)
         static_counts = patch_static_assets(intermediate, output_root)
-        validation = validate_output(source_root, current_root, output_root)
+        validation = validate_output(source_root, current_root, output_root, node=font_node)
 
     result = {
         "source": manifest,

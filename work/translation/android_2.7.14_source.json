@@ -1,4 +1,5 @@
 {
+  "platform": "android",
   "game_version": "2.7.14",
   "version_code": 6117,
   "package": "com.SamuraiGames.YourChronicle",

@@ -5,9 +5,9 @@
 ## 기준판
 
 - 현재 확정 기준: `v1.008`
-- 기준 플랫폼·게임 버전: Steam Mac `2.7.14`
-- 상태: Steam Mac 화면 확인 및 Android 패드 설치 완료
-- 향후 Steam PC판 포팅 기준: [PROJECT_BASELINE.md](PROJECT_BASELINE.md)
+- 기준 플랫폼·게임 버전: Steam Mac·Windows와 Android `2.7.14`
+- 상태: 세 플랫폼 적용 및 화면 확인 완료
+- 플랫폼별 재현 기준: [PROJECT_BASELINE.md](PROJECT_BASELINE.md)
 
 ## Android 2.7.14 v1.008
 
@@ -17,10 +17,18 @@
 - 병행 설치 패키지: `com.SamuraiGames.YourChronicle.ko`
 - 게임 버전/versionCode: `2.7.14` / `6117`
 - 적용 결과: 번역표 72개, 번역 필드 13,623개, 현재 버전 신규 행 42개
-- 폰트: Pretendard Regular 86pt, 한글 완성형·자모 1,288자
+- 폰트: Android 원본 TMP 20,928자 구조와 CJK를 유지하고 1,288개 슬롯에 Pretendard 40pt 한글 적용
 - 레이아웃: 정적 UI, 헤더 32개, PC·모바일 파티 4종과 스킬 값 8개 검증 완료
 - 설치 결과: 공식 패키지와 병행 설치, 설치된 APK SHA-256 일치 확인
-- GitHub Release: Steam PC판 완성 후 게시 예정
+- GitHub Release: `v1.008`
+
+## Steam Windows 2.7.14 v1.008
+
+- 원본: Steam build `24582131`, depot manifest `1104868424599459315`
+- 원본 정보·해시: `work/translation/windows_2.7.14_source.json`
+- 빌드 진입점: `work/tools/build_windows_v1008.py`
+- Windows `GameAssembly.dll`과 metadata에서 전용 TMP type tree 생성
+- 번역·정적 라벨·헤더·파티 레이아웃·Pretendard 검증 후 Win11 Steam판 적용 완료
 
 Android `2.7.13`/`v1.003`은 Git 이력에만 남기는 이전 기준판이다. 신규 작업의 입력은 이 릴리스 자산이 아니라 `v1.008`의 번역·폰트·패치 코드와 대상 플랫폼의 깨끗한 클라이언트다.
 
@@ -50,9 +58,10 @@ v1.001에서는 메인 타이틀을 `Your Chronicle`로 되돌리고 모바일 `
 ## 폰트 기준
 
 - 적용 폰트: `work/fonts/pretendard/Pretendard-Regular.ttf`
-- 실제 번역에 필요한 한글 완성형·자모 1,288자를 86pt로 렌더링한다.
+- Mac·Windows는 한글 완성형·자모 1,288자를 86pt로 렌더링한다.
+- Android는 원본 TMP 구조를 유지하기 위해 동일 문자 집합을 40pt로 기존 단독 참조 glyph 슬롯에 렌더링한다.
 - TMP 메트릭은 Pretendard의 실제 글자별 bbox, bearing, advance를 사용한다.
-- SDF atlas는 `8192×8192`, padding `9`, render mode `4169`로 직접 생성한다.
+- Mac·Windows SDF atlas는 `8192×8192`, padding `9`, render mode `4169`로 직접 생성한다.
 
 개별 글자별 임시 보정이나 과거 나눔바른고딕 공통 셀 POC는 기준판에 적용하지 않는다.
 

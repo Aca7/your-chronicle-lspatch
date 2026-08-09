@@ -290,7 +290,14 @@ def port_font(source: UnityPy.Environment, target: UnityPy.Environment) -> dict[
     }
 
 
-def port_assets(source_root: Path, target_root: Path, output_root: Path, overrides_path: Path) -> dict:
+def port_assets(
+    source_root: Path,
+    target_root: Path,
+    output_root: Path,
+    overrides_path: Path,
+    *,
+    port_source_font: bool = True,
+) -> dict:
     if output_root.exists():
         raise RuntimeError(f"refusing to overwrite output: {output_root}")
     overrides = load_overrides(overrides_path)
@@ -313,7 +320,11 @@ def port_assets(source_root: Path, target_root: Path, output_root: Path, overrid
     if unused:
         raise RuntimeError(f"unused translation overrides: {sorted(unused)}")
 
-    font = port_font(source_environments["sharedassets0.assets"], target_environments["sharedassets0.assets"])
+    font = (
+        port_font(source_environments["sharedassets0.assets"], target_environments["sharedassets0.assets"])
+        if port_source_font
+        else None
+    )
     output_root.mkdir(parents=True)
     for asset_name, environment in target_environments.items():
         environment.save(out_path=str(output_root))

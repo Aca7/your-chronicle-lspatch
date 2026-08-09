@@ -47,9 +47,10 @@ from patch_pc_textassets import (  # noqa: E402
     translate_table,
 )
 from rebuild_pretendard_tmp_font import (  # noqa: E402
-    FONT_NAME,
+    SOURCE_FONT_NAME,
     make_font_node_from_il2cpp,
-    rebuild_pretendard_font,
+    rebuild_android_pretendard_font,
+    required_characters,
 )
 
 
@@ -63,6 +64,8 @@ def sha256(path: Path) -> str:
 
 def verify_inputs(base_apk: Path, abi_apk: Path, release_zip: Path) -> dict:
     manifest = json.loads(SOURCE_MANIFEST.read_text(encoding="utf-8"))
+    if manifest.get("platform") != "android":
+        raise RuntimeError("Android build requires an android source manifest")
     expected = manifest["apk_sha256"]
     actual = {"base.apk": sha256(base_apk), "split_config.arm64_v8a.apk": sha256(abi_apk)}
     if actual != expected:
@@ -90,7 +93,7 @@ def merge_asset(data_root: Path, stem: str) -> int:
     return len(parts)
 
 
-def resplit_asset(data_root: Path, stem: str) -> int:
+def resplit_asset(data_root: Path, stem: str, *, keep_merged: bool = False) -> int:
     source = data_root / stem
     old_parts = split_parts(data_root, stem)
     for part in old_parts:
@@ -100,7 +103,8 @@ def resplit_asset(data_root: Path, stem: str) -> int:
         while chunk := handle.read(SPLIT_SIZE):
             (data_root / f"{stem}.split{count}").write_bytes(chunk)
             count += 1
-    source.unlink()
+    if not keep_merged:
+        source.unlink()
     return count
 
 
@@ -155,7 +159,11 @@ def patch_translations(source_root: Path, data_root: Path) -> dict[str, int]:
             if not saved.is_file():
                 raise RuntimeError(f"patched Android asset was not written: {path.name}")
             saved.replace(path)
-    return {"tables": len(target_tables), "translated_fields": changed, "new_rows": new_rows}
+    return {
+        "tables": len(target_tables),
+        "translated_fields": changed,
+        "new_rows": new_rows,
+    }
 
 
 def patch_scene_assets(data_root: Path) -> dict[str, int]:
@@ -231,13 +239,33 @@ def validate_font(data_root: Path, node) -> dict[str, int | str]:
     environment = UnityPy.load(str(data_root / "sharedassets0.assets"))
     reader = next(
         obj for obj in environment.objects
-        if obj.type.name == "MonoBehaviour" and str(obj.peek_name()) == FONT_NAME
+        if obj.type.name == "MonoBehaviour" and str(obj.peek_name()) == SOURCE_FONT_NAME
     )
     font = reader.parse_as_dict(node=node, check_read=False)
     characters = {int(item["m_Unicode"]) for item in font["m_CharacterTable"]}
-    if len(characters) != 1288 or font["m_FaceInfo"]["m_FamilyName"] != "Pretendard":
+    expected = {ord(character) for character in required_characters()}
+    if not expected <= characters or (
+        len(font["m_CharacterTable"]),
+        len(font["m_GlyphTable"]),
+        len(font["m_UsedGlyphRects"]),
+        len(font["m_FreeGlyphRects"]),
+    ) != (20928, 20927, 20927, 995):
         raise RuntimeError("Android Pretendard font validation failed")
-    return {"name": FONT_NAME, "characters": len(characters), "path_id": reader.path_id}
+    atlas = next(obj for obj in environment.objects if obj.path_id == int(font["m_AtlasTextures"][0]["m_PathID"]))
+    material = next(obj for obj in environment.objects if obj.path_id == int(font["m_Material"]["m_PathID"]))
+    names = (str(reader.peek_name()), str(atlas.peek_name()), str(material.peek_name()))
+    if names != (
+        "NotoSansSC-Light SDF",
+        "NotoSansSC-Light SDF Atlas",
+        "NotoSansSC-Light SDF Material",
+    ):
+        raise RuntimeError(f"Android font identities changed: {names}")
+    return {
+        "name": names[0],
+        "characters": len(characters),
+        "korean_characters": len(expected),
+        "path_id": reader.path_id,
+    }
 
 
 def build(base_apk: Path, abi_apk: Path, release_zip: Path, output_root: Path) -> dict:
@@ -268,8 +296,8 @@ def build(base_apk: Path, abi_apk: Path, release_zip: Path, output_root: Path) -
             data_root / "Managed/Metadata/global-metadata.dat",
         )
         font_output = temp / "sharedassets0.assets-pretendard"
-        font = rebuild_pretendard_font(
-            data_root / "sharedassets0.assets", font_output, None, node=node
+        font = rebuild_android_pretendard_font(
+            data_root / "sharedassets0.assets", font_output, node=node
         )
         font_output.replace(data_root / "sharedassets0.assets")
         scenes = patch_scene_assets(data_root)
@@ -279,11 +307,20 @@ def build(base_apk: Path, abi_apk: Path, release_zip: Path, output_root: Path) -
         validate_header_alignment(data_root)
         validate_party_layout(data_root / "level1", data_root / "sharedassets1.assets")
         font_validation = validate_font(data_root, node)
-        output_splits = {name: resplit_asset(data_root, name) for name in MERGED_ASSETS}
+        output_splits = {
+            name: resplit_asset(data_root, name, keep_merged=name == "sharedassets1.assets")
+            for name in MERGED_ASSETS
+        }
 
         unsigned = temp / "unsigned.apk"
         aligned = output_root / "your-chronicle-2.7.14-ko-v1.008-aligned.apk"
         build_unsigned(base_apk, abi_apk, staging, unsigned)
+        with zipfile.ZipFile(unsigned, "a") as archive:
+            archive.write(
+                data_root / "sharedassets1.assets",
+                "assets/bin/Data/sharedassets1.assets",
+                compress_type=zipfile.ZIP_DEFLATED,
+            )
         subprocess.run([str(ZIPALIGN), "-f", "-p", "4", str(unsigned), str(aligned)], check=True)
 
     result = {

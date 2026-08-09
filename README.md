@@ -5,14 +5,14 @@
 ## 현재 기준판
 
 - 확정 기준: `v1.008`
-- 기준 플랫폼: Steam Mac판
+- 기준 플랫폼: Steam Mac·Windows판, Android
 - 게임 버전: `2.7.14`
-- 기준판 상태: Steam Mac과 Android 2.7.14 적용 완료
-- 향후 대상: Steam PC판
+- 기준판 상태: 세 플랫폼 적용·화면 확인 완료
 
 이번 기준판에는 전체 번역 workbook, 판타지 용어 사전·검증 기록, 텍스트/폰트/레이아웃 패치 스크립트와 Pretendard Regular 원본 폰트가 포함되어 있습니다.
 
 현재 기술 구성과 확정 레이아웃은 [docs/PROJECT_STATUS.md](docs/PROJECT_STATUS.md)에 정리되어 있습니다.
+Mac·Windows·Android의 서로 다른 입력과 명령은 [플랫폼별 빌드](docs/BUILD_PLATFORMS.md)에 고정했습니다.
 
 ## 한글화 화면
 
@@ -32,11 +32,13 @@
 
 패드에서 추출한 공식 `base.apk`와 `arm64-v8a` split을 원본으로 사용하며, 입력 해시는 `work/translation/android_2.7.14_source.json`에 고정되어 있습니다. `work/tools/build_android_v1008.py`가 번역·Pretendard·정적 라벨·모바일 레이아웃을 현재 자산에 직접 적용합니다.
 
-패드에는 공식 앱을 보존하고 `com.SamuraiGames.YourChronicle.ko` 패키지로 병행 설치했습니다. 게임 버전은 `2.7.14`, versionCode는 `6117`입니다. 설치 APK의 GitHub Release 게시만 Steam PC판 완성 이후로 미뤘습니다.
+패드에는 공식 앱을 보존하고 `com.SamuraiGames.YourChronicle.ko` 패키지로 병행 설치했습니다. 게임 버전은 `2.7.14`, versionCode는 `6117`입니다. 설치 APK는 `v1.008` GitHub Release에 포함됩니다.
 
-## 이전 Steam PC판
+Android 폰트는 원본 CJK 폰트 테이블을 유지한 채 필요한 glyph 슬롯만 Pretendard 한글로 교체한다. PC/Mac용 전체 폰트 재생성 경로를 Android에 사용하면 안 된다.
 
-Steam PC 한패는 GitHub Release의 `your-chronicle-pc-ko-full-20260730.zip`을 내려받아 게임 설치 폴더에 그대로 압축 해제합니다. 자세한 내용은 [PC 배포 안내](docs/PC_RELEASE.md)를 참고합니다.
+## Steam Windows 2.7.14
+
+Steam Windows 한패는 GitHub Release의 `your-chronicle-windows-ko-v1.008.zip`을 내려받아 게임 설치 폴더에 그대로 압축 해제합니다. 자세한 내용은 [PC 배포 안내](docs/PC_RELEASE.md)를 참고합니다.
 
 ## 폴더 안내
 
