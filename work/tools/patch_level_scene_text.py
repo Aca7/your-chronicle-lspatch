@@ -36,8 +36,8 @@ METADATA_PATH = Path(os.environ.get(
 ))
 
 
-# These are fixed UI labels in the scenes. Text populated from the translation
-# TextAssets is patched by patch_translation_textassets.py instead.
+# These are fixed UI labels in the scenes. Runtime translation tables are
+# patched by the current platform build entrypoint instead.
 KO = {
     "Cloud load": "클라우드 불러오기",
     "Update log": "업데이트 기록",

@@ -6,18 +6,29 @@
 
 - 현재 확정 기준: `v1.008`
 - 기준 플랫폼·게임 버전: Steam Mac `2.7.14`
-- 상태: 현재 Steam 설치본 적용 및 사용자 화면 확인 완료
-- 향후 Steam PC판·APK 포팅 기준: [PROJECT_BASELINE.md](PROJECT_BASELINE.md)
+- 상태: Steam Mac 화면 확인 및 Android 패드 설치 완료
+- 향후 Steam PC판 포팅 기준: [PROJECT_BASELINE.md](PROJECT_BASELINE.md)
 
-아래 Android `2.7.13`/`v1.003` 내용은 이전 기준판의 역사 기록이다. 신규 작업의 입력은 이 릴리스 자산이 아니라 `v1.008`의 번역·폰트·패치 코드와 대상 플랫폼의 깨끗한 클라이언트다.
+## Android 2.7.14 v1.008
 
-## 이전 Android 기준판
+- 원본: 패드 `TB373FU`에서 추출한 공식 `base.apk`와 `split_config.arm64_v8a.apk`
+- 원본 정보·해시: `work/translation/android_2.7.14_source.json`
+- 빌드 진입점: `work/tools/build_android_v1008.py`
+- 병행 설치 패키지: `com.SamuraiGames.YourChronicle.ko`
+- 게임 버전/versionCode: `2.7.14` / `6117`
+- 적용 결과: 번역표 72개, 번역 필드 13,623개, 현재 버전 신규 행 42개
+- 폰트: Pretendard Regular 86pt, 한글 완성형·자모 1,288자
+- 레이아웃: 정적 UI, 헤더 32개, PC·모바일 파티 4종과 스킬 값 8개 검증 완료
+- 설치 결과: 공식 패키지와 병행 설치, 설치된 APK SHA-256 일치 확인
+- GitHub Release: Steam PC판 완성 후 게시 예정
+
+Android `2.7.13`/`v1.003`은 Git 이력에만 남기는 이전 기준판이다. 신규 작업의 입력은 이 릴리스 자산이 아니라 `v1.008`의 번역·폰트·패치 코드와 대상 플랫폼의 깨끗한 클라이언트다.
+
+## 이전 Android 기준판 기록
 
 - 최신 추적 릴리스: `yc-2.7.13-ko-v1.003`
 - 게임 버전: Android `2.7.13`
 - 기본 패키지: `com.SamuraiGames.YourChronicle`
-- 최신 릴리스 입력 APK: `work/translation/releases/yc-2.7.13-ko-v1.003/`
-- 원본 병행 설치판: `work/translation/releases/yc-2.7.13-ko-v1.003-ko-universal/`
 - 병행 설치 패키지: `com.SamuraiGames.YourChronicle.ko`
 - 상태: 패드 설치 및 타이틀 화면·게임 내부 주요 화면 확인 완료
 
@@ -64,7 +75,7 @@ v1.001에서는 메인 타이틀을 `Your Chronicle`로 되돌리고 모바일 `
 - 2026-07-30 실기기 스크린샷 측정값: 레벨 헤더 `28`, 상태 헤더 `58, 105, 152, 199, 246`(모바일 헤더 RectTransform 로컬 X).
 - 파티 스킬 선택 라벨 `General`은 `일반`으로 유지한다.
 
-주요 패치 스크립트와 컴포넌트 path ID는 원본 작업 폴더의 동일한 문서에서 관리하며, 재현용 도구는 `work/tools/`에 보존한다.
+현재 패치는 고정된 과거 path ID보다 대상 자산의 오브젝트 이름과 계층을 우선해 찾는다. 재현용 도구는 `work/tools/`에 보존한다.
 
 ## 검증 및 남은 이슈
 

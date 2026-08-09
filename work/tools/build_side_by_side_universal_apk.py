@@ -1,19 +1,10 @@
 #!/usr/bin/env python3
-"""Build a single-APK Korean release that can coexist with the official app.
-
-The input artifacts are pinned to the latest tracked v1.003 release.  The
-base APK's ARM64 native libraries are supplied by its ABI split, so this tool
-merges those libraries into the base APK, removes split-only manifest entries,
-renames the application package, aligns the result, and signs it with the
-project's local release key.
-"""
+"""Build an aligned side-by-side APK from a patched current base staging tree."""
 
 from __future__ import annotations
 
-import hashlib
-import os
+import argparse
 import re
-import shutil
 import struct
 import subprocess
 import tempfile
@@ -21,34 +12,15 @@ import zipfile
 from pathlib import Path
 
 
-WORKSPACE = Path(__file__).resolve().parents[2]
-SOURCE_RELEASE = WORKSPACE / "work/translation/releases/yc-2.7.13-ko-v1.003"
-BASE_APK = SOURCE_RELEASE / "your-chronicle-2.7.13-full-ko-signed.apk"
-ABI_APK = SOURCE_RELEASE / "split_config.arm64_v8a-ko-signed.apk"
-OUTPUT_RELEASE = WORKSPACE / "work/translation/releases/yc-2.7.13-ko-v1.003-ko-universal"
-OUTPUT_APK = OUTPUT_RELEASE / "your-chronicle-2.7.13-ko-universal-signed.apk"
 ZIPALIGN = Path("/opt/homebrew/share/android-commandlinetools/build-tools/35.0.1/zipalign")
-SIGNER = WORKSPACE / "work/tools/sign_apk_with_keychain.py"
 
 OLD_PACKAGE = "com.SamuraiGames.YourChronicle"
 NEW_PACKAGE = "com.SamuraiGames.YourChronicle.ko"
-EXPECTED_SHA256 = {
-    BASE_APK: "8bcc1eab3eebe689c6637a2ce7a1cada62a68f89a8f809589b0f633aaf86a534",
-    ABI_APK: "a2c9ef4d0090ab29aff3c0f1880253243b0cb25ae88ce189314a51c0680573df",
-}
 
 
-def sha256(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as handle:
-        for block in iter(lambda: handle.read(1024 * 1024), b""):
-            digest.update(block)
-    return digest.hexdigest()
-
-
-def run(command: list[str], *, env: dict[str, str] | None = None) -> None:
+def run(command: list[str]) -> None:
     print("$", " ".join(str(part) for part in command))
-    subprocess.run(command, check=True, env=env)
+    subprocess.run(command, check=True)
 
 
 def decode_utf16_string(data: bytes, start: int) -> tuple[str, int]:
@@ -242,14 +214,15 @@ def zip_info_for(source: zipfile.ZipInfo, *, stored: bool) -> zipfile.ZipInfo:
     return info
 
 
-def build_unsigned(output: Path) -> None:
-    with zipfile.ZipFile(BASE_APK) as base, zipfile.ZipFile(ABI_APK) as abi, zipfile.ZipFile(output, "w") as target:
+def build_unsigned(base_apk: Path, abi_apk: Path, staging: Path, output: Path) -> None:
+    with zipfile.ZipFile(base_apk) as base, zipfile.ZipFile(abi_apk) as abi, zipfile.ZipFile(output, "w") as target:
         names = set()
         for source in (base,):
             for source_info in source.infolist():
                 if source_info.is_dir() or source_info.filename.startswith("META-INF/"):
                     continue
-                data = source.read(source_info)
+                staged = staging / source_info.filename
+                data = staged.read_bytes() if staged.is_file() else source.read(source_info)
                 if source_info.filename == "AndroidManifest.xml":
                     data = patch_manifest_package(data, remove_split_requirements=True)
                 elif source_info.filename == "resources.arsc":
@@ -266,30 +239,28 @@ def build_unsigned(output: Path) -> None:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("base_apk", type=Path)
+    parser.add_argument("abi_apk", type=Path)
+    parser.add_argument("staging", type=Path)
+    parser.add_argument("output", type=Path)
+    args = parser.parse_args()
     if not re.fullmatch(r"[A-Za-z][A-Za-z0-9_]*(?:\.[A-Za-z][A-Za-z0-9_]*)+", NEW_PACKAGE):
         raise SystemExit(f"invalid package name: {NEW_PACKAGE}")
-    if OUTPUT_RELEASE.exists():
-        raise SystemExit(f"output directory already exists: {OUTPUT_RELEASE}")
-    for path, expected in EXPECTED_SHA256.items():
+    for path in (args.base_apk, args.abi_apk, args.staging):
         if not path.exists():
-            raise SystemExit(f"missing pinned input: {path}")
-        actual = sha256(path)
-        if actual != expected:
-            raise SystemExit(f"input hash mismatch for {path}: {actual}")
+            raise SystemExit(f"missing input: {path}")
+    if args.output.exists():
+        raise SystemExit(f"refusing to overwrite output: {args.output}")
     if not ZIPALIGN.exists():
         raise SystemExit(f"missing zipalign: {ZIPALIGN}")
 
-    OUTPUT_RELEASE.mkdir(parents=True)
+    args.output.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix="yc-ko-universal-") as temp:
         unsigned = Path(temp) / "unsigned.apk"
-        aligned = Path(temp) / "aligned.apk"
-        build_unsigned(unsigned)
-        run([str(ZIPALIGN), "-f", "-p", "4", str(unsigned), str(aligned)])
-        run(["python3", str(SIGNER), str(aligned), str(OUTPUT_APK)])
-        idsig = Path(str(OUTPUT_APK) + ".idsig")
-        if idsig.exists():
-            idsig.unlink()
-    print(f"created: {OUTPUT_APK}")
+        build_unsigned(args.base_apk, args.abi_apk, args.staging, unsigned)
+        run([str(ZIPALIGN), "-f", "-p", "4", str(unsigned), str(args.output)])
+    print(f"created: {args.output}")
 
 
 if __name__ == "__main__":

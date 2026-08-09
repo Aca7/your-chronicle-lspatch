@@ -4,7 +4,10 @@ from __future__ import annotations
 
 import unittest
 import struct
+import tempfile
+from pathlib import Path
 
+from build_android_v1008 import merge_asset, resplit_asset
 from patch_pc_textassets import Table, port_mono_payload, translate_table
 from patch_pc_scene_static_text import current_m_text, game_object_path_id
 from patch_pc_header_alignment import alignment_field
@@ -21,6 +24,15 @@ class RawReader:
 
 
 class TranslationPortTest(unittest.TestCase):
+    def test_android_split_round_trip(self) -> None:
+        with tempfile.TemporaryDirectory() as value:
+            root = Path(value)
+            original = bytes(range(256)) * 9000
+            (root / "level1").write_bytes(original)
+            self.assertEqual(resplit_asset(root, "level1"), 3)
+            self.assertEqual(merge_asset(root, "level1"), 3)
+            self.assertEqual((root / "level1").read_bytes(), original)
+
     def test_pretendard_atlas_packing_wraps_without_overlap(self) -> None:
         self.assertEqual(pack_rectangles([(4, 3), (4, 2), (3, 4)], 8, 10), [(0, 0), (0, 4), (5, 4)])
 

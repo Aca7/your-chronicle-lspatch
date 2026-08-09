@@ -35,12 +35,22 @@ ATLAS_SIZE = 8192
 GAP = 1
 
 
+def make_font_node_from_il2cpp(il2cpp: Path, metadata: Path) -> TypeTreeNode:
+    if not il2cpp.is_file() or not metadata.is_file():
+        raise RuntimeError("current IL2CPP files were not found")
+    generator = TypeTreeGenerator("6000.0.58f2", generator="AssetsTools")
+    generator.load_il2cpp(il2cpp.read_bytes(), metadata.read_bytes())
+    nodes = generator.get_nodes("Unity.TextMeshPro", "TMPro.TMP_FontAsset")
+    return TypeTreeNode.from_list(
+        [{**node.__dict__, "m_ByteSize": 0, "m_Version": 0} for node in nodes]
+    )
+
+
 def make_font_node(client_data: Path) -> TypeTreeNode:
     metadata = client_data / "il2cpp_data/Metadata/global-metadata.dat"
     game_assembly = client_data.parents[1] / "Frameworks/GameAssembly.dylib"
     if not metadata.is_file() or not game_assembly.is_file():
         raise RuntimeError("current Mac IL2CPP files were not found")
-
     with tempfile.TemporaryDirectory(prefix="yc-mac-typetree-") as temp:
         thin = Path(temp) / "GameAssembly.dylib"
         subprocess.run(
@@ -48,12 +58,7 @@ def make_font_node(client_data: Path) -> TypeTreeNode:
             check=True,
             stdout=subprocess.DEVNULL,
         )
-        generator = TypeTreeGenerator("6000.0.58f2", generator="AssetsTools")
-        generator.load_il2cpp(thin.read_bytes(), metadata.read_bytes())
-        nodes = generator.get_nodes("Unity.TextMeshPro", "TMPro.TMP_FontAsset")
-    return TypeTreeNode.from_list(
-        [{**node.__dict__, "m_ByteSize": 0, "m_Version": 0} for node in nodes]
-    )
+        return make_font_node_from_il2cpp(thin, metadata)
 
 
 def pack_rectangles(sizes: list[tuple[int, int]], width: int, height: int) -> list[tuple[int, int]]:
@@ -219,15 +224,19 @@ def face_info(font: ImageFont.FreeTypeFont, previous: dict) -> dict:
 def rebuild_pretendard_font(
     source_asset: Path,
     destination_asset: Path,
-    client_data: Path,
+    client_data: Path | None,
     font_path: Path = FONT_PATH,
+    node: TypeTreeNode | None = None,
 ) -> dict[str, int | float | str]:
     if destination_asset.exists():
         raise RuntimeError(f"refusing to overwrite output: {destination_asset}")
     if not source_asset.is_file() or not font_path.is_file():
         raise RuntimeError("source TMP asset or Pretendard font is missing")
 
-    node = make_font_node(client_data)
+    if node is None:
+        if client_data is None:
+            raise RuntimeError("client data or a generated TMP type tree is required")
+        node = make_font_node(client_data)
     environment = UnityPy.load(str(source_asset))
     font_reader = next(
         reader
