@@ -173,6 +173,74 @@ def patch_tmp_center(graph: AssetGraph, game_object: int, raw_objects: dict[int,
         raw_objects[reader.path_id] = bytes(raw)
 
 
+def scope_mobile_level(
+    graph: AssetGraph,
+    root: int,
+    status: int,
+    level: int,
+    raw_objects: dict[int, bytes],
+) -> None:
+    root_reader = graph.rect(root)
+    status_reader = graph.rect(status)
+    level_reader = graph.rect(level)
+    root_data = root_reader.read()
+    status_data = status_reader.read()
+    level_data = level_reader.read()
+    level_rect_id = level_reader.path_id
+    status_rect_id = status_reader.path_id
+
+    pointers = [
+        pointer
+        for pointer in (*root_data.m_Children, *status_data.m_Children)
+        if pointer.path_id == level_rect_id
+    ]
+    if not pointers:
+        raise RuntimeError(f"mobile Level is missing from the transform hierarchy: {level_rect_id}")
+    level_pointer = pointers[0]
+
+    root_children = [pointer for pointer in root_data.m_Children if pointer.path_id != level_rect_id]
+    status_children = [pointer for pointer in status_data.m_Children if pointer.path_id != level_rect_id]
+    hp_rect_id = graph.rect_by_game_object[graph.child(status, "[Text]HP(TMP)")]
+    hp_index = next(index for index, pointer in enumerate(status_children) if pointer.path_id == hp_rect_id)
+    status_children.insert(hp_index, level_pointer)
+
+    root_changed = [pointer.path_id for pointer in root_data.m_Children] != [
+        pointer.path_id for pointer in root_children
+    ]
+    status_changed = [pointer.path_id for pointer in status_data.m_Children] != [
+        pointer.path_id for pointer in status_children
+    ]
+    root_data.m_Children = root_children
+    status_data.m_Children = status_children
+    status_changed |= not math.isclose(float(status_data.m_AnchoredPosition.x), -126.0, abs_tol=0.0001)
+    status_changed |= not math.isclose(float(status_data.m_SizeDelta.x), 282.0, abs_tol=0.0001)
+    status_data.m_AnchoredPosition.x = -126.0
+    status_data.m_SizeDelta.x = 282.0
+
+    level_changed = level_data.m_Father.path_id != status_rect_id
+    for current, expected in (
+        (float(level_data.m_AnchoredPosition.x), 0.0),
+        (float(level_data.m_SizeDelta.x), 80.0),
+        (float(level_data.m_AnchorMin.x), 0.0),
+        (float(level_data.m_AnchorMax.x), 0.0),
+        (float(level_data.m_Pivot.x), 0.0),
+    ):
+        level_changed |= not math.isclose(current, expected, abs_tol=0.0001)
+    level_data.m_Father.m_PathID = status_rect_id
+    level_data.m_AnchoredPosition.x = 0.0
+    level_data.m_SizeDelta.x = 80.0
+    level_data.m_AnchorMin.x = 0.0
+    level_data.m_AnchorMax.x = 0.0
+    level_data.m_Pivot.x = 0.0
+
+    if root_changed:
+        raw_objects[root_reader.path_id] = root_reader.save_typetree(root_data)
+    if status_changed:
+        raw_objects[status_reader.path_id] = status_reader.save_typetree(status_data)
+    if level_changed:
+        raw_objects[level_reader.path_id] = level_reader.save_typetree(level_data)
+
+
 def write_manifest(path: Path, objects: dict[int, bytes]) -> None:
     lines = [
         f"{path_id}\t{base64.b64encode(raw).decode('ascii')}"
@@ -201,10 +269,9 @@ def create_manifests(data_root: Path, level1_manifest: Path, shared_manifest: Pa
     for root_name in MOBILE_ROOTS:
         root = shared.root(root_name)
         patch_rect(shared, shared.child(root, "[Text]Name(TMP)"), shared_raw, x=82.0, width=120.0)
-        patch_rect(shared, shared.child(root, "[Text]Level(TMP)"), shared_raw, x=-328.0, width=80.0)
-
         status = shared.child(root, "[Canvas]StatusText")
-        patch_rect(shared, status, shared_raw, x=-126.0, width=282.0)
+        level = shared.maybe_child(root, "[Text]Level(TMP)") or shared.child(status, "[Text]Level(TMP)")
+        scope_mobile_level(shared, root, status, level, shared_raw)
         for name, x, width in (
             ("[Text]HP(TMP)", -162.0, 40.0),
             ("[Text]Atk(TMP)", -122.0, 40.0),
@@ -284,6 +351,13 @@ def validate_party_layout(level1_path: Path, shared_path: Path) -> dict[str, int
             else:
                 game_object = shared.child(status, name)
             check(f"{root_name}/status/{name}", shared.bounds(game_object, root), expected)
+        if root_name in MOBILE_ROOTS:
+            level = shared.maybe_child(status, "[Text]Level(TMP)")
+            if level is None:
+                level = shared.child(root, "[Text]Level(TMP)")
+            level_father = shared.rect(level).read().m_Father.path_id
+            if level_father != shared.rect_by_game_object[status]:
+                wrong.append(f"{root_name}/Level is not scoped to statusCanvas")
         for name, expected in expected_skill.items():
             game_object = shared.child(root, name) if name == "[Text]Name(TMP)" else shared.child(skill, name)
             check(f"{root_name}/skill/{name}", shared.bounds(game_object, root), expected)
