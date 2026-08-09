@@ -8,6 +8,7 @@ import struct
 from patch_pc_textassets import Table, port_mono_payload, translate_table
 from patch_pc_scene_static_text import current_m_text, game_object_path_id
 from patch_pc_header_alignment import alignment_field
+from patch_party_layout import horizontal_bounds, tmp_alignment_offsets
 
 
 class RawReader:
@@ -19,6 +20,15 @@ class RawReader:
 
 
 class TranslationPortTest(unittest.TestCase):
+    def test_party_rect_bounds_cover_pc_and_mobile_anchor_styles(self) -> None:
+        self.assertEqual(horizontal_bounds(0, 610, 38, -328, 0, 1, 0.5), (202, 282))
+        self.assertEqual(horizontal_bounds(0, 610, -126, 282, 1, 1, 1), (202, 282))
+
+    def test_party_tmp_alignment_offsets_follow_text_length(self) -> None:
+        raw = bytearray(352)
+        struct.pack_into("<I", raw, 88, 13)
+        self.assertEqual(tmp_alignment_offsets(raw), (328, 332, 336))
+
     def test_current_tmp_alignment_field_is_read(self) -> None:
         raw = bytearray(320)
         struct.pack_into("<I", raw, 88, 4)

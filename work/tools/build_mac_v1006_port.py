@@ -49,6 +49,7 @@ from patch_pc_header_alignment import (  # noqa: E402
     alignment_field,
     create_manifest as create_alignment_manifest,
 )
+from patch_party_layout import apply_party_layout, validate_party_layout  # noqa: E402
 from patch_pc_textassets import (  # noqa: E402
     ATLAS_NAME,
     FONT_NAME,
@@ -137,6 +138,8 @@ def patch_static_assets(input_root: Path, output_root: Path) -> dict[str, int]:
             stdout=subprocess.DEVNULL,
         )
         aligned_level1.replace(output_root / "level1")
+        for name, count in apply_party_layout(output_root).items():
+            counts[f"party_layout_{name}"] = count
     return counts
 
 
@@ -309,6 +312,7 @@ def validate_output(source_root: Path, output_root: Path) -> dict:
     validate_overrides(output_root)
     validate_static_labels(output_root)
     validate_header_alignment(output_root)
+    validate_party_layout(output_root / "level1", output_root / "sharedassets1.assets")
     return {"font": validate_font(source_root, output_root)}
 
 
