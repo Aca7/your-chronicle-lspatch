@@ -44,6 +44,11 @@ from patch_pc_scene_static_text import (  # noqa: E402
     load_fixed_labels,
     manifest_for,
 )
+from patch_pc_header_alignment import (  # noqa: E402
+    TARGET_IDS as CENTERED_HEADER_IDS,
+    alignment_field,
+    create_manifest as create_alignment_manifest,
+)
 from patch_pc_textassets import (  # noqa: E402
     ATLAS_NAME,
     FONT_NAME,
@@ -111,6 +116,27 @@ def patch_static_assets(input_root: Path, output_root: Path) -> dict[str, int]:
             sidecar = input_root / f"{asset_name}.resS"
             if sidecar.is_file():
                 shutil.copy2(sidecar, output_root / sidecar.name)
+        alignment_manifest = temp / "level1-alignment.tsv"
+        aligned_level1 = temp / "level1-aligned"
+        counts["level1_alignment"] = create_alignment_manifest(output_root / "level1", alignment_manifest)
+        subprocess.run(
+            [
+                "dotnet",
+                "run",
+                "--project",
+                str(ASSET_TOOL),
+                "--configuration",
+                "Release",
+                "--",
+                str(output_root / "level1"),
+                str(aligned_level1),
+                "int-manifest",
+                str(alignment_manifest),
+            ],
+            check=True,
+            stdout=subprocess.DEVNULL,
+        )
+        aligned_level1.replace(output_root / "level1")
     return counts
 
 
@@ -218,6 +244,19 @@ def validate_static_labels(output_root: Path) -> None:
             raise RuntimeError(f"untranslated static labels remain in {name}: {leftovers}")
 
 
+def validate_header_alignment(output_root: Path) -> None:
+    environment = UnityPy.load(str(output_root / "level1"))
+    objects = {reader.path_id: reader for reader in environment.objects}
+    wrong = {}
+    for path_id in CENTERED_HEADER_IDS:
+        reader = objects.get(path_id)
+        value = None if reader is None else alignment_field(reader)[1]
+        if value != 2:
+            wrong[path_id] = value
+    if wrong:
+        raise RuntimeError(f"PC headers are not centered: {wrong}")
+
+
 def validate_font(source_root: Path, output_root: Path) -> dict[str, int]:
     source = UnityPy.load(str(source_root / "sharedassets0.assets"))
     output = UnityPy.load(str(output_root / "sharedassets0.assets"))
@@ -269,6 +308,7 @@ def validate_output(source_root: Path, output_root: Path) -> dict:
             raise RuntimeError(f"whole v1.006 asset was copied: {name}")
     validate_overrides(output_root)
     validate_static_labels(output_root)
+    validate_header_alignment(output_root)
     return {"font": validate_font(source_root, output_root)}
 
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Center all PC party/status header text components in final-release level1."""
+"""Center the established PC section/header components in Mac 2.7.14 level1."""
 
 from __future__ import annotations
 
@@ -14,45 +14,54 @@ import UnityPy
 TOOLS = Path(__file__).resolve().parent
 ASSET_TOOL = TOOLS / "pc_scene_labels_assets_tools" / "pc_scene_labels_assets_tools.csproj"
 
-# Section/menu header components in the current final-release level1. These
+# Section/menu header components in the clean Mac 2.7.14 level1. These
 # are intentionally explicit: ordinary buttons, dialogue text, and numeric
 # labels are not part of this alignment pass.
 TARGET_IDS = {
-    9048,  # Main Menu
-    9063,  # Statistics
-    9159,  # Upgrade Action
-    9160,  # Loop Action
-    9161,  # Next Action
-    9162,  # Dungeon
-    9163,  # Instant Action
-    9165,  # Area
-    9173,  # Wrath Menu
-    9195,  # Picture Menu
-    9319,  # Pride Menu
-    9414,  # Shop Menu
-    # 9518,  # Party — preserve final-release left alignment
-    9523,  # Skill List
-    # 9524,  # Party (skill screen) — preserve final-release left alignment
-    9528,  # Status Name
-    9584,  # Skill
-    9602,  # Shop Menu
-    9605,  # Skill Filter
-    9635,  # Inventory
-    9648,  # Title
-    9649,  # Title List
-    9798,  # Story Menu
-    9809,  # Skill Name
-    9852,  # Party Menu
-    9860,  # Routine Menu
-    9336,  # Status Level
-    9212,  # HP
-    9249,  # PATK / 물·공
-    9216,  # PDEF / 물·방
-    9221,  # MATK / 마·공
-    9723,  # MDEF / 마·방
-    9346,  # Default Skill
-    9645,  # Preferred Skill
+    9222,  # Main Menu
+    9237,  # Statistics
+    9337,  # Upgrade Action
+    9339,  # Loop Action
+    9338,  # Next Action
+    9333,  # Dungeon
+    9336,  # Instant Action
+    9335,  # Area
+    9347,  # Wrath Menu
+    9364,  # Picture Menu
+    9496,  # Pride Menu
+    9589,  # Shop Menu
+    9703,  # Skill List
+    9692,  # Status Name
+    9762,  # Skill
+    9782,  # Shop Menu
+    9784,  # Skill Filter
+    9814,  # Inventory
+    9830,  # Title
+    9829,  # Title List
+    9981,  # Story Menu
+    9992,  # Skill Name
+    10022,  # Party Menu
+    10045,  # Routine Menu
+    9511,  # Status Level
+    9386,  # HP
+    9424,  # PATK / 물·공
+    9390,  # PDEF / 물·방
+    9395,  # MATK / 마·공
+    9904,  # MDEF / 마·방
+    9521,  # Default Skill
+    9826,  # Preferred Skill
 }
+
+
+def alignment_field(reader) -> tuple[int, int]:
+    raw = reader.get_raw_data()
+    if len(raw) < 92:
+        raise RuntimeError(f"header component is too short: {reader.path_id}")
+    text_length = struct.unpack_from("<I", raw, 88)[0]
+    offset = ((312 + text_length + 3) // 4) * 4
+    if offset + 4 > len(raw):
+        raise RuntimeError(f"alignment field is out of bounds: {reader.path_id}")
+    return offset, struct.unpack_from("<i", raw, offset)[0]
 
 
 def create_manifest(source: Path, manifest: Path) -> int:
@@ -63,14 +72,7 @@ def create_manifest(source: Path, manifest: Path) -> int:
         reader = objects.get(path_id)
         if reader is None or reader.type.name != "MonoBehaviour":
             raise RuntimeError(f"final-release header component not found: {path_id}")
-        raw = reader.get_raw_data()
-        if len(raw) < 92:
-            raise RuntimeError(f"header component is too short: {path_id}")
-        text_length = struct.unpack_from("<I", raw, 88)[0]
-        alignment_offset = ((312 + text_length + 3) // 4) * 4
-        if alignment_offset + 4 > len(raw):
-            raise RuntimeError(f"alignment field is out of bounds: {path_id}")
-        old_value = struct.unpack_from("<i", raw, alignment_offset)[0]
+        alignment_offset, old_value = alignment_field(reader)
         lines.append(f"{path_id}\t{alignment_offset}\t{old_value}\t2\n")
     manifest.write_text("".join(lines), encoding="ascii")
     return len(lines)
