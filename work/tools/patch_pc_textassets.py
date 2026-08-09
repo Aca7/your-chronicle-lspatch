@@ -104,10 +104,13 @@ def translated_values(row: list[str], headers: list[str], groups: dict[str, dict
     return tuple(row_value(row, headers, groups[field].get("zh")) for field in sorted(groups))
 
 
-def load_overrides(path: Path) -> dict[tuple[str, str, str], str]:
+def load_overrides(path: Path) -> dict[tuple[str, str, str, str], str]:
     with path.open(encoding="utf-8-sig", newline="") as handle:
         rows = list(csv.DictReader(handle))
-    result = {(row["asset"], row["id"], row["field"]): row["ko"] for row in rows}
+    result = {
+        (row["asset"], row["id"], row["field"], normalized(row.get("match_en") or "")): row["ko"]
+        for row in rows
+    }
     if len(result) != len(rows):
         raise RuntimeError("duplicate translation override key")
     return result
@@ -160,8 +163,8 @@ def select_source_row(
 def translate_table(
     source: Table,
     target: Table,
-    overrides: dict[tuple[str, str, str], str],
-    used_overrides: set[tuple[str, str, str]],
+    overrides: dict[tuple[str, ...], str],
+    used_overrides: set[tuple[str, ...]],
 ) -> tuple[int, int]:
     source_headers, target_headers = source.rows[0], target.rows[0]
     source_groups, _ = language_groups(source_headers)
@@ -191,10 +194,16 @@ def translate_table(
             target_header = group.get("zh")
             if not target_header:
                 raise RuntimeError(f"Korean target column missing: {target.name}:{field}")
-            override_key = (target.name, identity, field)
-            override = overrides.get(override_key)
             current_en = row_value(row, target_headers, group.get("en"))
             current_ja = row_value(row, target_headers, group.get("ja"))
+            contextual_key = (target.name, identity, field, normalized(current_en))
+            generic_key = (target.name, identity, field, "")
+            legacy_key = (target.name, identity, field)
+            override_key = next(
+                (key for key in (contextual_key, generic_key, legacy_key) if key in overrides),
+                generic_key,
+            )
+            override = overrides.get(override_key)
             if source_row is None:
                 if not (current_en or current_ja):
                     continue

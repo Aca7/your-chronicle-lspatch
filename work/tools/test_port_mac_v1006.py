@@ -81,6 +81,26 @@ class TranslationPortTest(unittest.TestCase):
         self.assertEqual([row[3] for row in target.rows[1:]], ["둘째", "신규", "첫째"])
         self.assertEqual(used, set(overrides))
 
+    def test_context_override_changes_only_the_matching_duplicate_row(self) -> None:
+        headers = ["id", "US description", "JP description", "CN description"]
+        source = Table(
+            "[Translation]Test",
+            [headers, ["same", "First line", "一", "첫째"], ["same", "Second line", "二", "오타"]],
+            None,
+            None,
+        )
+        target = Table(
+            "[Translation]Test",
+            [headers, ["same", "First line", "一", "中文1"], ["same", "Second line", "二", "中文2"]],
+            None,
+            None,
+        )
+        overrides = {("[Translation]Test", "same", "description", "Secondline"): "둘째"}
+        changed, new_rows = translate_table(source, target, overrides, set())
+
+        self.assertEqual((changed, new_rows), (2, 0))
+        self.assertEqual([row[3] for row in target.rows[1:]], ["첫째", "둘째"])
+
     def test_changed_source_requires_review(self) -> None:
         headers = ["id", "US name", "JP name", "CN name"]
         source = Table("[Translation]Test", [headers, ["key", "Old", "旧", "이전"]], None, None)

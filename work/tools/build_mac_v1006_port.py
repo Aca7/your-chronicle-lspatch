@@ -165,12 +165,17 @@ def fixed_label_values() -> list[str]:
 def validate_overrides(output_root: Path) -> None:
     overrides = load_overrides(OVERRIDES)
     tables, _ = load_tables(output_root)
-    for (name, identity, field), expected in overrides.items():
+    for (name, identity, field, match_en), expected in overrides.items():
         table = tables[name]
         headers = table.rows[0]
         groups, _ = language_groups(headers)
         key_header = identity_header(headers)
-        rows = [row for row in table.rows[1:] if row_value(row, headers, key_header) == identity]
+        rows = [
+            row
+            for row in table.rows[1:]
+            if row_value(row, headers, key_header) == identity
+            and (not match_en or re.sub(r"\s+", "", row_value(row, headers, groups[field].get("en"))) == match_en)
+        ]
         if not rows:
             raise RuntimeError(f"override row missing from output: {name}:{identity}")
         target_header = groups[field]["zh"]
