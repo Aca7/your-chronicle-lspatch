@@ -9,6 +9,7 @@ from patch_pc_textassets import Table, port_mono_payload, translate_table
 from patch_pc_scene_static_text import current_m_text, game_object_path_id
 from patch_pc_header_alignment import alignment_field
 from patch_party_layout import horizontal_bounds, tmp_alignment_offsets
+from rebuild_pretendard_tmp_font import pack_rectangles, required_characters
 
 
 class RawReader:
@@ -20,6 +21,14 @@ class RawReader:
 
 
 class TranslationPortTest(unittest.TestCase):
+    def test_pretendard_atlas_packing_wraps_without_overlap(self) -> None:
+        self.assertEqual(pack_rectangles([(4, 3), (4, 2), (3, 4)], 8, 10), [(0, 0), (0, 4), (5, 4)])
+
+    def test_pretendard_character_source_excludes_corrected_typo_glyphs(self) -> None:
+        characters = required_characters()
+        self.assertNotIn("댊", characters)
+        self.assertNotIn("봼", characters)
+
     def test_party_rect_bounds_cover_pc_and_mobile_anchor_styles(self) -> None:
         self.assertEqual(horizontal_bounds(0, 610, 38, -328, 0, 1, 0.5), (202, 282))
         self.assertEqual(horizontal_bounds(0, 610, -126, 282, 1, 1, 1), (202, 282))

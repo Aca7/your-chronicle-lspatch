@@ -9,7 +9,6 @@ import hashlib
 import json
 import re
 import shutil
-import struct
 import subprocess
 import tempfile
 import zipfile
@@ -50,8 +49,17 @@ from patch_pc_header_alignment import (  # noqa: E402
     create_manifest as create_alignment_manifest,
 )
 from patch_party_layout import apply_party_layout, validate_party_layout  # noqa: E402
+from rebuild_pretendard_tmp_font import (  # noqa: E402
+    ATLAS_NAME as PRETENDARD_ATLAS_NAME,
+    FONT_NAME as PRETENDARD_FONT_NAME,
+    MATERIAL_NAME as PRETENDARD_MATERIAL_NAME,
+    PADDING as PRETENDARD_PADDING,
+    POINT_SIZE as PRETENDARD_POINT_SIZE,
+    RENDER_MODE as PRETENDARD_RENDER_MODE,
+    make_font_node,
+    rebuild_pretendard_font,
+)
 from patch_pc_textassets import (  # noqa: E402
-    ATLAS_NAME,
     FONT_NAME,
     MONOBEHAVIOUR_HEADER_SIZE,
     identity_header,
@@ -260,48 +268,84 @@ def validate_header_alignment(output_root: Path) -> None:
         raise RuntimeError(f"PC headers are not centered: {wrong}")
 
 
-def validate_font(source_root: Path, output_root: Path) -> dict[str, int]:
-    source = UnityPy.load(str(source_root / "sharedassets0.assets"))
+def validate_font(current_root: Path, output_root: Path) -> dict[str, int | float | str]:
+    current = UnityPy.load(str(current_root / "sharedassets0.assets"))
     output = UnityPy.load(str(output_root / "sharedassets0.assets"))
-    source_font = next(
-        reader for reader in source.objects if reader.type.name == "MonoBehaviour" and str(reader.peek_name()) == FONT_NAME
-    )
     output_font = next(
-        reader for reader in output.objects if reader.type.name == "MonoBehaviour" and str(reader.peek_name()) == FONT_NAME
-    )
-    source_raw = source_font.get_raw_data()
-    output_raw = output_font.get_raw_data()
-    if source_raw[MONOBEHAVIOUR_HEADER_SIZE:] != output_raw[MONOBEHAVIOUR_HEADER_SIZE:]:
-        raise RuntimeError("ported font payload differs from official v1.006")
-    current_font = next(
         reader
         for reader in output.objects
-        if reader.type.name == "MonoBehaviour" and str(reader.peek_name()) == "LiberationSans SDF"
+        if reader.type.name == "MonoBehaviour" and str(reader.peek_name()) == PRETENDARD_FONT_NAME
+    )
+    output_raw = output_font.get_raw_data()
+    current_font = next(
+        reader
+        for reader in current.objects
+        if reader.type.name == "MonoBehaviour" and str(reader.peek_name()) == FONT_NAME
     )
     if output_raw[:MONOBEHAVIOUR_HEADER_SIZE] != current_font.get_raw_data()[:MONOBEHAVIOUR_HEADER_SIZE]:
-        raise RuntimeError("ported font kept the stale v1.006 MonoBehaviour script reference")
-    if source_font.path_id == output_font.path_id:
+        raise RuntimeError("Pretendard font did not preserve the current MonoBehaviour header")
+    if current_font.path_id != output_font.path_id:
         raise RuntimeError("current font object ID was not preserved")
+
+    font = output_font.parse_as_dict(node=make_font_node(current_root), check_read=False)
+    face = font["m_FaceInfo"]
+    if (face["m_FamilyName"], face["m_StyleName"], face["m_PointSize"]) != (
+        "Pretendard",
+        "Regular",
+        float(PRETENDARD_POINT_SIZE),
+    ):
+        raise RuntimeError(f"unexpected Pretendard face settings: {face}")
+    if (font["m_AtlasPadding"], font["m_AtlasRenderMode"]) != (PRETENDARD_PADDING, PRETENDARD_RENDER_MODE):
+        raise RuntimeError("Pretendard atlas settings were not preserved")
+
+    glyphs = {int(entry["m_Index"]): entry for entry in font["m_GlyphTable"]}
+    font_characters = {chr(int(entry["m_Unicode"])) for entry in font["m_CharacterTable"]}
+    bad_metrics = []
+    for character in font["m_CharacterTable"]:
+        metrics = glyphs[int(character["m_GlyphIndex"])]["m_Metrics"]
+        if float(metrics["m_Width"]) <= 0 or float(metrics["m_Height"]) <= 0:
+            bad_metrics.append(chr(int(character["m_Unicode"])))
+    if bad_metrics:
+        raise RuntimeError(f"Pretendard glyphs have empty metrics: {''.join(bad_metrics)}")
+
     atlas = next(
         reader.read()
         for reader in output.objects
-        if reader.type.name == "Texture2D" and str(reader.peek_name()) == ATLAS_NAME
+        if reader.type.name == "Texture2D" and str(reader.peek_name()) == PRETENDARD_ATLAS_NAME
     )
     if atlas.m_StreamData.path:
-        raise RuntimeError("ported atlas still points at the clean Chinese atlas stream")
+        raise RuntimeError("Pretendard atlas unexpectedly uses streamed data")
 
-    texts = list(load_overrides(OVERRIDES).values()) + fixed_label_values()
-    raw = output_raw
-    missing = sorted(
-        {character for value in texts for character in value if "가" <= character <= "힣"}
-        - {character for value in texts for character in value if struct.pack("<I", ord(character)) in raw}
+    material = next(
+        reader.read_typetree()
+        for reader in output.objects
+        if reader.type.name == "Material" and str(reader.peek_name()) == PRETENDARD_MATERIAL_NAME
     )
+    floats = dict(material["m_SavedProperties"]["m_Floats"])
+    if floats.get("_GradientScale") != float(PRETENDARD_PADDING + 1):
+        raise RuntimeError("Pretendard material gradient scale does not match atlas padding")
+
+    tables, _ = load_tables(output_root)
+    texts = list(load_overrides(OVERRIDES).values()) + fixed_label_values()
+    for table in tables.values():
+        headers = table.rows[0]
+        groups, _ = language_groups(headers)
+        for row in table.rows[1:]:
+            texts.extend(row_value(row, headers, group.get("zh")) for group in groups.values())
+    missing = sorted({character for value in texts for character in value if "가" <= character <= "힣"} - font_characters)
     if missing:
         raise RuntimeError(f"font is missing Korean characters: {''.join(missing)}")
-    return {"source_path_id": source_font.path_id, "output_path_id": output_font.path_id, "atlas_path_id": 18}
+    return {
+        "font": PRETENDARD_FONT_NAME,
+        "output_path_id": output_font.path_id,
+        "atlas_path_id": int(font["m_AtlasTextures"][0]["m_PathID"]),
+        "characters": len(font_characters),
+        "point_size": float(face["m_PointSize"]),
+        "padding": int(font["m_AtlasPadding"]),
+    }
 
 
-def validate_output(source_root: Path, output_root: Path) -> dict:
+def validate_output(source_root: Path, current_root: Path, output_root: Path) -> dict:
     missing = [name for name in EXPECTED_FILES if not (output_root / name).is_file()]
     if missing:
         raise RuntimeError(f"output files missing: {missing}")
@@ -313,7 +357,7 @@ def validate_output(source_root: Path, output_root: Path) -> dict:
     validate_static_labels(output_root)
     validate_header_alignment(output_root)
     validate_party_layout(output_root / "level1", output_root / "sharedassets1.assets")
-    return {"font": validate_font(source_root, output_root)}
+    return {"font": validate_font(current_root, output_root)}
 
 
 def build(release_zip: Path, current_root: Path, output_root: Path) -> dict:
@@ -330,14 +374,22 @@ def build(release_zip: Path, current_root: Path, output_root: Path) -> dict:
             raise RuntimeError("official v1.006 Data directory not found in ZIP")
         intermediate = temp / "intermediate"
         asset_stats = port_assets(source_root, current_root, intermediate, OVERRIDES)
+        font_asset = temp / "sharedassets0.assets-pretendard"
+        font_stats = rebuild_pretendard_font(
+            intermediate / "sharedassets0.assets",
+            font_asset,
+            current_root,
+        )
+        font_asset.replace(intermediate / "sharedassets0.assets")
         for name in ("level0", "level1"):
             shutil.copy2(current_root / name, intermediate / name)
         static_counts = patch_static_assets(intermediate, output_root)
-        validation = validate_output(source_root, output_root)
+        validation = validate_output(source_root, current_root, output_root)
 
     result = {
         "source": manifest,
         "asset_stats": asset_stats,
+        "font": font_stats,
         "static_labels": static_counts,
         "validation": validation,
         "output_sha256": {name: sha256(output_root / name) for name in EXPECTED_FILES},
