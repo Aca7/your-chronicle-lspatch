@@ -10,7 +10,7 @@ from pathlib import Path
 from build_android_v1008 import merge_asset, resplit_asset
 from build_mac_v1006_port import EXPECTED_FILES, verify_inputs
 from capture_pc_source_manifest import create_manifest
-from patch_pc_textassets import Table, port_mono_payload, translate_table
+from patch_pc_textassets import BACKERS_LOCAL_VERSION, Table, port_mono_payload, translate_table
 from patch_pc_scene_static_text import current_m_text, game_object_path_id
 from patch_pc_header_alignment import alignment_field
 from patch_party_layout import horizontal_bounds, tmp_alignment_offsets
@@ -158,6 +158,36 @@ class TranslationPortTest(unittest.TestCase):
         target = Table("[Translation]Test", [headers, ["key", "Changed", "変更", "中文"]], None, None)
         with self.assertRaisesRegex(RuntimeError, "changed source text needs review"):
             translate_table(source, target, {}, set())
+
+    def test_backers_translation_cannot_be_replaced_by_server_revision(self) -> None:
+        headers = [
+            "24",
+            "id",
+            "US UpgradeName",
+            "JP UpgradeName",
+            "CN UpgradeName",
+            "US UpgradeDescription",
+            "JP UpgradeDescription",
+            "CN UpgradeDescription",
+        ]
+        source = Table(
+            "backers",
+            [headers.copy(), ["", "michael", "Michael", "マイケル", "마이클", "Grave", "墓", "묘지"]],
+            None,
+            None,
+        )
+        target = Table(
+            "backers",
+            [headers.copy(), ["", "michael", "Michael", "マイケル", "迈克尔", "Grave", "墓", "坟墓"]],
+            None,
+            None,
+        )
+
+        translate_table(source, target, {}, set())
+
+        self.assertEqual(int(target.rows[0][0]), BACKERS_LOCAL_VERSION)
+        self.assertEqual(target.rows[1][2], target.rows[1][4])
+        self.assertEqual(target.rows[1][5], target.rows[1][7])
 
 
 if __name__ == "__main__":

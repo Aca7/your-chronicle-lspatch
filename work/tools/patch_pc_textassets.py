@@ -33,7 +33,9 @@ TABLE_NAMES = {
 FONT_NAME = "NotoSansSC-Light SDF"
 ATLAS_NAME = "NotoSansSC-Light SDF Atlas"
 MONOBEHAVIOUR_HEADER_SIZE = 28
-BACKERS_LOCAL_VERSION = 25
+# Keep the translated local table newer than any server-side revision so it
+# cannot be replaced at runtime.
+BACKERS_LOCAL_VERSION = 2_147_483_647
 
 import sys
 

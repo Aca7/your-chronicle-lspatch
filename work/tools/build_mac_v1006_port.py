@@ -60,6 +60,7 @@ from rebuild_pretendard_tmp_font import (  # noqa: E402
     rebuild_pretendard_font,
 )
 from patch_pc_textassets import (  # noqa: E402
+    BACKERS_LOCAL_VERSION,
     FONT_NAME,
     MONOBEHAVIOUR_HEADER_SIZE,
     identity_header,
@@ -185,7 +186,7 @@ def validate_overrides(output_root: Path) -> None:
             raise RuntimeError(f"override validation failed: {name}:{identity}:{field}")
 
     backers = tables["backers"]
-    if int(backers.rows[0][0]) < 25:
+    if int(backers.rows[0][0]) != BACKERS_LOCAL_VERSION:
         raise RuntimeError("backers local version guard was not applied")
     headers = backers.rows[0]
     groups, _ = language_groups(headers)
