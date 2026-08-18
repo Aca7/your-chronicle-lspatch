@@ -36,7 +36,6 @@ GAP = 1
 ANDROID_POINT_SIZE = 40
 ANDROID_PADDING = 2
 ANDROID_SPREAD = 4.0
-WINDOWS_SIDE_BEARING_SCALE = 0.5
 WINDOWS_NORMAL_STYLE = 0.2
 
 
@@ -194,56 +193,37 @@ def distance_field(mask: Image.Image, spread: float) -> Image.Image:
 def render_glyph(
     font: ImageFont.FreeTypeFont,
     character: str,
-    side_bearing_scale: float = 1.0,
 ) -> tuple[Image.Image, dict[str, float]]:
     left, top, right, bottom = glyph_box(font, character)
     width = max(0, right - left)
     height = max(0, bottom - top)
     advance = float(font.getlength(character))
+    if not width or not height:
+        return Image.new("L", (1, 1), 0), {
+            "m_Width": 0.0,
+            "m_Height": 0.0,
+            "m_HorizontalBearingX": float(left),
+            "m_HorizontalBearingY": float(-top),
+            "m_HorizontalAdvance": advance,
+        }
+
+    source = Image.new("L", (width, height), 0)
+    ImageDraw.Draw(source).text(
+        (-left, -top), character, font=font, fill=255, anchor="ls"
+    )
+    ink_box = source.getbbox()
+    if ink_box is None:
+        raise RuntimeError(f"Pretendard produced an empty glyph: {character}")
+    ink = source.crop(ink_box)
     metrics = {
-        "m_Width": float(width),
-        "m_Height": float(height),
-        "m_HorizontalBearingX": float(left),
-        "m_HorizontalBearingY": float(-top),
+        "m_Width": float(ink.width),
+        "m_Height": float(ink.height),
+        "m_HorizontalBearingX": float(left + ink_box[0]),
+        "m_HorizontalBearingY": float(-(top + ink_box[1])),
         "m_HorizontalAdvance": advance,
     }
-    if not width or not height:
-        return Image.new("L", (1, 1), 0), metrics
-
-    if side_bearing_scale < 1.0 and 0xAC00 <= ord(character) <= 0xD7A3:
-        source = Image.new("L", (width, height), 0)
-        ImageDraw.Draw(source).text((-left, -top), character, font=font, fill=255, anchor="ls")
-        ink_box = source.getbbox()
-        if ink_box is None:
-            return Image.new("L", (1, 1), 0), metrics
-        ink = source.crop(ink_box)
-        target_width = min(
-            round(advance),
-            max(1, round(advance - (advance - ink.width) * side_bearing_scale)),
-        )
-        if target_width != ink.width:
-            ink = ink.resize((target_width, ink.height), Image.Resampling.LANCZOS)
-        metrics.update(
-            {
-                "m_Width": float(target_width),
-                "m_Height": float(ink.height),
-                "m_HorizontalBearingX": (advance - target_width) / 2,
-                "m_HorizontalBearingY": float(-(top + ink_box[1])),
-            }
-        )
-        mask = Image.new("L", (target_width + PADDING * 2, ink.height + PADDING * 2), 0)
-        mask.paste(ink, (PADDING, PADDING))
-        return distance_field(mask, PADDING - 1), metrics
-
-    mask = Image.new("L", (width + PADDING * 2, height + PADDING * 2), 0)
-    draw = ImageDraw.Draw(mask)
-    draw.text(
-        (PADDING - left, PADDING - top),
-        character,
-        font=font,
-        fill=255,
-        anchor="ls",
-    )
+    mask = Image.new("L", (ink.width + PADDING * 2, ink.height + PADDING * 2), 0)
+    mask.paste(ink, (PADDING, PADDING))
     return distance_field(mask, PADDING - 1), metrics
 
 
@@ -323,7 +303,6 @@ def rebuild_pretendard_font(
     client_data: Path | None,
     font_path: Path = FONT_PATH,
     node: TypeTreeNode | None = None,
-    side_bearing_scale: float = 1.0,
     normal_style: float = 0.0,
 ) -> dict[str, int | float | str]:
     if destination_asset.exists():
@@ -365,7 +344,7 @@ def rebuild_pretendard_font(
         glyphs.append(glyph)
 
     rendered = [
-        render_glyph(source_font, character, side_bearing_scale)
+        render_glyph(source_font, character)
         for character in codepoints
     ]
     unsupported = [
@@ -473,7 +452,6 @@ def rebuild_pretendard_font(
         "hangul": hangul,
         "point_size": POINT_SIZE,
         "padding": PADDING,
-        "side_bearing_scale": side_bearing_scale,
         "normal_style": normal_style,
         "atlas_path_id": atlas_path_id,
         "material_path_id": material_path_id,

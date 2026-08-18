@@ -7,7 +7,7 @@ import struct
 import tempfile
 from pathlib import Path
 
-from PIL import ImageFont
+from PIL import Image, ImageDraw, ImageFont
 
 from build_android_v1008 import merge_asset, resplit_asset
 from build_mac_v1006_port import EXPECTED_FILES, verify_inputs
@@ -18,8 +18,8 @@ from patch_pc_header_alignment import alignment_field
 from patch_party_layout import horizontal_bounds, tmp_alignment_offsets
 from rebuild_pretendard_tmp_font import (
     FONT_PATH,
+    PADDING,
     POINT_SIZE,
-    WINDOWS_SIDE_BEARING_SCALE,
     match_glyph_templates,
     pack_rectangles,
     render_glyph,
@@ -77,23 +77,30 @@ class TranslationPortTest(unittest.TestCase):
     def test_pretendard_atlas_packing_wraps_without_overlap(self) -> None:
         self.assertEqual(pack_rectangles([(4, 3), (4, 2), (3, 4)], 8, 10), [(0, 0), (0, 4), (5, 4)])
 
-    def test_windows_pretendard_reduces_internal_glyph_whitespace(self) -> None:
+    def test_pretendard_normalizes_metrics_without_resizing_glyph(self) -> None:
         font = ImageFont.truetype(str(FONT_PATH), POINT_SIZE)
         character = "격"
-        mask = font.getmask(character)
-        ink_box = mask.getbbox()
-        self.assertIsNotNone(ink_box)
-        ink_width = ink_box[2] - ink_box[0]
-        advance = font.getlength(character)
-        _, metrics = render_glyph(font, character, WINDOWS_SIDE_BEARING_SCALE)
-        self.assertEqual(
-            metrics["m_Width"],
-            round(advance - (advance - ink_width) * WINDOWS_SIDE_BEARING_SCALE),
+        left, top, right, bottom = font.getbbox(character, anchor="ls")
+        source = Image.new("L", (right - left, bottom - top), 0)
+        ImageDraw.Draw(source).text(
+            (-left, -top), character, font=font, fill=255, anchor="ls"
         )
-        self.assertAlmostEqual(metrics["m_HorizontalAdvance"], advance)
+        ink_box = source.getbbox()
+        self.assertIsNotNone(ink_box)
+        sdf, metrics = render_glyph(font, character)
+        self.assertEqual(metrics["m_Width"], ink_box[2] - ink_box[0])
+        self.assertEqual(metrics["m_Height"], ink_box[3] - ink_box[1])
+        self.assertEqual(metrics["m_HorizontalBearingX"], left + ink_box[0])
+        self.assertEqual(metrics["m_HorizontalBearingY"], -(top + ink_box[1]))
         self.assertAlmostEqual(
-            metrics["m_HorizontalBearingX"],
-            (advance - metrics["m_Width"]) / 2,
+            metrics["m_HorizontalAdvance"], font.getlength(character)
+        )
+        self.assertEqual(
+            sdf.size,
+            (
+                metrics["m_Width"] + PADDING * 2,
+                metrics["m_Height"] + PADDING * 2,
+            ),
         )
 
     def test_android_font_reuses_smallest_fitting_native_cells(self) -> None:
