@@ -57,7 +57,7 @@ from rebuild_pretendard_tmp_font import (  # noqa: E402
     PADDING as PRETENDARD_PADDING,
     POINT_SIZE as PRETENDARD_POINT_SIZE,
     RENDER_MODE as PRETENDARD_RENDER_MODE,
-    WINDOWS_HORIZONTAL_ADVANCE_SCALE,
+    WINDOWS_SIDE_BEARING_SCALE,
     WINDOWS_NORMAL_STYLE,
     make_font_node,
     rebuild_pretendard_font,
@@ -425,8 +425,8 @@ def build(
             font_asset,
             None,
             node=font_node,
-            horizontal_advance_scale=(
-                WINDOWS_HORIZONTAL_ADVANCE_SCALE if platform == "windows" else 1.0
+            side_bearing_scale=(
+                WINDOWS_SIDE_BEARING_SCALE if platform == "windows" else 1.0
             ),
             normal_style=WINDOWS_NORMAL_STYLE if platform == "windows" else 0.0,
         )
