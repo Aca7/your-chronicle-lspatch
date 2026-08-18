@@ -36,7 +36,7 @@ GAP = 1
 ANDROID_POINT_SIZE = 40
 ANDROID_PADDING = 2
 ANDROID_SPREAD = 4.0
-WINDOWS_NORMAL_SPACING_OFFSET = -3.0
+WINDOWS_HORIZONTAL_ADVANCE_SCALE = 0.94
 WINDOWS_NORMAL_STYLE = 0.2
 
 
@@ -192,7 +192,9 @@ def distance_field(mask: Image.Image, spread: float) -> Image.Image:
 
 
 def render_glyph(
-    font: ImageFont.FreeTypeFont, character: str
+    font: ImageFont.FreeTypeFont,
+    character: str,
+    horizontal_advance_scale: float = 1.0,
 ) -> tuple[Image.Image, dict[str, float]]:
     left, top, right, bottom = glyph_box(font, character)
     width = max(0, right - left)
@@ -202,7 +204,7 @@ def render_glyph(
         "m_Height": float(height),
         "m_HorizontalBearingX": float(left),
         "m_HorizontalBearingY": float(-top),
-        "m_HorizontalAdvance": float(font.getlength(character)),
+        "m_HorizontalAdvance": float(font.getlength(character)) * horizontal_advance_scale,
     }
     if not width or not height:
         return Image.new("L", (1, 1), 0), metrics
@@ -295,7 +297,7 @@ def rebuild_pretendard_font(
     client_data: Path | None,
     font_path: Path = FONT_PATH,
     node: TypeTreeNode | None = None,
-    normal_spacing_offset: float = 0.0,
+    horizontal_advance_scale: float = 1.0,
     normal_style: float = 0.0,
 ) -> dict[str, int | float | str]:
     if destination_asset.exists():
@@ -336,7 +338,10 @@ def rebuild_pretendard_font(
         characters.append(entry)
         glyphs.append(glyph)
 
-    rendered = [render_glyph(source_font, character) for character in codepoints]
+    rendered = [
+        render_glyph(source_font, character, horizontal_advance_scale)
+        for character in codepoints
+    ]
     unsupported = [
         character
         for character, (_, metrics) in zip(codepoints, rendered)
@@ -365,7 +370,7 @@ def rebuild_pretendard_font(
 
     font_data["m_Name"] = FONT_NAME
     font_data["m_FaceInfo"] = face_info(source_font, font_data["m_FaceInfo"])
-    font_data["normalSpacingOffset"] = normal_spacing_offset
+    font_data["normalSpacingOffset"] = 0.0
     font_data["normalStyle"] = normal_style
     font_data["m_SourceFontFileGUID"] = "6d0af5258997aec7354a6e340fc2325b"
     font_data["m_SourceFontFilePath"] = "Pretendard-Regular.ttf"
@@ -442,7 +447,7 @@ def rebuild_pretendard_font(
         "hangul": hangul,
         "point_size": POINT_SIZE,
         "padding": PADDING,
-        "normal_spacing_offset": normal_spacing_offset,
+        "horizontal_advance_scale": horizontal_advance_scale,
         "normal_style": normal_style,
         "atlas_path_id": atlas_path_id,
         "material_path_id": material_path_id,

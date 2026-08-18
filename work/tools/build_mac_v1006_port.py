@@ -57,7 +57,7 @@ from rebuild_pretendard_tmp_font import (  # noqa: E402
     PADDING as PRETENDARD_PADDING,
     POINT_SIZE as PRETENDARD_POINT_SIZE,
     RENDER_MODE as PRETENDARD_RENDER_MODE,
-    WINDOWS_NORMAL_SPACING_OFFSET,
+    WINDOWS_HORIZONTAL_ADVANCE_SCALE,
     WINDOWS_NORMAL_STYLE,
     make_font_node,
     rebuild_pretendard_font,
@@ -313,9 +313,8 @@ def validate_font(
         raise RuntimeError(f"unexpected Pretendard face settings: {face}")
     if (font["m_AtlasPadding"], font["m_AtlasRenderMode"]) != (PRETENDARD_PADDING, PRETENDARD_RENDER_MODE):
         raise RuntimeError("Pretendard atlas settings were not preserved")
-    expected_spacing = WINDOWS_NORMAL_SPACING_OFFSET if platform == "windows" else 0.0
     expected_style = WINDOWS_NORMAL_STYLE if platform == "windows" else 0.0
-    if font["normalSpacingOffset"] != expected_spacing or not math.isclose(
+    if font["normalSpacingOffset"] != 0.0 or not math.isclose(
         font["normalStyle"], expected_style, abs_tol=1e-6
     ):
         raise RuntimeError("unexpected Pretendard spacing or weight tuning")
@@ -426,7 +425,9 @@ def build(
             font_asset,
             None,
             node=font_node,
-            normal_spacing_offset=WINDOWS_NORMAL_SPACING_OFFSET if platform == "windows" else 0.0,
+            horizontal_advance_scale=(
+                WINDOWS_HORIZONTAL_ADVANCE_SCALE if platform == "windows" else 1.0
+            ),
             normal_style=WINDOWS_NORMAL_STYLE if platform == "windows" else 0.0,
         )
         font_asset.replace(intermediate / "sharedassets0.assets")
