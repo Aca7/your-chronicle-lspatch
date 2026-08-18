@@ -327,7 +327,8 @@ def rebuild_pretendard_font(
     font_reader = next(
         reader
         for reader in environment.objects
-        if reader.type.name == "MonoBehaviour" and str(reader.peek_name()) == SOURCE_FONT_NAME
+        if reader.type.name == "MonoBehaviour"
+        and str(reader.peek_name()) in (SOURCE_FONT_NAME, FONT_NAME)
     )
     font_data = font_reader.parse_as_dict(node=node, check_read=False)
     atlas_path_id = int(font_data["m_AtlasTextures"][0]["m_PathID"])
