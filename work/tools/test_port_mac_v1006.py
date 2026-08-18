@@ -18,6 +18,7 @@ from patch_pc_header_alignment import alignment_field
 from patch_party_layout import horizontal_bounds, tmp_alignment_offsets
 from rebuild_pretendard_tmp_font import (
     FONT_PATH,
+    HANGUL_GLYPH_GAP,
     PADDING,
     POINT_SIZE,
     match_glyph_templates,
@@ -87,18 +88,18 @@ class TranslationPortTest(unittest.TestCase):
         )
         ink_box = source.getbbox()
         self.assertIsNotNone(ink_box)
-        original_sdf, original_metrics = render_glyph(font, character)
-        sdf, metrics = render_glyph(font, character, 71.375)
+        sdf, metrics = render_glyph(font, character)
         self.assertEqual(metrics["m_Width"], ink_box[2] - ink_box[0])
         self.assertEqual(metrics["m_Height"], ink_box[3] - ink_box[1])
-        self.assertEqual(metrics["m_HorizontalBearingX"], left + ink_box[0])
+        self.assertEqual(metrics["m_HorizontalBearingX"], HANGUL_GLYPH_GAP / 2)
         self.assertEqual(metrics["m_HorizontalBearingY"], -(top + ink_box[1]))
-        self.assertEqual(metrics["m_HorizontalAdvance"], 71.375)
-        self.assertEqual(sdf.tobytes(), original_sdf.tobytes())
-        self.assertEqual(metrics["m_Width"], original_metrics["m_Width"])
         self.assertEqual(
-            metrics["m_HorizontalBearingX"],
-            original_metrics["m_HorizontalBearingX"],
+            metrics["m_HorizontalAdvance"],
+            metrics["m_Width"] + HANGUL_GLYPH_GAP,
+        )
+        self.assertEqual(
+            metrics["m_HorizontalAdvance"] - metrics["m_Width"],
+            HANGUL_GLYPH_GAP,
         )
         self.assertEqual(
             sdf.size,
