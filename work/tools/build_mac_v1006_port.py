@@ -7,6 +7,7 @@ import argparse
 import ast
 import hashlib
 import json
+import math
 import re
 import shutil
 import subprocess
@@ -56,6 +57,8 @@ from rebuild_pretendard_tmp_font import (  # noqa: E402
     PADDING as PRETENDARD_PADDING,
     POINT_SIZE as PRETENDARD_POINT_SIZE,
     RENDER_MODE as PRETENDARD_RENDER_MODE,
+    WINDOWS_NORMAL_SPACING_OFFSET,
+    WINDOWS_NORMAL_STYLE,
     make_font_node,
     rebuild_pretendard_font,
 )
@@ -276,7 +279,12 @@ def validate_header_alignment(output_root: Path) -> None:
         raise RuntimeError(f"PC headers are not centered: {wrong}")
 
 
-def validate_font(current_root: Path, output_root: Path, node=None) -> dict[str, int | float | str]:
+def validate_font(
+    current_root: Path,
+    output_root: Path,
+    node=None,
+    platform: str = "macos",
+) -> dict[str, int | float | str]:
     current = UnityPy.load(str(current_root / "sharedassets0.assets"))
     output = UnityPy.load(str(output_root / "sharedassets0.assets"))
     output_font = next(
@@ -305,6 +313,12 @@ def validate_font(current_root: Path, output_root: Path, node=None) -> dict[str,
         raise RuntimeError(f"unexpected Pretendard face settings: {face}")
     if (font["m_AtlasPadding"], font["m_AtlasRenderMode"]) != (PRETENDARD_PADDING, PRETENDARD_RENDER_MODE):
         raise RuntimeError("Pretendard atlas settings were not preserved")
+    expected_spacing = WINDOWS_NORMAL_SPACING_OFFSET if platform == "windows" else 0.0
+    expected_style = WINDOWS_NORMAL_STYLE if platform == "windows" else 0.0
+    if font["normalSpacingOffset"] != expected_spacing or not math.isclose(
+        font["normalStyle"], expected_style, abs_tol=1e-6
+    ):
+        raise RuntimeError("unexpected Pretendard spacing or weight tuning")
 
     glyphs = {int(entry["m_Index"]): entry for entry in font["m_GlyphTable"]}
     font_characters = {chr(int(entry["m_Unicode"])) for entry in font["m_CharacterTable"]}
@@ -350,10 +364,18 @@ def validate_font(current_root: Path, output_root: Path, node=None) -> dict[str,
         "characters": len(font_characters),
         "point_size": float(face["m_PointSize"]),
         "padding": int(font["m_AtlasPadding"]),
+        "normal_spacing_offset": float(font["normalSpacingOffset"]),
+        "normal_style": float(font["normalStyle"]),
     }
 
 
-def validate_output(source_root: Path, current_root: Path, output_root: Path, node=None) -> dict:
+def validate_output(
+    source_root: Path,
+    current_root: Path,
+    output_root: Path,
+    node=None,
+    platform: str = "macos",
+) -> dict:
     missing = [name for name in EXPECTED_FILES if not (output_root / name).is_file()]
     if missing:
         raise RuntimeError(f"output files missing: {missing}")
@@ -365,7 +387,7 @@ def validate_output(source_root: Path, current_root: Path, output_root: Path, no
     validate_static_labels(output_root)
     validate_header_alignment(output_root)
     validate_party_layout(output_root / "level1", output_root / "sharedassets1.assets")
-    return {"font": validate_font(current_root, output_root, node=node)}
+    return {"font": validate_font(current_root, output_root, node=node, platform=platform)}
 
 
 def build(
@@ -404,12 +426,14 @@ def build(
             font_asset,
             None,
             node=font_node,
+            normal_spacing_offset=WINDOWS_NORMAL_SPACING_OFFSET if platform == "windows" else 0.0,
+            normal_style=WINDOWS_NORMAL_STYLE if platform == "windows" else 0.0,
         )
         font_asset.replace(intermediate / "sharedassets0.assets")
         for name in ("level0", "level1"):
             shutil.copy2(current_root / name, intermediate / name)
         static_counts = patch_static_assets(intermediate, output_root)
-        validation = validate_output(source_root, current_root, output_root, node=font_node)
+        validation = validate_output(source_root, current_root, output_root, node=font_node, platform=platform)
 
     result = {
         "source": manifest,
