@@ -1,15 +1,17 @@
 # 유어 크로니클 한글 패치 — 현재 프로젝트 상태
 
-최종 갱신: 2026-08-09
+최종 갱신: 2026-08-18
 
 ## 기준판
 
-- 현재 확정 기준: `v1.008`
+- 현재 릴리스: `v1.009`
 - 기준 플랫폼·게임 버전: Steam Mac·Windows와 Android `2.7.14`
 - 상태: 세 플랫폼 적용 및 화면 확인 완료
 - 플랫폼별 재현 기준: [PROJECT_BASELINE.md](PROJECT_BASELINE.md)
 
-## Android 2.7.14 v1.008
+`v1.009`는 최종 폰트 보정본을 유지하면서 마법 수업의 상급 표기를 통일하고 `수냉 마법`을 `수류 마법`으로 정리한 번역 갱신판이다. 전체 빌드 기준점은 `v1.008`을 유지한다.
+
+## Android 2.7.14 v1.009
 
 - 원본: 패드 `TB373FU`에서 추출한 공식 `base.apk`와 `split_config.arm64_v8a.apk`
 - 원본 정보·해시: `work/translation/android_2.7.14_source.json`
@@ -20,9 +22,9 @@
 - 폰트: Android 원본 TMP 20,928자 구조와 CJK를 유지하고 1,288개 슬롯에 Pretendard 40pt 한글 적용
 - 레이아웃: 정적 UI, 헤더 32개, PC·모바일 파티 4종과 스킬 값 8개 검증 완료
 - 설치 결과: 공식 패키지와 병행 설치, 설치된 APK SHA-256 일치 확인
-- GitHub Release: `v1.008`
+- GitHub Release: `v1.009`
 
-## Steam Windows 2.7.14 v1.008
+## Steam Windows 2.7.14 v1.009
 
 - 원본: Steam build `24582131`, depot manifest `1104868424599459315`
 - 원본 정보·해시: `work/translation/windows_2.7.14_source.json`

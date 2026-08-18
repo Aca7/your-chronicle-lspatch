@@ -1,4 +1,9 @@
 asset,id,field,ko,match_en
+[Translation]Dungeon_DungeonName,fireMagicClassAdvanced,name,화염 마법 수업 - 상급,
+[Translation]Dungeon_DungeonName,waterMagicClassPrimary,name,수류 마법 수업 - 초급,
+[Translation]Dungeon_DungeonName,waterMagicClassIntermediate,name,수류 마법 수업 - 중급,
+[Translation]Dungeon_DungeonName,waterMagicClassAdvanced,name,수류 마법 수업 - 상급,
+[Translation]Dungeon_DungeonName,windMagicClassAdvanced,name,질풍 마법 수업 - 상급,
 [Translation]Upgrade_Action_Name,A13_ClumsyWoman,description,"간단히 머리를 땋으려다 자기 머리카락에 불을 붙여 버렸다거나!... 그건 내 잘못도 아니었지만 말이야....",Or set their own hair on fire trying to do some simple plaits! .... That one wasn't even my fault....
 [Translation]Upgrade_Action_Name,A15talkBeastManA,description,"오, 정말 기분이 상했나 보네? 그래서 어쩔 건데? 나와 싸우기라도 하게? 환영이야, 이래 봬도 좀 가르쳐 줄 테니까.","Oh, you really are offended, aren't you? What are you going to do about it? Fight me? You're welcome to try, maybe I'll teach you a thing or two."
 [Translation]Other_Name,LevelOrder,name,레벨 ↓
