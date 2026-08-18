@@ -30,14 +30,14 @@ ATLAS_NAME = "Pretendard-Regular SDF Atlas"
 MATERIAL_NAME = "Pretendard-Regular SDF Material"
 POINT_SIZE = 86
 PADDING = 9
-HANGUL_GLYPH_GAP = 4.0
+HANGUL_GLYPH_GAP = 0.0
 RENDER_MODE = 4169
 ATLAS_SIZE = 8192
 GAP = 1
 ANDROID_POINT_SIZE = 40
 ANDROID_PADDING = 2
 ANDROID_SPREAD = 4.0
-WINDOWS_NORMAL_STYLE = 0.2
+WINDOWS_NORMAL_STYLE = 0.35
 
 
 def make_font_node_from_il2cpp(il2cpp: Path, metadata: Path) -> TypeTreeNode:
