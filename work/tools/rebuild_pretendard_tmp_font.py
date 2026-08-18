@@ -37,7 +37,8 @@ GAP = 1
 ANDROID_POINT_SIZE = 40
 ANDROID_PADDING = 2
 ANDROID_SPREAD = 4.0
-WINDOWS_NORMAL_STYLE = 0.35
+ANDROID_HANGUL_GLYPH_GAP = HANGUL_GLYPH_GAP * ANDROID_POINT_SIZE / POINT_SIZE
+NORMAL_STYLE = 0.35
 
 
 def make_font_node_from_il2cpp(il2cpp: Path, metadata: Path) -> TypeTreeNode:
@@ -237,24 +238,30 @@ def render_android_glyph(
     height = bottom - top
     if width <= 0 or height <= 0:
         raise RuntimeError(f"Pretendard does not contain required glyph: {character}")
-    mask = Image.new(
-        "L",
-        (width + ANDROID_PADDING * 2, height + ANDROID_PADDING * 2),
-        0,
-    )
-    ImageDraw.Draw(mask).text(
-        (ANDROID_PADDING - left, ANDROID_PADDING - top),
-        character,
-        font=font,
-        fill=255,
-        anchor="ls",
-    )
+    source = Image.new("L", (width, height), 0)
+    ImageDraw.Draw(source).text((-left, -top), character, font=font, fill=255, anchor="ls")
+    is_hangul = 0xAC00 <= ord(character) <= 0xD7A3
+    if is_hangul:
+        ink_box = source.getbbox()
+        if ink_box is None:
+            raise RuntimeError(f"Pretendard produced an empty glyph: {character}")
+        bitmap = source.crop(ink_box)
+        bearing_x = ANDROID_HANGUL_GLYPH_GAP / 2
+        bearing_y = -(top + ink_box[1])
+        advance = bitmap.width + ANDROID_HANGUL_GLYPH_GAP
+    else:
+        bitmap = source
+        bearing_x = left
+        bearing_y = -top
+        advance = font.getlength(character)
+    mask = Image.new("L", (bitmap.width + ANDROID_PADDING * 2, bitmap.height + ANDROID_PADDING * 2), 0)
+    mask.paste(bitmap, (ANDROID_PADDING, ANDROID_PADDING))
     return distance_field(mask, ANDROID_SPREAD), {
-        "m_Width": float(width),
-        "m_Height": float(height),
-        "m_HorizontalBearingX": float(left),
-        "m_HorizontalBearingY": float(-top),
-        "m_HorizontalAdvance": float(font.getlength(character)),
+        "m_Width": float(bitmap.width),
+        "m_Height": float(bitmap.height),
+        "m_HorizontalBearingX": float(bearing_x),
+        "m_HorizontalBearingY": float(bearing_y),
+        "m_HorizontalAdvance": float(advance),
     }
 
 
@@ -463,7 +470,7 @@ def rebuild_android_pretendard_font(
     destination_asset: Path,
     node: TypeTreeNode,
     font_path: Path = FONT_PATH,
-) -> dict[str, int | str]:
+) -> dict[str, int | float | str]:
     """Replace only glyph data in the current Android CJK fallback font."""
     if destination_asset.exists():
         raise RuntimeError(f"refusing to overwrite output: {destination_asset}")
@@ -538,6 +545,7 @@ def rebuild_android_pretendard_font(
         key=lambda entry: int(entry["m_Unicode"]),
     )
     font_data["m_GlyphTable"] = glyphs
+    font_data["normalStyle"] = NORMAL_STYLE
     font_reader.save_typetree(font_data, nodes=node)
     blank = Image.new("L", alpha.size, 0)
     atlas.image = Image.merge("RGBA", (blank, blank, blank, alpha))
@@ -568,6 +576,8 @@ def rebuild_android_pretendard_font(
         "korean_characters": len(characters),
         "hangul": sum(0xAC00 <= ord(character) <= 0xD7A3 for character in characters),
         "point_size": ANDROID_POINT_SIZE,
+        "hangul_glyph_gap": ANDROID_HANGUL_GLYPH_GAP,
+        "normal_style": NORMAL_STYLE,
         "font_path_id": font_reader.path_id,
         "atlas_path_id": atlas_path_id,
         "material_path_id": material_path_id,

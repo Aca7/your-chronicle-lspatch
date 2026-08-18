@@ -17,12 +17,16 @@ from patch_pc_scene_static_text import current_m_text, game_object_path_id
 from patch_pc_header_alignment import alignment_field
 from patch_party_layout import horizontal_bounds, tmp_alignment_offsets
 from rebuild_pretendard_tmp_font import (
+    ANDROID_HANGUL_GLYPH_GAP,
+    ANDROID_PADDING,
+    ANDROID_POINT_SIZE,
     FONT_PATH,
     HANGUL_GLYPH_GAP,
     PADDING,
     POINT_SIZE,
     match_glyph_templates,
     pack_rectangles,
+    render_android_glyph,
     render_glyph,
     required_characters,
 )
@@ -116,6 +120,32 @@ class TranslationPortTest(unittest.TestCase):
         ]
         matched = match_glyph_templates([(39, 41), (39, 40)], templates)
         self.assertEqual([template["m_Index"] for template in matched], [2, 1])
+
+    def test_android_hangul_uses_scaled_desktop_optical_spacing(self) -> None:
+        font = ImageFont.truetype(str(FONT_PATH), ANDROID_POINT_SIZE)
+        character = "격"
+        left, top, right, bottom = font.getbbox(character, anchor="ls")
+        source = Image.new("L", (right - left, bottom - top), 0)
+        ImageDraw.Draw(source).text(
+            (-left, -top), character, font=font, fill=255, anchor="ls"
+        )
+        ink_box = source.getbbox()
+        self.assertIsNotNone(ink_box)
+        sdf, metrics = render_android_glyph(font, character)
+        self.assertEqual(metrics["m_Width"], ink_box[2] - ink_box[0])
+        self.assertEqual(metrics["m_Height"], ink_box[3] - ink_box[1])
+        self.assertEqual(metrics["m_HorizontalBearingX"], ANDROID_HANGUL_GLYPH_GAP / 2)
+        self.assertAlmostEqual(
+            metrics["m_HorizontalAdvance"] - metrics["m_Width"],
+            ANDROID_HANGUL_GLYPH_GAP,
+        )
+        self.assertEqual(
+            sdf.size,
+            (
+                metrics["m_Width"] + ANDROID_PADDING * 2,
+                metrics["m_Height"] + ANDROID_PADDING * 2,
+            ),
+        )
 
     def test_pretendard_character_source_excludes_corrected_typo_glyphs(self) -> None:
         characters = required_characters()

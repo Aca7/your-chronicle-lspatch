@@ -7,6 +7,7 @@ import argparse
 import csv
 import hashlib
 import json
+import math
 import re
 import shutil
 import subprocess
@@ -47,6 +48,8 @@ from patch_pc_textassets import (  # noqa: E402
     translate_table,
 )
 from rebuild_pretendard_tmp_font import (  # noqa: E402
+    ANDROID_HANGUL_GLYPH_GAP,
+    NORMAL_STYLE,
     SOURCE_FONT_NAME,
     make_font_node_from_il2cpp,
     rebuild_android_pretendard_font,
@@ -235,7 +238,7 @@ def validate_translations(data_root: Path) -> None:
         raise RuntimeError(f"untranslated Android CJK remains: {cjk[:10]}")
 
 
-def validate_font(data_root: Path, node) -> dict[str, int | str]:
+def validate_font(data_root: Path, node) -> dict[str, int | float | str]:
     environment = UnityPy.load(str(data_root / "sharedassets0.assets"))
     reader = next(
         obj for obj in environment.objects
@@ -251,6 +254,22 @@ def validate_font(data_root: Path, node) -> dict[str, int | str]:
         len(font["m_FreeGlyphRects"]),
     ) != (20928, 20927, 20927, 995):
         raise RuntimeError("Android Pretendard font validation failed")
+    if not math.isclose(font["normalStyle"], NORMAL_STYLE, abs_tol=1e-6):
+        raise RuntimeError("Android Pretendard weight tuning failed")
+    glyphs = {int(item["m_Index"]): item for item in font["m_GlyphTable"]}
+    for item in font["m_CharacterTable"]:
+        codepoint = int(item["m_Unicode"])
+        if codepoint not in expected or not 0xAC00 <= codepoint <= 0xD7A3:
+            continue
+        metrics = glyphs[int(item["m_GlyphIndex"])]["m_Metrics"]
+        if not math.isclose(
+            metrics["m_HorizontalBearingX"], ANDROID_HANGUL_GLYPH_GAP / 2, abs_tol=1e-5
+        ) or not math.isclose(
+            metrics["m_HorizontalAdvance"] - metrics["m_Width"],
+            ANDROID_HANGUL_GLYPH_GAP,
+            abs_tol=1e-5,
+        ):
+            raise RuntimeError("Android Pretendard Hangul spacing tuning failed")
     atlas = next(obj for obj in environment.objects if obj.path_id == int(font["m_AtlasTextures"][0]["m_PathID"]))
     material = next(obj for obj in environment.objects if obj.path_id == int(font["m_Material"]["m_PathID"]))
     names = (str(reader.peek_name()), str(atlas.peek_name()), str(material.peek_name()))
@@ -264,6 +283,8 @@ def validate_font(data_root: Path, node) -> dict[str, int | str]:
         "name": names[0],
         "characters": len(characters),
         "korean_characters": len(expected),
+        "hangul_glyph_gap": ANDROID_HANGUL_GLYPH_GAP,
+        "normal_style": float(font["normalStyle"]),
         "path_id": reader.path_id,
     }
 

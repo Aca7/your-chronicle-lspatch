@@ -29,7 +29,7 @@ python3 work/tools/build_macos_v1008.py \
   /path/to/output-macos
 ```
 
-Mac은 현재 Mac MonoBehaviour 헤더와 object ID를 보존한 뒤 PC용 Pretendard 86pt atlas를 생성한다. 출력 디렉터리의 8개 파일과 `build-manifest.json`을 게임 Data 디렉터리에 적용한다.
+Mac은 현재 Mac MonoBehaviour 헤더와 object ID를 보존한 뒤 PC용 Pretendard 86pt atlas를 생성한다. Windows와 동일하게 한글 `-3px` 광학 자간과 `normalStyle 0.35`를 적용한다. 출력 디렉터리의 8개 파일과 `build-manifest.json`을 게임 Data 디렉터리에 적용한다.
 
 ## Windows
 
@@ -87,7 +87,7 @@ python3 work/tools/sign_apk_with_keychain.py \
   /path/to/output-android/your-chronicle-2.7.14-ko-v1.008-signed.apk
 ```
 
-Android는 PC용 전체 폰트 재생성 함수를 사용하지 않는다. 원본 TMP 폰트의 문자·glyph·used/free rect 길이와 CJK를 유지하고 단독 참조 CJK 슬롯 1,288개만 Pretendard 한글로 교체한다. `sharedassets1.assets`는 정상 Android 패키징과 동일하게 병합본과 split 파일을 함께 넣는다.
+Android는 PC용 전체 폰트 재생성 함수를 사용하지 않는다. 원본 TMP 폰트의 문자·glyph·used/free rect 길이와 CJK를 유지하고 단독 참조 CJK 슬롯 1,288개만 Pretendard 한글로 교체한다. 40pt atlas에는 데스크톱 `-3/86em`과 같은 비율인 약 `-1.40px` 광학 자간과 `normalStyle 0.35`를 적용한다. `sharedassets1.assets`는 정상 Android 패키징과 동일하게 병합본과 split 파일을 함께 넣는다.
 
 ## 절대 금지
 

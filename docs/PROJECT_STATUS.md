@@ -60,7 +60,7 @@ v1.001에서는 메인 타이틀을 `Your Chronicle`로 되돌리고 모바일 `
 - 적용 폰트: `work/fonts/pretendard/Pretendard-Regular.ttf`
 - Mac·Windows는 한글 완성형·자모 1,288자를 86pt로 렌더링한다.
 - Android는 원본 TMP 구조를 유지하기 위해 동일 문자 집합을 40pt로 기존 단독 참조 glyph 슬롯에 렌더링한다.
-- TMP 메트릭은 Pretendard의 실제 글자별 bbox, bearing, advance를 사용한다.
+- 세 플랫폼 모두 Pretendard의 실제 글자별 잉크 bbox를 기준으로 한글 advance를 계산하고, `-3/86em` 광학 자간과 TMP `normalStyle 0.35`를 적용한다. Android 40pt atlas의 자간은 같은 비율인 약 `-1.40px`다.
 - Mac·Windows SDF atlas는 `8192×8192`, padding `9`, render mode `4169`로 직접 생성한다.
 
 개별 글자별 임시 보정이나 과거 나눔바른고딕 공통 셀 POC는 기준판에 적용하지 않는다.
