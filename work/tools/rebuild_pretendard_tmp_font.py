@@ -193,11 +193,16 @@ def distance_field(mask: Image.Image, spread: float) -> Image.Image:
 def render_glyph(
     font: ImageFont.FreeTypeFont,
     character: str,
+    horizontal_advance: float | None = None,
 ) -> tuple[Image.Image, dict[str, float]]:
     left, top, right, bottom = glyph_box(font, character)
     width = max(0, right - left)
     height = max(0, bottom - top)
-    advance = float(font.getlength(character))
+    advance = (
+        float(font.getlength(character))
+        if horizontal_advance is None
+        else horizontal_advance
+    )
     if not width or not height:
         return Image.new("L", (1, 1), 0), {
             "m_Width": 0.0,
@@ -328,6 +333,28 @@ def rebuild_pretendard_font(
 
     source_font = ImageFont.truetype(str(font_path), POINT_SIZE)
     codepoints = required_characters()
+    source_point_size = float(font_data["m_FaceInfo"]["m_PointSize"])
+    source_glyphs = {
+        int(entry["m_Index"]): entry for entry in font_data["m_GlyphTable"]
+    }
+    source_advances = {
+        chr(int(entry["m_Unicode"])): float(
+            source_glyphs[int(entry["m_GlyphIndex"])]["m_Metrics"][
+                "m_HorizontalAdvance"
+            ]
+        )
+        * POINT_SIZE
+        / source_point_size
+        for entry in font_data["m_CharacterTable"]
+    }
+    source_hangul_advances = {
+        advance
+        for character, advance in source_advances.items()
+        if 0xAC00 <= ord(character) <= 0xD7A3
+    }
+    if len(source_hangul_advances) != 1:
+        raise RuntimeError("source TMP font does not use one Hangul advance")
+    source_hangul_advance = next(iter(source_hangul_advances))
     glyph_templates = sorted(font_data["m_GlyphTable"], key=lambda entry: int(entry["m_Index"]))
     if len(codepoints) > len(glyph_templates):
         raise RuntimeError("current TMP font does not provide enough glyph records")
@@ -344,7 +371,16 @@ def rebuild_pretendard_font(
         glyphs.append(glyph)
 
     rendered = [
-        render_glyph(source_font, character)
+        render_glyph(
+            source_font,
+            character,
+            source_advances.get(
+                character,
+                source_hangul_advance
+                if 0xAC00 <= ord(character) <= 0xD7A3
+                else None,
+            ),
+        )
         for character in codepoints
     ]
     unsupported = [
@@ -452,6 +488,10 @@ def rebuild_pretendard_font(
         "hangul": hangul,
         "point_size": POINT_SIZE,
         "padding": PADDING,
+        "source_advances": sum(
+            character in source_advances or 0xAC00 <= ord(character) <= 0xD7A3
+            for character in codepoints
+        ),
         "normal_style": normal_style,
         "atlas_path_id": atlas_path_id,
         "material_path_id": material_path_id,

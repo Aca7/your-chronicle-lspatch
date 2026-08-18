@@ -87,13 +87,18 @@ class TranslationPortTest(unittest.TestCase):
         )
         ink_box = source.getbbox()
         self.assertIsNotNone(ink_box)
-        sdf, metrics = render_glyph(font, character)
+        original_sdf, original_metrics = render_glyph(font, character)
+        sdf, metrics = render_glyph(font, character, 71.375)
         self.assertEqual(metrics["m_Width"], ink_box[2] - ink_box[0])
         self.assertEqual(metrics["m_Height"], ink_box[3] - ink_box[1])
         self.assertEqual(metrics["m_HorizontalBearingX"], left + ink_box[0])
         self.assertEqual(metrics["m_HorizontalBearingY"], -(top + ink_box[1]))
-        self.assertAlmostEqual(
-            metrics["m_HorizontalAdvance"], font.getlength(character)
+        self.assertEqual(metrics["m_HorizontalAdvance"], 71.375)
+        self.assertEqual(sdf.tobytes(), original_sdf.tobytes())
+        self.assertEqual(metrics["m_Width"], original_metrics["m_Width"])
+        self.assertEqual(
+            metrics["m_HorizontalBearingX"],
+            original_metrics["m_HorizontalBearingX"],
         )
         self.assertEqual(
             sdf.size,
