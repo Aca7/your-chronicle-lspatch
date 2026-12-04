@@ -1,0 +1,183 @@
+{
+  "version": "windows-2.8.1-r3",
+  "table_count": 74,
+  "source_fields_matched": 13690,
+  "changed_source_fields_reviewed": 17,
+  "table_repairs": 183,
+  "table_cell_changes": 185,
+  "static_repairs": 613,
+  "english_only_untranslated_fields": [],
+  "empty_translations": [],
+  "intentional_latin_only_fields": [
+    {
+      "asset": "[Translation]Upgrade_Action_Name",
+      "row": 902,
+      "field": "description",
+      "text": "ED1",
+      "reason": "ending code, status abbreviation, or sorting notation"
+    },
+    {
+      "asset": "[Translation]Upgrade_Action_Name",
+      "row": 903,
+      "field": "description",
+      "text": "ED2",
+      "reason": "ending code, status abbreviation, or sorting notation"
+    },
+    {
+      "asset": "[Translation]Upgrade_Action_Name",
+      "row": 904,
+      "field": "description",
+      "text": "ED3",
+      "reason": "ending code, status abbreviation, or sorting notation"
+    },
+    {
+      "asset": "[Translation]Upgrade_Action_Name",
+      "row": 905,
+      "field": "description",
+      "text": "ED4",
+      "reason": "ending code, status abbreviation, or sorting notation"
+    },
+    {
+      "asset": "[Translation]Upgrade_Action_Name",
+      "row": 906,
+      "field": "description",
+      "text": "ED5",
+      "reason": "ending code, status abbreviation, or sorting notation"
+    },
+    {
+      "asset": "[Translation]Upgrade_Action_Name",
+      "row": 2688,
+      "field": "description",
+      "text": "ED6",
+      "reason": "ending code, status abbreviation, or sorting notation"
+    },
+    {
+      "asset": "[Translation]Upgrade_Action_Name",
+      "row": 3957,
+      "field": "description",
+      "text": "ED7",
+      "reason": "ending code, status abbreviation, or sorting notation"
+    },
+    {
+      "asset": "[Translation]Upgrade_Action_Name",
+      "row": 4078,
+      "field": "description",
+      "text": "ED8",
+      "reason": "ending code, status abbreviation, or sorting notation"
+    },
+    {
+      "asset": "[Translation]Upgrade_Action_Name",
+      "row": 4381,
+      "field": "description",
+      "text": "ED9",
+      "reason": "ending code, status abbreviation, or sorting notation"
+    },
+    {
+      "asset": "[Translation]Status_Name",
+      "row": 2,
+      "field": "name",
+      "text": "HP",
+      "reason": "ending code, status abbreviation, or sorting notation"
+    },
+    {
+      "asset": "[Translation]Other_Name",
+      "row": 35,
+      "field": "name",
+      "text": "HP: ",
+      "reason": "ending code, status abbreviation, or sorting notation"
+    },
+    {
+      "asset": "[Translation]Other_Name",
+      "row": 408,
+      "field": "name",
+      "text": "A→Z",
+      "reason": "ending code, status abbreviation, or sorting notation"
+    },
+    {
+      "asset": "[Translation]Other_Name",
+      "row": 409,
+      "field": "name",
+      "text": "Z→A",
+      "reason": "ending code, status abbreviation, or sorting notation"
+    },
+    {
+      "asset": "[Translation]Pride_Label",
+      "row": 2,
+      "field": "name",
+      "text": "ED1",
+      "reason": "ending code, status abbreviation, or sorting notation"
+    },
+    {
+      "asset": "[Translation]Pride_Label",
+      "row": 3,
+      "field": "name",
+      "text": "ED2",
+      "reason": "ending code, status abbreviation, or sorting notation"
+    },
+    {
+      "asset": "[Translation]Pride_Label",
+      "row": 4,
+      "field": "name",
+      "text": "ED3",
+      "reason": "ending code, status abbreviation, or sorting notation"
+    },
+    {
+      "asset": "[Translation]Pride_Label",
+      "row": 5,
+      "field": "name",
+      "text": "ED4",
+      "reason": "ending code, status abbreviation, or sorting notation"
+    },
+    {
+      "asset": "[Translation]Pride_Label",
+      "row": 6,
+      "field": "name",
+      "text": "ED5",
+      "reason": "ending code, status abbreviation, or sorting notation"
+    },
+    {
+      "asset": "[Translation]Pride_Label",
+      "row": 7,
+      "field": "name",
+      "text": "ED6",
+      "reason": "ending code, status abbreviation, or sorting notation"
+    },
+    {
+      "asset": "[Translation]Pride_Label",
+      "row": 8,
+      "field": "name",
+      "text": "ED7",
+      "reason": "ending code, status abbreviation, or sorting notation"
+    },
+    {
+      "asset": "[Translation]Pride_Label",
+      "row": 9,
+      "field": "name",
+      "text": "ED8",
+      "reason": "ending code, status abbreviation, or sorting notation"
+    },
+    {
+      "asset": "[Translation]Pride_Label",
+      "row": 10,
+      "field": "name",
+      "text": "ED9",
+      "reason": "ending code, status abbreviation, or sorting notation"
+    }
+  ],
+  "font": {
+    "font": "Pretendard-Regular SDF",
+    "characters": 1299,
+    "hangul": 1248,
+    "point_size": 86,
+    "padding": 9,
+    "hangul_glyph_gap": -3.0,
+    "normal_style": 0.35,
+    "atlas_path_id": 18,
+    "material_path_id": 2
+  },
+  "old_and_new_dialogue_steps": "PASS: father 10/10, Lorem 17/17",
+  "structure_and_allowed_changes": "PASS",
+  "font_coverage": "PASS",
+  "static_and_layout": "PASS",
+  "runtime_test": "not performed"
+}

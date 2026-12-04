@@ -163,6 +163,34 @@ def select_source_row(
     return None
 
 
+def field_match_key(value: str) -> str:
+    """Ignore typography, but retain words, placeholders and dialogue numbers."""
+    value = value.casefold().replace("’", "'")
+    value = re.sub(r"\b(\w+)'s\b", r"\1", value)
+    return re.sub(r"[^\w{}]+", "", value)
+
+
+def match_source_field(source_rows, source_headers, target, target_headers, field):
+    """Resolve one field within the same table and ID, never by row order."""
+    source_groups, _ = language_groups(source_headers)
+    target_groups, _ = language_groups(target_headers)
+    sg, tg = source_groups[field], target_groups[field]
+    for language, normalizer, reason in (
+        ("en", normalized, "exact-en"),
+        ("ja", normalized, "exact-ja"),
+        ("en", field_match_key, "typographic-en"),
+        ("ja", field_match_key, "typographic-ja"),
+    ):
+        value = row_value(target, target_headers, tg.get(language))
+        if not value:
+            continue
+        matches = [r for r in source_rows if normalizer(row_value(r, source_headers, sg.get(language))) == normalizer(value)]
+        values = {row_value(r, source_headers, sg.get("zh")) for r in matches}
+        if len(values) == 1 and next(iter(values)):
+            return next(iter(values)), reason
+    return None, "unresolved"
+
+
 def translate_table(
     source: Table,
     target: Table,
@@ -207,15 +235,15 @@ def translate_table(
                 generic_key,
             )
             override = overrides.get(override_key)
-            if source_row is None:
+            field_value, _ = match_source_field(candidates, source_headers, row, target_headers, field)
+            if override is not None:
+                value = override
+            elif field_value is not None:
+                value = field_value
+            else:
                 if not (current_en or current_ja):
                     continue
-                value = override if override is not None else (current_en or current_ja)
-            else:
-                source_en = row_value(source_row, source_headers, source_groups[field].get("en"))
-                value = override if override is not None else row_value(
-                    source_row, source_headers, source_groups[field].get("zh")
-                )
+                value = current_en or current_ja
             if override is not None:
                 used_overrides.add(override_key)
             index = target_headers.index(target_header)

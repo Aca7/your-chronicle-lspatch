@@ -14,7 +14,9 @@ $changed = @('resources.assets','sharedassets0.assets','sharedassets1.assets','l
 foreach ($item in $manifest.source.clean_files.PSObject.Properties) {
     $name = $item.Name
     $installed = (Get-FileHash -LiteralPath (Join-Path $data $name) -Algorithm SHA256).Hash.ToLowerInvariant()
-    if ($installed -ne $item.Value -and $installed -ne $manifest.output_sha256.$name -and $installed -ne $manifest.compatible_previous_output_sha256.$name) {
+    $accepted=@($item.Value,$manifest.output_sha256.$name,$manifest.compatible_previous_output_sha256.$name)
+    foreach($previous in $manifest.compatible_previous_outputs){ $accepted += $previous.$name }
+    if ($installed -notin $accepted) {
         throw "Unsupported game files: $name. Expected Steam Windows 2.8.1 build 27079809; restore with Steam verification first."
     }
 }
@@ -28,4 +30,4 @@ foreach ($name in $changed) {
     $hash = (Get-FileHash -LiteralPath (Join-Path $data $name) -Algorithm SHA256).Hash.ToLowerInvariant()
     if ($hash -ne $manifest.output_sha256.$name) { throw "Post-install verification failed: $name" }
 }
-Write-Host 'Installed and verified: Your Chronicle 2.8.1 Windows Korean patch r2 with new 2.8.0 translations.'
+Write-Host 'Installed and verified: Your Chronicle 2.8.1 Windows Korean patch r3 with field matching and translation repairs.'

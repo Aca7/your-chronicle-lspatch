@@ -43,6 +43,13 @@ work/tools/pc_scene_labels_assets_tools/obj/
 /baseline-v1.011/
 /dist/
 /install-r2/
+/install-r3/
+/english-all*.json
+/static-english-all*.json
+/untranslated-audit.json
+/matching-review.json
+/recovered-fields.json
+/r3-static-review.json
 /output/
 /output-*/
 /*.zip

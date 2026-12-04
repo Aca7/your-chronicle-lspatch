@@ -1,0 +1,33 @@
+category,source_term,canonical_ko,policy,source
+item,OOPArt / OOPArts,오파츠,일반 아이템 용어는 영어 병기 없이 번역,원본 A13_ClumsyWoman
+character,Lorem,로렘,기존 대사명 유지,원본 talkLorem
+character,Fenia,페니아,기존 동료명 유지,원본 npcC
+character,Yeona,여나,일문 음역 대신 기존 영문 기준 이름 유지,원본 talkY
+character,Narvi,나르비,기존 이름 유지,원본 Narvi
+title,Muscular Swordsman,강완의 검사,기존 서사 칭호 유지,원본 아버지 설명
+title,Elemental Master,정령술의 대가,기존 칭호 유지,원본 elementalMaster
+system,Akashic Records,아카식 레코드,세계의 기억과 혼용하지 않음,원본 akashicRecord2
+system,Curse of Strife,투쟁의 저주,서사 고유 개념,2.8.0 신규 연대기 및 talkLorem
+magic,Root Magic,근원 마법,기존 용어 유지,원본 기록 및 신규 연대기
+item,Dragon's Liquor,용의 술,dragon liquor와 동일 아이템,원본 dragonsLiquor 및 drinkFatherC
+guardian,The Observer,관측자,적 이름과 던전 및 스킬에서 통일,guardian6 및 guardianDungeon6
+routine,Observer’s Perception,관측자의 지각,수호자 이름과 연결,greed_guardian6
+chronicle,The End of Ruin,파멸의 끝,연대기와 기록 및 행동명 통일,chronicleI
+enemy,Hermit,은둔자,해당 인물 칭호로 한정,hermitA 및 신규 연대기
+enemy,The Eighth Piece,여덟 번째 기물,체스 문맥,hermitC
+enemy,Rook,룩,체스 기물명,hermitCB
+enemy,Serpent of Strife,투쟁의 뱀,투쟁의 저주와 연결,ouroboros
+skill,Evening Material,전력 균형,저녁 재료가 아닌 체스 전력 균형,eveningMaterial
+skill,Castle,캐슬링,성 건물명이 아닌 체스 동작,castle
+skill,Pinning,핀,체스 전술, pinning
+skill,Stone Bullet,스톤 불릿,기존 스킬명 유지,원본 스킬 목록
+skill,White Lightning Slash,백뢰참,기존 스킬명 유지,원본 스킬 목록
+shop,Slothable Dark Ritual,어둠의 의식 나태 등록,설명과 실패 메시지에서도 통일,slothableDarkRitual
+system,History,기록,버튼 분류 및 설정에서 통일,history_story 및 History_Category
+system,Chronicle,연대기,게임 제목 Your Chronicle은 원문 유지,chronicle_story
+system,Loop Action,반복 행동,기존 용어 유지,기준서
+system,Sacred Ritual,신성한 의식,기존 용어 유지,기준서
+system,Dark Ritual,어둠의 의식,기존 용어 유지,기준서
+system,Research,연구,자원 및 탐욕 동작 문맥 유지,기준서
+system,Fate,숙명,Destiny와 구별,기준서
+system,Destiny,운명,Fate와 구별,기준서

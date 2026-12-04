@@ -1,0 +1,812 @@
+﻿asset,path_id,object,en,ko
+level0,270,Text (TMP),Button,버튼
+level0,272,Text (TMP),Button,버튼
+level0,274,Text (TMP),Button,버튼
+level0,275,Text (TMP),Button,버튼
+level0,276,Text (TMP),Button,버튼
+level0,277,Text (TMP),Button,버튼
+level1,9675,[Text (TMP)]ForStarter,"Hello, this is Samurai Games.
+It took longer than I expected to release the full version.
+(I'm sorry that I just updated beta-ver due to it.)
+But I'm believe that this game became great thanks to a lot of feedback!
+
+By the way, this game is now RPG& Idle game.
+It may be confusing because the game-play is slower than the beta ver, but I think that you can steadily proceed with the story by using the offline bonus.
+
+Thanks to all players!","안녕하세요, Samurai Games입니다.
+정식 버전을 출시하기까지 예상보다 오래 걸렸습니다.
+(그동안 베타 버전만 업데이트한 점 죄송합니다.)
+하지만 여러분이 보내 주신 많은 의견 덕분에 더 좋은 게임이 되었다고 생각합니다!
+
+이제 이 게임은 역할 수행과 방치형 요소를 결합한 게임입니다.
+베타 버전보다 진행이 느려 당황스러우실 수 있지만, 오프라인 보너스를 활용하면 이야기를 꾸준히 진행하실 수 있습니다.
+
+모든 플레이어 여러분께 감사드립니다!"
+level1,9677,Text (TMP),ll,
+level1,9693,[Text (TMP)],ll,
+level1,9698,[Text (TMP)]Name,A glimpse into the Ancient Civilization,고대 문명의 편린
+level1,9702,Text (TMP),Button,버튼
+level1,9714,[Text (TMP)]Label(CM),Option,옵션
+level1,9716,[Text (TMP)]PartyMenu,Category,분류
+level1,9749,[Text (TMP)]Name,Explain the Circumstances,사정 설명하기
+level1,9756,[Text (TMP)]Label(CM),Option,옵션
+level1,9759,[Text (TMP)]new,new,신규
+level1,9764,[Text (TMP)]new,new,신규
+level1,9801,[Text (TMP)]DropList(CM),"Drop
+...
+...
+...
+...
+...
+...
+...
+...","드롭
+...
+...
+...
+...
+...
+...
+...
+..."
+level1,9832,[Text (TMP)]Name,Work together with Fenia,페니아와 협력하기
+level1,9833,[Text (TMP)]Name,Infallible magic power,흔들림 없는 마력
+level1,9857,[Text (TMP)]summary,free,파티 여부 무관
+level1,9867,[Text (TMP)]Description,"Will reset Levels in Routine and Familiar, and set Rank to 0.
+In return this will change (not add) your Talent with the new value. Higher Talent will allow for faster Sacred Rituals","일과와 사역마의 레벨을 초기화하고 등급을 0으로 되돌립니다.
+대신 재능이 새 수치로 변경됩니다(합산되지 않습니다). 재능이 높을수록 신성한 의식이 빨라집니다."
+level1,9869,[Text (TMP)]NormalExplanation,"You can get some guide to show what choice is good for this chronicle.
+You can get some guide to show what choice is good for this chronicle.
+You can get some guide to show what choice is good for this chronicle.
+You can get some guide to show what choice is good for this chronicle.","이 연대기에서 어떤 선택지가 유리한지 알려 주는 안내를 얻을 수 있습니다.
+이 연대기에서 어떤 선택지가 유리한지 알려 주는 안내를 얻을 수 있습니다.
+이 연대기에서 어떤 선택지가 유리한지 알려 주는 안내를 얻을 수 있습니다.
+이 연대기에서 어떤 선택지가 유리한지 알려 주는 안내를 얻을 수 있습니다."
+level1,9870,[Text (TMP)]Rank,RANK 9945 => 9947,등급 9945 => 9947
+level1,9871,[Text (TMP)]result,result,결과
+level1,9881,[Text (TMP)]Name,Just bask in the silence,그저 침묵에 잠기기
+level1,9885,Text (TMP),Button,버튼
+level1,9920,Text (TMP),Button,버튼
+level1,9931,Text (TMP),Button,버튼
+level1,9950,[Text (TMP)]HardmodeTitle,No Gluttony : Hero of the Holy Sword #10/10No Gluttony : Hero of the Holy Sword #10/10,폭식 금지: 성검의 용사 #10/10폭식 금지: 성검의 용사 #10/10
+level1,9988,[Text (TMP)]Name (1),"Ruby + 12,000
+Auto Summon Slot : 1
+Auto Level Up Slot : 1
+Party Template: 1","루비 + 12,000
+자동 소환 슬롯 : 1
+자동 레벨 업 슬롯 : 1
+파티 템플릿: 1"
+level1,9993,[Text (TMP)]new,new,신규
+level1,10002,[Text (TMP)]new,new,신규
+level1,10006,[Text (TMP)]new,new,신규
+level1,10016,[Text (TMP)]Explanation,this is general page.,일반 설정 화면입니다.
+level1,10026,[Text (TMP)]Level(CM),level,레벨
+level1,10037,[Text (TMP)]Stamina(CM),stamina,스테미나
+level1,10052,[Text (TMP)]Name (1),"Ruby + 12,000
+Auto Summon Slot : 1
+Auto Level Up Slot : 1
+Party Template: 1","루비 + 12,000
+자동 소환 슬롯 : 1
+자동 레벨 업 슬롯 : 1
+파티 템플릿: 1"
+level1,10069,[Text (TMP)]Name,"Ruby + 6,000","루비 + 6,000"
+level1,10070,[Text (TMP)]Name,"Ruby + 1,000","루비 + 1,000"
+level1,10072,[Text (TMP)]Name,"Ruby + 85,000","루비 + 85,000"
+level1,10073,[Text (TMP)]Name,"Ruby + 12,000","루비 + 12,000"
+level1,10074,[Text (TMP)]Name,"Ruby + 30,000","루비 + 30,000"
+level1,10075,[Text (TMP)]Name,"Ruby + 60,000","루비 + 60,000"
+level1,10098,[Text (TMP)]Slider,exp / cost,경험치 / 비용
+level1,10105,[Text]PersonalityLevel,Ide,이상주의
+level1,10125,[Text (TMP)]buyText,Eat All,모두 먹기
+level1,10126,[Text (TMP)]Name,Go to the Ruins,유적으로 가기
+level1,10132,[Text (TMP)]Name (1),"Ruby + 12,000
+Auto Summon Slot : 1
+Auto Level Up Slot : 1
+Party Template: 1","루비 + 12,000
+자동 소환 슬롯 : 1
+자동 레벨 업 슬롯 : 1
+파티 템플릿: 1"
+level1,10137,[Text (TMP)]Interval(CM) (2),interval,간격
+level1,10155,[Text (TMP)]Power(CM) (1),power,위력
+level1,10167,[Text (TMP)]Name,It,항목
+level1,10170,[Text (TMP)]StressBar,New Text,
+level1,10173,[Text (TMP)]Label(CM),ACHIEVEMENT,업적
+level1,10174,[Text (TMP)]Label(CM),ACHIEVEMENT,업적
+level1,10175,[Text (TMP)]Label(CM),ACHIEVEMENT,업적
+level1,10176,[Text (TMP)]Label(CM),ACHIEVEMENT,업적
+level1,10178,[Text (TMP)]Label(CM),ACHIEVEMENT,업적
+level1,10179,[Text (TMP)]Label(CM),ACHIEVEMENT,업적
+level1,10180,[Text (TMP)]Label(CM),ACHIEVEMENT,업적
+level1,10182,[Text (TMP)]Label(CM),ACHIEVEMENT,업적
+level1,10187,[Text (TMP)]Label(CM),ACHIEVEMENT,업적
+level1,10192,[Text (TMP)]ButtonText,Flip,뒤집기
+level1,10206,[Text (TMP)]Name,Something is coming,무언가 다가온다
+level1,10218,[Text (TMP)]Power(CM) (1),power,위력
+level1,10232,[Text (TMP)]GluttonySlider,New Text,
+level1,10259,[Text (TMP)]Slider,exp / cost,경험치 / 비용
+level1,10276,[Text (TMP)]Name,Stay silent,침묵하기
+level1,10292,[Text (TMP)]CurrentTitle,New Text,
+level1,10327,[Text (TMP)]Name,The End of Ruin,파멸의 끝
+level1,10329,[Text (TMP)]new,new,신규
+level1,10330,[Text (TMP)]new,new,신규
+level1,10331,[Text (TMP)]new,new,신규
+level1,10332,[Text (TMP)]new,new,신규
+level1,10333,[Text (TMP)]new,new,신규
+level1,10334,[Text (TMP)]new,new,신규
+level1,10346,[Text (TMP)],ll,
+level1,10350,Text (TMP),ll,
+level1,10354,[Text]PersonalityLevel,Rig,정의
+level1,10355,[Text (TMP)]Label(CM),Option,옵션
+level1,10357,[Text (TMP)]Name,Tell him Yeona's name,여나의 이름 알려 주기
+level1,10359,Text (TMP),Button,버튼
+level1,10360,[Text (TMP)]ExecuteLog,Not enough blood,피가 부족합니다
+level1,10381,[Text]PersonalityLevel,Int,청렴
+level1,10385,[Text (TMP)]Explanation,"Press lables to read the explanation.
+
+It may be good to read ""External"" if you're stuck.","항목을 누르면 설명을 읽을 수 있습니다.
+
+진행이 막혔다면 '외부' 항목을 읽어 보세요."
+level1,10404,[Text (TMP)]Name,Fly Away,날아 떠나기
+level1,10412,[Text (TMP)]GluttonySlider,New Text,
+level1,10426,[Text (TMP)]Name,Ancient Ruins,고대 유적
+level1,10427,[Text]PersonalityLevel,Pri,원칙
+level1,10434,[Text (TMP)]Name,Fragment of ???,???의 조각
+level1,10437,[Text (TMP)]Name,Lorem gets up abriptly,벌떡 일어서는 로렘
+level1,10456,Text (TMP),Button,버튼
+level1,10463,[Text (TMP)]Name,The sky is falling,하늘이 무너진다
+level1,10465,[Text (TMP)]CurrentChronicle,New Text,
+level1,10469,[Text (TMP)]Name,Search for...something?,무언가 찾아보기...?
+level1,10489,[Text (TMP)]buyText,Examine All,모두 연구
+level1,10492,[Text]AutoWrath,Auto(99/99),자동(99/99)
+level1,10517,[Text (TMP)]Name,Ask Lorem a question,로렘에게 질문하기
+level1,10528,[Text]PersonalityLevel,Pas,열정
+sharedassets0.assets,642,[TMP]ChronicleName,ED 1 : Willing Revenge,ED 1 : 복수의 의지
+sharedassets0.assets,659,Placeholder,Enter password (6+)...,비밀번호 입력(6자 이상)...
+sharedassets0.assets,680,explain,aaafdasfsdgfdasfg,
+sharedassets0.assets,730,Text (TMP),Switch,전환
+sharedassets0.assets,758,Text (TMP)Title,Login,로그인
+sharedassets0.assets,769,Text (TMP),English,영어
+sharedassets0.assets,789,[TMP]ChronicleClearNum,Clear : 5/5 Total : 33,완료: 5/5 전체: 33
+sharedassets1.assets,14350,[Text (TMP)]Set,Set,설정
+sharedassets1.assets,14351,[Text (TMP)]Set,Set,설정
+sharedassets1.assets,14354,Slots(TMP),greeeeeeeeeeeaaaaat!!!!!!!!!!!aaaaaa,
+sharedassets1.assets,14361,[Text (TMP)]Name,A glimpse into the Ancient Civilization,고대 문명의 편린
+sharedassets1.assets,14535,RequireLabel(TMP),<< require >>,<< 필요 >>
+sharedassets1.assets,14538,19_AttributeLabel(TMP),attribute : ,속성: 
+sharedassets1.assets,14575,17_IntLabel(TMP),Interval : ,간격: 
+sharedassets1.assets,14589,[Text (TMP)]Name,Habit Efficiency +,습관 효율 +
+sharedassets1.assets,14590,[Text (TMP)]Name,Habit Efficiency +,습관 효율 +
+sharedassets1.assets,14591,[Text (TMP)]Name,Habit Efficiency +,습관 효율 +
+sharedassets1.assets,14592,[Text (TMP)]Name,Habit Efficiency +,습관 효율 +
+sharedassets1.assets,14593,[Text (TMP)]Name,Habit Efficiency +,습관 효율 +
+sharedassets1.assets,14595,[Text (TMP)]Label,Spring,샘
+sharedassets1.assets,14596,[Text (TMP)]Label,Spring,샘
+sharedassets1.assets,14615,Last(TMP),New Text,
+sharedassets1.assets,14715,23_LevelUpCost(TMP),New Text,
+sharedassets1.assets,14742,10_Multiplier to complete effect(TMP),[ multiplier to complete effect ],[ 완료 효과 배율 ]
+sharedassets1.assets,14746,7_Condition(TMP),condition : available,조건: 실행 가능
+sharedassets1.assets,14747,11_Condition(TMP),condition : available,조건: 실행 가능
+sharedassets1.assets,14758,28_PassiveSkillPercentage(TMP),This effec works 100% unless joining party.,파티에 편성되지 않아도 이 효과가 100% 발휘됩니다.
+sharedassets1.assets,14785,[Text (TMP)]Label(CM),Option,옵션
+sharedassets1.assets,14790,19_Magnification(TMP),physical attack reduction,물리 피해 감소
+sharedassets1.assets,14800,[Text (TMP)]PartyMenu,Category,분류
+sharedassets1.assets,14905,28_DefaultSkillEffect(TMP),New Text,
+sharedassets1.assets,14906,28_NormalSkillEffect(TMP),New Text,
+sharedassets1.assets,14907,4_Effects(TMP),New Text,
+sharedassets1.assets,14909,[Text (TMP)]Name,Weed,잡초
+sharedassets1.assets,14917,32_PreferredSkillName(TMP),Darkness,어둠
+sharedassets1.assets,14918,32_SetSkillName(TMP),Darkness,어둠
+sharedassets1.assets,14922,[Text (TMP)]Name,Explain the Circumstances,사정 설명하기
+sharedassets1.assets,14932,6_LoopOptions,"Enable Skip : On
+Enable Loop : On","건너뛰기: 켜짐
+반복: 켜짐"
+sharedassets1.assets,14939,44_Wrath,"<color=#828282><i>[ Wrath ]</i></color>
+personality","<color=#828282><i>[ 분노 ]</i></color>
+성격"
+sharedassets1.assets,15000,[Text (TMP)]Label(CM),Option,옵션
+sharedassets1.assets,15051,[Text (TMP)]new,new,신규
+sharedassets1.assets,15084,[Text (TMP)]new,new,신규
+sharedassets1.assets,15112,First(TMP),New Text,
+sharedassets1.assets,15113,Effect(TMP),New Text,
+sharedassets1.assets,15130,[Text (TMP)]new,new,신규
+sharedassets1.assets,15135,[Text (TMP)]new,new,신규
+sharedassets1.assets,15136,[Text (TMP)]new,new,신규
+sharedassets1.assets,15147,[Text (TMP)]Name,History,기록
+sharedassets1.assets,15152,[Text (TMP)]ClearLabel,Clear : ,완료: 
+sharedassets1.assets,15153,[Text (TMP)]ClearLabel,Clear : ,완료: 
+sharedassets1.assets,15162,Content(TMP),Contents,내용
+sharedassets1.assets,15163,Content(TMP),Contents,내용
+sharedassets1.assets,15178,23_RedText(TMP),Some actions are disappeared by selecting this action.,이 행동을 선택하면 일부 행동이 사라집니다.
+sharedassets1.assets,15179,0_Name(TMP),Template 1,템플릿 1
+sharedassets1.assets,15181,0_Name(TMP),Template 1,템플릿 1
+sharedassets1.assets,15225,[Text (TMP)]SliderText,Stamina,스테미나
+sharedassets1.assets,15227,[Text (TMP)]SliderText,Stamina,스테미나
+sharedassets1.assets,15230,[Text]EquipmentName(TMP),Magic Attack Enhance,마법 공격 강화
+sharedassets1.assets,15277,36_PreferredSkillEffect(TMP),New TextNew TextNew TextNew TextNew TextNew TextNew TextNew TextNew Text,
+sharedassets1.assets,15278,36_SetSkillEffect(TMP),New Text,
+sharedassets1.assets,15281,7_StaminaLable,<< stamina >>,<< 스테미나 >>
+sharedassets1.assets,15298,35_PreferredSkillEffectLabel(TMP),[ effects ],[ 효과 ]
+sharedassets1.assets,15299,35_SetSkillEffectLabel(TMP),[ effects ],[ 효과 ]
+sharedassets1.assets,15309,8_ForgeCost(TMP),New Text,
+sharedassets1.assets,15328,[Text (TMP)]Name(CM),Gold,골드
+sharedassets1.assets,15337,3_ProgressEffectLabel(TMP),<< progress effect >>,<< 진행 효과 >>
+sharedassets1.assets,15382,EachLabel(TMP),<< each clear bonus >>,<< 매회 완료 보너스 >>
+sharedassets1.assets,15383,Require(TMP),New Text,
+sharedassets1.assets,15533,15_Enemy(TMP),"bluebird, eliteChicken, whiteWolf, soldierBee, ferociousBear","파랑새, 정예 닭, 흰 늑대, 병정벌, 사나운 곰"
+sharedassets1.assets,15570,1_IntervalLable(TMP),<< interval >>,<< 간격 >>
+sharedassets1.assets,15584,10_LevelUpCost(TMP),New Text,
+sharedassets1.assets,15586,16_RareEnemyLabel(TMP),rare enemies :,희귀 적: 
+sharedassets1.assets,15601,33_PreferredSkillCostLabel(TMP),<< cost >>,<< 비용 >>
+sharedassets1.assets,15602,33_SetSkillCostLabel(TMP),<< cost >>,<< 비용 >>
+sharedassets1.assets,15643,[Text (TMP)]DropList(CM),"Drop
+...
+...
+...
+...
+...
+...
+...
+...","드롭
+...
+...
+...
+...
+...
+...
+...
+..."
+sharedassets1.assets,15813,13_RedText(TMP),Some actions are disappeared by selecting this action.,이 행동을 선택하면 일부 행동이 사라집니다.
+sharedassets1.assets,15876,4_OtherQueueCell,[ Other Queue ],[ 기타 대기열 ]
+sharedassets1.assets,15877,4_OtherQueueCell,[ Other Queue ],[ 기타 대기열 ]
+sharedassets1.assets,15886,[Text (TMP)]Name,Work together with Fenia,페니아와 협력하기
+sharedassets1.assets,15887,[Text (TMP)]Name,Infallible magic power,흔들림 없는 마력
+sharedassets1.assets,15889,1_Description,"Press [O] to open/close Sloth Overlay Screen.
+Press [O] to open/close Sloth Overlay Screen.
+Press [O] to open/close Sloth Overlay Screen.
+Press [O] to open/close Sloth Overlay Screen.
+Press [O] to open/close Sloth Overlay Screen.","[O]를 눌러 나태 오버레이 화면을 열거나 닫습니다.
+[O]를 눌러 나태 오버레이 화면을 열거나 닫습니다.
+[O]를 눌러 나태 오버레이 화면을 열거나 닫습니다.
+[O]를 눌러 나태 오버레이 화면을 열거나 닫습니다.
+[O]를 눌러 나태 오버레이 화면을 열거나 닫습니다."
+sharedassets1.assets,15891,1_Description,"Press [O] to open/close Sloth Overlay Screen.
+Press [O] to open/close Sloth Overlay Screen.
+Press [O] to open/close Sloth Overlay Screen.","[O]를 눌러 나태 오버레이 화면을 열거나 닫습니다.
+[O]를 눌러 나태 오버레이 화면을 열거나 닫습니다.
+[O]를 눌러 나태 오버레이 화면을 열거나 닫습니다."
+sharedassets1.assets,15892,3_DropLabel(TMP),[ Drop ],[ 드롭 ]
+sharedassets1.assets,15916,[Text (TMP)]Name,Exp multiplier,경험치 배율
+sharedassets1.assets,15917,[Text (TMP)]Name,Exp multiplier,경험치 배율
+sharedassets1.assets,15977,[Text (TMP)]SliderText,Progress,진행
+sharedassets1.assets,15978,[Text (TMP)]SliderText,Progress,진행
+sharedassets1.assets,16047,12_SpeedMultiplier,[ speed multiplier ],[ 속도 배율 ]
+sharedassets1.assets,16064,9_Effect(TMP),New Text,
+sharedassets1.assets,16069,42_additiveEffect,New Text,
+sharedassets1.assets,16082,explain,Are you sure?,진행하시겠습니까?
+sharedassets1.assets,16090,[Text (TMP)]new,new,신규
+sharedassets1.assets,16162,[Text (TMP)]Description,"Will reset Levels in Routine and Familiar, and set Rank to 0.
+In return this will change (not add) your Talent with the new value. Higher Talent will allow for faster Sacred Rituals","일과와 사역마의 레벨을 초기화하고 등급을 0으로 되돌립니다.
+대신 재능이 새 수치로 변경됩니다(합산되지 않습니다). 재능이 높을수록 신성한 의식이 빨라집니다."
+sharedassets1.assets,16221,[Text (TMP)]result,result,결과
+sharedassets1.assets,16227,[Text (TMP)]Rank,RANK 9945 => 9947,등급 9945 => 9947
+sharedassets1.assets,16235,[Text (TMP)]NormalExplanation,"You can get some guide to show what choice is good for this chronicle.
+You can get some guide to show what choice is good for this chronicle.
+You can get some guide to show what choice is good for this chronicle.
+You can get some guide to show what choice is good for this chronicle.","이 연대기에서 어떤 선택지가 유리한지 알려 주는 안내를 얻을 수 있습니다.
+이 연대기에서 어떤 선택지가 유리한지 알려 주는 안내를 얻을 수 있습니다.
+이 연대기에서 어떤 선택지가 유리한지 알려 주는 안내를 얻을 수 있습니다.
+이 연대기에서 어떤 선택지가 유리한지 알려 주는 안내를 얻을 수 있습니다."
+sharedassets1.assets,16307,[Text (TMP)]summary,free,파티 여부 무관
+sharedassets1.assets,16343,Text (TMP),Edit Name,이름 변경
+sharedassets1.assets,16363,5_Cost(TMP),New Text,
+sharedassets1.assets,16389,40_Condition(TMP),"sword,water","검, 물"
+sharedassets1.assets,16415,[Text (TMP)]minus,Examine,연구
+sharedassets1.assets,16416,[Text (TMP)]minus,Examine,연구
+sharedassets1.assets,16417,6_BattleEffect(TMP),New Text,
+sharedassets1.assets,16421,[Text]EquipmentName(TMP),Magic Attack Enhance,마법 공격 강화
+sharedassets1.assets,16429,10_UnlockActionSkillLabel(TMP),[ info ],[ 정보 ]
+sharedassets1.assets,16431,30_DefaultSkillInterval(TMP),New Text,
+sharedassets1.assets,16432,30_NormalSkillInterval(TMP),New Text,
+sharedassets1.assets,16467,[Text (TMP)]Name,Just bask in the silence,그저 침묵에 잠기기
+sharedassets1.assets,16532,26_DefaultSkillName(TMP),Darkness,어둠
+sharedassets1.assets,16533,26_NormalSkillName(TMP),Darkness,어둠
+sharedassets1.assets,16547,5_Effect(TMP),New Text,
+sharedassets1.assets,16585,8_EffectLabel(TMP),[ effects ],[ 효과 ]
+sharedassets1.assets,16586,4_StaminaLabel(TMP),[ stamina ],[ 스테미나 ]
+sharedassets1.assets,16600,[Text]AdditionalEffect(TMP),Stone Bullet,스톤 불릿
+sharedassets1.assets,16608,[Text (TMP)]Label,Label,
+sharedassets1.assets,16661,15_RandomAdditionalEffects(TMP),New Text,
+sharedassets1.assets,16665,Text,New Text,
+sharedassets1.assets,16693,43_additiveEffect,New TextNew TextNew TextNew TextNew TextNew TextNew TextNew Text,
+sharedassets1.assets,16752,2_Info,"<color=#C8C8C8><i>< cost ></i></color>
+wood
+<color=#C8C8C8><i>[ effect ]</i></color>
+Happy","<color=#C8C8C8><i>< 비용 ></i></color>
+나무
+<color=#C8C8C8><i>[ 효과 ]</i></color>
+행복"
+sharedassets1.assets,16753,3_Skill,"You* ... FireBall
+Slime ... FireBall
+Goblin ... FireBall
+Norn ... FireBall
+","당신* ... 화염구
+슬라임 ... 화염구
+고블린 ... 화염구
+노른 ... 화염구
+"
+sharedassets1.assets,16754,1_Need(TMP),New Text,
+sharedassets1.assets,16755,3_Need(TMP),New Text,
+sharedassets1.assets,16804,4_FloorLabel(TMP),floor : ,층: 
+sharedassets1.assets,16816,4_CostLabel(TMP),<< cost >>,<< 비용 >>
+sharedassets1.assets,16835,31_PreferredSkillLabel(TMP),Preferred Skill : ,장착 스킬: 
+sharedassets1.assets,16836,31_SetSkillLabel(TMP),Set Skill : ,설정 스킬 : 
+sharedassets1.assets,16842,9_UnlockCost(TMP),stamina:-1,스테미나:-1
+sharedassets1.assets,16869,Text (TMP),Yes,예
+sharedassets1.assets,16902,11_CompleteEffect(TMP),New Text,
+sharedassets1.assets,16911,[Text (TMP)]Name,Intermediate Thunder Magic,중급 번개 마법
+sharedassets1.assets,16912,[Text (TMP)]Name,Drug formulation know-how,약 제조 지식
+sharedassets1.assets,16913,[Text (TMP)]Name,Adventurers Armor,모험가의 갑옷
+sharedassets1.assets,16914,[Text (TMP)]Name,Rock Grilled Steak,암반 구이 스테이크
+sharedassets1.assets,16916,[Text (TMP)]Name,Drug formulation know-how,약 제조 지식
+sharedassets1.assets,16917,[Text (TMP)]Name,<sprite=0>1. Get Muddy Mucus a lot,<sprite=0>1. 진흙 점액 많이 모으기
+sharedassets1.assets,16918,[Text (TMP)]Name,Intermediate Thunder Magic,중급 번개 마법
+sharedassets1.assets,16921,[Text (TMP)]Name,Drug formulation know-how,약 제조 지식
+sharedassets1.assets,16922,[Text (TMP)]Name,Intermediate Thunder Magic,중급 번개 마법
+sharedassets1.assets,16923,[Text (TMP)]Name,Adventurers Armor,모험가의 갑옷
+sharedassets1.assets,16924,[Text (TMP)]Name,Adventurers Armor,모험가의 갑옷
+sharedassets1.assets,16925,[Text (TMP)]Name,<sprite=0>1. Get Muddy Mucus a lot,<sprite=0>1. 진흙 점액 많이 모으기
+sharedassets1.assets,16926,[Text (TMP)]Name,Intermediate Thunder Magic,중급 번개 마법
+sharedassets1.assets,16927,[Text (TMP)]Name,Drug formulation know-how,약 제조 지식
+sharedassets1.assets,16928,[Text (TMP)]Name,Drug formulation know-how,약 제조 지식
+sharedassets1.assets,16929,[Text (TMP)]Name,Adventurers Armor,모험가의 갑옷
+sharedassets1.assets,16970,26_ConditionLabel(TMP),condition : ,조건: 
+sharedassets1.assets,16974,[Text (TMP)]HistoryName,History Name,기록 이름
+sharedassets1.assets,17014,FirstLabel(TMP),<< first clear bonus >>,<< 최초 완료 보너스 >>
+sharedassets1.assets,17015,EffectLabel(TMP),<< effect >>,<< 효과 >>
+sharedassets1.assets,17020,22_LeaderSkillLabel(TMP),Leader Skill : ,리더 스킬: 
+sharedassets1.assets,17021,22_LeaderSkillLabel(TMP),Leader Skill : ,리더 스킬: 
+sharedassets1.assets,17030,[Text]SetSkill(TMP),Skill,스킬
+sharedassets1.assets,17031,[Text]SetSkill(TMP),Skill,스킬
+sharedassets1.assets,17032,[Text]SetSkill(TMP),Skill,스킬
+sharedassets1.assets,17033,[Text]SetSkill(TMP),Skill,스킬
+sharedassets1.assets,17115,[Text (TMP)]HardmodeTitle,No Gluttony : Hero of the Holy Sword #10/10No Gluttony : Hero of the Holy Sword #10/10,폭식 금지: 성검의 용사 #10/10폭식 금지: 성검의 용사 #10/10
+sharedassets1.assets,17194,Text (TMP),No,아니요
+sharedassets1.assets,17202,15_CompleteEffectLabel(TMP),[ capped effects ],[ 상한 효과 ]
+sharedassets1.assets,17208,14_CompleteCondition(TMP),Some actions are disappeared by selecting this action.,이 행동을 선택하면 일부 행동이 사라집니다.
+sharedassets1.assets,17215,5_BattleEffectLabel(TMP),[ battle effect ],[ 전투 효과 ]
+sharedassets1.assets,17291,25_LevelUpCost(TMP),100% ( Research : 30 / 30 ),100% ( 연구 : 30 / 30 )
+sharedassets1.assets,17309,[Text]DefaultSkill(TMP),Magic Attack Enhance,마법 공격 강화
+sharedassets1.assets,17312,[Text]DefaultSkill(TMP),Magic Attack Enhance,마법 공격 강화
+sharedassets1.assets,17320,3_Cost(TMP),New Text,
+sharedassets1.assets,17354,[Text (TMP)]buyText,Examine,연구
+sharedassets1.assets,17355,[Text (TMP)]buyText,Examine,연구
+sharedassets1.assets,17356,[Text (TMP)]buyText,Examine,연구
+sharedassets1.assets,17357,[Text (TMP)]buyText,Examine,연구
+sharedassets1.assets,17358,[Text (TMP)]buyText,Examine,연구
+sharedassets1.assets,17359,[Text (TMP)]buyText,Examine,연구
+sharedassets1.assets,17366,[Text (TMP)]Watch,Watch,보기
+sharedassets1.assets,17367,[Text (TMP)]use,Use,사용
+sharedassets1.assets,17368,[Text (TMP)]use,use,사용
+sharedassets1.assets,17369,[Text (TMP)]use,use,사용
+sharedassets1.assets,17370,[Text (TMP)]use,Use,사용
+sharedassets1.assets,17386,7_Interval(TMP),New Text,
+sharedassets1.assets,17393,[Text (TMP)]Name,TalkWithFather,아버지와 대화하기
+sharedassets1.assets,17409,[Text (TMP)]Name (1),"Ruby + 12,000
+Auto Summon Slot : 1
+Auto Level Up Slot : 1
+Party Template: 1","루비 + 12,000
+자동 소환 슬롯 : 1
+자동 레벨 업 슬롯 : 1
+파티 템플릿: 1"
+sharedassets1.assets,17495,[Text (TMP)]new,new,신규
+sharedassets1.assets,17540,[Text (TMP)]new,new,신규
+sharedassets1.assets,17558,[Text (TMP)]new,new,신규
+sharedassets1.assets,17607,2_Description(TMP),Powerful wolf,강력한 늑대
+sharedassets1.assets,17608,Description(TMP),greeeeeeeeeeeaaaaat!!!!!!!!!!!,
+sharedassets1.assets,17609,2_Description(TMP),Powerful wolf,강력한 늑대
+sharedassets1.assets,17610,Description(TMP),greeeeeeeeeeeaaaaat!!!!!!!!!!!aaaaaa,
+sharedassets1.assets,17611,Description(TMP),greeeeeeeeeeeaaaaat!!!!!!!!!!!,
+sharedassets1.assets,17612,2_Description(TMP),greeeeeeeeeeeaaaaat!!!!!!!!!!!,
+sharedassets1.assets,17613,Description(TMP),greeeeeeeeeeeaaaaat!!!!!!!!!!!aaaaaa,
+sharedassets1.assets,17614,Description(TMP),greeeeeeeeeeeaaaaat!!!!!!!!!!!aaaaaa,
+sharedassets1.assets,17615,1_Description(TMP),Powerful wolf,강력한 늑대
+sharedassets1.assets,17616,Description(TMP),greeeeeeeeeeeaaaaat!!!!!!!!!!!,
+sharedassets1.assets,17617,Description(TMP),greeeeeeeeeeeaaaaat!!!!!!!!!!!aaaaaa,
+sharedassets1.assets,17618,Description(TMP),greeeeeeeeeeeaaaaat!!!!!!!!!!!,
+sharedassets1.assets,17619,2_Description(TMP),"Powerful wolf
+","강력한 늑대
+"
+sharedassets1.assets,17639,5_Others(TMP),Current : * 200%aaaaaaaaaaaa,현재: * 200%
+sharedassets1.assets,17640,10_LootsLabel(TMP),[ loot ],[ 전리품 ]
+sharedassets1.assets,17661,[Text (TMP)]Title,1. Shortcut Template,1. 단축키 템플릿
+sharedassets1.assets,17669,5_CompleteEffectLabel,<< complete effect >>,<< 완료 효과 >>
+sharedassets1.assets,17670,4_ProgressEffect(TMP),Wood : 5,나무: 5
+sharedassets1.assets,17686,21_Require,New Text,
+sharedassets1.assets,17726,[Text (TMP)]Stamina(CM),stamina,스테미나
+sharedassets1.assets,17777,[Text (TMP)]Level(CM),level,레벨
+sharedassets1.assets,17846,0_Name,Baking,빵 굽기
+sharedassets1.assets,17847,0_Name(TMP),Template 1,템플릿 1
+sharedassets1.assets,17855,6_Attribute(TMP),"sword,water","검, 물"
+sharedassets1.assets,17856,6_Attribute(TMP),"sword,water","검, 물"
+sharedassets1.assets,17857,2_OtherInfo(TMP),"sword,water","검, 물"
+sharedassets1.assets,17858,6_Attribute(TMP),"sword,water","검, 물"
+sharedassets1.assets,17863,3_EffectLabel(TMP),[ effect ],[ 효과 ]
+sharedassets1.assets,17926,[Text (TMP)]plus,Select,선택
+sharedassets1.assets,17927,[Text (TMP)]plus,Select,선택
+sharedassets1.assets,17985,[Text (TMP)]Label,Label,
+sharedassets1.assets,17988,[Text (TMP)]Name (1),"Ruby + 12,000
+Auto Summon Slot : 1
+Auto Level Up Slot : 1
+Party Template: 1","루비 + 12,000
+자동 소환 슬롯 : 1
+자동 레벨 업 슬롯 : 1
+파티 템플릿: 1"
+sharedassets1.assets,18017,[Text]SetSkill(TMP),Wrath,분노
+sharedassets1.assets,18035,[Text]OpenWrath,Wrath,분노
+sharedassets1.assets,18075,[Text (TMP)]EnvyPoint,Level up,레벨 업
+sharedassets1.assets,18076,[Text (TMP)]EnvyPoint,Level up,레벨 업
+sharedassets1.assets,18157,0_Name(TMP),Warrior Talent,전사의 재능
+sharedassets1.assets,18158,0_Name(TMP),<sprite=0>Get wood,<sprite=0>나무 모으기
+sharedassets1.assets,18159,0_Name(TMP),Equip,장착
+sharedassets1.assets,18160,0_Name(TMP),Kind,종류
+sharedassets1.assets,18161,0_Name(TMP),My favorite army,즐겨 쓰는 파티
+sharedassets1.assets,18192,0_Name(TMP),Demonic Warrior,마족 전사
+sharedassets1.assets,18253,8_CompleteEffectLabel(TMP),[ complete effect ],[ 완료 효과 ]
+sharedassets1.assets,18280,[Text (TMP)]Name,"Ruby + 12,000","루비 + 12,000"
+sharedassets1.assets,18281,[Text (TMP)]Name,"Ruby + 30,000","루비 + 30,000"
+sharedassets1.assets,18282,[Text (TMP)]Name,"Ruby + 60,000","루비 + 60,000"
+sharedassets1.assets,18283,[Text (TMP)]Name,"Ruby + 1,000","루비 + 1,000"
+sharedassets1.assets,18284,[Text (TMP)]Name,"Ruby + 6,000","루비 + 6,000"
+sharedassets1.assets,18286,[Text (TMP)]Name,"Ruby + 85,000","루비 + 85,000"
+sharedassets1.assets,18294,[Text]OpenWrath,Wrath,분노
+sharedassets1.assets,18316,[Text (TMP)]SliderText,Complete,완료
+sharedassets1.assets,18317,[Text (TMP)]SliderText,Complete,완료
+sharedassets1.assets,18340,2_Description(TMP),Powerful wolf,강력한 늑대
+sharedassets1.assets,18358,Each(TMP),New Text,
+sharedassets1.assets,18378,[TMPro]gripText,lll,
+sharedassets1.assets,18408,[Text (TMP)]Add,Upgrade,업그레이드
+sharedassets1.assets,18409,[Text (TMP)]Add,Upgrade,업그레이드
+sharedassets1.assets,18413,6_CompleteEffect,ruby : 10,루비: 10
+sharedassets1.assets,18422,11_UnlockActionSkill(TMP),New Text,
+sharedassets1.assets,18496,[Text (TMP)]Slider,exp / cost,경험치 / 비용
+sharedassets1.assets,18528,8_ProgressEffectLabel(TMP),[ effects ],[ 효과 ]
+sharedassets1.assets,18563,[Text]PersonalityLevel,Ide,이상주의
+sharedassets1.assets,18578,24_LevelUpCostLabel(TMP),<< success rate >>,<< 성공 확률 >>
+sharedassets1.assets,18588,20_Attribute(TMP),"sword,water","검, 물"
+sharedassets1.assets,18589,16_ReLotteryCostLable(TMP),<< re-lottery cost >>,<< 재추첨 비용 >>
+sharedassets1.assets,18617,0_Name(TMP),"<line-height=0.001><align=right><size=14><i>Max:999/999</i></size></align>
+<line-height=1em><margin-right=30%><b>Upgrade Action</b><margin-right=0>","<line-height=0.001><align=right><size=14><i>최대:999/999</i></size></align>
+<line-height=1em><margin-right=30%><b>업그레이드 행동</b><margin-right=0>"
+sharedassets1.assets,18620,[TMPro]gripText,lll,
+sharedassets1.assets,18640,[Text (TMP)]plus,Recover,회복
+sharedassets1.assets,18641,[Text (TMP)]plus,Recover,회복
+sharedassets1.assets,18650,2_SkillLabel(TMP),Member,동료
+sharedassets1.assets,18658,[Text (TMP)]Label(CM),Option,옵션
+sharedassets1.assets,18667,23_LeaderSkillName(TMP),Darkness,어둠
+sharedassets1.assets,18668,23_LeaderSkillName(TMP),Darkness,어둠
+sharedassets1.assets,18680,2_NeedLabel(TMP),require : ,필요: 
+sharedassets1.assets,18715,17_IntLabel(TMP),Interval : ,간격: 
+sharedassets1.assets,18716,17_IntLabel(TMP),Interval : ,간격: 
+sharedassets1.assets,18717,17_IntLabel(TMP),Interval : ,간격: 
+sharedassets1.assets,18750,[Text (TMP)]EffectOrCost,Physical Attack :,물리 공격: 
+sharedassets1.assets,18751,[Text (TMP)]Effect,Physical Attack :,물리 공격: 
+sharedassets1.assets,18752,[Text (TMP)]EffectOrCost,Physical Attack :,물리 공격: 
+sharedassets1.assets,18757,3_PassiveSkillLable(TMP),[ passive skill ],[ 패시브 스킬 ]
+sharedassets1.assets,18758,4_CostLabel(TMP),<< cost >>,<< 비용 >>
+sharedassets1.assets,18760,3_PassiveSkillLable(TMP),[ passive skill ],[ 패시브 스킬 ]
+sharedassets1.assets,18866,6_ProgressCostLabel(TMP),<< progress cost >>,<< 진행 비용 >>
+sharedassets1.assets,18873,[Text (TMP)]Name,TalkWithFather,아버지와 대화하기
+sharedassets1.assets,18926,20_Require_Label,[ passive skill ],[ 패시브 스킬 ]
+sharedassets1.assets,18950,explain,"Price : 1000<sprite=""004_soil5"" index=7>
+Quality : 87
+Quantity : 100
+Time : 1h23m10s
+
+Item Effect
+You can 2.33 times RedGrape nutrition in 5 minutes.
+","가격: 1000<sprite=""004_soil5"" index=7>
+품질: 87
+수량: 100
+시간: 1h23m10s
+
+아이템 효과
+5분 동안 붉은 포도의 영양을 2.33배로 얻습니다.
+"
+sharedassets1.assets,18952,[Text (TMP)]buyText,Eat All,모두 먹기
+sharedassets1.assets,18954,[Text (TMP)]Name,Go to the Ruins,유적으로 가기
+sharedassets1.assets,18978,6_NeedLabel(TMP),require,필요
+sharedassets1.assets,18982,7_OtherOptions,"Enable Skip : On
+Enable Loop : On","건너뛰기: 켜짐
+반복: 켜짐"
+sharedassets1.assets,18999,LastLabel(TMP),<< complete bonus >>,<< 완료 보너스 >>
+sharedassets1.assets,19005,[TMPro]gripText,lll,
+sharedassets1.assets,19008,0_Name(TMP),Kind,종류
+sharedassets1.assets,19035,[Text (TMP)]Name (1),"Ruby + 12,000
+Auto Summon Slot : 1
+Auto Level Up Slot : 1
+Party Template: 1","루비 + 12,000
+자동 소환 슬롯 : 1
+자동 레벨 업 슬롯 : 1
+파티 템플릿: 1"
+sharedassets1.assets,19036,25_DefaultSkillLabel(TMP),Default Skill : ,기본 스킬: 
+sharedassets1.assets,19037,25_NormalSkillLabel(TMP),Normal Skill : ,일반 스킬: 
+sharedassets1.assets,19045,[TMPro]gripText,lll,
+sharedassets1.assets,19050,9_ProgressEffect(TMP),New Text,
+sharedassets1.assets,19070,4_Drop(TMP),"Demonic Warrior Research : 10.0K => 10.0K ...100%
+Pelt : 1 ...100%","마족 전사 연구 : 10.0K => 10.0K ...100%
+가죽 : 1 ...100%"
+sharedassets1.assets,19106,[Text (TMP)]Interval(CM) (2),interval,간격
+sharedassets1.assets,19174,[Text (TMP)]Power(CM) (1),power,위력
+sharedassets1.assets,19321,6_ProgressEffectLabel(TMP),[ progress effect ],[ 진행 효과 ]
+sharedassets1.assets,19331,[Text (TMP)]Name,It,항목
+sharedassets1.assets,19342,17_ReLotteryCost(TMP),New Text,
+sharedassets1.assets,19365,[Text (TMP)]slider2,White Lightning Slash,백뢰참
+sharedassets1.assets,19366,[Text (TMP)]StressBar,New Text,
+sharedassets1.assets,19385,[Text (TMP)]plus,GiveUp,포기
+sharedassets1.assets,19386,[Text (TMP)]plus,GiveUp,포기
+sharedassets1.assets,19395,[Text (TMP)]Upgrade,Upgrade,업그레이드
+sharedassets1.assets,19396,[Text (TMP)]Upgrade,Upgrade,업그레이드
+sharedassets1.assets,19406,[Text (TMP)]Label(CM),ACHIEVEMENT,업적
+sharedassets1.assets,19415,Placeholder,Enter text...,내용 입력...
+sharedassets1.assets,19453,[Text (TMP)]ButtonText,Flip,뒤집기
+sharedassets1.assets,19473,[Text (TMP)]Label(CM),Option,옵션
+sharedassets1.assets,19577,0_Text(TMP),Kind,종류
+sharedassets1.assets,19596,[TMPro]gripText,lll,
+sharedassets1.assets,19601,[Text (TMP)]Name,Something is coming,무언가 다가온다
+sharedassets1.assets,19621,[Text]OpenWrath,Wrath,분노
+sharedassets1.assets,19637,18_NextExp_label,<< next exp Lv.204 >>,<< 다음 경험치 Lv.204 >>
+sharedassets1.assets,19648,7_Need(TMP),New Text,
+sharedassets1.assets,19668,[Text (TMP)]Power(CM) (1),power,위력
+sharedassets1.assets,19689,[Text (TMP)]Label,Mysterious Spring,신비로운 샘
+sharedassets1.assets,19697,16_CompleteEffect(TMP),New Text,
+sharedassets1.assets,19705,[TMPro]gripText,lll,
+sharedassets1.assets,19756,21_PassiveSkill(TMP),"Darkness Power +5.00% > +5.25%
+Darkness Power +5.00% > +5.25%
+Darkness Power +5.00% > +5.25%","어둠 위력 +5.00% > +5.25%
+어둠 위력 +5.00% > +5.25%
+어둠 위력 +5.00% > +5.25%"
+sharedassets1.assets,19768,41_PassiveSkillPercentage(TMP),This effec works 100% unless joining party.,파티에 편성되지 않아도 이 효과가 100% 발휘됩니다.
+sharedassets1.assets,19772,[Text (TMP)]GluttonySlider,New Text,
+sharedassets1.assets,19861,17_RareEnemy(TMP),"Slime, Red Sime, Yellow SlimeSlime, Red Sime, Yellow Slime","슬라임, 붉은 슬라임, 노란 슬라임슬라임, 붉은 슬라임, 노란 슬라임"
+sharedassets1.assets,19866,1_Description,Bread is red.,빵이 빨갛다.
+sharedassets1.assets,19867,1_Description(TMP),"""Click"" to get this template.
+""Shift + Click"" to set this template.
+""Ctrl + Click"" to change the name.","'클릭'하면 이 템플릿을 불러옵니다.
+'Shift + 클릭'하면 이 템플릿에 등록합니다.
+'Ctrl + 클릭'하면 이름을 바꿉니다."
+sharedassets1.assets,19868,1_Description(TMP),New Text,
+sharedassets1.assets,19887,2_Info,FireBall,화염구
+sharedassets1.assets,19888,2_DungeonQueueCell,"[ Dungeon Queue ]
+-Talk with Fat Man Volume 1/2","[ 던전 대기열 ]
+-뚱뚱한 남자와 대화하기 1/2"
+sharedassets1.assets,19889,2_Info,FireBall,화염구
+sharedassets1.assets,19890,2_DungeonQueueCell,"[ Dungeon Queue ]
+-Talk with Fat Man Volume 1/2","[ 던전 대기열 ]
+-뚱뚱한 남자와 대화하기 1/2"
+sharedassets1.assets,19891,3_Need(TMP),New Text,
+sharedassets1.assets,19896,[Text (TMP)]new,new,신규
+sharedassets1.assets,19903,[Text (TMP)]Label,Tab,탭
+sharedassets1.assets,19904,[Text (TMP)]Label,Spring,샘
+sharedassets1.assets,19918,[Text (TMP)]plus,Complete,완료
+sharedassets1.assets,19919,[Text (TMP)]plus,Complete,완료
+sharedassets1.assets,19994,[Text (TMP)]new,new,신규
+sharedassets1.assets,19995,[Text (TMP)]new,new,신규
+sharedassets1.assets,19996,[Text (TMP)]new,new,신규
+sharedassets1.assets,19997,[Text (TMP)]new,new,신규
+sharedassets1.assets,19998,[Text (TMP)]new,new,신규
+sharedassets1.assets,19999,[Text (TMP)]new,new,신규
+sharedassets1.assets,20007,[Text]AdditionalEffect(TMP),Stone Bullet,스톤 불릿
+sharedassets1.assets,20057,[Text]OpenWrath,Wrath,분노
+sharedassets1.assets,20058,1_Description(TMP),Learn how to fight,싸우는 법 배우기
+sharedassets1.assets,20059,1_Description(TMP),New Text,
+sharedassets1.assets,20164,[Text (TMP)]Slider,exp / cost,경험치 / 비용
+sharedassets1.assets,20217,[Text (TMP)]Name,Stay silent,침묵하기
+sharedassets1.assets,20228,Label(TMP),<< label >>,
+sharedassets1.assets,20229,Label(TMP),<< label >>,
+sharedassets1.assets,20236,11_Loots(TMP),"Gold:20
+Sea Breeze Amulet:99","골드:20
+바람의 부적:99"
+sharedassets1.assets,20243,[Text (TMP)]Name,Hero of Godman,신인의 용사
+sharedassets1.assets,20244,[Text (TMP)]Name,Hero of Godman,신인의 용사
+sharedassets1.assets,20272,[Text (TMP)]Name,Habit Efficiency +,습관 효율 +
+sharedassets1.assets,20273,[Text (TMP)]Name,Habit Efficiency +,습관 효율 +
+sharedassets1.assets,20283,[Text (TMP)]new,new,신규
+sharedassets1.assets,20298,0_Name(TMP),Demonic Warrior,마족 전사
+sharedassets1.assets,20299,Name(TMP),Great Tamer,위대한 조련사
+sharedassets1.assets,20300,0_Name(TMP),Demonic Warrior,마족 전사
+sharedassets1.assets,20301,Name(TMP),Great Tamer,위대한 조련사
+sharedassets1.assets,20302,Name(TMP),Great Tamer,위대한 조련사
+sharedassets1.assets,20303,0_Name(TMP),Great Tamer,위대한 조련사
+sharedassets1.assets,20304,Name(TMP),Great Tamer,위대한 조련사
+sharedassets1.assets,20305,Name(TMP),Great Tamer,위대한 조련사
+sharedassets1.assets,20306,0_Name(TMP),Demonic Warrior,마족 전사
+sharedassets1.assets,20307,Name(TMP),Great Tamer,위대한 조련사
+sharedassets1.assets,20308,Name(TMP),Great Tamer,위대한 조련사
+sharedassets1.assets,20309,Name(TMP),Great Tamer,위대한 조련사
+sharedassets1.assets,20310,0_Name(TMP),Demonic Warrior,마족 전사
+sharedassets1.assets,20359,7_Interval(TMP),New Text,
+sharedassets1.assets,20412,[Text (TMP)]CurrentTitle,New Text,
+sharedassets1.assets,20555,[TMPro]gripText,lll,
+sharedassets1.assets,20561,[Text]PreferredSkill(TMP),Stone Bullet,스톤 불릿
+sharedassets1.assets,20564,[Text]PreferredSkill(TMP),Stone Bullet,스톤 불릿
+sharedassets1.assets,20579,Text (TMP)Name,New Text,
+sharedassets1.assets,20585,6_AdditionalEffects(TMP),New Text,
+sharedassets1.assets,20586,6_AdditionalEffects(TMP),New Text,
+sharedassets1.assets,20592,19_PassiveSkillLabel(TMP),[ Passive Skill ],[ 패시브 스킬 ]
+sharedassets1.assets,20593,19_PassiveSkillLabel(TMP),Passive Skill : ,패시브 스킬: 
+sharedassets1.assets,20594,19_PassiveSkillLabel(TMP),[ Passive Skill ],[ 패시브 스킬 ]
+sharedassets1.assets,20627,Content(TMP) (1),Contents,내용
+sharedassets1.assets,20629,20_PassiveSkillName(TMP),Darkness,어둠
+sharedassets1.assets,20630,20_PassiveSkillName(TMP),Darkness,어둠
+sharedassets1.assets,20631,20_PassiveSkillName(TMP),Darkness,어둠
+sharedassets1.assets,20639,[Text (TMP)]new,new,신규
+sharedassets1.assets,20646,[Text (TMP)]new,new,신규
+sharedassets1.assets,20647,[Text (TMP)]new,new,신규
+sharedassets1.assets,20648,[Text (TMP)]new,new,신규
+sharedassets1.assets,20649,[Text (TMP)]new,new,신규
+sharedassets1.assets,20652,[Text (TMP)]SubName,proficiency : +100%,숙련도: +100%
+sharedassets1.assets,20653,[Text (TMP)]SubName,proficiency : +100%,숙련도: +100%
+sharedassets1.assets,20654,[Text (TMP)]SubName,proficiency : +100%,숙련도: +100%
+sharedassets1.assets,20655,[Text (TMP)]SubName,proficiency : +100%,숙련도: +100%
+sharedassets1.assets,20656,[Text (TMP)]SubName,proficiency : +100%,숙련도: +100%
+sharedassets1.assets,20657,[Text (TMP)]SubName,proficiency : +100%,숙련도: +100%
+sharedassets1.assets,20784,1_Description(TMP),New Text,
+sharedassets1.assets,20785,1_Description(TMP),New Text,
+sharedassets1.assets,20786,1_Description(TMP),New Text,
+sharedassets1.assets,20787,1_Member(TMP),"orc, slime, slime lover","오크, 슬라임, 슬라임 애호가"
+sharedassets1.assets,20788,1_Description(TMP),New Text,
+sharedassets1.assets,20792,2_CostLabel(TMP),<< cost >>,<< 비용 >>
+sharedassets1.assets,20827,29_DefaultSkillIntervalLabel(TMP),[ interval ],[ 간격 ]
+sharedassets1.assets,20828,29_NormalSkillIntervalLabel(TMP),[ interval ],[ 간격 ]
+sharedassets1.assets,20837,7_ForgeCostLabel(TMP),<< forge cost >>,<< 제작 비용 >>
+sharedassets1.assets,20872,Placeholder,Enter text...,내용 입력...
+sharedassets1.assets,20873,Placeholder,Enter text...,내용 입력...
+sharedassets1.assets,20897,[Text (TMP)]Name,The End of Ruin,파멸의 끝
+sharedassets1.assets,20910,[Text (TMP)]new,new,신규
+sharedassets1.assets,21012,[Text (TMP)],ll,
+sharedassets1.assets,21095,Text (TMP),ll,
+sharedassets1.assets,21106,[Text]PersonalityLevel,Rig,정의
+sharedassets1.assets,21107,5_DungeonOptions,"Enable Skip : On
+Enable Loop : On","건너뛰기: 켜짐
+반복: 켜짐"
+sharedassets1.assets,21110,[Text (TMP)]Name,Adventurers Armor,모험가의 갑옷
+sharedassets1.assets,21111,[Text (TMP)]Name,Adventurers Armor,모험가의 갑옷
+sharedassets1.assets,21120,[Text (TMP)]Label(CM),Option,옵션
+sharedassets1.assets,21122,18_MagnificationLabel(TMP),magnification :,배율: 
+sharedassets1.assets,21173,[Text (TMP)]Name,Tell him Yeona's name,여나의 이름 알려 주기
+sharedassets1.assets,21181,13_Unlock(TMP),New Text,
+sharedassets1.assets,21204,0_Name(TMP),Hoarding House,저장고
+sharedassets1.assets,21205,[Text (TMP)]ExecuteLog,Not enough blood,피가 부족합니다
+sharedassets1.assets,21248,Text (TMP)Title,Login,로그인
+sharedassets1.assets,21253,[Text (TMP)]new,new,신규
+sharedassets1.assets,21254,[Text (TMP)]new,new,신규
+sharedassets1.assets,21270,38_PreferredSkillInterval(TMP),New Text,
+sharedassets1.assets,21271,38_SetSkillInterval(TMP),New Text,
+sharedassets1.assets,21275,3_LoopActionQueueCell,"[ Loop Action Queue ]
+A
+A
+A
+A","[ 반복 행동 대기열 ]
+A
+A
+A
+A"
+sharedassets1.assets,21276,3_LoopActionQueueCell,"[ Loop Action Queue ]
+A
+A
+A
+A","[ 반복 행동 대기열 ]
+A
+A
+A
+A"
+sharedassets1.assets,21292,27_DefaultSkillEffectLabel(TMP),[ effects ],[ 효과 ]
+sharedassets1.assets,21293,27_NormalSkillEffectLabel(TMP),[ effects ],[ 효과 ]
+sharedassets1.assets,21294,3_EffectLable(TMP),[ effects ],[ 효과 ]
+sharedassets1.assets,21296,4_EffectLabel(TMP),[ effects ],[ 효과 ]
+sharedassets1.assets,21317,13_FirstLoots(TMP),"Gold:20
+Sea Breeze Amulet:99","골드:20
+바람의 부적:99"
+sharedassets1.assets,21391,[Text (TMP)]Lottery,Lottery,추첨
+sharedassets1.assets,21392,[Text (TMP)]Lottery,Lottery,추첨
+sharedassets1.assets,21402,[Text]PersonalityLevel,Int,청렴
+sharedassets1.assets,21455,Text (TMP),Down,아래
+sharedassets1.assets,21464,0_NeedLabel(TMP),require,필요
+sharedassets1.assets,21465,2_NeedLabel(TMP),require,필요
+sharedassets1.assets,21516,22_OfflineSentence(TMP),Offline Bonus of this dungeon is not available.,이 던전에서는 오프라인 보너스를 받을 수 없습니다.
+sharedassets1.assets,21529,40_BattleEffect(TMP),New Text,
+sharedassets1.assets,21541,27_Condition(TMP),"sword,water","검, 물"
+sharedassets1.assets,21558,[Text]Remove(TMP),Rem,제거
+sharedassets1.assets,21560,[Text]Set(TMP),Set,설정
+sharedassets1.assets,21561,[Text]Remove(TMP),Rem,제거
+sharedassets1.assets,21563,[Text]Set(TMP),Set,설정
+sharedassets1.assets,21571,21_YouOnlySentence,Only you can enter this dungeon.,당신만 입장할 수 있는 던전입니다.
+sharedassets1.assets,21575,[Text (TMP)]Name,Magical Attack Enhance,마법 공격 강화
+sharedassets1.assets,21576,[Text (TMP)]Name,Responsibility,책임
+sharedassets1.assets,21577,[Text (TMP)]Name,Magical Attack Enhance,마법 공격 강화
+sharedassets1.assets,21586,[Text (TMP)]new,new,신규
+sharedassets1.assets,21613,39_BattleEffectLabel(TMP),[ battle effect ],[ 전투 효과 ]
+sharedassets1.assets,21662,[Text (TMP)]Name,Fly Away,날아 떠나기
+sharedassets1.assets,21686,[Text (TMP)]SubName,proficiency : +100%,숙련도: +100%
+sharedassets1.assets,21687,[Text (TMP)]SubName,proficiency : +100%,숙련도: +100%
+sharedassets1.assets,21734,[Text (TMP)]GluttonySlider,New Text,
+sharedassets1.assets,21750,[Text (TMP)]Name(CM),Gold,골드
+sharedassets1.assets,21793,7_ProgressCost(TMP),New Text,
+sharedassets1.assets,21809,[Text (TMP)]Name,Ancient Ruins,고대 유적
+sharedassets1.assets,21810,[Text (TMP)]Remove,Rem,제거
+sharedassets1.assets,21813,[Text (TMP)]Remove,Rem,제거
+sharedassets1.assets,21816,[Text (TMP)]Remove,Rem,제거
+sharedassets1.assets,21818,[Text (TMP)]levelUp,Level+,레벨+
+sharedassets1.assets,21821,[Text (TMP)]levelUp,Level Up,레벨 업
+sharedassets1.assets,21826,[Text]PersonalityLevel,Pri,원칙
+sharedassets1.assets,21838,Label (TMP),Slot12,슬롯12
+sharedassets1.assets,21858,Label(TMP) (1),<< label >>,
+sharedassets1.assets,21892,[TMPro]gripText,lll,
+sharedassets1.assets,21898,4_PassiveSkill(TMP),New Text,
+sharedassets1.assets,21899,5_Cost(TMP),New Text,
+sharedassets1.assets,21900,3_QuestInformation(TMP),"<sprite=0>Lumberjack *4
+Stamina:500.0M (700.0K / min)
+Progress: Wood : 10
+Complete:Ruby : 100","<sprite=0>나무꾼 *4
+스테미나:500.0M (700.0K / min)
+진행: 나무 : 10
+완료:루비 : 100"
+sharedassets1.assets,21901,4_PassiveSkill(TMP),New Text,
+sharedassets1.assets,21904,Text (TMP),Load,불러오기
+sharedassets1.assets,21928,[Text (TMP)]Name,Habit Efficiency +,습관 효율 +
+sharedassets1.assets,21929,[Text (TMP)]Name,Habit Efficiency +,습관 효율 +
+sharedassets1.assets,21968,[Text (TMP)]Name,Fragment of ???,???의 조각
+sharedassets1.assets,21989,[Text (TMP)]Name,Lorem gets up abriptly,벌떡 일어서는 로렘
+sharedassets1.assets,22043,30_additiveEffect,New Text,
+sharedassets1.assets,22092,21_PassiveSkill(TMP),Darkness Power +5.00%,어둠 위력 +5.00%
+sharedassets1.assets,22093,21_PassiveSkill(TMP),Darkness Power +5.00%,어둠 위력 +5.00%
+sharedassets1.assets,22155,4_Effect(TMP),"Fate rate 0.01s
+Hp -0.01s","숙명 비율 0.01s
+HP -0.01s"
+sharedassets1.assets,22168,[Text (TMP)]Name,Habit Efficiency +,습관 효율 +
+sharedassets1.assets,22170,[Text (TMP)]Name,Habit Efficiency +,습관 효율 +
+sharedassets1.assets,22177,Text (TMP),Claim,받기
+sharedassets1.assets,22178,Text (TMP),Claim,받기
+sharedassets1.assets,22206,4_Luck(TMP),Luck:10.0M,행운:10.0M
+sharedassets1.assets,22207,4_Luck(TMP),Luck:1000,행운:1000
+sharedassets1.assets,22208,4_Luck(TMP),Luck:10.0M,행운:10.0M
+sharedassets1.assets,22219,12_FirstLootsLabel(TMP),[ First Clear Bonus ],[ 최초 완료 보너스 ]
+sharedassets1.assets,22256,14_EnemyLabel(TMP),main enemies :,주요 적: 
+sharedassets1.assets,22275,[Text (TMP)]plus,Edit,편집
+sharedassets1.assets,22281,[Text (TMP)]plus,Edit,편집
+sharedassets1.assets,22318,6_IntervalLabel(TMP),[ interval ],[ 간격 ]
+sharedassets1.assets,22337,6_IntervalLabel(TMP),Interval : ,간격: 
+sharedassets1.assets,22351,[Text (TMP)]Name,The sky is falling,하늘이 무너진다
+sharedassets1.assets,22372,[Text (TMP)]CurrentChronicle,New Text,
+sharedassets1.assets,22380,5_Title,FireBall,화염구
+sharedassets1.assets,22391,39_ConditionLabel(TMP),condition : ,조건: 
+sharedassets1.assets,22443,[Text (TMP)]Name,Search for...something?,무언가 찾아보기...?
+sharedassets1.assets,22452,Text (TMP),Up,위
+sharedassets1.assets,22471,37_PreferredSkillIntervalLabel(TMP),[ interval ],[ 간격 ]
+sharedassets1.assets,22472,37_SetSkillIntervalLabel(TMP),[ interval ],[ 간격 ]
+sharedassets1.assets,22487,5_AttributeLabel(TMP),attribute : ,속성: 
+sharedassets1.assets,22488,5_AttributeLabel(TMP),attribute : ,속성: 
+sharedassets1.assets,22489,5_AttributeLabel(TMP),attribute : ,속성: 
+sharedassets1.assets,22515,[Text]Name(TMP),Demonic Warrior,마족 전사
+sharedassets1.assets,22522,[Text]Name(TMP),Demonic Warrior,마족 전사
+sharedassets1.assets,22533,24_LeaderSkill(TMP),Darkness Power +20.00%,어둠 위력 +20.00%
+sharedassets1.assets,22534,24_LeaderSkill(TMP),Darkness Power +20.00%,어둠 위력 +20.00%
+sharedassets1.assets,22535,3_Skill(TMP),Party Atk +10.00%,파티 물리 공격 +10.00%
+sharedassets1.assets,22572,22_LevelUpCostLabel(TMP),<< level up cost >>,<< 레벨 업 비용 >>
+sharedassets1.assets,22619,[Text (TMP)]Label,This is value,값
+sharedassets1.assets,22620,[Text (TMP)]Label,This is value o,값
+sharedassets1.assets,22621,[Text (TMP)]Label,Use all,모두 사용
+sharedassets1.assets,22637,2_Regen(TMP),Regeneration : 0.03/s,재생: 0.03/s
+sharedassets1.assets,22700,Text (TMP),Save,저장
+sharedassets1.assets,22701,[Text (TMP)]buyText,Examine All,모두 연구
+sharedassets1.assets,22717,34_PreferredSkillCost(TMP),New Text,
+sharedassets1.assets,22718,34_SetSkillCost(TMP),New Text,
+sharedassets1.assets,22720,[Text]AutoWrath,Auto(99/99),자동(99/99)
+sharedassets1.assets,22740,0_Name(TMP),Kind,종류
+sharedassets1.assets,22779,10_CompleteEffectLabel(TMP),[ complete effects ],[ 완료 효과 ]
+sharedassets1.assets,22786,[Text (TMP)]Set,Set,설정
+sharedassets1.assets,22787,[Text (TMP)]Change,Level Up,레벨 업
+sharedassets1.assets,22788,[Text (TMP)]Set,Set,설정
+sharedassets1.assets,22870,[Text (TMP)]Name,Ask Lorem a question,로렘에게 질문하기
+sharedassets1.assets,22971,1_Description(TMP),New Text,
+sharedassets1.assets,22990,[Text]PersonalityLevel,Pas,열정

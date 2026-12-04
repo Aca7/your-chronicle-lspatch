@@ -145,8 +145,9 @@ def glyph_box(font: ImageFont.FreeTypeFont, character: str) -> tuple[int, int, i
 
 def required_characters() -> list[str]:
     values: list[str] = []
-    additions = WORKSPACE / "work/translation/windows_2.8.0_additions.csv"
-    for path in (WORKBOOK, OVERRIDES, *([additions] if additions.is_file() else [])):
+    additions = [WORKSPACE / "work/translation" / name for name in (
+        "windows_2.8.0_additions.csv", "windows_2.8.1_repairs.csv", "windows_2.8.1_static.csv")]
+    for path in (WORKBOOK, OVERRIDES, *(p for p in additions if p.is_file())):
         with path.open(encoding="utf-8-sig", newline="") as handle:
             values.extend(row.get("ko", "") for row in csv.DictReader(handle))
     values.extend(chr(codepoint) for codepoint in range(0x3131, 0x3164))

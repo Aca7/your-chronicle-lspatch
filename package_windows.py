@@ -6,7 +6,7 @@ import zipfile
 
 root = Path(__file__).resolve().parent
 stage = root / 'windows-release'
-output = root / 'output-2.8.0-ko-v2'
+output = root / 'output-r3'
 dist = root / 'dist'
 dist.mkdir(exist_ok=True)
 manifest = json.loads((output / 'build-manifest.json').read_text(encoding='utf-8'))
@@ -16,7 +16,10 @@ entries.update({p.name: p for p in stage.iterdir() if p.is_file()})
 entries['Pretendard-OFL.txt'] = root / 'work/fonts/pretendard/LICENSE'
 entries['build-manifest.json'] = output / 'build-manifest.json'
 entries['translations-2.8.0.csv'] = root / 'work/translation/windows_2.8.0_additions.csv'
-archive = dist / 'your-chronicle-windows-2.8.1-ko-r2.zip'
+for name in ('windows_2.8.1_repairs.csv','windows_2.8.1_static.csv','fantasy_glossary.windows_2.8.1.csv','dialogue_reference.windows_2.8.1.csv','windows_2.8.1_translation_audit.json'):
+    entries['translation-reference/'+name]=root/'work/translation'/name
+entries['translation-reference/WINDOWS_TRANSLATION_RULES.md']=root/'docs/WINDOWS_TRANSLATION_RULES.md'
+archive = dist / 'your-chronicle-windows-2.8.1-ko-r3.zip'
 with zipfile.ZipFile(archive, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as z:
     for name, path in sorted(entries.items()):
         data = path.read_bytes()
