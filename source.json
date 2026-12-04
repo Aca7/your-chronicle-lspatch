@@ -1,0 +1,15 @@
+{
+  "platform": "windows",
+  "game_version": "steam-27079809",
+  "v1.006_zip_sha256": "65de1ace89798464ed6d53cd75b83a38f53e4d4ddec1f0861b4670ade9d10948",
+  "clean_files": {
+    "resources.assets": "ee9f7b818fa53378f40ac7512c9d9c732f0f0713229ce5c2b600f8e7f343ba5d",
+    "resources.assets.resS": "383696a965bcdb3b7b621ae7ba2a5c75d47aa1e0d7a416a2f6678433c6956e37",
+    "sharedassets0.assets": "6be10816c970579a6bf989b90665e5eeb452684ae56193f18cf1bdb26ba599c1",
+    "sharedassets0.assets.resS": "5fdadaa10ed857a9baec0636393c7226cbf13c3fb0262d6b5172399b99ad9119",
+    "sharedassets1.assets": "e748bf6237af91a5def0dfcefbddc5fd1e6dc34d8e9dad3e0b23fc8b778ac2c7",
+    "sharedassets1.assets.resS": "512e71e27dda39d1f3fb860028fa0803cdfd5822eb1bf696a84b2bf0a43bbd56",
+    "level0": "40f58df02a8360686a017429af7bd2486d40b54001a220ff0d39b87ed90eae89",
+    "level1": "88f0d5830f25ba42423c8dd077ba7c8d2592830ba63932ef63ec95f92d8004d7"
+  }
+}

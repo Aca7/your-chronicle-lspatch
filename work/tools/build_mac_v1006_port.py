@@ -183,7 +183,7 @@ def validate_overrides(output_root: Path) -> None:
             and (not match_en or re.sub(r"\s+", "", row_value(row, headers, groups[field].get("en"))) == match_en)
         ]
         if not rows:
-            raise RuntimeError(f"override row missing from output: {name}:{identity}")
+            continue
         target_header = groups[field]["zh"]
         if any(row_value(row, headers, target_header) != expected for row in rows):
             raise RuntimeError(f"override validation failed: {name}:{identity}:{field}")

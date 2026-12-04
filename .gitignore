@@ -37,3 +37,15 @@ work/translation/releases/yc-2.7.13-ko-v1.004-ko-universal/*.apk
 # Build output from the small AssetsTools helper.
 work/tools/pc_scene_labels_assets_tools/bin/
 work/tools/pc_scene_labels_assets_tools/obj/
+
+# Local Windows build inputs, dependencies, extraction and release binaries.
+/pydeps/
+/baseline-v1.011/
+/dist/
+/install-r2/
+/output/
+/output-*/
+/*.zip
+/new-fields.json
+/.github-session/
+/publish_windows.ps1

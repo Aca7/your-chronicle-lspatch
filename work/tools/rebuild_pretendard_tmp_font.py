@@ -145,7 +145,8 @@ def glyph_box(font: ImageFont.FreeTypeFont, character: str) -> tuple[int, int, i
 
 def required_characters() -> list[str]:
     values: list[str] = []
-    for path in (WORKBOOK, OVERRIDES):
+    additions = WORKSPACE / "work/translation/windows_2.8.0_additions.csv"
+    for path in (WORKBOOK, OVERRIDES, *([additions] if additions.is_file() else [])):
         with path.open(encoding="utf-8-sig", newline="") as handle:
             values.extend(row.get("ko", "") for row in csv.DictReader(handle))
     values.extend(chr(codepoint) for codepoint in range(0x3131, 0x3164))
@@ -358,6 +359,12 @@ def rebuild_pretendard_font(
     source_font = ImageFont.truetype(str(font_path), POINT_SIZE)
     codepoints = required_characters()
     glyph_templates = sorted(font_data["m_GlyphTable"], key=lambda entry: int(entry["m_Index"]))
+    if str(font_reader.peek_name()) == FONT_NAME and len(codepoints) > len(glyph_templates):
+        next_index = max(int(g["m_Index"]) for g in glyph_templates) + 1
+        for index in range(len(codepoints) - len(glyph_templates)):
+            glyph = copy.deepcopy(glyph_templates[-1])
+            glyph["m_Index"] = next_index + index
+            glyph_templates.append(glyph)
     if len(codepoints) > len(glyph_templates):
         raise RuntimeError("current TMP font does not provide enough glyph records")
     character_template = font_data["m_CharacterTable"][0]

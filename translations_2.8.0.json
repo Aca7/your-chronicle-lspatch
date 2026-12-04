@@ -1,0 +1,3863 @@
+[
+  {
+    "asset": "[Translation]Dungeon_BattleLog",
+    "id": "eveningMaterial_sen",
+    "row": 99,
+    "field": "name",
+    "en": "Hermit: \"I won't waste my time on mere copies from the Akashic Records. Fight on your own for once, 'High Summoner'!\"",
+    "ja": "潜伏者「世界の記憶の写しなどに付き合う暇はない。たまには自分の力で戦ったらどうだ、“上位召喚士”とやら？」",
+    "ko": "은둔자: \"아카식 레코드에서 꺼낸 복제품 따위에 시간을 낭비하지 않겠다. 이번에는 네 힘으로 싸워 봐라, '상위 소환사'!\""
+  },
+  {
+    "asset": "[Translation]Dungeon_BattleLog",
+    "id": "observerFlying_sen",
+    "row": 100,
+    "field": "name",
+    "en": "The Observer rose into the air.",
+    "ja": "観測者は宙に浮かび上がった。",
+    "ko": "관측자가 공중으로 떠올랐다."
+  },
+  {
+    "asset": "[Translation]Dungeon_BattleLog",
+    "id": "observerFlinched_sen",
+    "row": 101,
+    "field": "name",
+    "en": "The Observer was frightened by the wind attack.",
+    "ja": "観測者は風属性の攻撃により怯んだ。",
+    "ko": "관측자가 바람 공격에 움찔했다."
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemySkillName",
+    "id": "cut",
+    "row": 309,
+    "field": "name",
+    "en": "Cut",
+    "ja": "斬る",
+    "ko": "베기"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemySkillName",
+    "id": "unseenBlade",
+    "row": 310,
+    "field": "name",
+    "en": "Unseen Blade",
+    "ja": "見えざる刃",
+    "ko": "보이지 않는 칼날"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemySkillName",
+    "id": "Switch_hermit",
+    "row": 311,
+    "field": "name",
+    "en": "Switch",
+    "ja": "入れ替え",
+    "ko": "교대"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemySkillName",
+    "id": "masterfullDefense",
+    "row": 312,
+    "field": "name",
+    "en": "Masterful Defense",
+    "ja": "鉄壁の守り",
+    "ko": "노련한 방어"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemySkillName",
+    "id": "pickUpThePace",
+    "row": 313,
+    "field": "name",
+    "en": "Pick Up The Pace",
+    "ja": "ペースアップ",
+    "ko": "속도 올리기"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemySkillName",
+    "id": "afterImage",
+    "row": 314,
+    "field": "name",
+    "en": "Afterimage",
+    "ja": "残像",
+    "ko": "잔상"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemySkillName",
+    "id": "assasination",
+    "row": 315,
+    "field": "name",
+    "en": "Assassination",
+    "ja": "暗殺",
+    "ko": "암살"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemySkillName",
+    "id": "OverwhelmingStrength",
+    "row": 316,
+    "field": "name",
+    "en": "Overwhelming Strength",
+    "ja": "圧倒的な力",
+    "ko": "압도적인 힘"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemySkillName",
+    "id": "crushAPiece",
+    "row": 317,
+    "field": "name",
+    "en": "Crush A Piece",
+    "ja": "駒を砕く",
+    "ko": "기물 분쇄"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemySkillName",
+    "id": "eveningMaterial",
+    "row": 318,
+    "field": "name",
+    "en": "Evening Material",
+    "ja": "均衡の一手",
+    "ko": "전력 균형"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemySkillName",
+    "id": "castle",
+    "row": 319,
+    "field": "name",
+    "en": "Castle",
+    "ja": "キャスリング",
+    "ko": "캐슬링"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemySkillName",
+    "id": "take",
+    "row": 320,
+    "field": "name",
+    "en": "Take",
+    "ja": "駒取り",
+    "ko": "기물 잡기"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemySkillName",
+    "id": "pinning",
+    "row": 321,
+    "field": "name",
+    "en": "Pinning",
+    "ja": "ピン",
+    "ko": "핀"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemySkillName",
+    "id": "yourTurn",
+    "row": 322,
+    "field": "name",
+    "en": "Your Turn",
+    "ja": "あなたの手番",
+    "ko": "네 차례다"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemySkillName",
+    "id": "waitItsTurn",
+    "row": 323,
+    "field": "name",
+    "en": "Wait Its Turn",
+    "ja": "手番待ち",
+    "ko": "차례 기다리기"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemySkillName",
+    "id": "roarOfTheEnd",
+    "row": 324,
+    "field": "name",
+    "en": "Roar of The End",
+    "ja": "終焉の咆哮",
+    "ko": "종말의 포효"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemySkillName",
+    "id": "rainOfRuin",
+    "row": 325,
+    "field": "name",
+    "en": "Rain of Ruins",
+    "ja": "破滅の雨",
+    "ko": "파멸의 비"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemySkillName",
+    "id": "Cursed",
+    "row": 326,
+    "field": "name",
+    "en": "Cursed",
+    "ja": "呪い状態",
+    "ko": "저주"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemySkillName",
+    "id": "columnSmash",
+    "row": 327,
+    "field": "name",
+    "en": "Column Smash",
+    "ja": "天柱撃",
+    "ko": "기둥 분쇄"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemySkillName",
+    "id": "cutSpace",
+    "row": 328,
+    "field": "name",
+    "en": "Cut Space",
+    "ja": "空間断ち",
+    "ko": "공간 절단"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemySkillName",
+    "id": "weightOfTheCrown",
+    "row": 329,
+    "field": "name",
+    "en": "Weight of The Crown",
+    "ja": "王冠の重み",
+    "ko": "왕관의 무게"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemySkillName",
+    "id": "terribleFuture",
+    "row": 330,
+    "field": "name",
+    "en": "Terrible Future",
+    "ja": "恐るべき未来",
+    "ko": "끔찍한 미래"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemySkillName",
+    "id": "eraseMemory",
+    "row": 331,
+    "field": "name",
+    "en": "Erase Memory",
+    "ja": "記憶抹消",
+    "ko": "기억 소거"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremM",
+    "row": 3890,
+    "field": "name",
+    "en": "Strange-looking man",
+    "ja": "風変わりな男",
+    "ko": "이상하게 생긴 남자"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremM",
+    "row": 3890,
+    "field": "description",
+    "en": "You must be the promising young man Narvi was talking about, I'm Lorem the-",
+    "ja": "あなたが、ナルヴィの話していた有望な若者ですね。私はローレムと申し――",
+    "ko": "당신이 나르비가 말하던 그 유망한 젊은이로군요. 저는 로렘이라고 합니―"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "depthsRecords",
+    "row": 4283,
+    "field": "name",
+    "en": "Reach deeper",
+    "ja": "深みへ",
+    "ko": "더 깊이 접근하기"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "depthsRecords",
+    "row": 4283,
+    "field": "description",
+    "en": "After taking so much power from the Akashic Records, you feel that there is something more.",
+    "ja": "世界の記憶から多くの力を得たことで、その奥にまだ何かがあると感じる。",
+    "ko": "아카식 레코드에서 이토록 많은 힘을 얻고 나니, 그 안에 아직 무언가 더 있다는 느낌이 든다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "depthsRecords",
+    "row": 4284,
+    "field": "name",
+    "en": "Reach deeper",
+    "ja": "深みへ",
+    "ko": "더 깊이 접근하기"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "depthsRecords",
+    "row": 4284,
+    "field": "description",
+    "en": "Deeper...",
+    "ja": "もっと深く...",
+    "ko": "더 깊이..."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "depthsRecords",
+    "row": 4285,
+    "field": "name",
+    "en": "Reach deeper",
+    "ja": "深みへ",
+    "ko": "더 깊이 접근하기"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "depthsRecords",
+    "row": 4285,
+    "field": "description",
+    "en": "Even Deeper...",
+    "ja": "さらに深く...",
+    "ko": "한층 더 깊이..."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "namelessFragment",
+    "row": 4286,
+    "field": "name",
+    "en": "Fragment of ???",
+    "ja": "???の欠片",
+    "ko": "???의 조각"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "namelessFragment",
+    "row": 4286,
+    "field": "description",
+    "en": "This seems like a piece of oblivion, something that goes against logic.",
+    "ja": "忘却の欠片のようだ。世界の理から外れた何かだ。",
+    "ko": "망각의 조각처럼 보인다. 세상의 이치를 벗어난 무언가다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "supressFragment",
+    "row": 4287,
+    "field": "name",
+    "en": "Suppress the power of oblivion",
+    "ja": "忘却の力を抑える",
+    "ko": "망각의 힘 억누르기"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "supressFragment",
+    "row": 4287,
+    "field": "description",
+    "en": "I don't want anyone here noticing my power.",
+    "ja": "ここにいる誰にも、この力に気付かれたくない。",
+    "ko": "이곳의 누구에게도 내 힘을 들키고 싶지 않다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremD",
+    "row": 4288,
+    "field": "name",
+    "en": "Lorem gets up abruptly",
+    "ja": "ローレムは突然立ち上がった",
+    "ko": "벌떡 일어서는 로렘"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremD",
+    "row": 4288,
+    "field": "description",
+    "en": "There's a wild look in his eyes. It's the first time you've seen Lorem act like this.",
+    "ja": "その目には、ただならぬ光が宿っている。ローレムのこんな姿を見るのは初めてだ。",
+    "ko": "그의 눈에 심상치 않은 빛이 서려 있다. 로렘이 이런 모습을 보이는 건 처음이다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremD",
+    "row": 4289,
+    "field": "name",
+    "en": "Talk with Lorem 1/11",
+    "ja": "ローレムと話す 1/11",
+    "ko": "로렘과 대화하기 1/11"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremD",
+    "row": 4289,
+    "field": "description",
+    "en": "I... I thought I was the last one, but how can a fellow survivor be here....",
+    "ja": "わ、私は...自分が最後の一人だとばかり思っていました。それなのに、なぜここに同じ生き残りが...",
+    "ko": "저는... 제가 마지막이라고만 생각했는데, 어떻게 이곳에 또 다른 생존자가..."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremD",
+    "row": 4290,
+    "field": "name",
+    "en": "Talk with Lorem 2/11",
+    "ja": "ローレムと話す 2/11",
+    "ko": "로렘과 대화하기 2/11"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremD",
+    "row": 4290,
+    "field": "description",
+    "en": "No, this can't be true. Are you not the son of the Muscular Swordsman, someone from this era?",
+    "ja": "いえ、そんなはずはありません。あなたは剛腕の剣士の息子...この時代の人間のはずでしょう？",
+    "ko": "아니, 그럴 리 없습니다. 당신은 강완의 검사의 아들... 이 시대의 사람이 아닙니까?"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremD",
+    "row": 4291,
+    "field": "name",
+    "en": "Talk with Lorem 3/11",
+    "ja": "ローレムと話す 3/11",
+    "ko": "로렘과 대화하기 3/11"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremD",
+    "row": 4291,
+    "field": "description",
+    "en": "Then how is this possible? Have you been able to touch upon the records in some way?",
+    "ja": "では、いったいどうして？何らかの形で、世界の記憶に触れたのですか？",
+    "ko": "그렇다면 어떻게 이런 일이 가능한 거죠? 어떤 식으로든 아카식 레코드에 접촉한 겁니까?"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremD",
+    "row": 4292,
+    "field": "name",
+    "en": "Talk with Lorem 4/11",
+    "ja": "ローレムと話す 4/11",
+    "ko": "로렘과 대화하기 4/11"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremD",
+    "row": 4292,
+    "field": "description",
+    "en": "Humanity's access to the depths of the world's memory has been cut off ever since the ancient civilization was destroyed by the gods.",
+    "ja": "古代文明が神々に滅ぼされて以来、人類は世界の記憶の奥底に触れる術を断たれてきました。",
+    "ko": "고대 문명이 신들에게 멸망당한 뒤로, 인류는 아카식 레코드 깊숙한 곳에 접근할 수단을 잃었습니다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremD",
+    "row": 4293,
+    "field": "name",
+    "en": "Talk with Lorem 5/11",
+    "ja": "ローレムと話す 5/11",
+    "ko": "로렘과 대화하기 5/11"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremD",
+    "row": 4293,
+    "field": "description",
+    "en": "You carry the legacy of that civilization within your soul. If that's true... we may be able to use it to reclaim some of what is lost.",
+    "ja": "あなたは、あの文明の遺産をその魂に受け継いでいるのですね。だとすれば...失われたものの一部を、取り戻せるかもしれません。",
+    "ko": "당신은 그 문명의 유산을 영혼에 이어받은 거군요. 그렇다면... 잃어버린 것의 일부를 되찾을 수 있을지도 모릅니다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremD",
+    "row": 4294,
+    "field": "name",
+    "en": "Talk with Lorem 6/11",
+    "ja": "ローレムと話す 6/11",
+    "ko": "로렘과 대화하기 6/11"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremD",
+    "row": 4294,
+    "field": "description",
+    "en": "I created the Liberators with the goal of freeing humanity from the Curse of Strife. I've been fighting this war for my whole life.",
+    "ja": "私が解放者を立ち上げたのは、人類を闘争の呪いから解き放つためです。この戦いに、生涯を捧げてきました。",
+    "ko": "제가 해방자를 세운 목적은 인류를 투쟁의 저주에서 해방시키는 것이었습니다. 이 싸움에 평생을 바쳤지요."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremD",
+    "row": 4295,
+    "field": "name",
+    "en": "Talk with Lorem 7/11",
+    "ja": "ローレムと話す 7/11",
+    "ko": "로렘과 대화하기 7/11"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremD",
+    "row": 4295,
+    "field": "description",
+    "en": "But it feels like all I'm doing is building a castle on the shore, all my efforts just get washed away by the tides.",
+    "ja": "ですが、まるで砂浜に城を築いているようなものです。どれほど積み上げても、波にさらわれてしまう。",
+    "ko": "하지만 해변에 모래성을 쌓는 기분입니다. 아무리 애써 쌓아 올려도 파도에 휩쓸려 사라져 버리죠."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremD",
+    "row": 4296,
+    "field": "name",
+    "en": "Talk with Lorem 8/11",
+    "ja": "ローレムと話す 8/11",
+    "ko": "로렘과 대화하기 8/11"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremD",
+    "row": 4296,
+    "field": "description",
+    "en": "Sometimes I wish I could just go back to the beginning and do things differently. But it would be futile, this cursed destiny would just find a way to destroy everything I've built.",
+    "ja": "いっそ最初からやり直せたら、と思うこともあります。ですが、きっと無駄でしょう。何をしようと、この呪われた運命が、私の築いたものを全て壊してしまうでしょうから。",
+    "ko": "가끔은 처음으로 돌아가 다르게 해 보고 싶습니다. 하지만 헛수고겠지요. 이 저주받은 운명은 결국 제가 쌓은 모든 것을 무너뜨릴 테니까요."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremD",
+    "row": 4297,
+    "field": "name",
+    "en": "Talk with Lorem 9/11",
+    "ja": "ローレムと話す 9/11",
+    "ko": "로렘과 대화하기 9/11"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremD",
+    "row": 4297,
+    "field": "description",
+    "en": "Even with that, I still keep on fighting for the true well-being of humanity. I won't let go of my dream.",
+    "ja": "それでも私は、人類の真の安寧のために戦い続けます。この夢だけは、手放すつもりはありません。",
+    "ko": "그래도 저는 인류의 진정한 안녕을 위해 계속 싸울 겁니다. 이 꿈만은 놓지 않겠습니다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremD",
+    "row": 4298,
+    "field": "name",
+    "en": "Lorem shakes his head",
+    "ja": "ローレムは首を振った",
+    "ko": "고개를 젓는 로렘"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremD",
+    "row": 4298,
+    "field": "description",
+    "en": "I'm sorry, I'm just rambling nonsense and wasting your time. You came here looking for someone that can help you in your quest, and I'm acting like a madman. I apologize.",
+    "ja": "...すみません。取り留めのない話で、あなたの時間を無駄にしてしまいましたね。旅の助けを求めて来られたというのに、狂人のように取り乱してしまって...失礼しました。",
+    "ko": "죄송합니다. 두서없는 이야기로 당신의 시간을 낭비했군요. 여정에 도움을 줄 사람을 찾아왔는데, 제가 미친 사람처럼 굴었네요. 사과드립니다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremD",
+    "row": 4299,
+    "field": "name",
+    "en": "Talk with Lorem 10/11",
+    "ja": "ローレムと話す 10/11",
+    "ko": "로렘과 대화하기 10/11"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremD",
+    "row": 4299,
+    "field": "description",
+    "en": "Let's work together, I think you can make a difference by unearthing some of the relics of the Ancient Civilization.",
+    "ja": "手を組みましょう。あなたが古代文明の遺物を掘り起こせば、きっと何かを変えられるはずです。",
+    "ko": "함께합시다. 당신이 고대 문명의 유물을 발굴한다면 무언가 바꿀 수 있을 겁니다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremD",
+    "row": 4300,
+    "field": "name",
+    "en": "Talk with Lorem 11/11",
+    "ja": "ローレムと話す 11/11",
+    "ko": "로렘과 대화하기 11/11"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremD",
+    "row": 4300,
+    "field": "description",
+    "en": "The ruins close to the Academic City should be our starting point, that place was a great center for knowledge once.",
+    "ja": "まずは学園都市の近くにある遺跡から始めましょう。あそこはかつて、知の一大拠点でした。",
+    "ko": "학원도시 근처의 유적부터 시작하지요. 그곳은 한때 지식의 큰 중심지였습니다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "goToRuins",
+    "row": 4301,
+    "field": "name",
+    "en": "Go to the Ruins",
+    "ja": "遺跡へ向かう",
+    "ko": "유적으로 가기"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "goToRuins",
+    "row": 4301,
+    "field": "description",
+    "en": "Follow Lorem to the Ancient Ruins.",
+    "ja": "ローレムの後について、古代遺跡へ向かう。",
+    "ko": "로렘을 따라 고대 유적으로 향한다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremEB",
+    "row": 4302,
+    "field": "name",
+    "en": "Talk with Lorem 1/3",
+    "ja": "ローレムと話す 1/3",
+    "ko": "로렘과 대화하기 1/3"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremEB",
+    "row": 4302,
+    "field": "description",
+    "en": "You're already familiar with these ruins?",
+    "ja": "この遺跡のことは、すでにご存じでしたか。",
+    "ko": "이 유적은 이미 알고 계셨나요?"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremEB",
+    "row": 4303,
+    "field": "name",
+    "en": "Talk with Lorem 2/3",
+    "ja": "ローレムと話す 2/3",
+    "ko": "로렘과 대화하기 2/3"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremEB",
+    "row": 4303,
+    "field": "description",
+    "en": "I see... So it was here that you slayed a dragon. I guess the person that put up that request wanted to keep these ruins preserved, hahaha!",
+    "ja": "なるほど...ここでドラゴンを退治したのですね。あの依頼を出した人は、きっとこの遺跡を守りたかったのでしょう。ハハハ！",
+    "ko": "그렇군요... 여기서 용을 쓰러뜨린 거였군요. 그 의뢰를 낸 사람은 이 유적을 보존하고 싶었던 모양입니다. 하하하!"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremEB",
+    "row": 4304,
+    "field": "name",
+    "en": "Talk with Lorem 3/3",
+    "ja": "ローレムと話す 3/3",
+    "ko": "로렘과 대화하기 3/3"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremEB",
+    "row": 4304,
+    "field": "description",
+    "en": "If there's anything preserved in these ruins, it will be able to feel you, try to let yourself be open to receiving its gaze.",
+    "ja": "この遺跡に何かが眠っているのなら、向こうもあなたの存在を感じ取るはずです。その眼差しを、拒まずに受け入れてみてください。",
+    "ko": "이 유적에 무언가 남아 있다면, 그것도 당신을 느낄 수 있을 겁니다. 그 시선을 거부하지 말고 받아들여 보세요."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "searchRuinsB",
+    "row": 4305,
+    "field": "name",
+    "en": "Search for...something?",
+    "ja": "何かを探す...？",
+    "ko": "무언가 찾아보기...?"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "searchRuinsB",
+    "row": 4305,
+    "field": "description",
+    "en": "Maybe Lorem is actually insane. How will these ruins \"gaze\" at me?",
+    "ja": "ローレムは本当におかしくなってしまったのかもしれない。遺跡が「眼差し」を向けてくるなんて、どういうことだ？",
+    "ko": "로렘은 정말 미친 건지도 모른다. 유적이 나를 '바라본다'니, 무슨 뜻이지?"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkDoorAB",
+    "row": 4306,
+    "field": "name",
+    "en": "Wall with a strange slit 1/2",
+    "ja": "奇妙な切れ込みのある壁 1/2",
+    "ko": "기묘한 틈이 있는 벽 1/2"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkDoorAB",
+    "row": 4306,
+    "field": "description",
+    "en": "This wall is something you've passed by before, but now it seems like it's calling out to you.",
+    "ja": "前にも通りかかったことのある壁だ。だが今は、まるで呼ばれているような気がする。",
+    "ko": "전에도 지나친 벽이다. 하지만 지금은 나를 부르는 듯한 느낌이 든다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkDoorAB",
+    "row": 4307,
+    "field": "name",
+    "en": "Wall with a strange slit 2/2",
+    "ja": "奇妙な切れ込みのある壁 2/2",
+    "ko": "기묘한 틈이 있는 벽 2/2"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkDoorAB",
+    "row": 4307,
+    "field": "description",
+    "en": "A beam of bluish light coming from the wall ran from your feet to your head, like it was truly looking at your body.",
+    "ja": "壁から青白い光の筋が伸び、足元から頭の先までをなぞっていった。まるで本当に、体を隅々まで見られているかのようだ。",
+    "ko": "벽에서 뻗어 나온 푸르스름한 빛줄기가 발끝부터 머리끝까지 훑고 지나갔다. 정말로 내 몸을 살펴보는 것만 같았다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkDoorBB",
+    "row": 4308,
+    "field": "name",
+    "en": "Stilted Voice 1/2",
+    "ja": "無機質な声 1/2",
+    "ko": "기계적인 목소리 1/2"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkDoorBB",
+    "row": 4308,
+    "field": "description",
+    "en": "UNKNOWN INDIVIDUAL DETECTED. CONNECTING TO A WIDER NETWORK FOR IDENTIFICATION. CANNOT ACCESS NETWORK. RUNNING INTERNAL CHECKS. ALL CIRCUITS COMPROMISED.",
+    "ja": "未確認ノ個体ヲ検知。識別ノタメ、上位ネットワークヘ接続シマス。ネットワークニ接続デキマセン。内部診断ヲ実行。全回路ニ異常アリ。",
+    "ko": "미확인 개체 감지. 신원 확인을 위해 상위 네트워크에 연결합니다. 네트워크에 접속할 수 없습니다. 내부 진단 실행. 모든 회로 이상."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkDoorBB",
+    "row": 4309,
+    "field": "name",
+    "en": "Stilted Voice 2/2",
+    "ja": "無機質な声 2/2",
+    "ko": "기계적인 목소리 2/2"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkDoorBB",
+    "row": 4309,
+    "field": "description",
+    "en": "RUNNING BIOSCAN, RUNNING SPIRITUAL SCANS. HIGH SUMMONER DETECTED. ACCESS GRANTED.",
+    "ja": "生体スキャン、霊体スキャンヲ実行。上位召喚士ヲ検知。アクセスヲ許可シマス。",
+    "ko": "생체 및 영체 스캔 실행. 상위 소환사 감지. 접근을 허가합니다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremFB",
+    "row": 4310,
+    "field": "name",
+    "en": "Talk with Lorem 1/4",
+    "ja": "ローレムと話す 1/4",
+    "ko": "로렘과 대화하기 1/4"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremFB",
+    "row": 4310,
+    "field": "description",
+    "en": "Wait! Don't go through!",
+    "ja": "待ってください！まだ入ってはいけません！",
+    "ko": "기다리세요! 들어가면 안 됩니다!"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremFB",
+    "row": 4311,
+    "field": "name",
+    "en": "Talk with Lorem 2/4",
+    "ja": "ローレムと話す 2/4",
+    "ko": "로렘과 대화하기 2/4"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremFB",
+    "row": 4311,
+    "field": "description",
+    "en": "These ruins have been closed off for thousands of years, if we just open them like this, everything might turn to dust from the disturbance.",
+    "ja": "この遺跡は何千年もの間、閉ざされてきました。このまま開ければ、わずかな刺激でも中のものが全て塵と化してしまうかもしれません。",
+    "ko": "이 유적은 수천 년 동안 닫혀 있었습니다. 그대로 열었다가는 작은 자극만으로도 안에 있는 모든 것이 먼지가 되어 버릴 수 있어요."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremFB",
+    "row": 4312,
+    "field": "name",
+    "en": "Talk with Lorem 3/4",
+    "ja": "ローレムと話す 3/4",
+    "ko": "로렘과 대화하기 3/4"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremFB",
+    "row": 4312,
+    "field": "description",
+    "en": "We need to preserve the halls inside, freezing their time with the ice attribute will be necessary.",
+    "ja": "中の広間を保存しなければなりません。そのためには、氷の属性で時間を凍らせる必要があります。",
+    "ko": "안쪽 공간을 보존해야 합니다. 그러려면 얼음 속성으로 그곳의 시간을 얼려야 하지요."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremFB",
+    "row": 4313,
+    "field": "name",
+    "en": "Talk with Lorem 4/4",
+    "ja": "ローレムと話す 4/4",
+    "ko": "로렘과 대화하기 4/4"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremFB",
+    "row": 4313,
+    "field": "description",
+    "en": "I can't wield that type of magic, but I can guide you.",
+    "ja": "私にはその系統の魔法は扱えませんが、手ほどきならできます。",
+    "ko": "제가 그 계통의 마법을 다루지는 못해도, 가르쳐 드릴 수는 있습니다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "iceSpellB",
+    "row": 4314,
+    "field": "name",
+    "en": "Follow Lorem's lead 1/4",
+    "ja": "ローレムの指示に従う 1/4",
+    "ko": "로렘의 지시에 따르기 1/4"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "iceSpellB",
+    "row": 4314,
+    "field": "description",
+    "en": "Ice is an advanced attribute. On the surface it seems to deal with coldness, but the truth of its power is manipulating time.",
+    "ja": "氷は上位の属性です。一見すると冷気を操るものに思えますが、その力の本質は、時間を操ることにあります。",
+    "ko": "얼음은 상위 속성입니다. 겉보기에는 냉기를 다루는 것 같지만, 그 힘의 본질은 시간을 다루는 데 있지요."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "iceSpellB",
+    "row": 4315,
+    "field": "name",
+    "en": "Follow Lorem's lead 2/4",
+    "ja": "ローレムの指示に従う 2/4",
+    "ko": "로렘의 지시에 따르기 2/4"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "iceSpellB",
+    "row": 4315,
+    "field": "description",
+    "en": "Lorem seems to be reciting an ingrained lecture.",
+    "ja": "ローレムは、何度も繰り返してきた講義をそらんじているかのようだ。",
+    "ko": "로렘은 오랫동안 몸에 밴 강의를 읊는 듯하다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "iceSpellB",
+    "row": 4316,
+    "field": "name",
+    "en": "Follow Lorem's lead 3/4",
+    "ja": "ローレムの指示に従う 3/4",
+    "ko": "로렘의 지시에 따르기 3/4"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "iceSpellB",
+    "row": 4316,
+    "field": "description",
+    "en": "His eyes are totally focused on the door.",
+    "ja": "その目は、扉だけをじっと見据えている。",
+    "ko": "그의 시선은 오로지 문에만 고정되어 있다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "iceSpellB",
+    "row": 4317,
+    "field": "name",
+    "en": "Follow Lorem's lead 4/4",
+    "ja": "ローレムの指示に従う 4/4",
+    "ko": "로렘의 지시에 따르기 4/4"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "iceSpellB",
+    "row": 4317,
+    "field": "description",
+    "en": "Focus, the spirits that govern ice and thunder are even more elusive than light and darkness. They are too deeply assimilated with the spiritual world.",
+    "ja": "集中してください。氷と雷を司る精霊は、光や闇の精霊よりもさらに捉えどころがありません。精霊界とあまりにも深く溶け合っていますから。",
+    "ko": "집중하세요. 얼음과 번개를 관장하는 정령들은 빛과 어둠의 정령보다도 붙잡기 어렵습니다. 정령계에 너무나 깊이 동화되어 있기 때문이지요."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "iceSpellB",
+    "row": 4318,
+    "field": "name",
+    "en": "Success? 1/2",
+    "ja": "成功...？ 1/2",
+    "ko": "성공...? 1/2"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "iceSpellB",
+    "row": 4318,
+    "field": "description",
+    "en": "An uneven and jagged cover of ice spreads around the area of the door, slowly entering the door's closed opening.",
+    "ja": "でこぼこと歪な氷が扉の周りに広がり、閉ざされた隙間へとゆっくり染み込んでいく。",
+    "ko": "울퉁불퉁하고 뒤틀린 얼음이 문 주변으로 퍼지더니, 닫힌 문의 틈새로 천천히 스며든다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "iceSpellB",
+    "row": 4319,
+    "field": "name",
+    "en": "Success? 2/2",
+    "ja": "成功...？ 2/2",
+    "ko": "성공...? 2/2"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "iceSpellB",
+    "row": 4319,
+    "field": "description",
+    "en": "After a moment all the ice shattered, the shards loudly falling on the ground.",
+    "ja": "次の瞬間、氷は一斉に砕け散り、破片が音を立てて辺りに降り注いだ。",
+    "ko": "잠시 후 얼음이 일제히 깨지며, 파편이 요란한 소리를 내며 바닥에 쏟아졌다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkDoorCB",
+    "row": 4320,
+    "field": "name",
+    "en": "Stilted Voice",
+    "ja": "無機質な声",
+    "ko": "기계적인 목소리"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkDoorCB",
+    "row": 4320,
+    "field": "description",
+    "en": "WELCOME, HIGH SUMMONER.",
+    "ja": "ヨウコソ、上位召喚士。",
+    "ko": "환영합니다, 상위 소환사님."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "ancientGlimpseB",
+    "row": 4321,
+    "field": "name",
+    "en": "A glimpse into the Ancient Civilization",
+    "ja": "古代文明の片鱗",
+    "ko": "고대 문명의 편린"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "ancientGlimpseB",
+    "row": 4321,
+    "field": "description",
+    "en": "Behind the sliding door there is a dark corridor with sleek walls.",
+    "ja": "横滑りに開いた扉の先には、つるりとした壁の暗い通路が続いている。",
+    "ko": "옆으로 미끄러지듯 열린 문 너머로, 매끄러운 벽으로 둘러싸인 어두운 통로가 이어져 있다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremGB",
+    "row": 4322,
+    "field": "name",
+    "en": "Lorem 1/2",
+    "ja": "ローレム 1/2",
+    "ko": "로렘 1/2"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremGB",
+    "row": 4322,
+    "field": "description",
+    "en": "What..?",
+    "ja": "なっ...？",
+    "ko": "뭐라고..?"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremGB",
+    "row": 4323,
+    "field": "name",
+    "en": "Lorem 2/2",
+    "ja": "ローレム 2/2",
+    "ko": "로렘 2/2"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremGB",
+    "row": 4323,
+    "field": "description",
+    "en": "Another failure... Our spell wasn't good enough to reverse the strife of time.",
+    "ja": "また失敗ですか...私たちの魔法では、時という名の闘争に打ち勝つには至らなかったようです。",
+    "ko": "또 실패인가요... 우리의 마법으로도 시간이라는 투쟁을 거스를 수는 없었던 모양입니다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "ancientDiary",
+    "row": 4324,
+    "field": "name",
+    "en": "Ancient diaries",
+    "ja": "古代の日記",
+    "ko": "고대의 일기"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "ancientDiary",
+    "row": 4324,
+    "field": "description",
+    "en": "As you try to touch them, they crumble to dust.",
+    "ja": "手を触れようとした途端、塵となって崩れ落ちた。",
+    "ko": "손을 대려 하자 먼지가 되어 바스러진다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "ancientSteele",
+    "row": 4325,
+    "field": "name",
+    "en": "Ancient Stele",
+    "ja": "古代の石碑",
+    "ko": "고대 석비"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "ancientSteele",
+    "row": 4325,
+    "field": "description",
+    "en": "The cracks in this stele makes it impossible to decipher its meaning.",
+    "ja": "石碑はひび割れていて、何が書かれているのか読み取れない。",
+    "ko": "석비에 금이 가 있어 무슨 뜻인지 해독할 수 없다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkFeniaBB",
+    "row": 4326,
+    "field": "name",
+    "en": "Talk with Fenia",
+    "ja": "フェニアと話す",
+    "ko": "페니아와 대화하기"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkFeniaBB",
+    "row": 4326,
+    "field": "description",
+    "en": "Could you wait outside for a moment?",
+    "ja": "先に外で待っててくれる？",
+    "ko": "잠깐 밖에서 기다려 줄래?"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "thankYouCB",
+    "row": 4327,
+    "field": "name",
+    "en": "Thank you",
+    "ja": "ありがとう",
+    "ko": "고마워"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "thankYouCB",
+    "row": 4327,
+    "field": "description",
+    "en": "Thank you. I have discovered what I need to do.",
+    "ja": "ありがとう。おかげで、私がするべきことが分かったわ。",
+    "ko": "고마워. 덕분에 내가 뭘 해야 하는지 알게 됐어."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "explainTheCircumstancesBB",
+    "row": 4328,
+    "field": "name",
+    "en": "Explain the Circumstances",
+    "ja": "事情を説明する",
+    "ko": "상황 설명하기"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "explainTheCircumstancesBB",
+    "row": 4328,
+    "field": "description",
+    "en": "I want to understand the nature of the world. Understand why things like this keep happening. I don't want to keep living in a world like this, I would like you to help me.",
+    "ja": "世界の在り方を知りたい。なぜこんなことが繰り返されるのか、その理由を。こんな世界のまま生きていくのは嫌なんだ。君に協力してほしい。",
+    "ko": "세상이 어떤 곳인지 알고 싶어. 왜 이런 일이 계속 일어나는지 알고 싶어. 이런 세상에서 계속 살고 싶지는 않아. 네가 도와줬으면 해."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkFeniaCB",
+    "row": 4329,
+    "field": "name",
+    "en": "Talk with Fenia",
+    "ja": "フェニアと話す",
+    "ko": "페니아와 대화하기"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkFeniaCB",
+    "row": 4329,
+    "field": "description",
+    "en": "Alright, trying to make something positive out of all this might be for the best. Let's go together.",
+    "ja": "分かった。こんなことになったけど、そこから何か良いものを見つけられるなら、それが一番かもね。一緒に行く。",
+    "ko": "알겠어. 이런 일 속에서도 뭔가 좋은 걸 찾을 수 있다면, 그게 가장 좋겠지. 함께 갈게."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremE",
+    "row": 4330,
+    "field": "name",
+    "en": "Talk with Lorem 1/3",
+    "ja": "ローレムと話す 1/3",
+    "ko": "로렘과 대화하기 1/3"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremE",
+    "row": 4330,
+    "field": "description",
+    "en": "You're already familiar with these ruins?",
+    "ja": "この遺跡のことは、すでにご存じでしたか。",
+    "ko": "이 유적은 이미 알고 계셨나요?"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremE",
+    "row": 4331,
+    "field": "name",
+    "en": "Talk with Lorem 2/3",
+    "ja": "ローレムと話す 2/3",
+    "ko": "로렘과 대화하기 2/3"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremE",
+    "row": 4331,
+    "field": "description",
+    "en": "I see... So it was here that you slayed a dragon. I guess the person that put up that request wanted to keep these ruins preserved, hahaha!",
+    "ja": "なるほど...ここでドラゴンを退治したのですね。あの依頼を出した人は、きっとこの遺跡を守りたかったのでしょう。ハハハ！",
+    "ko": "그렇군요... 여기서 용을 쓰러뜨린 거였군요. 그 의뢰를 낸 사람은 이 유적을 보존하고 싶었던 모양입니다. 하하하!"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremE",
+    "row": 4332,
+    "field": "name",
+    "en": "Talk with Lorem 3/3",
+    "ja": "ローレムと話す 3/3",
+    "ko": "로렘과 대화하기 3/3"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremE",
+    "row": 4332,
+    "field": "description",
+    "en": "If there's anything preserved in these ruins, it will be able to feel you, try to let yourself be open to receiving its gaze.",
+    "ja": "この遺跡に何かが眠っているのなら、向こうもあなたの存在を感じ取るはずです。その眼差しを、拒まずに受け入れてみてください。",
+    "ko": "이 유적에 무언가 남아 있다면, 그것도 당신을 느낄 수 있을 겁니다. 그 시선을 거부하지 말고 받아들여 보세요."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "searchRuins",
+    "row": 4333,
+    "field": "name",
+    "en": "Search for...something? 1/3",
+    "ja": "何かを探す...？ 1/3",
+    "ko": "무언가 찾아보기...? 1/3"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "searchRuins",
+    "row": 4333,
+    "field": "description",
+    "en": "Maybe Lorem is actually insane. How will these ruins \"gaze\" at me?",
+    "ja": "ローレムは本当におかしくなってしまったのかもしれない。遺跡が「眼差し」を向けてくるなんて、どういうことだ？",
+    "ko": "로렘은 정말 미친 건지도 모른다. 유적이 나를 '바라본다'니, 무슨 뜻이지?"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "searchRuins",
+    "row": 4334,
+    "field": "name",
+    "en": "Search for...something? 2/3",
+    "ja": "何かを探す...？ 2/3",
+    "ko": "무언가 찾아보기...? 2/3"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "searchRuins",
+    "row": 4334,
+    "field": "description",
+    "en": "Instead of searching together, it's more like Lorem and Fenia are goofing off and you're the only one actually doing the work.",
+    "ja": "一緒に探すというより、ローレムとフェニアはふざけ合ってばかりで、まともに手を動かしているのは自分だけのような気がする。",
+    "ko": "함께 찾는다기보다는 로렘과 페니아는 장난만 치고, 제대로 일하는 건 나뿐인 것 같다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "searchRuins",
+    "row": 4335,
+    "field": "name",
+    "en": "Search for...something? 3/3",
+    "ja": "何かを探す...？ 3/3",
+    "ko": "무언가 찾아보기...? 3/3"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "searchRuins",
+    "row": 4335,
+    "field": "description",
+    "en": "Lorem is strangely familiar with Fenia, it's as if they've met before.",
+    "ja": "ローレムは、フェニアとやけに打ち解けている。まるで以前から知り合いだったかのようだ。",
+    "ko": "로렘은 페니아를 이상하리만치 스스럼없이 대한다. 마치 전부터 알고 지낸 사이 같다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkDoorA",
+    "row": 4336,
+    "field": "name",
+    "en": "Wall with a strange slit 1/2",
+    "ja": "奇妙な切れ込みのある壁 1/2",
+    "ko": "기묘한 틈이 있는 벽 1/2"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkDoorA",
+    "row": 4336,
+    "field": "description",
+    "en": "This wall is something you've passed by before, but now it seems like it's calling out to you.",
+    "ja": "前にも通りかかったことのある壁だ。だが今は、まるで呼ばれているような気がする。",
+    "ko": "전에도 지나친 벽이다. 하지만 지금은 나를 부르는 듯한 느낌이 든다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkDoorA",
+    "row": 4337,
+    "field": "name",
+    "en": "Wall with a strange slit 2/2",
+    "ja": "奇妙な切れ込みのある壁 2/2",
+    "ko": "기묘한 틈이 있는 벽 2/2"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkDoorA",
+    "row": 4337,
+    "field": "description",
+    "en": "A beam of bluish light coming from the wall ran from your feet to your head, like it was truly looking at your body.",
+    "ja": "壁から青白い光の筋が伸び、足元から頭の先までをなぞっていった。まるで本当に、体を隅々まで見られているかのようだ。",
+    "ko": "벽에서 뻗어 나온 푸르스름한 빛줄기가 발끝부터 머리끝까지 훑고 지나갔다. 정말로 내 몸을 살펴보는 것만 같았다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkDoorB",
+    "row": 4338,
+    "field": "name",
+    "en": "Stilted Voice 1/2",
+    "ja": "無機質な声 1/2",
+    "ko": "기계적인 목소리 1/2"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkDoorB",
+    "row": 4338,
+    "field": "description",
+    "en": "UNKNOWN INDIVIDUAL DETECTED. CONNECTING TO A WIDER NETWORK FOR IDENTIFICATION. CANNOT ACCESS NETWORK. RUNNING INTERNAL CHECKS. ALL CIRCUITS COMPROMISED.",
+    "ja": "未確認ノ個体ヲ検知。識別ノタメ、上位ネットワークヘ接続シマス。ネットワークニ接続デキマセン。内部診断ヲ実行。全回路ニ異常アリ。",
+    "ko": "미확인 개체 감지. 신원 확인을 위해 상위 네트워크에 연결합니다. 네트워크에 접속할 수 없습니다. 내부 진단 실행. 모든 회로 이상."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkDoorB",
+    "row": 4339,
+    "field": "name",
+    "en": "Stilted Voice 2/2",
+    "ja": "無機質な声 2/2",
+    "ko": "기계적인 목소리 2/2"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkDoorB",
+    "row": 4339,
+    "field": "description",
+    "en": "RUNNING BIOSCAN, RUNNING SPIRITUAL SCANS. HIGH SUMMONER DETECTED. ACCESS GRANTED.",
+    "ja": "生体スキャン、霊体スキャンヲ実行。上位召喚士ヲ検知。アクセスヲ許可シマス。",
+    "ko": "생체 및 영체 스캔 실행. 상위 소환사 감지. 접근을 허가합니다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremF",
+    "row": 4340,
+    "field": "name",
+    "en": "Talk with Lorem 1/4",
+    "ja": "ローレムと話す 1/4",
+    "ko": "로렘과 대화하기 1/4"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremF",
+    "row": 4340,
+    "field": "description",
+    "en": "Wait! Don't go through!",
+    "ja": "待ってください！まだ入ってはいけません！",
+    "ko": "기다리세요! 들어가면 안 됩니다!"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremF",
+    "row": 4341,
+    "field": "name",
+    "en": "Talk with Lorem 2/4",
+    "ja": "ローレムと話す 2/4",
+    "ko": "로렘과 대화하기 2/4"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremF",
+    "row": 4341,
+    "field": "description",
+    "en": "These ruins have been closed off for thousands of years, if we just open them like this, everything might turn to dust from the disturbance.",
+    "ja": "この遺跡は何千年もの間、閉ざされてきました。このまま開ければ、わずかな刺激でも中のものが全て塵と化してしまうかもしれません。",
+    "ko": "이 유적은 수천 년 동안 닫혀 있었습니다. 그대로 열었다가는 작은 자극만으로도 안에 있는 모든 것이 먼지가 되어 버릴 수 있어요."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremF",
+    "row": 4342,
+    "field": "name",
+    "en": "Talk with Lorem 3/4",
+    "ja": "ローレムと話す 3/4",
+    "ko": "로렘과 대화하기 3/4"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremF",
+    "row": 4342,
+    "field": "description",
+    "en": "We need to preserve the halls inside, freezing their time with the ice attribute will be necessary.",
+    "ja": "中の広間を保存しなければなりません。そのためには、氷の属性で時間を凍らせる必要があります。",
+    "ko": "안쪽 공간을 보존해야 합니다. 그러려면 얼음 속성으로 그곳의 시간을 얼려야 하지요."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremF",
+    "row": 4343,
+    "field": "name",
+    "en": "Talk with Lorem 4/4",
+    "ja": "ローレムと話す 4/4",
+    "ko": "로렘과 대화하기 4/4"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremF",
+    "row": 4343,
+    "field": "description",
+    "en": "I can't wield that type of magic, but I can guide you, well, mainly Fenia, but I guess you can help too hahaha!",
+    "ja": "私にはその系統の魔法は扱えませんが、手ほどきならできます。...まあ、教えるのは主にフェニアの方ですが、あなたも手伝うくらいはできるでしょう。ハハハ！",
+    "ko": "제가 그 계통의 마법을 다루지는 못해도, 가르쳐 드릴 수는 있습니다. 뭐, 주로 페니아에게 가르치겠지만, 당신도 거들 수는 있겠지요. 하하하!"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "iceSpell",
+    "row": 4344,
+    "field": "name",
+    "en": "Work together with Fenia 1/4",
+    "ja": "フェニアと協力する 1/4",
+    "ko": "페니아와 협력하기 1/4"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "iceSpell",
+    "row": 4344,
+    "field": "description",
+    "en": "Ice is an advanced attribute. On the surface it seems to deal with coldness, but the truth of its power is manipulating time.",
+    "ja": "氷は上位の属性です。一見すると冷気を操るものに思えますが、その力の本質は、時間を操ることにあります。",
+    "ko": "얼음은 상위 속성입니다. 겉보기에는 냉기를 다루는 것 같지만, 그 힘의 본질은 시간을 다루는 데 있지요."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "iceSpell",
+    "row": 4345,
+    "field": "name",
+    "en": "Work together with Fenia 2/4",
+    "ja": "フェニアと協力する 2/4",
+    "ko": "페니아와 협력하기 2/4"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "iceSpell",
+    "row": 4345,
+    "field": "description",
+    "en": "Lorem seems to be reciting an ingrained lecture, and Fenia is paying intense attention to him.",
+    "ja": "ローレムは、何度も繰り返してきた講義をそらんじているかのようだ。フェニアはその話に熱心に耳を傾けている。",
+    "ko": "로렘은 오랫동안 몸에 밴 강의를 읊는 듯하고, 페니아는 그의 말에 열심히 귀를 기울이고 있다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "iceSpell",
+    "row": 4346,
+    "field": "name",
+    "en": "Work together with Fenia 3/4",
+    "ja": "フェニアと協力する 3/4",
+    "ko": "페니아와 협력하기 3/4"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "iceSpell",
+    "row": 4346,
+    "field": "description",
+    "en": "For some reason there seems to be longing and regret in his eyes.",
+    "ja": "なぜだろう。彼の目には、懐かしさと後悔が浮かんでいるように見える。",
+    "ko": "어째서인지 그의 눈에는 그리움과 후회가 서려 있는 듯하다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "iceSpell",
+    "row": 4347,
+    "field": "name",
+    "en": "Work together with Fenia 4/4",
+    "ja": "フェニアと協力する 4/4",
+    "ko": "페니아와 협력하기 4/4"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "iceSpell",
+    "row": 4347,
+    "field": "description",
+    "en": "Focus, the spirits that govern ice and thunder are even more elusive than light and darkness. They are too deeply assimilated with the spiritual world.",
+    "ja": "集中してください。氷と雷を司る精霊は、光や闇の精霊よりもさらに捉えどころがありません。精霊界とあまりにも深く溶け合っていますから。",
+    "ko": "집중하세요. 얼음과 번개를 관장하는 정령들은 빛과 어둠의 정령보다도 붙잡기 어렵습니다. 정령계에 너무나 깊이 동화되어 있기 때문이지요."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "iceSpell",
+    "row": 4348,
+    "field": "name",
+    "en": "Success! 1/2",
+    "ja": "成功！ 1/2",
+    "ko": "성공! 1/2"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "iceSpell",
+    "row": 4348,
+    "field": "description",
+    "en": "A thin cover of ice spread over everything in sight, slowly entering the door's closed opening.",
+    "ja": "薄い氷が見渡す限りを覆い尽くし、閉ざされた扉の隙間へとゆっくり染み込んでいく。",
+    "ko": "시야에 들어오는 모든 것이 얇은 얼음으로 덮이더니, 닫힌 문의 틈새로 천천히 스며든다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "iceSpell",
+    "row": 4349,
+    "field": "name",
+    "en": "Success! 2/2",
+    "ja": "成功！ 2/2",
+    "ko": "성공! 2/2"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "iceSpell",
+    "row": 4349,
+    "field": "description",
+    "en": "After a moment all the ice shattered, the shards floating and slowly disappearing.",
+    "ja": "次の瞬間、氷は一斉に砕け散った。破片は宙を漂いながら、ゆっくりと消えていく。",
+    "ko": "잠시 후 얼음이 일제히 깨졌다. 파편들은 허공을 떠돌며 천천히 사라졌다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkDoorC",
+    "row": 4350,
+    "field": "name",
+    "en": "Stilted Voice",
+    "ja": "無機質な声",
+    "ko": "기계적인 목소리"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkDoorC",
+    "row": 4350,
+    "field": "description",
+    "en": "WELCOME, HIGH SUMMONER.",
+    "ja": "ヨウコソ、上位召喚士。",
+    "ko": "환영합니다, 상위 소환사님."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "ancientGlimpse",
+    "row": 4351,
+    "field": "name",
+    "en": "A glimpse into the Ancient Civilization",
+    "ja": "古代文明の片鱗",
+    "ko": "고대 문명의 편린"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "ancientGlimpse",
+    "row": 4351,
+    "field": "description",
+    "en": "Behind the sliding door there is an alien corridor with sleek walls and nonmagical lights.",
+    "ja": "横滑りに開いた扉の先には、異質な通路が続いている。壁はつるりと滑らかで、魔力によらない灯りがともっている。",
+    "ko": "옆으로 미끄러지듯 열린 문 너머로 이질적인 통로가 이어져 있다. 벽은 매끄럽고, 마력에 의존하지 않는 불빛이 켜져 있다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremG",
+    "row": 4352,
+    "field": "name",
+    "en": "Lorem",
+    "ja": "ローレム",
+    "ko": "로렘"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremG",
+    "row": 4352,
+    "field": "description",
+    "en": "It worked! Finally, after so many years and so much research, my theory was actually correct.",
+    "ja": "やりました！何年も研究を重ねてきた甲斐があった...私の理論は、やはり正しかった！",
+    "ko": "성공입니다! 그토록 오랫동안 연구해 왔는데, 제 이론이 정말 옳았군요!"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "glowingStele",
+    "row": 4353,
+    "field": "name",
+    "en": "Glowing stele 1/3",
+    "ja": "輝く石碑 1/3",
+    "ko": "빛나는 석비 1/3"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "glowingStele",
+    "row": 4353,
+    "field": "description",
+    "en": "The war in heaven has been lost. Our hubris in wanting to overcome death, thinking ourselves the masters of destiny, has doomed us all.",
+    "ja": "天上の戦争に、我々は敗れた。死を克服せんと望み、己こそが運命の主であると驕った我々の傲慢が、全てを破滅へと追いやったのだ。",
+    "ko": "천상의 전쟁에서 우리는 패했다. 죽음을 극복하려 하고, 스스로 운명의 주인이라 여긴 우리의 오만이 모두를 파멸로 몰아넣었다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "glowingStele",
+    "row": 4354,
+    "field": "name",
+    "en": "Glowing stele 2/3",
+    "ja": "輝く石碑 2/3",
+    "ko": "빛나는 석비 2/3"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "glowingStele",
+    "row": 4354,
+    "field": "description",
+    "en": "Our Patron has fallen. The gods have rewritten the very history of this world, only a select few are burdened with remembering his existence, much less his name.",
+    "ja": "我らが守護神は斃れた。神々はこの世界の歴史そのものを書き換えた。彼の存在を覚えているという重荷を背負わされたのは、ごく一部の者だけだ。その名となれば、なおさらである。",
+    "ko": "우리의 수호신은 쓰러졌다. 신들은 이 세상의 역사 자체를 다시 썼다. 그의 존재를 기억하는 짐을 짊어진 이는 극소수뿐이다. 그 이름을 기억하는 이는 더더욱 드물다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "glowingStele",
+    "row": 4355,
+    "field": "name",
+    "en": "Glowing stele 3/3",
+    "ja": "輝く石碑 3/3",
+    "ko": "빛나는 석비 3/3"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "glowingStele",
+    "row": 4355,
+    "field": "description",
+    "en": "The great hero was forced to give up her power, making the Elemental Master a token existence that can never truly challenge the Astral Kingdom.",
+    "ja": "エレメンタルマスターたる偉大な英雄は、その力を手放すことを強いられた。以来その称号は、アストラル王国に真に挑むことなど決して叶わぬ、名ばかりのものとなった。",
+    "ko": "위대한 영웅은 강제로 힘을 포기해야 했다. 그 뒤로 정령술의 대가는 아스트랄 왕국에 진정으로 도전할 수 없는, 이름뿐인 존재가 되었다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "oddorlessDiary",
+    "row": 4356,
+    "field": "name",
+    "en": "Odorless Diary 1/3",
+    "ja": "無臭の日記 1/3",
+    "ko": "냄새 없는 일기 1/3"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "oddorlessDiary",
+    "row": 4356,
+    "field": "description",
+    "en": "After the first monsters were created, something strange began to happen. Magical animals started to populate the wild, it was like the world saw our creation and incorporated it in nature.",
+    "ja": "最初のモンスターが生み出されてから、奇妙なことが起き始めた。魔力を帯びた動物が、野に棲みつき始めたのだ。まるで世界が我々の創造物を見て、それを自然の中に取り込んだかのようだった。",
+    "ko": "최초의 마물이 만들어진 뒤, 기묘한 일이 벌어지기 시작했다. 마력을 지닌 동물들이 야생에 나타났다. 마치 세상이 우리의 창조물을 보고 자연의 일부로 받아들인 것 같았다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "oddorlessDiary",
+    "row": 4357,
+    "field": "name",
+    "en": "Odorless Diary 2/3",
+    "ja": "無臭の日記 2/3",
+    "ko": "냄새 없는 일기 2/3"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "oddorlessDiary",
+    "row": 4357,
+    "field": "description",
+    "en": "The paranormal phenomenon of magic is now something natural. Children that have an innate dominion of it are being born.",
+    "ja": "魔法という超常の現象は、今や自然の一部となった。生まれつき魔法を操れる子供たちまで現れ始めている。",
+    "ko": "마법이라는 초자연 현상은 이제 자연의 일부가 되었다. 태어날 때부터 마법을 다룰 수 있는 아이들까지 나타나고 있다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "oddorlessDiary",
+    "row": 4358,
+    "field": "name",
+    "en": "Odorless Diary 3/3",
+    "ja": "無臭の日記 3/3",
+    "ko": "냄새 없는 일기 3/3"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "oddorlessDiary",
+    "row": 4358,
+    "field": "description",
+    "en": "Some theorize that summoners, our strongest weapon against the growing horde of monsters, might also become part of nature. Although that seems impossible, other than the monsters themselves, summoning is still purely technological.",
+    "ja": "増え続けるモンスターの群れに対抗する、我々最強の武器である召喚士も、いずれ自然の一部になるのではないか。そう唱える者もいる。だが、それはありえないだろう。モンスターそのものを除けば、召喚は今なお純粋な技術にすぎないのだから。",
+    "ko": "늘어나는 마물 무리에 맞서는 우리의 최강 병기인 소환사도, 언젠가 자연의 일부가 될 것이라는 이론이 있다. 하지만 불가능할 것이다. 마물 자체를 제외하면, 소환은 아직 순수한 기술에 불과하니까."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "unspoiledDiary",
+    "row": 4359,
+    "field": "name",
+    "en": "Unspoiled Diary 1/3",
+    "ja": "傷みのない日記 1/3",
+    "ko": "온전한 일기 1/3"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "unspoiledDiary",
+    "row": 4359,
+    "field": "description",
+    "en": "This seems like the beginning of the end. Our technology is being lost, and we cannot connect to the great minds that have chosen to go to the other side.",
+    "ja": "これは終わりの始まりなのだろう。我々の技術は失われつつある。向こう側へ行くことを選んだ偉大な賢人たちとも、もう繋がることができない。",
+    "ko": "이것은 종말의 시작인 듯하다. 우리의 기술은 사라져 가고, 저편으로 건너가기로 한 위대한 현자들과도 더는 연결할 수 없다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "unspoiledDiary",
+    "row": 4360,
+    "field": "name",
+    "en": "Unspoiled Diary 2/3",
+    "ja": "傷みのない日記 2/3",
+    "ko": "온전한 일기 2/3"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "unspoiledDiary",
+    "row": 4360,
+    "field": "description",
+    "en": "I can only hope they are still watching over us.",
+    "ja": "ただ、彼らが今も我々を見守ってくれていることを願うばかりだ。",
+    "ko": "그들이 지금도 우리를 지켜보고 있기를 바랄 뿐이다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "unspoiledDiary",
+    "row": 4361,
+    "field": "name",
+    "en": "Unspoiled Diary 3/3",
+    "ja": "傷みのない日記 3/3",
+    "ko": "온전한 일기 3/3"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "unspoiledDiary",
+    "row": 4361,
+    "field": "description",
+    "en": "When our descendants are born and live in this new world controlled by the gods, someone that desires true well-being will be born, they need to have knowledge of what happened to their ancestors.",
+    "ja": "いずれ我々の子孫は、神々が支配するこの新しい世界に生まれ、生きていくことになる。そこに真の安寧を望む者が現れたなら、その者は、祖先の身に何が起きたのかを知っておかねばならない。",
+    "ko": "우리의 후손은 신들이 지배하는 이 새로운 세상에 태어나 살아갈 것이다. 그중 진정한 안녕을 바라는 이가 나타난다면, 선조들에게 무슨 일이 일어났는지 알아야 한다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremH",
+    "row": 4362,
+    "field": "name",
+    "en": "Lorem 1/2",
+    "ja": "ローレム 1/2",
+    "ko": "로렘 1/2"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremH",
+    "row": 4362,
+    "field": "description",
+    "en": "Knowledge from that time is preserved. No, more than just preserving, the spell brought back things that had been forgotten.",
+    "ja": "あの時代の知識が、残っている...いや、残っていただけではない。あの魔法は、忘れ去られていたものまで呼び戻したのか。",
+    "ko": "그 시대의 지식이 남아 있다니... 아니, 단순히 보존된 게 아니군요. 그 마법이 잊힌 것들까지 되돌려 놓은 건가."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremH",
+    "row": 4363,
+    "field": "name",
+    "en": "Lorem 2/2",
+    "ja": "ローレム 2/2",
+    "ko": "로렘 2/2"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremH",
+    "row": 4363,
+    "field": "description",
+    "en": "Going against destiny, creating power that can threaten the Astral kingdom, and bringing back knowledge that was wiped from the Akashic Records. All things that will bring the wrath of the gods, we are treading dangerous ground.",
+    "ja": "運命に抗い、アストラル王国を脅かす力を生み出し、世界の記憶から消された知識を呼び戻す。どれも神々の怒りに触れることばかりです。私たちは今、危うい橋を渡っています。",
+    "ko": "운명에 거스르고, 아스트랄 왕국을 위협할 힘을 만들고, 아카식 레코드에서 지워진 지식을 되찾는 것. 모두 신들의 노여움을 살 일들입니다. 우리는 지금 위험한 길을 걷고 있어요."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "knowledgePower",
+    "row": 4364,
+    "field": "name",
+    "en": "Infallible magic power",
+    "ja": "揺るぎなき魔力",
+    "ko": "흔들림 없는 마력"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "knowledgePower",
+    "row": 4364,
+    "field": "description",
+    "en": "It's happening again. A new power is descending around Fenia, her hair is starting to float, and ethereal runes are appearing in the air. She is ready for a battle..?",
+    "ja": "また、あの時と同じだ。フェニアの周りに新たな力が降りてくる。髪がふわりと浮き上がり、宙には淡く光るルーンが浮かび始めた。彼女は戦うつもりなのか...？",
+    "ko": "또다시 그때와 같은 일이 일어난다. 페니아 주변으로 새로운 힘이 내려앉고, 머리카락이 떠오르며 허공에 희미한 룬 문자가 나타난다. 싸울 준비를 하는 건가..?"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremI",
+    "row": 4365,
+    "field": "name",
+    "en": "Lorem 1/2",
+    "ja": "ローレム 1/2",
+    "ko": "로렘 1/2"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremI",
+    "row": 4365,
+    "field": "description",
+    "en": "NO! I won't let her daughter become a puppet to the gods!",
+    "ja": "やめろ！あの人の娘を、神々の操り人形になどさせるものか！",
+    "ko": "안 돼! 그분의 딸을 신들의 꼭두각시로 만들게 둘 순 없다!"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremI",
+    "row": 4366,
+    "field": "name",
+    "en": "Lorem 2/2",
+    "ja": "ローレム 2/2",
+    "ko": "로렘 2/2"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremI",
+    "row": 4366,
+    "field": "description",
+    "en": "I DON'T CARE ABOUT THE CURSE. I DON'T CARE ABOUT MY CHAINS. I WON'T LET IT HAPPEN AGAIN!",
+    "ja": "呪いなど知ったことか！この身を縛る鎖がどうなろうと構わない！二度と、あんなことは繰り返させない！",
+    "ko": "저주 따위 알 게 뭐냐! 이 몸을 묶은 사슬이 어떻게 되든 상관없다! 두 번 다시 그런 일이 일어나게 두지 않겠어!"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "darknessBeam",
+    "row": 4367,
+    "field": "name",
+    "en": "Beam of darkness 1/2",
+    "ja": "闇の光線 1/2",
+    "ko": "어둠의 광선 1/2"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "darknessBeam",
+    "row": 4367,
+    "field": "description",
+    "en": "A beam of pure darkness hit Fenia in the forehead. The divine magical power disappeared, as if it never had been there.",
+    "ja": "純粋な闇の光線が、フェニアの額を撃ち抜いた。神聖な魔力は、初めから存在しなかったかのようにかき消えた。",
+    "ko": "순수한 어둠의 광선이 페니아의 이마를 꿰뚫었다. 신성한 마력이 처음부터 없었던 것처럼 사라졌다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "darknessBeam",
+    "row": 4368,
+    "field": "name",
+    "en": "Beam of darkness 2/2",
+    "ja": "闇の光線 2/2",
+    "ko": "어둠의 광선 2/2"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "darknessBeam",
+    "row": 4368,
+    "field": "description",
+    "en": "Fenia fell to the ground, unconscious.",
+    "ja": "フェニアは意識を失い、その場に崩れ落ちた。",
+    "ko": "페니아는 의식을 잃고 바닥에 쓰러졌다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremJ",
+    "row": 4369,
+    "field": "name",
+    "en": "Lorem",
+    "ja": "ローレム",
+    "ko": "로렘"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremJ",
+    "row": 4369,
+    "field": "description",
+    "en": "It's not over yet. The curse of Strife has 4 pillars that keep humanity contained, the descent of Avatars is only the second.",
+    "ja": "まだ終わっていません。闘争の呪いには、人類を縛りつける四つの柱がある。化身の降臨は、その二つ目にすぎません。",
+    "ko": "아직 끝나지 않았습니다. 투쟁의 저주에는 인류를 가두는 4개의 기둥이 있습니다. 화신의 강림은 그 두 번째에 불과해요."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "strangeDarkness",
+    "row": 4370,
+    "field": "name",
+    "en": "Unsettling darkness",
+    "ja": "不穏な闇",
+    "ko": "불길한 어둠"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "strangeDarkness",
+    "row": 4370,
+    "field": "description",
+    "en": "The darkness around corners is growing, something ominous is coming.",
+    "ja": "物陰に潜む闇が、じわじわと濃くなっていく。何か不吉なものが近づいている。",
+    "ko": "구석에 드리운 어둠이 짙어지고 있다. 무언가 불길한 것이 다가온다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "hermitA",
+    "row": 4371,
+    "field": "name",
+    "en": "Smiling man..? 1/2",
+    "ja": "笑みを浮かべた男...？ 1/2",
+    "ko": "미소 짓는 남자..? 1/2"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "hermitA",
+    "row": 4371,
+    "field": "description",
+    "en": "Well, well, well, if it isn't the cockroach that tries again and again to fight against something much grander than your existence.",
+    "ja": "おやおやおや、誰かと思えば。到底手の届かぬものに、何度でも食らいついてくるゴキブリじゃないか。",
+    "ko": "이런, 이런, 이게 누구신가. 네 존재 따위와는 비교도 안 될 거대한 것에 몇 번이고 덤벼드는 바퀴벌레 아니신가."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "hermitA",
+    "row": 4372,
+    "field": "name",
+    "en": "Smiling man..? 2/2",
+    "ja": "笑みを浮かべた男...？ 2/2",
+    "ko": "미소 짓는 남자..? 2/2"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "hermitA",
+    "row": 4372,
+    "field": "description",
+    "en": "What do you go by in this era? Lorem? You should just give up this futile effort and bare your neck to me.",
+    "ja": "この時代では何と名乗っている？ローレム、だったか？無駄な足掻きはもうやめて、大人しく首を差し出したらどうだ。",
+    "ko": "이 시대에는 뭐라고 불리지? 로렘이었나? 헛된 발버둥은 그만 치고 얌전히 목이나 내놓지 그래."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremK",
+    "row": 4373,
+    "field": "name",
+    "en": "Lorem",
+    "ja": "ローレム",
+    "ko": "로렘"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkLoremK",
+    "row": 4373,
+    "field": "description",
+    "en": "Shut up! You know nothing of the determination of humanity, you betrayed your brothers for what? To be the dog of the gods.",
+    "ja": "黙れ！お前などに、人類の覚悟の何が分かる。何のために兄弟たちを裏切った？神々の犬に成り下がるためか！",
+    "ko": "닥쳐라! 인류의 각오에 대해 네가 뭘 아느냐! 대체 무엇 때문에 형제들을 배신했지? 신들의 개가 되기 위해서였나!"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "finalBlowC9",
+    "row": 4374,
+    "field": "name",
+    "en": "Final Blow",
+    "ja": "とどめの一撃",
+    "ko": "최후의 일격"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "finalBlowC9",
+    "row": 4374,
+    "field": "description",
+    "en": "Lorem pierced the Hermit in his heart. Even in his last breaths, he kept on smiling, like he knew of a joke we still hadn't heard.",
+    "ja": "ローレムの一撃が、潜伏者の心臓を貫いた。息絶えるその瞬間まで、彼は笑みを絶やさなかった。まるで、私たちがまだ聞かされていない冗談を、一人だけ知っているかのように。",
+    "ko": "로렘이 은둔자의 심장을 꿰뚫었다. 마지막 숨을 내쉬는 순간까지도 그는 웃음을 잃지 않았다. 마치 우리가 아직 듣지 못한 농담을 혼자만 알고 있는 것 같았다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremL",
+    "row": 4375,
+    "field": "name",
+    "en": "Lorem coughs up blood",
+    "ja": "ローレムは血を吐いた",
+    "ko": "피를 토하는 로렘"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremL",
+    "row": 4375,
+    "field": "description",
+    "en": "After delivering the final blow to the Hermit, something seems to be happening to Lorem.",
+    "ja": "潜伏者にとどめを刺した直後から、ローレムの様子がおかしい。何かが彼の身に起きているようだ。",
+    "ko": "은둔자에게 최후의 일격을 가한 직후, 로렘에게 무언가 일어나고 있는 듯하다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremL",
+    "row": 4376,
+    "field": "name",
+    "en": "Tightening noose",
+    "ja": "絞まる縄",
+    "ko": "조여 오는 올가미"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremL",
+    "row": 4376,
+    "field": "description",
+    "en": "Images of an endless snake appeared all over Lorem's skin, like a moving tattoo.",
+    "ja": "ローレムの肌一面に、終わりなき蛇の模様が浮かび上がった。まるで生きて蠢く刺青のようだ。",
+    "ko": "로렘의 피부 곳곳에 끝없는 뱀의 형상이 떠올랐다. 마치 살아 움직이는 문신 같았다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremL",
+    "row": 4377,
+    "field": "name",
+    "en": "Lorem is crestfallen",
+    "ja": "ローレムは打ちひしがれた",
+    "ko": "절망에 빠진 로렘"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremL",
+    "row": 4377,
+    "field": "description",
+    "en": "Lorem grimaced in agony and sank to his knees. What the despair etched across his face meant, you could not begin to guess.",
+    "ja": "ローレムは苦痛に顔を歪ませ、膝をついてしまった。その顔に浮かぶ絶望の意味を、推し量ることはできない。",
+    "ko": "로렘은 고통으로 얼굴을 일그러뜨리며 무릎을 꿇었다. 그의 얼굴에 새겨진 절망이 무엇을 뜻하는지 짐작조차 할 수 없다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "somethingComing",
+    "row": 4378,
+    "field": "name",
+    "en": "Something is coming 1/2",
+    "ja": "何かが来る 1/2",
+    "ko": "무언가 다가온다 1/2"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "somethingComing",
+    "row": 4378,
+    "field": "description",
+    "en": "The Curse of Strife is something that affects all of humanity, invisible chains that bind us to the will of the gods.",
+    "ja": "闘争の呪いは、全人類を蝕むもの。人を神々の意志に縛りつける、目に見えない鎖だ。",
+    "ko": "투쟁의 저주는 온 인류를 잠식한다. 우리를 신들의 의지에 묶어 두는 보이지 않는 사슬이다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "somethingComing",
+    "row": 4379,
+    "field": "name",
+    "en": "Something is coming 2/2",
+    "ja": "何かが来る 2/2",
+    "ko": "무언가 다가온다 2/2"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "somethingComing",
+    "row": 4379,
+    "field": "description",
+    "en": "But now, you can feel it: they're not chains but an endless snake that is constricting your soul.",
+    "ja": "だが今なら分かる。それは鎖などではない。魂に巻きつき、締め上げてくる、終わりなき蛇だ。",
+    "ko": "하지만 이제는 느낄 수 있다. 그것은 사슬이 아니라, 영혼을 휘감아 조이는 끝없는 뱀이다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "SkyFalling",
+    "row": 4380,
+    "field": "name",
+    "en": "The sky is falling",
+    "ja": "空が落ちてくる",
+    "ko": "하늘이 무너진다"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "SkyFalling",
+    "row": 4380,
+    "field": "description",
+    "en": "The stars are being covered by scales. An evil and terrible creature is here, there is no escape, only oblivion.",
+    "ja": "星々が、鱗に覆い隠されていく。邪悪で恐ろしい何かが、ここにいる。逃げ場はない。待っているのは、忘却だけだ。",
+    "ko": "별들이 비늘에 가려지고 있다. 사악하고 끔찍한 존재가 이곳에 나타났다. 도망칠 곳은 없다. 망각만이 기다릴 뿐이다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "chronicleI",
+    "row": 4381,
+    "field": "name",
+    "en": "The End of Ruin",
+    "ja": "破滅の果て",
+    "ko": "파멸의 끝"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "chronicleI",
+    "row": 4381,
+    "field": "description",
+    "en": "ED9",
+    "ja": "ED9",
+    "ko": "ED9"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "unlockGuardianDungeon6",
+    "row": 4382,
+    "field": "name",
+    "en": "Unlock next guardian",
+    "ja": "次の守護者を解放する",
+    "ko": "다음 수호자 해제"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "unlockGuardianDungeon6",
+    "row": 4382,
+    "field": "description",
+    "en": "Challenge the next guardian to gain deeper access to the Akashic Records. To do that, I need more sin.",
+    "ja": "世界の記憶により深くアクセスするために次の守護者へ挑む。そのためにはより多くの「sin」が必要だ。",
+    "ko": "아카식 레코드에 더 깊이 접근하기 위해 다음 수호자에게 도전한다. 그러기 위해서는 더 많은 원죄가 필요하다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "statusMul7_sin",
+    "row": 4383,
+    "field": "name",
+    "en": "Status%",
+    "ja": "ステータス+",
+    "ko": "능력치%"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "statusMul7_sin",
+    "row": 4383,
+    "field": "description",
+    "en": "Boost stats.",
+    "ja": "ステータスを強化する。",
+    "ko": "능력치를 강화합니다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "habitMul7_sin",
+    "row": 4384,
+    "field": "name",
+    "en": "Habit+",
+    "ja": "習慣 効率+",
+    "ko": "습관+"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "habitMul7_sin",
+    "row": 4384,
+    "field": "description",
+    "en": "Increase the power of habits.",
+    "ja": "習慣ひとつひとつがもつパワーを増やす。",
+    "ko": "습관의 위력을 증가시킵니다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "sin_cap_extension6_sin",
+    "row": 4385,
+    "field": "name",
+    "en": "Extension",
+    "ja": "Sin 拡張",
+    "ko": "확장"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "offline_research_add6_sin",
+    "row": 4386,
+    "field": "name",
+    "en": "Offline Bonus+",
+    "ja": "オフラインボーナス+",
+    "ko": "오프라인 보너스+"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "offline_research_add6_sin",
+    "row": 4386,
+    "field": "description",
+    "en": "Increase the stats of \"Additive factor for Offline Bonus\". See the Offline Bonus page in the Help section for more information.",
+    "ja": "オフラインボーナス加算倍率を増やす。詳しくはヘルプセクションのオフラインボーナスのページをご覧ください。",
+    "ko": "'오프라인 보너스 가산 배율'을 증가시킵니다. 자세한 내용은 도움말의 오프라인 보너스 항목을 참고하세요."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "FasterSummon_sin",
+    "row": 4387,
+    "field": "name",
+    "en": "Faster Auto-Summon",
+    "ja": "オートサモン高速化",
+    "ko": "자동 소환 가속"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "FasterSummon_sin",
+    "row": 4387,
+    "field": "description",
+    "en": "Makes Auto-Summon trigger 1 second faster.",
+    "ja": "オートサモンの発動間隔が1秒短くなる。",
+    "ko": "자동 소환의 발동 간격이 1초 짧아집니다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "FasterLevel_sin",
+    "row": 4388,
+    "field": "name",
+    "en": "Faster Auto-Level Up",
+    "ja": "オートレベルアップ高速化",
+    "ko": "자동 레벨 업 가속"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "FasterLevel_sin",
+    "row": 4388,
+    "field": "description",
+    "en": "Makes Auto-Level Up trigger 1 second faster.",
+    "ja": "オートレベルアップの発動間隔が1秒短くなる。",
+    "ko": "자동 레벨 업의 발동 간격이 1초 짧아집니다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoopSpeed_sin",
+    "row": 4389,
+    "field": "name",
+    "en": "Loop Action Speed+",
+    "ja": "ループアクションのスピード+",
+    "ko": "반복 행동 속도+"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoopSpeed_sin",
+    "row": 4389,
+    "field": "description",
+    "en": "Increase the speed of loop actions.",
+    "ja": "ループアクションのスピードを上げる。",
+    "ko": "반복 행동의 속도를 높입니다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9",
+    "row": 4390,
+    "field": "name",
+    "en": "Lorem 1/3",
+    "ja": "ローレム 1/3",
+    "ko": "로렘 1/3"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9",
+    "row": 4390,
+    "field": "description",
+    "en": "You know... I was only a child when the war started.",
+    "ja": "...実はね、あの戦争が始まった時、私はまだほんの子供だったんです。",
+    "ko": "있잖습니까... 그 전쟁이 시작됐을 때, 저는 그저 어린아이였어요."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9",
+    "row": 4391,
+    "field": "name",
+    "en": "Lorem 2/3",
+    "ja": "ローレム 2/3",
+    "ko": "로렘 2/3"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9",
+    "row": 4391,
+    "field": "description",
+    "en": "My mother was a hero, so I was safe... She was the greatest hero, the Elemental Master, and I mean THE Elemental Master. The first.",
+    "ja": "母が英雄でしたから、私は守られていました...最も偉大な英雄、エレメンタルマスター。それも、原初のエレメンタルマスターです。",
+    "ko": "어머니가 영웅이었기에 저는 무사했죠... 가장 위대한 영웅, 정령술의 대가. 그저 그런 대가가 아닙니다. 최초의 정령술의 대가였어요."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9",
+    "row": 4392,
+    "field": "name",
+    "en": "Lorem 3/3",
+    "ja": "ローレム 3/3",
+    "ko": "로렘 3/3"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9",
+    "row": 4392,
+    "field": "description",
+    "en": "Huh, I guess it's funny, you're the son of this generation's Elemental Master...",
+    "ja": "ふっ...おかしなものですね。あなたが、当代のエレメンタルマスターの息子だなんて...",
+    "ko": "하, 참 우습군요. 당신은 이 시대 정령술의 대가의 아들이잖습니까..."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "youC9",
+    "row": 4393,
+    "field": "name",
+    "en": "You",
+    "ja": "You",
+    "ko": "당신"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "youC9",
+    "row": 4393,
+    "field": "description",
+    "en": "...",
+    "ja": "...",
+    "ko": "..."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9B",
+    "row": 4394,
+    "field": "name",
+    "en": "Lorem 1/7",
+    "ja": "ローレム 1/7",
+    "ko": "로렘 1/7"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9B",
+    "row": 4394,
+    "field": "description",
+    "en": "She was aloof, always thinking things would sort themselves out, that there would be a good ending. She thought the obstacles could just be crushed under her fist.",
+    "ja": "母はのんきな人でした。何事もそのうち丸く収まる、最後にはきっと良い結末が待っている...いつもそう思っていた。どんな障害も、自分の手で叩き潰せると信じていたんです。",
+    "ko": "어머니는 태연한 분이셨죠. 모든 일은 저절로 풀리고, 결국 좋은 결말이 오리라 생각하셨어요. 어떤 장애물이든 당신의 주먹으로 부술 수 있다고 믿으셨지요."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9B",
+    "row": 4395,
+    "field": "name",
+    "en": "Lorem 2/7",
+    "ja": "ローレム 2/7",
+    "ko": "로렘 2/7"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9B",
+    "row": 4395,
+    "field": "description",
+    "en": "After the gods went crazy, she was the first target. Her power is too strong, it broke all the rules, so they made her bend the knee.",
+    "ja": "神々が狂ってから、真っ先に狙われたのは母でした。母の力はあまりに強く、あらゆる理を壊してしまう。だから神々は、母を跪かせたのです。",
+    "ko": "신들이 미쳐 버린 뒤 가장 먼저 노린 것은 어머니였습니다. 어머니의 힘은 너무 강해서 모든 이치를 깨뜨렸죠. 그래서 신들은 어머니를 무릎 꿇렸습니다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9B",
+    "row": 4396,
+    "field": "name",
+    "en": "Lorem 3/7",
+    "ja": "ローレム 3/7",
+    "ko": "로렘 3/7"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9B",
+    "row": 4396,
+    "field": "description",
+    "en": "That is why the following Elemental Masters were so... Weak. Being able to use \"Root Magic\" only once, \"Root Magic\" didn't exist for her, it was just \"magic\".",
+    "ja": "だから、後に続いたエレメンタルマスターたちは、あれほど...弱い。「根源魔法」を一度しか使えないなんて。母にとっては「根源魔法」などというものはなかった。ただの「魔法」だったんです。",
+    "ko": "그 뒤의 정령술의 대가들이 그토록... 약한 이유입니다. '근원 마법'을 겨우 한 번 쓰다니요. 어머니에게 '근원 마법'이라는 건 없었어요. 그저 '마법'이었죠."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9B",
+    "row": 4397,
+    "field": "name",
+    "en": "Lorem 4/7",
+    "ja": "ローレム 4/7",
+    "ko": "로렘 4/7"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9B",
+    "row": 4397,
+    "field": "description",
+    "en": "Everything I've done until now was trying to save her, you know?",
+    "ja": "私がこれまでしてきたことは全部、母を救うためだったんですよ。",
+    "ko": "제가 지금껏 해 온 모든 일은 어머니를 구하기 위해서였어요. 아시겠습니까?"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9B",
+    "row": 4398,
+    "field": "name",
+    "en": "Lorem 5/7",
+    "ja": "ローレム 5/7",
+    "ko": "로렘 5/7"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9B",
+    "row": 4398,
+    "field": "description",
+    "en": "When she disappeared, I begged the spirits to give me power, something, anything, so I could save my family. After that I was blessed with... Immortality.",
+    "ja": "母が姿を消した時、私は精霊たちにすがりました。力を、何でもいいから、家族を救える何かをくれと。そうして授かったのが...不死の力でした。",
+    "ko": "어머니가 사라졌을 때, 정령들에게 애원했습니다. 힘을 달라고, 무엇이든 좋으니 가족을 구할 무언가를 달라고요. 그렇게 받은 축복이... 불사의 힘이었죠."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9B",
+    "row": 4399,
+    "field": "name",
+    "en": "Lorem is deep in thought",
+    "ja": "ローレムは物思いに沈んだ",
+    "ko": "생각에 잠긴 로렘"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9B",
+    "row": 4399,
+    "field": "description",
+    "en": "He is looking at his old and worn-out hands.",
+    "ja": "年老いて擦り切れた自分の両手を、じっと見つめている。",
+    "ko": "그는 늙고 닳아 버린 자신의 두 손을 바라보고 있다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9B",
+    "row": 4400,
+    "field": "name",
+    "en": "Lorem 6/7",
+    "ja": "ローレム 6/7",
+    "ko": "로렘 6/7"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9B",
+    "row": 4400,
+    "field": "description",
+    "en": "Sometimes I think that is more a curse than a blessing, trying again, again, again and again to make a difference, to do ANYTHING.",
+    "ja": "時々思うんです。これは祝福というより、呪いなのではないかと。何かを変えようと、何でもいいから成し遂げようと、何度も、何度も、何度も繰り返して...",
+    "ko": "가끔은 축복보다 저주에 가깝다는 생각이 듭니다. 무언가 바꾸려고, 무엇이든 해내려고, 몇 번이고, 몇 번이고, 몇 번이고 반복하지만..."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9B",
+    "row": 4401,
+    "field": "name",
+    "en": "Lorem 7/7",
+    "ja": "ローレム 7/7",
+    "ko": "로렘 7/7"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9B",
+    "row": 4401,
+    "field": "description",
+    "en": "But all I touch turns to ruin. I... I don't even remember her name anymore.",
+    "ja": "それでも、私が触れたものはみな破滅していく。私は...私はもう、母の名前すら思い出せないんです。",
+    "ko": "제가 손댄 것은 모두 파멸하고 말죠. 저는... 이제 어머니의 이름조차 기억나지 않아요."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "youC9B",
+    "row": 4402,
+    "field": "name",
+    "en": "Stay silent",
+    "ja": "黙っている",
+    "ko": "침묵하기"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "youC9B",
+    "row": 4402,
+    "field": "description",
+    "en": "...",
+    "ja": "...",
+    "ko": "..."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9C",
+    "row": 4403,
+    "field": "name",
+    "en": "Lorem 1/3",
+    "ja": "ローレム 1/3",
+    "ko": "로렘 1/3"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9C",
+    "row": 4403,
+    "field": "description",
+    "en": "I stopped keeping track of the time after 500 years, I'm just a ghost surviving in a strange society, alone.",
+    "ja": "五百年を過ぎた頃から、時を数えるのはやめました。私はただの亡霊です。見知らぬ世の中を、たった一人で生き延びてきただけの。",
+    "ko": "500년이 지나자 세월을 세는 것도 그만뒀습니다. 저는 낯선 세상에서 홀로 살아남은 유령일 뿐이지요."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9C",
+    "row": 4404,
+    "field": "name",
+    "en": "Lorem 2/3",
+    "ja": "ローレム 2/3",
+    "ko": "로렘 2/3"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9C",
+    "row": 4404,
+    "field": "description",
+    "en": "Although maybe meeting my end here is for the best.",
+    "ja": "...ここで最期を迎えるのが、いちばん良いのかもしれませんね。",
+    "ko": "어쩌면 여기서 최후를 맞는 게 가장 나을지도 모르겠군요."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9C",
+    "row": 4405,
+    "field": "name",
+    "en": "Lorem 3/3",
+    "ja": "ローレム 3/3",
+    "ko": "로렘 3/3"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9C",
+    "row": 4405,
+    "field": "description",
+    "en": "Take Fenia with you, she'll wake up in a few days. The judgment that will descend will be focused on me at first, so you'll be able to flee.",
+    "ja": "フェニアを連れて行ってください。数日もすれば目を覚ますでしょう。これから下される裁きは、まず私に向けられる。その間に逃げられるはずです。",
+    "ko": "페니아를 데려가세요. 며칠이면 깨어날 겁니다. 다가올 심판은 우선 저를 향할 테니, 그 틈에 달아날 수 있을 거예요."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "flyAwayC9",
+    "row": 4406,
+    "field": "name",
+    "en": "Fly Away",
+    "ja": "飛び去る",
+    "ko": "날아 떠나기"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "flyAwayC9",
+    "row": 4406,
+    "field": "description",
+    "en": "Leave Lorem to his fate and take Fenia to safety.",
+    "ja": "ローレムを運命に委ね、フェニアを安全な場所へ連れて行く。",
+    "ko": "로렘을 운명에 맡기고 페니아를 안전한 곳으로 데려간다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "epiC9",
+    "row": 4407,
+    "field": "name",
+    "en": "Epilogue 1/4",
+    "ja": "後日談",
+    "ko": "후일담 1/4"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "epiC9",
+    "row": 4407,
+    "field": "description",
+    "en": "The word of the destruction of the Ancient Ruins quickly spread throughout the land.",
+    "ja": "古代遺跡が崩壊したという知らせは、瞬く間に各地へ広まった。",
+    "ko": "고대 유적이 파괴되었다는 소문은 순식간에 온 땅으로 퍼졌다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "epiC9",
+    "row": 4408,
+    "field": "name",
+    "en": "Epilogue 2/4",
+    "ja": "後日談",
+    "ko": "후일담 2/4"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "epiC9",
+    "row": 4408,
+    "field": "description",
+    "en": "Without a clear explanation of what truly happened, the Demon King was blamed for creating the second great chasm. This intensified the animosity between the humans and the demons.",
+    "ja": "本当は何が起きたのか、はっきり説明できる者はいなかった。第二の大渓谷を生み出したのは魔王だとされ、人間と魔族の憎しみはいっそう深まった。",
+    "ko": "실제로 무슨 일이 일어났는지 명확히 설명할 수 없었기에, 두 번째 대협곡을 만든 죄는 마왕에게 돌아갔다. 인간과 마족의 적대감은 한층 깊어졌다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "epiC9",
+    "row": 4409,
+    "field": "name",
+    "en": "Epilogue 3/4",
+    "ja": "後日談",
+    "ko": "후일담 3/4"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "epiC9",
+    "row": 4409,
+    "field": "description",
+    "en": "The Ice Wizard and her friends tried to establish some peace between the warring kingdoms, but their warnings were ignored.",
+    "ja": "氷の魔術師とその仲間たちは、争い合う国々の間に和平を築こうとした。だが、その警告に耳を貸す者はいなかった。",
+    "ko": "얼음 마법사와 그 동료들은 싸우는 왕국들 사이에 평화를 이루려 했지만, 그들의 경고는 무시당했다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "epiC9",
+    "row": 4410,
+    "field": "name",
+    "en": "Epilogue 4/4",
+    "ja": "後日談",
+    "ko": "후일담 4/4"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "epiC9",
+    "row": 4410,
+    "field": "description",
+    "en": "It was as if the people were in a frenzy, looking for destruction, the next era was one of strife and blood. The future generations still can't understand what spell befell humanity at that time.",
+    "ja": "人々はまるで、破滅を求めて狂奔しているかのようだった。続く時代は、闘争と流血の時代となった。後の世の人々は今もなお、あの時人類にどんな呪いが降りかかったのか理解できずにいる。",
+    "ko": "사람들은 마치 파멸을 찾아 미쳐 날뛰는 듯했다. 뒤이어 찾아온 것은 투쟁과 피로 물든 시대였다. 후세 사람들은 아직도 그때 인류에게 어떤 저주가 내렸는지 이해하지 못한다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "youC9C",
+    "row": 4411,
+    "field": "name",
+    "en": "Tell him Yeona's name",
+    "ja": "イオナの名を告げる",
+    "ko": "여나의 이름 알려 주기"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "youC9C",
+    "row": 4411,
+    "field": "description",
+    "en": "Her name is Yeona.",
+    "ja": "その人の名前は、イオナです。",
+    "ko": "그분의 이름은 여나예요."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9D",
+    "row": 4412,
+    "field": "name",
+    "en": "Lorem is perfectly still",
+    "ja": "ローレムは凍りついたように動かない",
+    "ko": "얼어붙은 듯 멈춘 로렘"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9D",
+    "row": 4412,
+    "field": "description",
+    "en": "It's the first time you've seen Lorem truly shocked.",
+    "ja": "ローレムが心の底から驚く姿を見るのは、これが初めてだ。",
+    "ko": "로렘이 진심으로 놀라는 모습을 보는 것은 처음이다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9D",
+    "row": 4413,
+    "field": "name",
+    "en": "Lorem",
+    "ja": "ローレム",
+    "ko": "로렘"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9D",
+    "row": 4413,
+    "field": "description",
+    "en": "Thank you... I ... This... Just... thank you.",
+    "ja": "ありがとう...私は...まさか...いえ...ただ...ありがとう...",
+    "ko": "고맙습니다... 저는... 이건... 그저... 고맙습니다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "youC9D",
+    "row": 4414,
+    "field": "name",
+    "en": "Ask Lorem a question",
+    "ja": "ローレムに問いかける",
+    "ko": "로렘에게 질문하기"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "youC9D",
+    "row": 4414,
+    "field": "description",
+    "en": "Lorem, what would you do if... If you could go back and start over.",
+    "ja": "ローレムさん、もし...もし最初からやり直せるとしたら、どうしますか？",
+    "ko": "로렘 씨, 만약... 처음으로 돌아가 다시 시작할 수 있다면 어떻게 하시겠어요?"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9E",
+    "row": 4415,
+    "field": "name",
+    "en": "Lorem 1/8",
+    "ja": "ローレム 1/8",
+    "ko": "로렘 1/8"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9E",
+    "row": 4415,
+    "field": "description",
+    "en": "If I had the power to start over?",
+    "ja": "やり直す力があったら、ですか？",
+    "ko": "다시 시작할 힘이 있다면, 말입니까?"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9E",
+    "row": 4416,
+    "field": "name",
+    "en": "Lorem 2/8",
+    "ja": "ローレム 2/8",
+    "ko": "로렘 2/8"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9E",
+    "row": 4416,
+    "field": "description",
+    "en": "I would try to look for the power of the Elemental Master, the true power, not the dregs that the gods let us have.",
+    "ja": "エレメンタルマスターの力を探すでしょうね。神々が私たちに残した搾りかすではなく、本当の力を。",
+    "ko": "정령술의 대가의 힘을 찾겠지요. 신들이 허락한 찌꺼기가 아니라, 진정한 힘을요."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9E",
+    "row": 4417,
+    "field": "name",
+    "en": "Lorem 3/8",
+    "ja": "ローレム 3/8",
+    "ko": "로렘 3/8"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9E",
+    "row": 4417,
+    "field": "description",
+    "en": "The Sacred Ritual is something that gives us power, getting Experience as we fight and train. But this power is still within the purview of the gods, it's fake. Only our power, the power of humanity, will be able to break the chains of strife.",
+    "ja": "聖なる儀式は、戦い、鍛えて得た経験値を、私たちの力に変えてくれます。ですがその力も、所詮は神々の掌の上にある紛い物です。闘争の鎖を断ち切れるのは、私たち自身の力...人類の力だけです。",
+    "ko": "신성한 의식은 싸우고 수련하며 얻은 경험치를 힘으로 바꿔 줍니다. 하지만 그 힘도 신들의 손바닥 안에 있는 가짜예요. 투쟁의 사슬을 끊을 수 있는 것은 우리 자신의 힘, 인류의 힘뿐입니다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9E",
+    "row": 4418,
+    "field": "name",
+    "en": "Lorem 4/8",
+    "ja": "ローレム 4/8",
+    "ko": "로렘 4/8"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9E",
+    "row": 4418,
+    "field": "description",
+    "en": "Even the Dark Ritual only lets us break the rules and the system, not escape it. Our communion with the spirits is our true source of power, and that is what the gods took from us.",
+    "ja": "闇の儀式でさえ、理や仕組みを破らせてくれるだけで、そこから抜け出させてはくれない。精霊との交わりこそが、私たちの本当の力の源...そして、神々が奪っていったものです。",
+    "ko": "어둠의 의식조차 이치와 체계를 깨뜨리게 할 뿐, 거기서 벗어나게 하지는 못합니다. 정령과의 교감이야말로 진정한 힘의 원천이지요. 바로 그것을 신들이 빼앗아 간 겁니다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9E",
+    "row": 4419,
+    "field": "name",
+    "en": "Lorem 5/8",
+    "ja": "ローレム 5/8",
+    "ko": "로렘 5/8"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9E",
+    "row": 4419,
+    "field": "description",
+    "en": "Finding someone that could replicate what Mother did will be hard, they need to truly wish for the well-being of the world, not just humanity.",
+    "ja": "母と同じことができる者を見つけるのは、難しいでしょう。人類だけでなく、世界そのものの安寧を心から願える者でなければならない。",
+    "ko": "어머니가 하신 일을 재현할 사람을 찾기는 어려울 겁니다. 인류뿐 아니라 세상 전체의 안녕을 진심으로 바라야 하니까요."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9E",
+    "row": 4420,
+    "field": "name",
+    "en": "Lorem 6/8",
+    "ja": "ローレム 6/8",
+    "ko": "로렘 6/8"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9E",
+    "row": 4420,
+    "field": "description",
+    "en": "You'd also need to sever the current line of the Elemental Master AND hide all of it from the gods' eyes...",
+    "ja": "それに、今のエレメンタルマスターの系譜を断ち切ったうえで、その全てを神々の目から隠し通さなければならない...",
+    "ko": "게다가 지금 정령술의 대가의 계보를 끊고, 그 모든 일을 신들의 눈에서 숨겨야 하지요..."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9E",
+    "row": 4421,
+    "field": "name",
+    "en": "Lorem 7/8",
+    "ja": "ローレム 7/8",
+    "ko": "로렘 7/8"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9E",
+    "row": 4421,
+    "field": "description",
+    "en": "Boy, what is done is done, looking back and trying to change the past will only make us unable to move forward to the future.",
+    "ja": "少年、済んだことは済んだことです。過去を振り返って変えようとしても、未来へ進めなくなるだけですよ。",
+    "ko": "소년, 지난 일은 지난 일입니다. 뒤돌아보며 과거를 바꾸려 하면 미래로 나아갈 수 없을 뿐이에요."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9E",
+    "row": 4422,
+    "field": "name",
+    "en": "Lorem 8/8",
+    "ja": "ローレム 8/8",
+    "ko": "로렘 8/8"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "LoremC9E",
+    "row": 4422,
+    "field": "description",
+    "en": "Take Fenia to safety, what is coming is going to look for me first. You'll be able to flee.",
+    "ja": "フェニアを安全な場所へ。これから来るものは、まず私を探しに来るはずです。あなたなら逃げられる。",
+    "ko": "페니아를 안전한 곳으로 데려가세요. 다가오는 것은 우선 저를 찾을 겁니다. 당신은 달아날 수 있을 거예요."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "youC9E",
+    "row": 4423,
+    "field": "name",
+    "en": "Just bask in the silence",
+    "ja": "ただ沈黙に身を委ねる",
+    "ko": "그저 침묵에 잠기기"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "youC9E",
+    "row": 4423,
+    "field": "description",
+    "en": "Just wait in silence, as the world crumbles in on itself and the end comes.",
+    "ja": "世界が内側から崩れ落ち、終わりが訪れるのを、ただ黙って待つ。",
+    "ko": "세상이 안에서부터 무너지고 종말이 찾아오는 것을, 그저 침묵 속에서 기다린다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "studyDR",
+    "row": 4424,
+    "field": "name",
+    "en": "Study Ritual Circles",
+    "ja": "儀式の魔法陣を調べる",
+    "ko": "의식의 마법진 조사하기"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "studyDR",
+    "row": 4424,
+    "field": "description",
+    "en": "Study the nature of the dark magic circles.",
+    "ja": "闇の魔法陣の性質を調べる。",
+    "ko": "어둠의 마법진이 지닌 성질을 조사한다."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkFeniaC9Ruins",
+    "row": 4425,
+    "field": "name",
+    "en": "Talk with Fenia 1/10",
+    "ja": "フェニアと話す 1/10",
+    "ko": "페니아와 대화하기 1/10"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkFeniaC9Ruins",
+    "row": 4425,
+    "field": "description",
+    "en": "Look, there's so much here! Old records, maybe? We're the first ones here, right? Isn't this the discovery of the century?",
+    "ja": "見て、こんなにたくさん！ 昔の記録かしら。私たちが最初よね？ これって世紀の大発見じゃない？",
+    "ko": "이것 봐, 이렇게나 많아! 옛날 기록일까? 여기에 온 건 우리가 처음이지? 세기의 발견 아니야?"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkFeniaC9Ruins",
+    "row": 4426,
+    "field": "name",
+    "en": "Talk with Fenia 2/10",
+    "ja": "フェニアと話す 2/10",
+    "ko": "페니아와 대화하기 2/10"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkFeniaC9Ruins",
+    "row": 4426,
+    "field": "description",
+    "en": "It feels like I've become a real adventurer. How exciting! I look pretty cute dressed like one, don't I? Hehe.",
+    "ja": "なんだか冒険者になったみたいでワクワクするわね。こういう格好の私も悪くないでしょ？ ふふ",
+    "ko": "진짜 모험가가 된 것 같아서 두근거려! 이런 옷차림도 꽤 귀엽지 않아? 후후."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkFeniaC9Ruins",
+    "row": 4427,
+    "field": "name",
+    "en": "Talk with Fenia 3/10",
+    "ja": "フェニアと話す 3/10",
+    "ko": "페니아와 대화하기 3/10"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkFeniaC9Ruins",
+    "row": 4427,
+    "field": "description",
+    "en": "You seem like a seasoned adventurer, though... We should be about the same age, shouldn't we?",
+    "ja": "あなたはなんだか熟練の冒険者みたいね... 私とあんまり年は変わらないはずよね？",
+    "ko": "그런데 너는 숙련된 모험가 같네... 우리 나이는 비슷할 텐데, 그렇지?"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkFeniaC9Ruins",
+    "row": 4428,
+    "field": "name",
+    "en": "Talk with Fenia 4/10",
+    "ja": "フェニアと話す 4/10",
+    "ko": "페니아와 대화하기 4/10"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkFeniaC9Ruins",
+    "row": 4428,
+    "field": "description",
+    "en": "You helped me so much back in Academic City. Saving the Sister, showing up at that place... And I was really happy you helped out at the soup kitchen with me.",
+    "ja": "学園都市では色々と助かっちゃった。シスターを助けてくれたことも、あの場所に来てくれたことも。一緒に炊き出しをしてくれたのも嬉しかったな。",
+    "ko": "학원도시에서는 정말 많이 도와줬지. 수녀님을 구해 준 것도, 그곳에 와 준 것도... 함께 무료 급식을 도와준 것도 정말 기뻤어."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkFeniaC9Ruins",
+    "row": 4429,
+    "field": "name",
+    "en": "Talk with Fenia 5/10",
+    "ja": "フェニアと話す 5/10",
+    "ko": "페니아와 대화하기 5/10"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkFeniaC9Ruins",
+    "row": 4429,
+    "field": "description",
+    "en": "Let me thank you properly. Thank you, truly.",
+    "ja": "改めてお礼を言わせてほしい。本当にありがとう。",
+    "ko": "다시 한번 제대로 고마움을 전하고 싶어. 정말 고마워."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkFeniaC9Ruins",
+    "row": 4430,
+    "field": "name",
+    "en": "Talk with Fenia 6/10",
+    "ja": "フェニアと話す 6/10",
+    "ko": "페니아와 대화하기 6/10"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkFeniaC9Ruins",
+    "row": 4430,
+    "field": "description",
+    "en": "Come to think of it, it's been one trouble after another since I met you. It feels like it all went by in a flash... and yet, like it's been a very long time.",
+    "ja": "思えば、あなたに出会ってからはトラブル続きね。あっという間だった気もするし、ずっと長かったような気もするわ。",
+    "ko": "생각해 보니 너를 만나고 나서는 사건이 끊이지 않네. 눈 깜짝할 사이였던 것 같기도 하고... 아주 오랜 시간이 흐른 것 같기도 해."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkFeniaC9Ruins",
+    "row": 4431,
+    "field": "name",
+    "en": "Talk with Fenia 7/10",
+    "ja": "フェニアと話す 7/10",
+    "ko": "페니아와 대화하기 7/10"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkFeniaC9Ruins",
+    "row": 4431,
+    "field": "description",
+    "en": "Leading a pack of monsters, so used to adventuring, and oddly good at cooking. You really are a mystery.",
+    "ja": "たくさんの魔物を引き連れて、冒険に慣れていて、妙に料理が上手で。不思議な人よね。",
+    "ko": "많은 마물을 이끌고, 모험에도 익숙하고, 이상하게 요리도 잘하고. 넌 정말 신기한 사람이야."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkFeniaC9Ruins",
+    "row": 4432,
+    "field": "name",
+    "en": "Talk with Fenia 8/10",
+    "ja": "フェニアと話す 8/10",
+    "ko": "페니아와 대화하기 8/10"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkFeniaC9Ruins",
+    "row": 4432,
+    "field": "description",
+    "en": "Killing the Demon King. That's all I've ever worked toward... but being with you makes me feel there might be another answer. Another way to live.",
+    "ja": "魔王を殺す。そのためだけに努力を続けてきたけれど... あなたと一緒にいると、別の答えとか、別の生き方とか、あるんじゃないかって気がしてくる。",
+    "ko": "마왕을 죽이는 것. 오직 그것만을 위해 노력해 왔는데... 너와 있으면 다른 답이나 다른 삶의 방식이 있을지도 모른다는 생각이 들어."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkFeniaC9Ruins",
+    "row": 4433,
+    "field": "name",
+    "en": "Talk with Fenia 9/10",
+    "ja": "フェニアと話す 9/10",
+    "ko": "페니아와 대화하기 9/10"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkFeniaC9Ruins",
+    "row": 4433,
+    "field": "description",
+    "en": "If I stay with you, maybe I'll find out what that is.",
+    "ja": "あなたのそばにいれば、それが何なのか分かるかもしれないわね。",
+    "ko": "네 곁에 있으면 그게 뭔지 알 수 있을지도 모르겠네."
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkFeniaC9Ruins",
+    "row": 4434,
+    "field": "name",
+    "en": "Talk with Fenia 10/10",
+    "ja": "フェニアと話す 10/10",
+    "ko": "페니아와 대화하기 10/10"
+  },
+  {
+    "asset": "[Translation]Upgrade_Action_Name",
+    "id": "talkFeniaC9Ruins",
+    "row": 4434,
+    "field": "description",
+    "en": "And if nothing else, there's always your delicious tea♪ I'm counting on you from here on, okay?",
+    "ja": "美味しいお茶も飲めることだし♪ これからもよろしくね？",
+    "ko": "적어도 네가 타 주는 맛있는 차는 마실 수 있으니까♪ 앞으로도 잘 부탁해, 알겠지?"
+  },
+  {
+    "asset": "[Translation]History_Name",
+    "id": "geniusWitch",
+    "row": 9,
+    "field": "name",
+    "en": "Genius Witch",
+    "ja": "天才魔法使い",
+    "ko": "천재 마녀"
+  },
+  {
+    "asset": "[Translation]History_Name",
+    "id": "spearman",
+    "row": 10,
+    "field": "name",
+    "en": "Spearman",
+    "ja": "槍使い",
+    "ko": "창술사"
+  },
+  {
+    "asset": "[Translation]History_Name",
+    "id": "magicalKnowledge",
+    "row": 13,
+    "field": "name",
+    "en": "Magical Knowledge",
+    "ja": "魔法の知識",
+    "ko": "마법 지식"
+  },
+  {
+    "asset": "[Translation]History_Name",
+    "id": "ancientKnowledge",
+    "row": 14,
+    "field": "name",
+    "en": "Ancient Knowledge",
+    "ja": "古代の知識",
+    "ko": "고대 지식"
+  },
+  {
+    "asset": "[Translation]History_Name",
+    "id": "holyKnowledge",
+    "row": 15,
+    "field": "name",
+    "en": "Holy Knowledge",
+    "ja": "聖なる知識",
+    "ko": "성스러운 지식"
+  },
+  {
+    "asset": "[Translation]History_Name",
+    "id": "church",
+    "row": 16,
+    "field": "name",
+    "en": "Churches",
+    "ja": "教会",
+    "ko": "교회"
+  },
+  {
+    "asset": "[Translation]History_Name",
+    "id": "spirits",
+    "row": 17,
+    "field": "name",
+    "en": "Spirits",
+    "ja": "精霊",
+    "ko": "정령"
+  },
+  {
+    "asset": "[Translation]History_Name",
+    "id": "guardianBeast",
+    "row": 18,
+    "field": "name",
+    "en": "Guardian Beast",
+    "ja": "守護獣",
+    "ko": "수호수"
+  },
+  {
+    "asset": "[Translation]History_Name",
+    "id": "sacredGuardian",
+    "row": 19,
+    "field": "name",
+    "en": "Guardian of the Sacred Bird",
+    "ja": "聖鳥の守護者",
+    "ko": "성조의 수호자"
+  },
+  {
+    "asset": "[Translation]History_Name",
+    "id": "talkAdventurer",
+    "row": 20,
+    "field": "name",
+    "en": "Talkative Adventurer",
+    "ja": "おしゃべりな冒険者",
+    "ko": "수다스러운 모험가"
+  },
+  {
+    "asset": "[Translation]History_Name",
+    "id": "montainOwner",
+    "row": 21,
+    "field": "name",
+    "en": "Owner of the Mountain",
+    "ja": "山の主",
+    "ko": "산의 주인"
+  },
+  {
+    "asset": "[Translation]History_Name",
+    "id": "swordKing",
+    "row": 22,
+    "field": "name",
+    "en": "Sword King",
+    "ja": "剣王",
+    "ko": "검왕"
+  },
+  {
+    "asset": "[Translation]History_Name",
+    "id": "willingRevenge",
+    "row": 23,
+    "field": "name",
+    "en": "Willing Revenge",
+    "ja": "復讐の意思",
+    "ko": "복수의 의지"
+  },
+  {
+    "asset": "[Translation]History_Name",
+    "id": "momentOfPeace",
+    "row": 24,
+    "field": "name",
+    "en": "Moment of Peace",
+    "ja": "ひとときのやすらぎ",
+    "ko": "평화의 순간"
+  },
+  {
+    "asset": "[Translation]History_Name",
+    "id": "heroOfTheHolySword",
+    "row": 25,
+    "field": "name",
+    "en": "The Hero of The Holy Sword",
+    "ja": "聖剣の勇者",
+    "ko": "성검의 용사"
+  },
+  {
+    "asset": "[Translation]History_Name",
+    "id": "theEndOfRevenge",
+    "row": 26,
+    "field": "name",
+    "en": "The End of Revenge",
+    "ja": "復讐の果て",
+    "ko": "복수의 끝"
+  },
+  {
+    "asset": "[Translation]History_Name",
+    "id": "eachFeeling",
+    "row": 27,
+    "field": "name",
+    "en": "Each Feeling",
+    "ja": "それぞれの想い",
+    "ko": "저마다의 마음"
+  },
+  {
+    "asset": "[Translation]History_Name",
+    "id": "thristForVictory",
+    "row": 28,
+    "field": "name",
+    "en": "Thirst For Victory",
+    "ja": "勝利への渇望",
+    "ko": "승리를 향한 갈망"
+  },
+  {
+    "asset": "[Translation]History_Name",
+    "id": "theComingofTheGoddess",
+    "row": 29,
+    "field": "name",
+    "en": "The Coming of The Goddess",
+    "ja": "女神降臨",
+    "ko": "여신의 강림"
+  },
+  {
+    "asset": "[Translation]History_Name",
+    "id": "theAdventOfStrife",
+    "row": 30,
+    "field": "name",
+    "en": "The Advent of Strife",
+    "ja": "闘争到来",
+    "ko": "투쟁의 도래"
+  },
+  {
+    "asset": "[Translation]History_Name",
+    "id": "theEndOfRuin",
+    "row": 31,
+    "field": "name",
+    "en": "The End of Ruin",
+    "ja": "破滅の果て",
+    "ko": "파멸의 끝"
+  },
+  {
+    "asset": "[Translation]Option_OptionName",
+    "id": "includePastRunsInHistory",
+    "row": 46,
+    "field": "name",
+    "en": "Include past runs",
+    "ja": "転生前も含める",
+    "ko": "이전 회차 포함"
+  },
+  {
+    "asset": "[Translation]Option_OptionName",
+    "id": "includePastRunsInHistory",
+    "row": 46,
+    "field": "description",
+    "en": "[ Include past runs ]\nShow actions you cleared before reincarnating in History as well.\nDefault is off.",
+    "ja": "[ 転生前も含める ]\n転生する前にクリアしたアクションもヒストリーに表示します。\nデフォルトはオフです。",
+    "ko": "[ 이전 회차 포함 ]\n환생 전에 완료한 행동도 기록에 표시합니다.\n기본값은 꺼짐입니다."
+  },
+  {
+    "asset": "[Translation]History_Category",
+    "id": "chronicles",
+    "row": 2,
+    "field": "name",
+    "en": "Chronicles",
+    "ja": "クロニクル",
+    "ko": "연대기"
+  },
+  {
+    "asset": "[Translation]History_Category",
+    "id": "adventures",
+    "row": 3,
+    "field": "name",
+    "en": "Adventures",
+    "ja": "冒険",
+    "ko": "모험"
+  },
+  {
+    "asset": "[Translation]History_Category",
+    "id": "information",
+    "row": 4,
+    "field": "name",
+    "en": "Information",
+    "ja": "知識",
+    "ko": "정보"
+  },
+  {
+    "asset": "[Translation]History_Category",
+    "id": "connections",
+    "row": 5,
+    "field": "name",
+    "en": "Connections",
+    "ja": "出会い",
+    "ko": "인연"
+  },
+  {
+    "asset": "[Translation]Announcement_All",
+    "id": "C1EventA3_You_AnnounceI",
+    "row": 19,
+    "field": "name",
+    "en": "<b><i>I'm... alive..? I thought that was the end, but I could faintly hear that voice speak in my head again... It saved me.</i></b>",
+    "ja": "<b><i>生きてる…のか？もう終わりだと思ったが、あの声がまた頭の奥でかすかに響いた…。あれに救われたんだ。</i></b>",
+    "ko": "<b><i>살아... 있는 건가..? 끝이라고 생각했는데, 그 목소리가 다시 머릿속에서 희미하게 들렸다... 그 목소리가 나를 구했다.</i></b>"
+  },
+  {
+    "asset": "[Translation]Announcement_All",
+    "id": "C1EventA4_You_AnnounceI",
+    "row": 20,
+    "field": "name",
+    "en": "<b><i>And that strange fragment... possesses a power reminiscent of the ruins I’ve found scattered across my journey.</i></b>",
+    "ja": "<b><i>あの奇妙な欠片…。旅の先々で見かけた遺跡と、どこか似た力を感じる。</i></b>",
+    "ko": "<b><i>그리고 그 기묘한 조각... 여정 곳곳에서 발견한 유적들과 비슷한 힘이 느껴진다.</i></b>"
+  },
+  {
+    "asset": "[Translation]Announcement_All",
+    "id": "C1EventA5_You_AnnounceI",
+    "row": 21,
+    "field": "name",
+    "en": "<b><i>Investigating those ruins by myself could prove difficult. Come to think of it, Fenia was quite skilled at uncovering the lakeside ruins, maybe those liberators can guide us?</i></b>",
+    "ja": "<b><i>あの遺跡を一人で調べるのは難しいかもしれない。そういえば、フェニアは湖畔の廃墟の謎を解くのが得意だった。解放者たちなら、何か知っているだろうか？</i></b>",
+    "ko": "<b><i>그 유적을 혼자 조사하기는 어려울지도 모른다. 생각해 보니 페니아는 호숫가 유적의 수수께끼를 잘 풀었지. 해방자들이라면 길을 알려 줄 수 있지 않을까?</i></b>"
+  },
+  {
+    "asset": "[Translation]Routine_Name",
+    "id": "greed_guardian6",
+    "row": 177,
+    "field": "name",
+    "en": "Observer’s Perception",
+    "ja": "観測者の知覚",
+    "ko": "관측자의 지각"
+  },
+  {
+    "asset": "[Translation]Routine_Name",
+    "id": "greed_guardian6",
+    "row": 177,
+    "field": "description",
+    "en": "The more you see, the more there is to ignite your anger.",
+    "ja": "見れば見るほど、怒りを燃え上がらせるものが増えていく。",
+    "ko": "더 많이 볼수록 분노를 지필 것도 많아진다."
+  },
+  {
+    "asset": "[Translation]Chronicle_Name",
+    "id": "chronicleI",
+    "row": 10,
+    "field": "name",
+    "en": "The End of Ruin",
+    "ja": "破滅の果て",
+    "ko": "파멸의 끝"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemyName",
+    "id": "guardian6",
+    "row": 233,
+    "field": "name",
+    "en": "The Observer",
+    "ja": "観測者",
+    "ko": "관측자"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemyName",
+    "id": "guardian6",
+    "row": 233,
+    "field": "description",
+    "en": "Line 000:GoTo Line 007\nLine 007:Form battle pattern\nLine 008:Commence Battle Routine.",
+    "ja": "コード007のデータを参照し戦闘パターンを形成。",
+    "ko": "라인 000: 라인 007로 이동\n라인 007: 전투 패턴 형성\n라인 008: 전투 일과 개시."
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemyName",
+    "id": "hermitA",
+    "row": 234,
+    "field": "name",
+    "en": "Hermit",
+    "ja": "潜伏者",
+    "ko": "은둔자"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemyName",
+    "id": "hermitAB",
+    "row": 235,
+    "field": "name",
+    "en": "Hermit?",
+    "ja": "潜伏者？",
+    "ko": "은둔자?"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemyName",
+    "id": "hermitB",
+    "row": 236,
+    "field": "name",
+    "en": "Hermit",
+    "ja": "潜伏者",
+    "ko": "은둔자"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemyName",
+    "id": "hermitBB",
+    "row": 237,
+    "field": "name",
+    "en": "Hermit..?",
+    "ja": "潜伏者...？",
+    "ko": "은둔자..?"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemyName",
+    "id": "hermitC",
+    "row": 238,
+    "field": "name",
+    "en": "The Eighth Piece",
+    "ja": "八番目の駒",
+    "ko": "여덟 번째 기물"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemyName",
+    "id": "hermitCB",
+    "row": 239,
+    "field": "name",
+    "en": "Rook",
+    "ja": "ルーク",
+    "ko": "룩"
+  },
+  {
+    "asset": "[Translation]Dungeon_EnemyName",
+    "id": "ouroboros",
+    "row": 240,
+    "field": "name",
+    "en": "Serpent of Strife",
+    "ja": "闘争の蛇",
+    "ko": "투쟁의 뱀"
+  },
+  {
+    "asset": "[Translation]Dungeon_DungeonName",
+    "id": "mhf7",
+    "row": 137,
+    "field": "name",
+    "en": "Mimic Harvest Festival",
+    "ja": "ミミック収穫祭",
+    "ko": "미믹 수확제"
+  },
+  {
+    "asset": "[Translation]Dungeon_DungeonName",
+    "id": "mhf7",
+    "row": 137,
+    "field": "description",
+    "en": "[ v2.8.0 Release Commemoration ]\nYou can enter this once a day during the event. (UTC 2026 December 9th ~ December 15th)",
+    "ja": "[ v2.8.0 リリース記念 ]\n期間中、1日に1回入場することができます。(UTC 2026年12月9日~12月15日)",
+    "ko": "[ v2.8.0 출시 기념 ]\n이벤트 기간 동안 하루에 한 번 입장할 수 있습니다. (UTC 2026년 12월 9일 ~ 12월 15일)"
+  },
+  {
+    "asset": "[Translation]Dungeon_DungeonName",
+    "id": "Hermit_Chronicle9",
+    "row": 150,
+    "field": "name",
+    "en": "Hermit",
+    "ja": "潜伏者",
+    "ko": "은둔자"
+  },
+  {
+    "asset": "[Translation]Dungeon_DungeonName",
+    "id": "WorldSerpent_Chronicle9",
+    "row": 151,
+    "field": "name",
+    "en": "Serpent of Strife",
+    "ja": "闘争の蛇",
+    "ko": "투쟁의 뱀"
+  },
+  {
+    "asset": "[Translation]Dungeon_DungeonName",
+    "id": "guardianDungeon6",
+    "row": 152,
+    "field": "name",
+    "en": "The Observer",
+    "ja": "観測者",
+    "ko": "관측자"
+  },
+  {
+    "asset": "[Translation]Dungeon_DungeonName",
+    "id": "guardianDungeon6",
+    "row": 152,
+    "field": "description",
+    "en": "Past the airtight hatch is a cramped room lined with windows showing scenes from every corner of the outside world. In a lone crooked mirror, your reflection’s smile distorts into one no human should ever wear.",
+    "ja": "気密扉の先には、狭い部屋が広がっている。壁一面に並んだ窓には、外の世界のあらゆる場所の光景が映し出されている。ぽつんと掛けられた歪んだ鏡の中で、自分の姿が、人のものではありえない笑みを浮かべている。",
+    "ko": "밀폐된 출입구 너머에는 비좁은 방이 있다. 벽을 따라 늘어선 창에는 바깥세상 곳곳의 풍경이 비친다. 홀로 비뚤게 걸린 거울 속에서, 당신의 미소가 인간이라면 결코 지어서는 안 될 표정으로 일그러진다."
+  },
+  {
+    "asset": "backers",
+    "id": "bright",
+    "row": 64,
+    "field": "UpgradeName",
+    "en": "Crystal, the legendary baker",
+    "ja": "伝説の焼き菓子職人クリスタル",
+    "ko": "전설의 제빵사 Crystal"
+  },
+  {
+    "asset": "backers",
+    "id": "bright",
+    "row": 64,
+    "field": "UpgradeDescription",
+    "en": "The tombstone is in the shape of a pink cupcake with rainbow sprinkles. Inscription reads: \"Sweet treats will cure you from a bitter life, so take a bite!\"\nLegend said you can bite into the tombstone and taste the best cupcake in the world. It grows back.",
+    "ja": "虹色のスプリンクルをちりばめた、ピンクのカップケーキの形をした墓石。碑文にはこう刻まれている。\n「甘いお菓子は苦い人生を癒してくれる。さあ、ひと口どうぞ！」\n言い伝えによれば、この墓石にかじりつくと世界一おいしいカップケーキを味わえるという。かじった部分は、また元どおりに生えてくる。\n\n(Crystal, the legendary baker\nThe tombstone is in the shape of a pink cupcake with rainbow sprinkles. Inscription reads: \"Sweet treats will cure you from a bitter life, so take a bite!\"\nLegend said you can bite into the tombstone and taste the best cupcake in the world. It grows back.)",
+    "ko": "무지갯빛 장식을 뿌린 분홍색 컵케이크 모양의 묘비다. 비문에는 이렇게 적혀 있다. \"달콤한 간식이 쓰디쓴 삶을 치유해 줄 거예요. 한입 드세요!\"\n전설에 따르면 이 묘비를 한입 베어 물면 세상에서 가장 맛있는 컵케이크의 맛을 느낄 수 있다고 한다. 베어 문 자리는 다시 자라난다."
+  },
+  {
+    "asset": "backers",
+    "id": "bright",
+    "row": 64,
+    "field": "SecondaryEquipmentName",
+    "en": "Crystal's Magic Oven",
+    "ja": "クリスタルの魔法のオーブン",
+    "ko": "Crystal의 마법 오븐"
+  },
+  {
+    "asset": "backers",
+    "id": "wizzrobezc",
+    "row": 65,
+    "field": "UpgradeName",
+    "en": "Wizzy, The Mischievous Tamer",
+    "ja": "いたずら好きのテイマー、ウィジー",
+    "ko": "장난꾸러기 조련사 Wizzy"
+  },
+  {
+    "asset": "backers",
+    "id": "wizzrobezc",
+    "row": 65,
+    "field": "UpgradeDescription",
+    "en": "While lost in thought, he would somehow run into the weirdest people. Some tell tales of fairies meeting up at the grave during quiet hours.",
+    "ja": "考えごとにふけっていると、彼はどういうわけか、とびきり風変わりな人々に出くわすのだった。静かな時間になると妖精たちがこの墓に集まってくる、と語る者もいる。\n\n(Wizzy, The Mischievous Tamer\nWhile lost in thought, he would somehow run into the weirdest people. Some tell tales of fairies meeting up at the grave during quiet hours.)",
+    "ko": "그는 생각에 잠겨 있다 보면 어쩐지 가장 기묘한 사람들과 마주치곤 했다. 한적한 시간에 요정들이 이 무덤에 모인다는 이야기도 전해진다."
+  },
+  {
+    "asset": "backers",
+    "id": "wizzrobezc",
+    "row": 65,
+    "field": "SecondaryEquipmentName",
+    "en": "Wizzrobe's Mirror Shield",
+    "ja": "ウィズローブの鏡の盾",
+    "ko": "Wizzrobe의 거울 방패"
+  },
+  {
+    "asset": "backers",
+    "id": "irisofgalaxies",
+    "row": 67,
+    "field": "UpgradeName",
+    "en": "Suspicious Chest",
+    "ja": "怪しい宝箱",
+    "ko": "수상한 상자"
+  },
+  {
+    "asset": "backers",
+    "id": "irisofgalaxies",
+    "row": 67,
+    "field": "UpgradeDescription",
+    "en": "A slightly scuffed chest with a small, poorly engraved stone in front of it. The original text is haphazardly chipped off.\n\"A SAFE AND NORMAL CHEST FULL OF TREASURE. NOT A MIMIC.\"\n... If you concentrate, you hear faint, creaking breathing.",
+    "ja": "少し傷のついた宝箱。その前には、小さな、彫りの粗い石が置かれている。元の文字は乱雑に削り取られている。\n「宝がぎっしり詰まった、安全でふつうの宝箱。ミミックではない。」\n……耳を澄ますと、かすかに、きしむような息づかいが聞こえる。\n\n(Suspicious Chest\nA slightly scuffed chest with a small, poorly engraved stone in front of it. The original text is haphazardly chipped off.\n\"A SAFE AND NORMAL CHEST FULL OF TREASURE. NOT A MIMIC.\"\n... If you concentrate, you hear faint, creaking breathing.)",
+    "ko": "조금 긁힌 상자 앞에 글씨를 서툴게 새긴 작은 돌이 놓여 있다. 원래 적혀 있던 글은 마구 쪼아 지워 놓았다.\n\"보물이 가득한 안전하고 평범한 상자. 미믹 아님.\"\n...귀를 기울이면 희미하게 삐걱거리는 숨소리가 들린다."
+  },
+  {
+    "asset": "backers",
+    "id": "irisofgalaxies",
+    "row": 67,
+    "field": "SecondaryEquipmentName",
+    "en": "Iris's Iridescent Circlet",
+    "ja": "アイリスの虹色のサークレット",
+    "ko": "Iris의 무지갯빛 머리관"
+  },
+  {
+    "asset": "[Translation]Sentence_All",
+    "id": "AddSlothFailureMessageDarkRitual_Sloth",
+    "row": 336,
+    "field": "name",
+    "en": "Couldn't add to Sloth. \"Slothable Dark Ritual\" is required to do this (Shop): {0}",
+    "ja": "怠惰に追加できませんでした。これを怠惰に追加するには\"怠惰な闇の儀式\"が必要です。(ショップ) :{0}",
+    "ko": "나태에 추가할 수 없습니다. 상점에서 '어둠의 의식 나태 등록'을 구매해야 합니다: {0}"
+  },
+  {
+    "asset": "[Translation]Sentence_All",
+    "id": "AddSlothFailureMessageDarkRitualLocked_Sloth",
+    "row": 337,
+    "field": "name",
+    "en": "Couldn't add to Sloth. Dark Ritual can be added to Sloth later in the game: {0}",
+    "ja": "怠惰に追加できませんでした。闇の儀式は、ゲームを進めると怠惰に追加できるようになります。 :{0}",
+    "ko": "나태에 추가할 수 없습니다. 어둠의 의식은 게임을 더 진행하면 나태에 추가할 수 있습니다: {0}"
+  },
+  {
+    "asset": "[Translation]Sentence_All",
+    "id": "AllyObtained_Res",
+    "row": 338,
+    "field": "name",
+    "en": "{0} is with you.",
+    "ja": "{0}が仲間にいる。",
+    "ko": "{0}이(가) 함께합니다."
+  },
+  {
+    "asset": "[Translation]Dungeon_AllyName",
+    "id": "greatSage",
+    "row": 154,
+    "field": "name",
+    "en": "The Great Sage",
+    "ja": "偉大なる賢者",
+    "ko": "위대한 현자"
+  },
+  {
+    "asset": "[Translation]Dungeon_AllyName",
+    "id": "greatSage",
+    "row": 154,
+    "field": "description",
+    "en": "The first thinker to challenge Heaven's Sage, the God of Wisdom, to a debate. Although almost an equal, he lost but managed to subvert everything and steal a peach from the Astral Garden, granting himself immortality.",
+    "ja": "天の賢者たる叡智の神に、初めて論戦を挑んだ思想家。互角に近い勝負の末に敗れたものの、最後には全てをひっくり返し、アストラルの園から桃を盗み出して不老不死を手に入れた。",
+    "ko": "예지의 신인 천상의 현자에게 처음으로 논쟁을 건 사상가. 거의 대등하게 맞섰지만 패했다. 그러나 모든 예상을 뒤엎고 아스트랄 정원에서 복숭아를 훔쳐 불사의 몸이 되었다."
+  },
+  {
+    "asset": "[Translation]Dungeon_AllyName",
+    "id": "greatWarrior",
+    "row": 155,
+    "field": "name",
+    "en": "The Great Warrior",
+    "ja": "偉大なる戦士",
+    "ko": "위대한 전사"
+  },
+  {
+    "asset": "[Translation]Dungeon_AllyName",
+    "id": "greatWarrior",
+    "row": 155,
+    "field": "description",
+    "en": "The first man to raise a weapon to protect himself and his family made the Greatest of Warriors, the God of Strife, interested. He decided to create Valhalla so that all that follow the righteous path could have a place to go.",
+    "ja": "自らと家族を守るため、初めて武器を手に取った男。その姿は、戦士の中の戦士たる闘争の神の興味を引いた。神は、正しき道を歩む全ての者に行き場を与えるため、ヴァルハラを創った。",
+    "ko": "자신과 가족을 지키기 위해 처음으로 무기를 든 인간은 투쟁의 신인 지고의 전사의 관심을 끌었다. 신은 올바른 길을 따르는 모든 이에게 돌아갈 곳이 있도록 발할라를 만들기로 했다."
+  },
+  {
+    "asset": "[Translation]Dungeon_AllyName",
+    "id": "greatKing",
+    "row": 156,
+    "field": "name",
+    "en": "The Great King",
+    "ja": "偉大なる王",
+    "ko": "위대한 왕"
+  },
+  {
+    "asset": "[Translation]Dungeon_AllyName",
+    "id": "greatKing",
+    "row": 156,
+    "field": "description",
+    "en": "When the Trickster, the God of Play, came down to interact with humans, a young man challenged him to a wager. The young man won. He asked for knowledge on how to unite and empower humanity, he became the first king.",
+    "ja": "トリックスターたる遊戯の神が人間と戯れるために降りてきた時、一人の若者が賭けを挑んだ。勝ったのは若者だった。人類をまとめ上げ、力を与える術を望んだ彼は、最初の王となった。",
+    "ko": "유희의 신인 책략가가 인간들과 어울리려 내려왔을 때, 한 청년이 내기를 걸었다. 승리한 청년은 인류를 하나로 모으고 강하게 만들 지식을 청했고, 최초의 왕이 되었다."
+  },
+  {
+    "asset": "[Translation]Dungeon_AllyName",
+    "id": "greatSeer",
+    "row": 157,
+    "field": "name",
+    "en": "The Great Seer",
+    "ja": "偉大なる預言者",
+    "ko": "위대한 예언자"
+  },
+  {
+    "asset": "[Translation]Dungeon_AllyName",
+    "id": "greatSeer",
+    "row": 157,
+    "field": "description",
+    "en": "A strong-willed woman tried to step into the domain of the Mistress of Fate, the Goddess of Destiny, and pierce the veil to seek the future of humanity. The war she saw was enough for her to blind herself, even the first seer couldn't handle the truth.",
+    "ja": "宿命の女主人たる運命の女神の領域に踏み込み、帳の向こうに人類の未来を見ようとした気丈な女。そこで目にした戦争に、彼女は自らの目を潰した。最初の預言者でさえ、その真実には耐えられなかったのだ。",
+    "ko": "강인한 의지를 지닌 한 여인이 운명의 여신인 숙명의 여주인의 영역에 발을 들여, 장막 너머 인류의 미래를 엿보려 했다. 그곳에서 본 전쟁 때문에 그녀는 스스로 눈을 멀게 했다. 최초의 예언자조차 그 진실을 감당하지 못했다."
+  },
+  {
+    "asset": "[Translation]Dungeon_AllyName",
+    "id": "greatLost",
+    "row": 158,
+    "field": "name",
+    "en": "The Great Lost One",
+    "ja": "偉大なる失われし者",
+    "ko": "잊힌 위인"
+  },
+  {
+    "asset": "[Translation]Dungeon_AllyName",
+    "id": "greatLost",
+    "row": 158,
+    "field": "description",
+    "en": "This someone was the first one to do something, they even got the attention of a god. Who they are, what they did, and their patron are now lost to the Abyss, not even the Akashic Records hold their memory.",
+    "ja": "何かを初めて成し遂げ、神の目にさえ留まった者。それが誰で、何を成し、どの神を守護神としていたのか。今や全ては深淵に呑まれ、世界の記憶ですら、その者を覚えてはいない。",
+    "ko": "어떤 일을 처음으로 해내 신의 관심까지 끌었던 누군가. 그가 누구였는지, 무슨 일을 했는지, 어떤 신의 비호를 받았는지는 이제 모두 심연 속에 사라졌다. 아카식 레코드에도 그 기억은 남아 있지 않다."
+  },
+  {
+    "asset": "[Translation]Instant_Action_Name",
+    "id": "kill_all_guardian6",
+    "row": 222,
+    "field": "name",
+    "en": "Kill all Observer",
+    "ja": "キルオール : 観測者",
+    "ko": "관측자 모두 처치하기"
+  },
+  {
+    "asset": "[Translation]Instant_Action_Name",
+    "id": "kill_all_guardian6",
+    "row": 222,
+    "field": "description",
+    "en": "Kill all Observer and get rewards immediately.",
+    "ja": "全ての観測者を倒し報酬をただちに獲得する。",
+    "ko": "모든 관측자를 처치하고 즉시 보상을 받습니다."
+  },
+  {
+    "asset": "[Translation]Ruby_Item_Name",
+    "id": "slothableDarkRitual",
+    "row": 49,
+    "field": "name",
+    "en": "Slothable Dark Ritual",
+    "ja": "怠惰な闇の儀式",
+    "ko": "어둠의 의식 나태 등록"
+  },
+  {
+    "asset": "[Translation]Ruby_Item_Name",
+    "id": "slothableDarkRitual",
+    "row": 49,
+    "field": "description",
+    "en": "Allows you to add Dark Ritual to the Sloth queue. It will be performed automatically whenever it becomes available. It is not performed while the Offline Bonus is being calculated.",
+    "ja": "闇の儀式を怠惰に追加できるようになります。実行可能になるたびに自動で執り行われます。オフラインボーナスの計算中は実行されません。",
+    "ko": "어둠의 의식을 나태 대기열에 추가할 수 있게 됩니다. 실행할 수 있을 때마다 자동으로 수행합니다. 오프라인 보너스를 계산하는 동안에는 수행하지 않습니다."
+  },
+  {
+    "asset": "[Translation]Pride_Name",
+    "id": "habit1I",
+    "row": 10,
+    "field": "name",
+    "en": "Don't need Habits",
+    "ja": "習慣なんていらない",
+    "ko": "습관은 필요 없어"
+  },
+  {
+    "asset": "[Translation]Pride_Name",
+    "id": "habit1I",
+    "row": 10,
+    "field": "description",
+    "en": "Only 1 habit is available.",
+    "ja": "習慣を一つしか使用できません。",
+    "ko": "습관을 1개만 사용할 수 있습니다."
+  },
+  {
+    "asset": "[Translation]Pride_Name",
+    "id": "statsI",
+    "row": 19,
+    "field": "name",
+    "en": "Endless",
+    "ja": "エンドレス",
+    "ko": "엔드리스"
+  },
+  {
+    "asset": "[Translation]Pride_Name",
+    "id": "statsI",
+    "row": 19,
+    "field": "description",
+    "en": "Each time you clear this, the Pride level will increase.",
+    "ja": "クリアするごとに傲慢レベルが上昇します。",
+    "ko": "클리어할 때마다 오만 레벨이 상승합니다."
+  },
+  {
+    "asset": "[Translation]Pride_Name",
+    "id": "noGluttonyI",
+    "row": 28,
+    "field": "name",
+    "en": "Don't need Gluttony",
+    "ja": "暴食なんていらない",
+    "ko": "폭식 따윈 필요 없어"
+  },
+  {
+    "asset": "[Translation]Pride_Name",
+    "id": "noGluttonyI",
+    "row": 28,
+    "field": "description",
+    "en": "The effect of Gluttony is disabled.",
+    "ja": "暴食の効果が無効になります。",
+    "ko": "폭식의 효과가 비활성화됩니다."
+  },
+  {
+    "asset": "[Translation]Pride_Name",
+    "id": "noGreedI",
+    "row": 37,
+    "field": "name",
+    "en": "Don't need Greed",
+    "ja": "強欲なんていらない",
+    "ko": "탐욕 따윈 필요 없어"
+  },
+  {
+    "asset": "[Translation]Pride_Name",
+    "id": "noGreedI",
+    "row": 37,
+    "field": "description",
+    "en": "The effect of Greed is disabled.",
+    "ja": "強欲の効果が無効になります。",
+    "ko": "탐욕의 효과가 비활성화됩니다."
+  },
+  {
+    "asset": "[Translation]Pride_Name",
+    "id": "noEnvyI",
+    "row": 46,
+    "field": "name",
+    "en": "Don't need Envy",
+    "ja": "嫉妬なんていらない",
+    "ko": "질투는 필요 없어"
+  },
+  {
+    "asset": "[Translation]Pride_Name",
+    "id": "noEnvyI",
+    "row": 46,
+    "field": "description",
+    "en": "The effect of Envy is disabled.",
+    "ja": "嫉妬の効果が無効になります。",
+    "ko": "질투의 효과가 비활성화됩니다."
+  },
+  {
+    "asset": "[Translation]Pride_Name",
+    "id": "slowSpeedI",
+    "row": 55,
+    "field": "name",
+    "en": "Don't need Speed",
+    "ja": "スピードなんていらない",
+    "ko": "스피드는 필요 없어"
+  },
+  {
+    "asset": "[Translation]Pride_Name",
+    "id": "slowSpeedI",
+    "row": 55,
+    "field": "description",
+    "en": "Loop action speed, dungeon reset speed, floor change speed and attack speed are slowed down.",
+    "ja": "ループアクションのスピード、ダンジョンのインターバル、攻撃スピードが遅くなります。",
+    "ko": "반복 행동 속도, 던전 리셋 속도, 층 변경 속도 및 공격 속도가 느려집니다."
+  },
+  {
+    "asset": "[Translation]Pride_Name",
+    "id": "noAdditionalEffectI",
+    "row": 64,
+    "field": "name",
+    "en": "Don't need Additional Effects",
+    "ja": "付加効果なんていらない",
+    "ko": "부가 효과는 필요 없어"
+  },
+  {
+    "asset": "[Translation]Pride_Name",
+    "id": "noAdditionalEffectI",
+    "row": 64,
+    "field": "description",
+    "en": "Additional Effects are disabled.",
+    "ja": "付加効果が無効になります。",
+    "ko": "부가 효과가 비활성화됩니다."
+  },
+  {
+    "asset": "[Translation]Pride_Name",
+    "id": "noDarkRitualI",
+    "row": 73,
+    "field": "name",
+    "en": "Don't need Dark Ritual",
+    "ja": "闇の儀式なんていらない",
+    "ko": "어둠의 의식은 필요 없어"
+  },
+  {
+    "asset": "[Translation]Pride_Name",
+    "id": "noDarkRitualI",
+    "row": 73,
+    "field": "description",
+    "en": "Dark Ritual can't be performed.",
+    "ja": "闇の儀式を行うことができません。",
+    "ko": "어둠의 의식을 수행할 수 없습니다."
+  },
+  {
+    "asset": "[Translation]Pride_Name",
+    "id": "basicI",
+    "row": 82,
+    "field": "name",
+    "en": "Don't need Power",
+    "ja": "手抜きで充分",
+    "ko": "힘은 필요 없어"
+  },
+  {
+    "asset": "[Translation]Pride_Name",
+    "id": "basicI",
+    "row": 82,
+    "field": "description",
+    "en": "Stats, Habit Efficiency, Instant Action Effect, Loop Action Effect, Dungeon Reward, Sacred Ritual Effect, Dark Ritual Effect ​are weakened.",
+    "ja": "ステータス、習慣効果、インスタントアクション効果、ループアクション効果、ダンジョン報酬、聖なる儀式効果、闇の儀式効果が弱められます。",
+    "ko": "스탯, 습관 효율, 즉발 행동 효과, 반복 행동 효과, 던전 보상, 신성한 의식 효과, 어둠의 의식 효과가 약화됩니다."
+  },
+  {
+    "asset": "[Translation]Pride_Name",
+    "id": "noAlchemyI",
+    "row": 91,
+    "field": "name",
+    "en": "Don't need Alchemy",
+    "ja": "錬金術なんていらない",
+    "ko": "연금술은 필요 없어"
+  },
+  {
+    "asset": "[Translation]Pride_Name",
+    "id": "noAlchemyI",
+    "row": 91,
+    "field": "description",
+    "en": "The effect of Alchemy is disabled.",
+    "ja": "錬金術の効果が無効になります。",
+    "ko": "연금술 효과가 비활성화됩니다."
+  },
+  {
+    "asset": "[Translation]Pride_Name",
+    "id": "noWrathI",
+    "row": 100,
+    "field": "name",
+    "en": "Don't need Wrath",
+    "ja": "憤怒なんていらない",
+    "ko": "분노는 필요 없어"
+  },
+  {
+    "asset": "[Translation]Pride_Name",
+    "id": "noWrathI",
+    "row": 100,
+    "field": "description",
+    "en": "The effect of Wrath is disabled.",
+    "ja": "憤怒の効果が無効になります。",
+    "ko": "분노 효과가 비활성화됩니다."
+  },
+  {
+    "asset": "[Translation]Pride_Label",
+    "id": "ed9",
+    "row": 10,
+    "field": "name",
+    "en": "ED9",
+    "ja": "ED9",
+    "ko": "ED9"
+  },
+  {
+    "asset": "yc_version_list",
+    "id": "2.8.0",
+    "row": 2,
+    "field": "name",
+    "en": "- [ Add ] New Chronicle\n- [ Add ] New Guardian\n- [ Add ] Categories and paging to History\n- [ Add ] Option to show actions cleared in previous runs to History\n- [ Add ] Information of supporters (Painelement, Bright, WizzrobeZC, LemonPlanter, IrisOfGalaxies)\n- [ Balance ] Kraken\n- [ Fix ] Bug of Pride in Chronicle 7 ~ 8\n- [ Fix ] Chronicle 7 ~ 8 guide\n- [ Fix ] Some texts",
+    "ja": "- [ Add ] 新しいクロニクル\n- [ Add ] 新しい守護者\n- [ Add ] ヒストリーにカテゴリとページ切り替え\n- [ Add ] ヒストリーに過去の周回でクリアした行動を表示するオプション\n- [ Add ] 支援者の方の情報を追加 (Painelement, Bright, WizzrobeZC, LemonPlanter, IrisOfGalaxies)\n- [ Balance ] クラーケン\n- [ Fix ] クロニクル7~8の傲慢のバグ\n- [ Fix ] クロニクル7~8のガイド\n- [ Fix ] 一部文章の修正",
+    "ko": "- [ Add ] 새 연대기 추가\n- [ Add ] 새 수호자 추가\n- [ Add ] 기록에 분류 및 페이지 전환 추가\n- [ Add ] 이전 회차에 완료한 행동을 기록에 표시하는 옵션 추가\n- [ Add ] 후원자 정보 추가 (Painelement, Bright, WizzrobeZC, LemonPlanter, IrisOfGalaxies)\n- [ Balance ] 크라켄 조정\n- [ Fix ] 연대기 7 ~ 8의 오만 관련 오류 수정\n- [ Fix ] 연대기 7 ~ 8 안내 수정\n- [ Fix ] 일부 문구 수정"
+  }
+]

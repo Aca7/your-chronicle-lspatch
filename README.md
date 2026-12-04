@@ -1,4 +1,23 @@
-# Your Chronicle 한글 패치 프로젝트
+# Your Chronicle Windows 한국어 패치 — Aca7
+
+Steam Windows **게임 2.8.1 / build 27079809**용 비공식 호환·추가 번역 포크입니다.
+
+- 다운로드: [Windows 2.8.1 r2 릴리스](https://github.com/Aca7/your-chronicle-lspatch/releases/tag/windows-2.8.1-r2)
+- 원본 한글 패치·도구: [gilsek/your-chronicle-lspatch](https://github.com/gilsek/your-chronicle-lspatch)
+- 원본 릴리스: [gilsek Releases](https://github.com/gilsek/your-chronicle-lspatch/releases)
+- 이 포크는 Windows만 지원합니다. 원작자의 공식 릴리스와는 별개입니다.
+
+기존 번역을 2.8.1 자산에 이식하고 **2.8.0 신규 콘텐츠 429개 필드**를 검토해 425개 필드에 한국어를 추가했습니다. 기존 번역 셀은 보존했습니다. 폰트·UI·태그·숫자·데이터 보존 및 설치 후 해시 검증을 통과했으며, 실제 게임 실행과 화면 확인은 아직 수행하지 않았습니다.
+
+## 설치
+
+릴리스에서 `your-chronicle-windows-2.8.1-ko-r2.zip`을 받아 별도 폴더에 풀고, `README.txt`를 따라 설치하세요. 설치기는 원본 또는 r1/r2 파일 해시를 검사한 뒤 적용합니다. 다른 게임 버전에는 설치하지 마세요. 제거는 Steam 게임 파일 무결성 검사로 할 수 있습니다.
+
+자세한 변경 사항은 [릴리스 설명](windows-release/RELEASE_NOTES.md), 번역 목록은 [2.8.0 신규 번역](work/translation/windows_2.8.0_additions.csv)을 참고하세요. 기반은 v1.006 번역 자산과 2.7.15 보정이며, 원본 v1.011 전체 번역 반영본은 아닙니다.
+
+---
+
+# 원본 프로젝트의 기존 안내
 
 유어 크로니클 한글 패치의 기준 프로젝트입니다.
 

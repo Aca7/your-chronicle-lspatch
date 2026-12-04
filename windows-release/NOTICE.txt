@@ -1,0 +1,13 @@
+원본 한글 패치 및 작업 도구: gilsek/your-chronicle-lspatch
+https://github.com/gilsek/your-chronicle-lspatch
+
+Windows 호환 수정: Aca7
+원본 제작자와 별개로 준비한 비공식 호환 수정본입니다.
+
+2026-12-04 확인 기준, 원본 저장소 루트와 README에는 프로젝트 전체에
+적용되는 재배포 라이선스가 명시되어 있지 않았습니다.
+이 파일은 원본 번역/도구에 새로운 라이선스를 부여하지 않습니다.
+원본 게임의 권리는 해당 권리자에게 있습니다.
+
+Pretendard 폰트: https://github.com/orioncactus/pretendard
+SIL Open Font License 1.1 전문은 Pretendard-OFL.txt에 포함되어 있습니다.
