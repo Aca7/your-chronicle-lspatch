@@ -1,5 +1,17 @@
 # Your Chronicle 한글 패치 프로젝트
 
+## Aca7 Windows 한글패치 재적용기
+
+- [재적용기 실행 파일 다운로드 (약 3.39MB)](https://github.com/Aca7/your-chronicle-lspatch/releases/download/windows-2.8.1-r3/ChronicleRepatcher-v0.1.0.exe)
+- [C# 소스 코드·빌드 방법·사용법](repatcher/README.md)
+- [Windows 2.8.1 r3 한국어 패치 및 재적용기 릴리스](https://github.com/Aca7/your-chronicle-lspatch/releases/tag/windows-2.8.1-r3)
+
+Windows 10/11 x64 기본 .NET Framework 4.x를 사용하는 단일 EXE입니다. Steam 업데이트로 번역표가 바뀌면 내장된 r3 번역을 현재 클라이언트 데이터에 다시 맞춥니다. 새 문구는 원문을 유지하며, 폰트/UI 구조가 지원 범위를 벗어나면 중단합니다. 한글패치 번역 자체가 갱신되면 재적용기도 새로 빌드해야 합니다.
+
+원본 번역·도구: [gilsek/your-chronicle-lspatch](https://github.com/gilsek/your-chronicle-lspatch). Windows 호환·추가 번역 및 재적용기: [Aca7](https://github.com/Aca7). 아래는 원본 프로젝트의 기존 안내입니다.
+
+---
+
 유어 크로니클 한글 패치의 기준 프로젝트입니다.
 
 ## 현재 기준판
