@@ -1,4 +1,4 @@
-Your Chronicle 한국어 재적용기 — Aca7
+Your Chronicle 한국어패치기 — Aca7
 원본 번역·도구: https://github.com/gilsek/your-chronicle-lspatch
 Windows 호환·추가 번역: https://github.com/Aca7/your-chronicle-lspatch
 게임 및 원본 번역의 권리는 각 권리자에게 있습니다.

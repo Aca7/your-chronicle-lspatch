@@ -12,9 +12,9 @@ using System.Text.RegularExpressions;
 using System.Windows.Forms;
 using Microsoft.Win32;
 
-[assembly:AssemblyTitle("Your Chronicle 한글패치 재적용기")]
-[assembly:AssemblyVersion("0.1.0.0")]
-[assembly:AssemblyFileVersion("0.1.0.0")]
+[assembly:AssemblyTitle("Your Chronicle 한국어패치기")]
+[assembly:AssemblyVersion("0.2.0.0")]
+[assembly:AssemblyFileVersion("0.2.0.0")]
 
 namespace ChronicleRepatcher {
 internal static class Program {
@@ -45,7 +45,7 @@ internal static class Program {
             var form=new MainForm(args.Length>1&&gui?args[1]:LocateGame());
             if(args.Length>1&&args[0]=="--gui-apply")form.Shown+=(s,e)=>form.BeginApply();
             Application.Run(form);return 0;
-        }catch(Exception e){Save(report,"ERROR: "+(cli?e.ToString():e.Message));if(!cli)MessageBox.Show(e.Message,"한글패치 재적용기",MessageBoxButtons.OK,MessageBoxIcon.Error);return 1;}
+        }catch(Exception e){Save(report,"ERROR: "+(cli?e.ToString():e.Message));if(!cli)MessageBox.Show(e.Message,"한국어패치기",MessageBoxButtons.OK,MessageBoxIcon.Error);return 1;}
     }
     private static void Save(string path,string value){if(path!=null)File.WriteAllText(path,value,new UTF8Encoding(true));Console.WriteLine(value);}
     internal static bool Administrator(){return new WindowsPrincipal(WindowsIdentity.GetCurrent()).IsInRole(WindowsBuiltInRole.Administrator);}
@@ -70,16 +70,16 @@ internal sealed class MainForm:Form {
     private readonly Label state=new Label();
     private readonly ProgressBar progress=new ProgressBar();
     internal MainForm(string game){
-        Text="Your Chronicle 한글패치 재적용기";AutoScaleMode=AutoScaleMode.Dpi;Font=new Font("맑은 고딕",9F);ClientSize=new Size(570,330);FormBorderStyle=FormBorderStyle.FixedSingle;MaximizeBox=false;StartPosition=FormStartPosition.CenterScreen;BackColor=Color.White;
-        var title=new Label{Text="한글패치 재적용",Font=new Font("맑은 고딕",17F,FontStyle.Bold),Location=new Point(22,18),Size=new Size(440,36)};
+        Text="Your Chronicle 한국어패치기";AutoScaleMode=AutoScaleMode.Dpi;Font=new Font("맑은 고딕",9F);ClientSize=new Size(570,330);FormBorderStyle=FormBorderStyle.FixedSingle;MaximizeBox=false;StartPosition=FormStartPosition.CenterScreen;BackColor=Color.White;
+        var title=new Label{Text="한국어패치기",Font=new Font("맑은 고딕",17F,FontStyle.Bold),Location=new Point(22,18),Size=new Size(440,36)};
         var subtitle=new Label{Text="기존 번역 r3 · 새 문구는 원문 유지 · Windows 전용",Location=new Point(24,60),Size=new Size(530,25)};
         path.SetBounds(24,94,425,27);path.Text=game;
         browse.Text="폴더 변경";browse.SetBounds(458,92,87,30);browse.Click+=(s,e)=>{using(var picker=new FolderBrowserDialog()){picker.Description="YourChronicle.exe가 있는 게임 폴더를 선택하세요.";picker.SelectedPath=path.Text;if(picker.ShowDialog(this)==DialogResult.OK)path.Text=picker.SelectedPath;}};
-        state.SetBounds(24,136,520,25);state.Text="게임을 종료한 뒤 재적용 버튼을 눌러 주세요.";
+        state.SetBounds(24,136,520,25);state.Text="게임을 종료한 뒤 한국어패치 적용을 눌러 주세요.";
         details.SetBounds(24,164,521,81);details.Multiline=true;details.ReadOnly=true;details.BorderStyle=BorderStyle.None;details.BackColor=Color.FromArgb(245,247,249);details.ScrollBars=ScrollBars.Vertical;
-        details.Text="Steam 업데이트로 바뀐 번역 데이터를 다시 처리합니다.\r\n폰트·UI 구조가 달라지면 적용을 중단합니다.\r\n원본 번역: gilsek / Windows 호환·추가 번역: Aca7";
+        details.Text="새 클라이언트에서 호환되는 번역과 UI만 복원합니다.\r\n새 문구와 확인할 수 없는 항목은 원문을 유지합니다.\r\n원본 번역: gilsek / Windows 호환·추가 번역: Aca7";
         progress.SetBounds(24,255,521,5);progress.Style=ProgressBarStyle.Marquee;progress.Visible=false;
-        apply.Text="한글패치 재적용";apply.SetBounds(338,275,207,35);apply.Click+=ApplyClicked;
+        apply.Text="한국어패치 적용";apply.SetBounds(338,275,207,35);apply.Click+=ApplyClicked;
         var notice=new LinkLabel{Text="출처 · 라이선스",Location=new Point(24,284),AutoSize=true};notice.LinkClicked+=(s,e)=>ShowNotice();
         Controls.AddRange(new Control[]{title,subtitle,path,browse,state,details,progress,apply,notice});
     }
@@ -102,7 +102,7 @@ internal sealed class MainForm:Form {
         worker.DoWork+=(s,args)=>{args.Result=new Engine(PatchData.Load()).Apply(target,message=>BeginInvoke((Action)(()=>state.Text=message)));};
         worker.RunWorkerCompleted+=(s,args)=>{apply.Enabled=true;browse.Enabled=true;path.Enabled=true;progress.Visible=false;ControlBox=true;
             if(args.Error!=null){state.Text="적용하지 못했습니다.";details.Text=args.Error.Message;}
-            else{var result=(PatchResult)args.Result;state.Text=result.Files==0?"이미 적용된 상태입니다.":"적용 완료. 게임을 실행하셔도 됩니다.";details.Text=result.Summary();}
+            else{var result=(PatchResult)args.Result;state.Text=result.Files==0?(result.Skipped>0?"변경 없음. 건너뛴 항목을 확인해 주세요.":"이미 적용된 상태입니다."):(result.Skipped>0?"호환되는 항목 적용 완료. 일부 문구는 원문을 유지했습니다.":"적용 완료. 게임을 실행하셔도 됩니다.");details.Text=result.Summary();}
             worker.Dispose();};
         worker.RunWorkerAsync();
     }

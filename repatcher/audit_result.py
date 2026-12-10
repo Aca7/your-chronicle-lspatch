@@ -36,8 +36,26 @@ for name,t in before.items():
 for asset in be:
     left={r.path_id:r for r in be[asset].objects};right={r.path_id:r for r in ae[asset].objects}
     assert left.keys()==right.keys()
+    donor_objects={r.path_id:r for r in me[asset].objects}
+    import struct
+    def label(raw):
+        n=struct.unpack_from('<I',raw,88)[0];assert n<=4096 and 92+n<=len(raw)
+        return raw[92:92+n].decode('utf-8'),raw[:88]+raw[(92+n+3)&~3:]
     for path,r in left.items():
-        if r.type.name!='TextAsset':assert r.get_raw_data()==right[path].get_raw_data(),(asset,path,'non-text object changed')
+        ar=r.get_raw_data();br=right[path].get_raw_data()
+        if ar==br:continue
+        if asset=='sharedassets0.assets' and path in (2,18,568):
+            expected=donor_objects[path].get_raw_data()
+            if path==568:assert br[:28]==ar[:28] and br[28:]==expected[28:]
+            else:assert br==expected
+        elif r.type.name=='MonoBehaviour':
+            av,ap=label(ar);bv,bp=label(br);assert ap==bp,(asset,path,'non-text UI fields changed')
+            assert bv==label(donor_objects[path].get_raw_data())[0],(asset,path,'unexpected UI translation')
+        elif r.type.name=='TextAsset':
+            assert str(r.peek_name()) in before,(asset,path,'unrelated TextAsset changed')
+        else:raise AssertionError((asset,path,'unrelated object changed'))
+    assert next(iter(be[asset].files.values())).unity_version==next(iter(ae[asset].files.values())).unity_version
+assert after['yc_version_list'].rows[1][:2]==before['yc_version_list'].rows[1][:2]
 t=after['[Translation]Upgrade_Action_Name'];h=t.rows[0];g=language_groups(h)[0]
 for key,total in [('drinkFatherC',10),('talkLorem',17)]:
     rows=[r for r in t.rows[1:] if row_value(r,h,identity_header(h))==key and re.search(r'\d+/'+str(total)+r'$',row_value(r,h,g['name']['en']))]
@@ -45,4 +63,4 @@ for key,total in [('drinkFatherC',10),('talkLorem',17)]:
     for r in rows:
         for f in ('name','description'):assert re.search('[가-힣]',row_value(r,h,g[f]['zh'])),(key,f)
 for env in list(be.values())+list(ae.values())+list(me.values()):close_environment(env)
-print(f'PASS: {len(after)} tables, {count} allowed cell changes; exact-source translations; unchanged object IDs/non-text objects; father 10/10 and Lorem 17/17')
+print(f'PASS: {len(after)} tables, {count} allowed cell changes; exact-source translations; only font/UI/table objects changed; latest version preserved; father 10/10 and Lorem 17/17')

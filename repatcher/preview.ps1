@@ -1,10 +1,10 @@
-# Run with Windows PowerShell 5.1 (.NET Framework), not pwsh.
+﻿# Run with Windows PowerShell 5.1 (.NET Framework), not pwsh.
 $ErrorActionPreference='Stop'
 Add-Type -AssemblyName System.Windows.Forms
 Add-Type -AssemblyName System.Drawing
 [System.Windows.Forms.Application]::EnableVisualStyles()
 [System.Windows.Forms.Application]::SetCompatibleTextRenderingDefault($false)
-$exe=Join-Path $PSScriptRoot 'dist/ChronicleRepatcher.exe'
+$exe=Join-Path $PSScriptRoot 'dist/한국어패치기.exe'
 $assembly=[Reflection.Assembly]::LoadFrom($exe)
 $type=$assembly.GetType('ChronicleRepatcher.MainForm',$true)
 $flags=[Reflection.BindingFlags]'Instance,NonPublic'
