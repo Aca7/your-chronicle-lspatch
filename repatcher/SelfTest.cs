@@ -20,6 +20,8 @@ internal static class SelfTest {
         Check(index.Match("x",context+"different","")==null,"changed row context is not matched");
         Check(Engine.ValidSlots("Editing filters","{0}のフィルタリング","{0} 필터링 편집"),"Japanese placeholders can be authoritative when English omits them");
         Check(!Engine.ValidSlots("{0}","{0}","{1}"),"changed placeholders rejected");
+        Check(Engine.ValidSlots("1 + {[(multiplier)*.25] / 100}","formula","1 + {[(배율)*0.25] / 100}"),"literal math braces are not format placeholders");
+        Check(!Engine.ValidSlots("{0:N2} {1}","{0:N2} {1}","{0:N2} {2}"),"numeric format placeholders remain checked");
     }
 }
 }

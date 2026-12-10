@@ -1,8 +1,8 @@
 # Your Chronicle 한국어패치기
 
-[한국어패치기 v0.2.0 다운로드](https://github.com/Aca7/your-chronicle-lspatch/releases/tag/korean-patcher-v0.2.0)
+[한국어패치기 v0.2.1 다운로드](https://github.com/Aca7/your-chronicle-lspatch/releases/tag/korean-patcher-v0.2.1)
 
-C# / Windows Forms로 만든 Windows 10/11 x64용 단일 EXE 약 3.52MB입니다. Windows 기본 .NET Framework 4.x를 사용합니다. Python이나 최신 .NET 런타임을 추가로 설치할 필요가 없습니다. 기본 Framework가 제거되거나 손상된 환경에서는 실행되지 않습니다.
+C# / Windows Forms로 만든 Windows 10/11 x64용 단일 EXE 약 3.53MB입니다. Windows 기본 .NET Framework 4.x를 사용합니다. Python이나 최신 .NET 런타임을 추가로 설치할 필요가 없습니다. 기본 Framework가 제거되거나 손상된 환경에서는 실행되지 않습니다.
 
 ## 사용법
 
@@ -15,7 +15,7 @@ C# / Windows Forms로 만든 Windows 10/11 x64용 단일 EXE 약 3.52MB입니다
 
 ## 마이너 업데이트 처리
 
-- 내장된 r3 / 2.8.1 번역·폰트 자산은 0.1.0과 바이트 단위로 동일합니다. 2.8.2의 새 문구를 추가 번역하지 않았습니다.
+- 기존 r3 / 2.8.1 번역·폰트 팩은 그대로 사용하고, 2.8.2 추가·변경 문구 9필드를 별도 CSV로 내장합니다. 지역명 혼용은 명시된 용어집으로 정리하며 새 행동 표식은 빨간색·배치를 유지한 채 `New`로 표시합니다.
 - 게임 버전 번호나 파일 전체 해시가 달라졌다는 이유로 차단하지 않습니다. 현재 클라이언트 파일을 읽어 호환되는 객체와 문구만 교체합니다.
 - 번역표는 같은 테이블·ID·필드 안에서 원문을 대조합니다. 신규·변경 문구는 기존 한글 또는 원문을 유지합니다. 내장 폰트 범위 밖의 문구는 원문을 사용합니다.
 - UI는 객체 타입·스크립트·게임 오브젝트 이름·기존 원문 해시가 확인될 때 문자열만 교체합니다. 새 원문이나 불명확한 매칭은 건너뜁니다. 위치·정렬·스타일 등 나머지 바이트는 보존합니다.
@@ -37,6 +37,8 @@ C# / Windows Forms로 만든 Windows 10/11 x64용 단일 EXE 약 3.52MB입니다
 5. NuGet `AssetsTools.NET` 3.0.5 패키지의 `lib/net40/AssetsTools.NET.dll`을 준비합니다.
 6. PowerShell에서 `./repatcher/build.ps1 -AssetsToolsPath <DLL 경로>`를 실행합니다. 옵션을 생략하면 사용자 NuGet 전역 캐시에서 찾습니다. Windows의 .NET Framework C# 컴파일러를 사용합니다.
 7. `repatcher/dist/한국어패치기.exe` 하나를 배포합니다.
+
+`windows_2.8.2_additions.csv`와 `place_names.windows_2.8.2.csv`도 빌드 시 EXE에 내장합니다. 번역 원문·일문·한국어와 장소명 변경 목록, 가벼운 대조 범위는 [2.8.2 번역 검토 기록](../docs/WINDOWS_2.8.2_TRANSLATION_NOTES.md)에 정리합니다. 기본 번역·폰트 팩을 재생성하거나 덮어쓰지 않고 메모리에서 추가 번역과 표기 규칙을 적용합니다.
 
 ## 검증
 

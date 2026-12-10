@@ -33,6 +33,8 @@ internal sealed class UiCatalog {
     }
 }
 internal sealed partial class Engine {
+    private static bool NewBadge(string asset,UiRule rule){return (asset=="level1"||asset=="sharedassets1.assets")&&rule.GameObject=="[Text (TMP)]new"&&rule.KoHash==Hash(Encoding.UTF8.GetBytes("신규"));}
+    private static string DesiredUiText(string asset,UiRule rule,string ko){return NewBadge(asset,rule)?"New":LanguageRules.NormalizePlaces(ko);}
     private static bool SameExternals(AssetsFile a,AssetsFile b){return a.Metadata.Externals.Select(x=>x.PathName+"\0"+x.Guid+"\0"+x.Type).SequenceEqual(b.Metadata.Externals.Select(x=>x.PathName+"\0"+x.Guid+"\0"+x.Type));}
     private static bool CompatibleType(AssetsFile a,AssetFileInfo x,AssetsFile b,AssetFileInfo y){
         if(x==null||y==null||x.GetTypeId(a)!=y.GetTypeId(b))return false;
@@ -111,6 +113,11 @@ internal sealed partial class Engine {
         List<UiRule> rules;if(!catalog.Files.TryGetValue(name,out rules))return;
         var byId=rules.ToDictionary(r=>r.Id);
         var sources=new Dictionary<string,List<UiRule>>();
+        foreach(UiRule r in rules){
+            AssetFileInfo info=donor.GetAssetInfo(r.Id);if(info==null)continue;int end;string old=UnityString(Raw(donor,info),88,out end);
+            string desired=DesiredUiText(name,r,old);
+            if(old!=desired&&Hash(Encoding.UTF8.GetBytes(old))==r.KoHash){r.Sources.Add(r.KoHash);r.Sources.Add(Hash(Encoding.UTF8.GetBytes(desired)));}
+        }
         foreach(UiRule r in rules)foreach(string hash in r.Sources){List<UiRule> list;if(!sources.TryGetValue(hash,out list)){list=new List<UiRule>();sources.Add(hash,list);}list.Add(r);}
         foreach(AssetFileInfo info in target.GetAssetsOfType(114)){
             if(changes.ContainsKey(info.PathId))continue;
@@ -130,6 +137,7 @@ internal sealed partial class Engine {
                 byte[] old=Raw(donor,source);if(!SameScript(donor,old,target,current))continue;
                 int oldEnd;string ko=UnityString(old,88,out oldEnd);
                 if(Hash(Encoding.UTF8.GetBytes(ko))!=rule.KoHash)continue;
+                ko=DesiredUiText(name,rule,ko);
                 if(replacement!=null&&replacement!=ko){ambiguous=true;break;}replacement=ko;
             }
             if(replacement==null||ambiguous){result.Skip("UI 매칭 불명확·원문 유지: "+name+" #"+info.PathId);continue;}

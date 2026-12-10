@@ -2,11 +2,11 @@
 
 ## Aca7 Windows 한국어패치기
 
-- [한국어패치기 v0.2.0 다운로드 (약 3.52MB)](https://github.com/Aca7/your-chronicle-lspatch/releases/tag/korean-patcher-v0.2.0)
+- [한국어패치기 v0.2.1 다운로드 (약 3.53MB)](https://github.com/Aca7/your-chronicle-lspatch/releases/tag/korean-patcher-v0.2.1)
 - [C# 소스 코드·빌드 방법·사용법](repatcher/README.md)
 - [Windows 2.8.1 r3 한국어 패치 및 재적용기 릴리스](https://github.com/Aca7/your-chronicle-lspatch/releases/tag/windows-2.8.1-r3)
 
-Windows 10/11 x64 기본 .NET Framework 4.x를 사용하는 단일 EXE입니다. 2.8.2를 포함한 마이너 업데이트에서 호환되는 객체·문구만 한국어로 복원합니다. 새 문구와 확인할 수 없는 항목은 원문으로 유지하며, 현재 버전 이력과 새 게임 데이터를 보존합니다. 내장 r3 번역·폰트 자산은 기존과 동일합니다. 한글패치 번역 자체가 갱신되면 도구도 새로 빌드해야 합니다.
+Windows 10/11 x64 기본 .NET Framework 4.x를 사용하는 단일 EXE입니다. 2.8.2를 포함한 마이너 업데이트에서 호환되는 객체·문구만 한국어로 복원하고, 현재 버전 이력과 새 게임 데이터를 보존합니다. v0.2.1은 2.8.2 추가·변경 문구 번역, 학원도시 등 장소명 통일과 빨간 New 표식을 함께 반영한 통합판입니다. 기존 r3 번역·폰트 팩에 추가 번역 CSV를 함께 내장합니다. [번역·검토 기록](docs/WINDOWS_2.8.2_TRANSLATION_NOTES.md)을 확인하실 수 있습니다.
 
 원본 번역·도구: [gilsek/your-chronicle-lspatch](https://github.com/gilsek/your-chronicle-lspatch). Windows 호환·추가 번역 및 한국어패치기: [Aca7](https://github.com/Aca7). 아래는 원본 프로젝트의 기존 안내입니다.
 

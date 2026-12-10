@@ -8,7 +8,7 @@ if(-not(Test-Path -LiteralPath (Join-Path $PSScriptRoot 'data.gz'))){throw 'Run 
 $destination=Join-Path $PSScriptRoot 'dist'
 New-Item -ItemType Directory -Path $destination -Force | Out-Null
 $exe=Join-Path $destination '한국어패치기.exe'
-$sources=@('Program.cs','Data.cs','Csv.cs','Engine.cs','ObjectPatch.cs','SelfTest.cs') | ForEach-Object { Join-Path $PSScriptRoot $_ }
-& $compiler /nologo /target:winexe /platform:x64 /optimize+ /debug- /utf8output /codepage:65001 /reference:System.Windows.Forms.dll /reference:System.Drawing.dll /reference:System.Core.dll /reference:$lib "/win32manifest:$PSScriptRoot\app.manifest" "/resource:$PSScriptRoot\data.gz,data.gz" "/resource:$PSScriptRoot\ui-sources.gz,ui-sources.gz" "/resource:$lib,AssetsTools.NET.dll" "/resource:$PSScriptRoot\NOTICE.txt,NOTICE.txt" "/resource:$PSScriptRoot\..\work\fonts\pretendard\LICENSE,Pretendard-OFL.txt" "/out:$exe" $sources
+$sources=@('Program.cs','Data.cs','Csv.cs','Engine.cs','ObjectPatch.cs','LanguageRules.cs','SelfTest.cs') | ForEach-Object { Join-Path $PSScriptRoot $_ }
+& $compiler /nologo /target:winexe /platform:x64 /optimize+ /debug- /utf8output /codepage:65001 /reference:System.Windows.Forms.dll /reference:System.Drawing.dll /reference:System.Core.dll /reference:$lib "/win32manifest:$PSScriptRoot\app.manifest" "/resource:$PSScriptRoot\data.gz,data.gz" "/resource:$PSScriptRoot\ui-sources.gz,ui-sources.gz" "/resource:$PSScriptRoot\..\work\translation\windows_2.8.2_additions.csv,updates.csv" "/resource:$PSScriptRoot\..\work\translation\place_names.windows_2.8.2.csv,places.csv" "/resource:$lib,AssetsTools.NET.dll" "/resource:$PSScriptRoot\NOTICE.txt,NOTICE.txt" "/resource:$PSScriptRoot\..\work\fonts\pretendard\LICENSE,Pretendard-OFL.txt" "/out:$exe" $sources
 if($LASTEXITCODE -ne 0){throw 'C# compilation failed'}
 Get-Item -LiteralPath $exe | Select-Object FullName,Length

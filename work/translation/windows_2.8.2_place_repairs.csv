@@ -1,0 +1,71 @@
+table,id,field,en,old_ko,ko
+[Translation]Upgrade_Action_Name,knightEventA1,description,Greetings students. We are the knights who protect Academic City. We will not tolerate evil!,"학생 여러분, 안녕하신가. 우리는 아카데믹 시티를 수호하는 기사단이다. 악행은 결코 용납하지 않는다!","학생 여러분, 안녕하신가. 우리는 학원도시를 수호하는 기사단이다. 악행은 결코 용납하지 않는다!"
+[Translation]Upgrade_Action_Name,A8EventM2,description,People of various civilizations pass through here to head to Academic City where they can develop their studies.,학문이 발달한 학원 도시로 가기 위해 다양한 문명의 사람들이 이곳을 거쳐 가지.,학문이 발달한 학원도시로 가기 위해 다양한 문명의 사람들이 이곳을 거쳐 가지.
+[Translation]Upgrade_Action_Name,awardsCeremony,description,I took the top spot in Academic city. I have become the strongest in the city. I'm recognized by all!,학원 도시 1위의 자리에 올랐다. 명실상부한 학원 도시 최강이 되었다!,학원도시 1위의 자리에 올랐다. 명실상부한 학원도시 최강이 되었다!
+[Translation]Upgrade_Action_Name,familyPhotos,description,"On the left is a woman who looks exactly like Fenia, with a little baby in her arms. To the right stands a younger Mayor of Academic City.","왼쪽에는 페니아와 쏙 빼닮은 여성과 구슬 같은 아기가 안겨 있고, 오른쪽에는 젊은 날의 학원 도시 시장으로 보이는 모습이 찍혀 있다.","왼쪽에는 페니아와 쏙 빼닮은 여성과 구슬 같은 아기가 안겨 있고, 오른쪽에는 젊은 날의 학원도시 시장으로 보이는 모습이 찍혀 있다."
+[Translation]Upgrade_Action_Name,C5NornEventALT4,description,"Led by the Hero of the Holy Sword, a new squad was assembled to conquer the Demon Kingdom. Wielding the Holy Sword, she continued to gain valor on the front lines. It was also announced that the Ice Wizard would take over as mayor of Academic City.",성검의 용사가 이끄는 새로운 소대가 마왕국 정벌을 위해 결성되었다. 그녀는 성검을 휘두르며 최전선에서 무훈을 쌓아갔다. 그리고 얼음 마법사가 학원 도시의 시장 자리를 이어받을 것이라고 발표되었다.,성검의 용사가 이끄는 새로운 소대가 마왕국 정벌을 위해 결성되었다. 그녀는 성검을 휘두르며 최전선에서 무훈을 쌓아갔다. 그리고 얼음 마법사가 학원도시의 시장 자리를 이어받을 것이라고 발표되었다.
+[Translation]Upgrade_Action_Name,C5NornEventBLT5,description,"Led by the Hero of the Holy Sword, a new squad was assembled to conquer the Demon Kingdom. Wielding the Holy Sword, she continued to gain valor on the front lines. It was also announced that the Ice Wizard would take over as mayor of Academic City.",성검의 용사가 이끄는 새로운 소대가 마왕국 정벌을 위해 결성되었다. 그녀는 성검을 휘두르며 최전선에서 무훈을 쌓아갔다. 그리고 얼음 마법사가 학원 도시의 시장 자리를 이어받을 것이라고 발표되었다.,성검의 용사가 이끄는 새로운 소대가 마왕국 정벌을 위해 결성되었다. 그녀는 성검을 휘두르며 최전선에서 무훈을 쌓아갔다. 그리고 얼음 마법사가 학원도시의 시장 자리를 이어받을 것이라고 발표되었다.
+[Translation]Upgrade_Action_Name,A10EventI9,description,"I will be sending my daughter to Academic City with the Sapphire Jewel. This will surely be a good experience for her. As her father, I would be happy if she could become friends with the daughter of the Archwizard of Ice.","나는 사파이어 보석을 들려 딸을 학원 도시로 보낼 생각이다. 분명 아이에게 좋은 경험이 될 것이다. 아버지로서, 얼음의 대마법사의 딸과 친구가 될 수 있다면 그보다 더 기쁜 일은 없을 것이다.","나는 사파이어 보석을 들려 딸을 학원도시로 보낼 생각이다. 분명 아이에게 좋은 경험이 될 것이다. 아버지로서, 얼음의 대마법사의 딸과 친구가 될 수 있다면 그보다 더 기쁜 일은 없을 것이다."
+[Translation]Upgrade_Action_Name,A10EventI10,description,I've been consulted about the establishment of an orphanage in Academic City. It seems that they want the director to be a cleric. I hope that running the orphanage will be a good opportunity for my daughter to grow.,마침 학원 도시에 고아원을 설립하는 건에 대해서도 자문을 의뢰받았다. 원장으로는 성직자를 앉히고 싶어 하는 모양이다. 이를 계기로 딸에게 고아원 운영을 경험하게 하여 성장의 발판이 되었으면 좋겠다.,마침 학원도시에 고아원을 설립하는 건에 대해서도 자문을 의뢰받았다. 원장으로는 성직자를 앉히고 싶어 하는 모양이다. 이를 계기로 딸에게 고아원 운영을 경험하게 하여 성장의 발판이 되었으면 좋겠다.
+[Translation]Upgrade_Action_Name,A10EventI12,description,"As her father, I think the best thing I can do for her is send her to the Academic City. It will be up to her to decide who she wants to meet and what she wants to achieve. As long as she has faith in the Goddess of Destiny, she will live a good life.","아비로서 딸을 위해 해줄 수 있는 가장 최선의 일은 학원 도시로 보내는 것이라 생각한다. 그곳에서 누구를 만나고 어떤 목표를 세울지는 딸의 선택에 맡기려 한다. 운명신을 믿는 한, 분명 훌륭한 인생을 걸어갈 수 있을 것이다.","아비로서 딸을 위해 해줄 수 있는 가장 최선의 일은 학원도시로 보내는 것이라 생각한다. 그곳에서 누구를 만나고 어떤 목표를 세울지는 딸의 선택에 맡기려 한다. 운명신을 믿는 한, 분명 훌륭한 인생을 걸어갈 수 있을 것이다."
+[Translation]Upgrade_Action_Name,talkRepairsmithB,description,The Former Swordsmith changed after Miss Iari said she was leaving for the Academic City. He quit smithing and started thinking about business.,전직 대장장이 아저씨는 이아리 양이 학원 도시에 가겠다고 말한 이후로 변했어. 대장장이 일을 그만두고 장사에 대해 생각하기 시작했더라고.,전직 대장장이 아저씨는 이아리 양이 학원도시에 가겠다고 말한 이후로 변했어. 대장장이 일을 그만두고 장사에 대해 생각하기 시작했더라고.
+[Translation]Upgrade_Action_Name,talkSwordsmithB,description,"Oh, you're Iari's friend! If you don't mind, could you tell me how Iari is doing in the Academic City?","오, 당신은 이아리의 친구로군요! 실례가 안 된다면 이아리가 학원 도시에서 어떻게 지내고 있는지 말해줄 수 있나요?","오, 당신은 이아리의 친구로군요! 실례가 안 된다면 이아리가 학원도시에서 어떻게 지내고 있는지 말해줄 수 있나요?"
+[Translation]Upgrade_Action_Name,A12TalkInvestigator2,description,"Ah, you're back! So did you complete the request? As expected from the ace adventurer of Academic City! Without skills like yours, it would be difficult to fight such powerful monsters.","어, 수고했어! 의뢰는 끝마친 거야? 역시 학원 도시의 에이스 모험가답네. 그 정도 실력이 없으면 난폭해진 마물과 연전하기엔 위험할 테니까.","어, 수고했어! 의뢰는 끝마친 거야? 역시 학원도시의 에이스 모험가답네. 그 정도 실력이 없으면 난폭해진 마물과 연전하기엔 위험할 테니까."
+[Translation]Upgrade_Action_Name,A13Competition_Common2,description,"The theme of this year's forum is ""Improving the Defense Capability of Magic City. Presentations will be made by representatives from each school. The wands created by each school will be evaluated by the artifact ""Sacred Scales""!",이번 주제는 「마법도시의 방위력 향상」입니다. 발표는 각 파벌의 대표자분들께서 진행해 주십니다. 또한 각 파벌에서 제작해 주신 지팡이는 아티팩트인 「성스러운 저울」을 통해 그 진가가 평가됩니다!,이번 주제는 「마법 도시의 방위력 향상」입니다. 발표는 각 파벌의 대표자분들께서 진행해 주십니다. 또한 각 파벌에서 제작해 주신 지팡이는 아티팩트인 「성스러운 저울」을 통해 그 진가가 평가됩니다!
+[Translation]Upgrade_Action_Name,A13ThankYou_P,description,"In return, we will teach you how to create a wand. When you come to the Magic City again, please put us through your training. Then we will meet again sometime.",보답으로 지팡이 제작법을 가르쳐 드리겠습니다. 마법도시에 다시 오시거든 저희 수련이나 좀 도와주세요. 그럼 언젠가 또 뵙겠습니다.,보답으로 지팡이 제작법을 가르쳐 드리겠습니다. 마법 도시에 다시 오시거든 저희 수련이나 좀 도와주세요. 그럼 언젠가 또 뵙겠습니다.
+[Translation]Upgrade_Action_Name,A13_addFiliBattleAfterGraduationAR,description,"You know you are already stronger than her.
+If you 'graduate' before completing the 'Tournament - Round 5', add an action to duel her in the Academic City.","당신은 자신이 이미 그녀보다 강하다는 것을 알고 있습니다.
+'토너먼트 - 5라운드'를 완료하기 전에 '졸업'할 경우, 아카데미 도시에서 그녀와 결투할 수 있는 행동이 추가됩니다.","당신은 자신이 이미 그녀보다 강하다는 것을 알고 있습니다.
+'토너먼트 - 5라운드'를 완료하기 전에 '졸업'할 경우, 학원도시에서 그녀와 결투할 수 있는 행동이 추가됩니다."
+[Translation]Upgrade_Action_Name,goToMagiLib,description,"This library is even bigger than the one in Academic City, I should take a look inside.",이 도서관은 학원 도시의 것보다 훨씬 커 보인다. 안으로 들어가 봐야겠어.,이 도서관은 학원도시의 것보다 훨씬 커 보인다. 안으로 들어가 봐야겠어.
+[Translation]Upgrade_Action_Name,saveNornC7D,description,"I need help, maybe the Old Woman in the Academic City can help her.",도움이 필요하다. 학원 도시의 할머니라면 그녀를 도와줄 수지도 몰라.,도움이 필요하다. 학원도시의 할머니라면 그녀를 도와줄 수지도 몰라.
+[Translation]Upgrade_Action_Name,gatherWill,description,"""Will"", a mysterious energy that you don't know much about. The Academic City didn't have any teachings about it. Now seems like the best time to learn!","‘의지’, 잘 알지도 못하는 신비로운 에너지. 아카데미 도시에서는 이에 대해 가르쳐 준 적이 없다. 지금이야말로 배울 절호의 기회인 것 같다!","‘의지’, 잘 알지도 못하는 신비로운 에너지. 학원도시에서는 이에 대해 가르쳐 준 적이 없다. 지금이야말로 배울 절호의 기회인 것 같다!"
+[Translation]Upgrade_Action_Name,training,description,"Father couldn't have prepared you for this, the Academic City couldn't have prepared you for this, even the Demon King couldn't have prepared you for this. Maybe he's actually just trying to kill you.","아버지는 이에 대해 대비시켜 주지 못했고, 아카데미 도시도 이를 준비시켜 주지 못했으며, 심지어 마왕조차 이런 상황을 대비시켜 주지 못했다. 어쩌면 이 남자는 정말로 널 죽이려는 걸지도 모른다.","아버지는 이에 대해 대비시켜 주지 못했고, 학원도시도 이를 준비시켜 주지 못했으며, 심지어 마왕조차 이런 상황을 대비시켜 주지 못했다. 어쩌면 이 남자는 정말로 널 죽이려는 걸지도 모른다."
+[Translation]Upgrade_Action_Name,A15_addOttarBattleAfterGraduationAR,description,"You know you are already stronger than him.
+If you 'graduate' before completing the 'Tournament - Round 7', add an action to duel him in the Academy City.","당신은 이미 그보다 강하다는 것을 알고 있습니다.
+'투기 대회 - 제7회전'을 완료하기 전에 '졸업'할 경우, 아카데미 도시에서 그와 결투하는 행동이 추가됩니다.","당신은 이미 그보다 강하다는 것을 알고 있습니다.
+'투기 대회 - 제7회전'을 완료하기 전에 '졸업'할 경우, 학원도시에서 그와 결투하는 행동이 추가됩니다."
+[Translation]Announcement_All,C1EventA5_You_AnnounceG,name,"<b><i>I met a suspicious person in Academic City's Battle Tournament, could they be my key into the Liberators? </i></b>",<b><i>학원 도시의 투기 대회에서 수상한 인물을 만났다. 그 사람이 해방자로 향하는 열쇠가 될 수 있을까? </i></b>,<b><i>학원도시의 투기 대회에서 수상한 인물을 만났다. 그 사람이 해방자로 향하는 열쇠가 될 수 있을까? </i></b>
+[Translation]Dungeon_DungeonName,battleTournament1,description,The competition that decides the strongest among the students of Academic City. Combatants Entered: Unknown,아카데믹 시티의 학생들이 최강을 겨루는 대회. 참가자: 알 수 없음,학원도시의 학생들이 최강을 겨루는 대회. 참가자: 알 수 없음
+[Translation]Dungeon_DungeonName,battleTournament2,description,The competition that decides the strongest among the students of Academic City. Combatants Remaining: 512,아카데믹 시티의 학생들이 최강을 겨루는 대회. 남은 참가자: 512명,학원도시의 학생들이 최강을 겨루는 대회. 남은 참가자: 512명
+[Translation]Dungeon_DungeonName,battleTournament3,description,The competition that decides the strongest among the students of Academic City. Combatants Remaining: 256,아카데믹 시티의 학생들이 최강을 겨루는 대회. 남은 참가자: 256명,학원도시의 학생들이 최강을 겨루는 대회. 남은 참가자: 256명
+[Translation]Dungeon_DungeonName,battleTournament4,description,The competition that decides the strongest among the students of Academic City. Combatants Remaining: 128,아카데믹 시티의 학생들이 최강을 겨루는 대회. 남은 참가자: 128명,학원도시의 학생들이 최강을 겨루는 대회. 남은 참가자: 128명
+[Translation]Dungeon_DungeonName,battleTournament5,description,The competition that decides the strongest among the students of Academic City. Combatants Remaining: 64,아카데믹 시티의 학생들이 최강을 겨루는 대회. 남은 참가자: 64명,학원도시의 학생들이 최강을 겨루는 대회. 남은 참가자: 64명
+[Translation]Dungeon_DungeonName,battleTournament6,description,The competition that decides the strongest among the students of Academic City. Combatants Remaining: 32,아카데믹 시티의 학생들이 최강을 겨루는 대회. 남은 참가자: 32명,학원도시의 학생들이 최강을 겨루는 대회. 남은 참가자: 32명
+[Translation]Dungeon_DungeonName,battleTournament7,description,The competition that decides the strongest among the students of Academic City. Combatants Remaining: 16,아카데믹 시티의 학생들이 최강을 겨루는 대회. 남은 참가자: 16명,학원도시의 학생들이 최강을 겨루는 대회. 남은 참가자: 16명
+[Translation]Dungeon_DungeonName,battleTournament8,description,The competition that decides the strongest among the students of Academic City. Combatants Remaining: 8,아카데믹 시티의 학생들이 최강을 겨루는 대회. 남은 참가자: 8명,학원도시의 학생들이 최강을 겨루는 대회. 남은 참가자: 8명
+[Translation]Dungeon_DungeonName,battleTournament9,description,The competition that decides the strongest among the students of Academic City. Combatants Remaining: 4,아카데믹 시티의 학생들이 최강을 겨루는 대회. 남은 참가자: 4명,학원도시의 학생들이 최강을 겨루는 대회. 남은 참가자: 4명
+[Translation]Dungeon_DungeonName,battleTournament10,description,"If you win, you will become the strongest in Academic City. Combatants Remaining: 2",승리하면 아카데미 도시의 최강자가 됩니다. 남은 참가자: 2명,승리하면 학원도시의 최강자가 됩니다. 남은 참가자: 2명
+[Translation]Sentence_All,C1EventA3_You_AnnounceE,name,<b><i>I was able to win a tournament in an academic city. It shows that no one is stronger than me in that city.</i></b>,<b><i>학원 도시의 토너먼트에서 우승할 수 있었다. 그 도시에서 나보다 강한 자는 없다는 증거다.</i></b>,<b><i>학원도시의 토너먼트에서 우승할 수 있었다. 그 도시에서 나보다 강한 자는 없다는 증거다.</i></b>
+[Translation]Area_Name,academicCity,name,Academic City,학원 도시,학원도시
+[Translation]Tutorial_Name,movement,name,"""Movement"" is a resource required to unlock facilities in the Academic City. There are limited ways to acquire movement. Use movement wisely to unlock them.","""이동력""은 학원 도시의 시설을 해제하는 데 필요한 자원입니다. 이동력을 획득할 수 있는 방법은 제한되어 있습니다. 신중하게 사용하여 시설을 해제하세요.","""이동력""은 학원도시의 시설을 해제하는 데 필요한 자원입니다. 이동력을 획득할 수 있는 방법은 제한되어 있습니다. 신중하게 사용하여 시설을 해제하세요."
+yc_version_list,2.3.0,name,"- [ Add ] Some upgrade actions to Academic City.
+- [ Add ] Duplicate names of secondary equipment are marked with * (asterisk).","- [ 추가 ] 아카데미 도시에 일부 업그레이드 액션 추가
+- [ 추가 ] 중복되는 보조 장비 이름에 * (별표) 표시","- [ 추가 ] 학원도시에 일부 업그레이드 액션 추가
+- [ 추가 ] 중복되는 보조 장비 이름에 * (별표) 표시"
+yc_version_list,1.9.1,name,"- [ Modify ] Stats calculation (Other -> Announcements for details)
+- [ Modify ] UI (Button sizes, header size)
+- [ Modify ] Translation updates (Announcements, Actions, Bestiary, Items)
+- [ Fix ] Offline Dungeons not unlocking after a DV dungeon is cleared
+- [ Fix ] Loading party templates put 2nd Equipment in the wrong slots
+- [ Fix ] Loading party templates with deleted 2nd Equipment temporarily disabled the slot
+- [ Fix ] Errors caused by too many infinite purchases in Astral World.","- [ 수정 ] 능력치 계산 방식 (자세한 내용은 기타 -> 공지사항 참조)
+- [ 수정 ] UI (버튼 크기, 헤더 크기)
+- [ 수정 ] 번역 업데이트 (공지사항, 행동, 도감, 아이템)
+- [ 수정 ] 용의 마을 던전 클리어 후 오프라인 던전이 해제되지 않던 문제
+- [ 수정 ] 파티 템플릿을 불러올 때 두 번째 장비가 잘못된 슬롯에 들어가던 문제
+- [ 수정 ] 삭제된 두 번째 장비가 포함된 파티 템플릿을 불러올 때 해당 슬롯이 일시적으로 비활성화되던 문제
+- [ 수정 ] 아스트랄 월드에서 무한 구매가 너무 많이 발생하여 발생하던 오류","- [ 수정 ] 능력치 계산 방식 (자세한 내용은 기타 -> 공지사항 참조)
+- [ 수정 ] UI (버튼 크기, 헤더 크기)
+- [ 수정 ] 번역 업데이트 (공지사항, 행동, 도감, 아이템)
+- [ 수정 ] 용의 마을 던전 클리어 후 오프라인 던전이 해제되지 않던 문제
+- [ 수정 ] 파티 템플릿을 불러올 때 두 번째 장비가 잘못된 슬롯에 들어가던 문제
+- [ 수정 ] 삭제된 두 번째 장비가 포함된 파티 템플릿을 불러올 때 해당 슬롯이 일시적으로 비활성화되던 문제
+- [ 수정 ] 아스트랄 세계에서 무한 구매가 너무 많이 발생하여 발생하던 오류"
+yc_version_list,1.1.1,name,"- Added upgrades in astral world and akashic record.
+- Added achievement for quest.
+- Modified bugs.","- 아스트랄 월드 및 아카식 레코드에 업그레이드가 추가되었습니다.
+- 퀘스트 업적이 추가되었습니다.
+- 버그가 수정되었습니다.","- 아스트랄 세계 및 아카식 레코드에 업그레이드가 추가되었습니다.
+- 퀘스트 업적이 추가되었습니다.
+- 버그가 수정되었습니다."

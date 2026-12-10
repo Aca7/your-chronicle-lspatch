@@ -65,7 +65,7 @@ internal sealed partial class Engine {
         if(!groups.Any(g=>Cell(row,g.En).Length>0||Cell(row,g.Ja).Length>0))return "";
         var b=new StringBuilder(FieldIndex.RowPrefix);foreach(Group g in groups.OrderBy(x=>x.Name,StringComparer.OrdinalIgnoreCase))b.Append(g.Name.ToLowerInvariant()).Append('\0').Append(Cell(row,g.En)).Append('\0').Append(Cell(row,g.Ja)).Append('\0');return b.ToString();
     }
-    private static string[] Slots(string s){return Regex.Matches(s,@"\{[^{}]+\}").Cast<Match>().Select(m=>m.Value).OrderBy(x=>x,StringComparer.Ordinal).ToArray();}
+    private static string[] Slots(string s){return Regex.Matches(s,@"(?<!\{)\{\d+(?:,\s*-?\d+)?(?::[^{}]*)?\}(?!\})").Cast<Match>().Select(m=>m.Value).OrderBy(x=>x,StringComparer.Ordinal).ToArray();}
     private static bool SameSlots(string a,string b){return Slots(a).SequenceEqual(Slots(b));}
     internal static bool ValidSlots(string en,string ja,string ko){return (en.Length==0&&ja.Length==0)||(en.Length>0&&SameSlots(en,ko))||(ja.Length>0&&SameSlots(ja,ko));}
     private static byte[] XorKey(string name,string script,out string plain){

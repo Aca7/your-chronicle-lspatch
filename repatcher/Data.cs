@@ -3,6 +3,8 @@ using System.Collections.Generic;
 using System.IO;
 using System.IO.Compression;
 using System.Reflection;
+using System.Linq;
+using System.Text;
 
 namespace ChronicleRepatcher {
 internal sealed class Translation {
@@ -54,7 +56,34 @@ internal sealed class PatchData {
             }
             foreach(char c in ReadString(r))d.Hangul.Add(c);
         }
+        d.LoadUpdates();
+        foreach(TableMemory table in d.Tables.Values)foreach(var field in table.Fields){
+            if(table.Name=="backers"&&field.Key!="UpgradeName"&&field.Key!="UpgradeDescription")continue;
+            foreach(Translation entry in field.Value){
+                string ko=LanguageRules.NormalizePlaces(entry.Ko);
+                if(ko!=entry.Ko&&ko.Any(c=>c>='가'&&c<='힣'&&!d.Hangul.Contains(c)))throw new InvalidDataException("장소명 한글 글리프 누락");
+                entry.Ko=ko;
+            }
+        }
         return d;
+    }
+    private void LoadUpdates(){
+        using(Stream stream=Assembly.GetExecutingAssembly().GetManifestResourceStream("updates.csv"))
+        using(var reader=new StreamReader(stream,Encoding.UTF8,true)){
+            var rows=Csv.Read(reader.ReadToEnd());
+            if(rows.Count==0||!rows[0].Take(6).SequenceEqual(new[]{"table","id","field","en","ja","ko"}))throw new InvalidDataException("추가 번역 형식 오류");
+            var seen=new HashSet<string>();
+            foreach(var row in rows.Skip(1)){
+                if(row.Count<6)throw new InvalidDataException("추가 번역 열 누락");
+                string key=String.Join("\0",row.Take(5));if(!seen.Add(key))throw new InvalidDataException("중복 추가 번역");
+                TableMemory table;List<Translation> field;
+                if(!Tables.TryGetValue(row[0],out table)||!table.Fields.TryGetValue(row[2],out field))throw new InvalidDataException("추가 번역 대상 없음: "+row[0]+" / "+row[2]);
+                if(!Engine.ValidSlots(row[3],row[4],row[5]))throw new InvalidDataException("추가 번역 변수 불일치: "+row[1]);
+                if(row[5].Any(c=>c>='가'&&c<='힣'&&!Hangul.Contains(c)))throw new InvalidDataException("추가 번역의 한글 글리프 누락: "+row[1]);
+                field.Add(new Translation{Id=row[1],En=row[3],Ja=row[4],Ko=row[5]});
+            }
+        }
+        Version+=" + 2.8.2";
     }
 }
 }

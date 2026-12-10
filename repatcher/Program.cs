@@ -13,8 +13,8 @@ using System.Windows.Forms;
 using Microsoft.Win32;
 
 [assembly:AssemblyTitle("Your Chronicle 한국어패치기")]
-[assembly:AssemblyVersion("0.2.0.0")]
-[assembly:AssemblyFileVersion("0.2.0.0")]
+[assembly:AssemblyVersion("0.2.1.0")]
+[assembly:AssemblyFileVersion("0.2.1.0")]
 
 namespace ChronicleRepatcher {
 internal static class Program {
@@ -72,7 +72,7 @@ internal sealed class MainForm:Form {
     internal MainForm(string game){
         Text="Your Chronicle 한국어패치기";AutoScaleMode=AutoScaleMode.Dpi;Font=new Font("맑은 고딕",9F);ClientSize=new Size(570,330);FormBorderStyle=FormBorderStyle.FixedSingle;MaximizeBox=false;StartPosition=FormStartPosition.CenterScreen;BackColor=Color.White;
         var title=new Label{Text="한국어패치기",Font=new Font("맑은 고딕",17F,FontStyle.Bold),Location=new Point(22,18),Size=new Size(440,36)};
-        var subtitle=new Label{Text="기존 번역 r3 · 새 문구는 원문 유지 · Windows 전용",Location=new Point(24,60),Size=new Size(530,25)};
+        var subtitle=new Label{Text="r3 + 2.8.2 추가 번역 · 새 문구는 원문 유지 · Windows 전용",Location=new Point(24,60),Size=new Size(530,25)};
         path.SetBounds(24,94,425,27);path.Text=game;
         browse.Text="폴더 변경";browse.SetBounds(458,92,87,30);browse.Click+=(s,e)=>{using(var picker=new FolderBrowserDialog()){picker.Description="YourChronicle.exe가 있는 게임 폴더를 선택하세요.";picker.SelectedPath=path.Text;if(picker.ShowDialog(this)==DialogResult.OK)path.Text=picker.SelectedPath;}};
         state.SetBounds(24,136,520,25);state.Text="게임을 종료한 뒤 한국어패치 적용을 눌러 주세요.";
