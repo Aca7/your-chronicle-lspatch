@@ -57,6 +57,7 @@ internal sealed class PatchData {
             foreach(char c in ReadString(r))d.Hangul.Add(c);
         }
         d.LoadUpdates();
+        d.LoadRepairs();
         foreach(TableMemory table in d.Tables.Values)foreach(var field in table.Fields){
             if(table.Name=="backers"&&field.Key!="UpgradeName"&&field.Key!="UpgradeDescription")continue;
             foreach(Translation entry in field.Value){
@@ -66,6 +67,26 @@ internal sealed class PatchData {
             }
         }
         return d;
+    }
+    private void LoadRepairs(){
+        using(Stream stream=Assembly.GetExecutingAssembly().GetManifestResourceStream("ja-repairs.csv"))
+        using(var reader=new StreamReader(stream,Encoding.UTF8,true)){
+            var rows=Csv.Read(reader.ReadToEnd());
+            if(rows.Count==0||!rows[0].Take(7).SequenceEqual(new[]{"table","id","field","en","ja","ko_before","ko"}))throw new InvalidDataException("일본어 검토 번역 형식 오류");
+            var seen=new HashSet<string>();
+            foreach(var row in rows.Skip(1)){
+                if(row.Count<7)throw new InvalidDataException("일본어 검토 번역 열 누락");
+                string key=String.Join("\0",row.Take(5));if(!seen.Add(key))throw new InvalidDataException("중복 일본어 검토 번역");
+                TableMemory table;List<Translation> field;
+                if(!Tables.TryGetValue(row[0],out table)||!table.Fields.TryGetValue(row[2],out field))throw new InvalidDataException("일본어 검토 대상 없음: "+row[0]);
+                var matches=field.Where(t=>t.Id==row[1]&&t.En==row[3]&&t.Ja==row[4]).ToList();
+                if(matches.Count==0||matches.Any(t=>t.Ko!=row[5]))throw new InvalidDataException("일본어 검토 이전 번역 불일치: "+row[1]);
+                if(!Engine.ValidSlots(row[3],row[4],row[6]))throw new InvalidDataException("일본어 검토 변수 불일치: "+row[1]);
+                if(row[6].Any(c=>c>='가'&&c<='힣'&&!Hangul.Contains(c)))throw new InvalidDataException("일본어 검토 한글 글리프 누락: "+row[1]);
+                foreach(var entry in matches)entry.Ko=row[6];
+            }
+        }
+        Version+=" / 일본어·도움말 용어 검토";
     }
     private void LoadUpdates(){
         using(Stream stream=Assembly.GetExecutingAssembly().GetManifestResourceStream("updates.csv"))

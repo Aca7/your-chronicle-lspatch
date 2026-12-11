@@ -1,0 +1,903 @@
+﻿source_file,key,field,ja,ko_before,ko
+other/UniqueEquipmentNameList.csv,Sword of Thunder,name,雷の剣,천둥의 검,번개의 검
+other/UniqueEquipmentNameList.csv,Dress of Fire,name,火のドレス,화염의 드레스,불의 드레스
+other/UniqueEquipmentNameList.csv,Leggings of Fire Magic,name,火の魔法のレギンス,화염 마법의 레깅스,불 마법의 레깅스
+other/YC_AnnounceSection.csv,version2_1_0,Explanation,"Your Chronicleをプレイしていただきありがとうございます。Samurai Gamesです。
+
+予想していたよりも時間がかかってしまいましたが、新オフラインボーナスを作成しました！
+これは以前より指摘のあった、オンライン放置とオフライン放置のパワーバランスに加えて、モバイル版におけるプレイ感を向上させることを目的としています。
+以前のオフラインボーナスでは、ループアクションとダンジョンは別画面でオフラインで機能するものを一つ選ぶ仕様でした。
+しかし新オフラインボーナスでは、最後に選択したループアクションとダンジョンが、オフラインの間に獲得したであろうリソースなどを再現する仕組みとなっています。
+それに伴い怠惰もリメイクされています。
+
+
+[ 仕様に変更のあった機能 ]
+・ループアクション
+以前のループアクションのオフラインボーナスは廃止となり、より忠実にオフラインの間の進捗を再現する新オフラインボーナスに統合されました。
+・ダンジョン
+以前のダンジョンのオフラインボーナスは廃止となり、より忠実にオフラインの間の進捗を再現する新オフラインボーナスに統合されました。
+一部のイベントダンジョンを除き、ほとんどのダンジョンにオフラインボーナスが適応されます。
+・怠惰
+怠惰はリメイクされ、ショートカットスロットと連動しない形となり、また新オフラインボーナスが反映されるようになりました。
+ダンジョン、ループアクション、それ以外のコンテンツはキューと呼ばれる異なる設定に登録することができ、それぞれ独立して動作させることができます。
+""Q""キーで怠惰キューにコンテンツを登録することができます。
+怠惰オーバーレイという、どんな画面からでも怠惰の設定を変更できる機能が追加されました。画面上の”怠惰”ボタンを押すか、”O""キーを押すことで開閉することができます。
+v2.0までのバージョンの怠惰スロット、怠惰テンプレートの内容との互換性はありません。
+・ドッペルゲンガー
+ループアクションのオフラインボーナスが最初から解放されることにより、ドッペルゲンガー強化は廃止となります。
+ドッペルゲンガー召喚はこれまで通り機能します。
+・装備
+新オフラインボーナスではダンジョンでの進捗をそのまま再現するため、装備への経験値も入ります。
+
+
+[ 同士討ちの解消 ]
+ダンジョンにオフラインボーナスを導入する過程で、味方と敵が同時にスキルを使用する状況が無くなりました。
+これによりいくつかの不具合が修正されたのですが、ブレインドミネーションを使用したテクニックもそのうちの一つだと考えられます。
+検討を重ねた結果、この度はこのテクニックを存続させることにいたしました。
+これからは、当該のボスを一度倒した後は、ボスはモンスターを自分の後ろに召喚するのではなく、前に召喚するようになります。
+ボスを失った敵は味方は全滅するという仕様上、召喚の以前のテクニックは存続いたします。
+
+
+[ 怠惰によるダンジョンのインターバルスキップの廃止について ]
+以前の怠惰は「クリックを自動化する機能」として実装されていました。
+その結果プレイヤーが手動で行える操作については自動化することができ、ダンジョンのインターバルをスキップできていました。
+リメイクされた怠惰は「コンテンツを繋げ、自動化する機能」として実装されています。
+その結果キューの分離やオフラインボーナスが可能になりましたが、ダンジョンのインターバルは反映されています。
+この仕様の変更により、「怠惰起動中はダンジョンのベースのインターバルを3秒から1秒にする」という調整がされています。
+この1秒という数字はベースの数字のため、ダンジョンリセットのスピードへの倍率も反映されます。
+
+
+[ オフラインボーナスへの倍率について ]
+以前のバージョンの""オフラインボーナスの敵の数""への倍率はオフラインボーナスのリメイクに伴い変更されました。
+オフラインボーナスの敵の数(加算) => オフラインボーナスへの加算倍率
+オフラインボーナスの敵の数(乗算) => オフラインボーナスへの乗算倍率
+
+オフラインボーナスで得られる報酬は、時間が経つにつれその上昇量が減衰します。
+1日目に50%、2日目に40%、3日目に30%、4日目に20%、5日目以降は10%かかります。
+
+加算倍率は、オフラインボーナスが減衰するのにかかる時間を延ばします。加算倍率+1は1時間延ばすことを意味します。
+もしも加算倍率が+24あった場合減衰するのが24時間遅くなるため、
+1日と6時間以内は50%, 2日と12時間以内は40%, 3日と18時間以内は30％、5日以内は20％、6日目以降は10%となります。
+乗算倍率はオフラインボーナスの最大倍率を増やします(一日目50%の50%という部分です)
+詳細はヘルプセクションに記載されています。
+
+[ ショートカットについて ]
+ショートカットは怠惰に使用されない形となり、本来の意味のショートカットの機能となりました。
+その結果怠惰テンプレートでショートカットの内容を保存しない状況となっているため、今後のアップデートでショートカットテンプレートを実装する予定です。
+以前のバージョンにおいては怠惰テンプレートスロットを購入する理由の一つがショートカットのテンプレート機能であったことを踏まえて、以前怠惰テンプレートを購入されているプレイヤーの方には、ルビーチケットを送らせていただいております。
+また、アップデートで聖なる儀式や闇の儀式などをショートカットに登録する機能を追加する予定です。
+
+
+[ クエストのルビーへの倍率の制限について ]
+クエストの倍率を上げると、報酬で出現するルビーにも倍率がかかるため、非常に高い倍率を利用した場合は多くのルビーを入手することが可能でした。
+Your Chronicleはゲームを長くプレイすることで、課金することなくルビーを入手できるというデザインがされています。
+クエストからルビーが得られるというのもその一種なのですが、クエストへの倍率がルビー獲得量へ影響するという事態を想定できておりませんでした。
+ルビー獲得量のバランスが崩れてしまうとゲーム運営そのものへの影響が懸念されます。
+大変申し訳ないのですが、クエストのルビーへの倍率のみ制限させていただきます。
+具体的には、倍率5倍までは以前通り機能し、それ以降は5倍が反映されるというものになります。
+また、ショップの""クエスト報酬アップ""は未購入状態へ戻し、その分のルビーチケットをお送りいたします。
+私の見通しの甘さにより、ご不便をおかけして申し訳ございません。ご理解いただけると幸いです。
+
+
+予想していたよりもアップデートが大幅に遅れてしまいましたが、無事にv2.1.0をリリースできたことを嬉しく思います。
+テスト版をプレイしてくれた方、提案やバグ報告をしてくれた方、Discordコミュニティを盛り上げてくれた方、そして全てのYour Chronicleプレイヤーの方に感謝いたします！
+今後もYour Chronicleをおもしろくできるよう、全力を尽くしてまいりますので、どうぞよろしくお願いいたします！","Your Chronicle을 플레이해 주셔서 감사합니다. 저희는 사무라이 게임즈입니다!
+
+<b>예상보다 시간이 더 걸렸지만, 오프라인 보상 시스템을 업데이트하게 되었다는 기쁜 소식을 전해드립니다!</b>
+
+이번 변경은 게임의 모바일 버전 플레이 가시성을 높이고 온라인과 오프라인 플레이 간의 균형을 개선하기 위한 것입니다. 기존 오프라인 보상에서는 오프라인 상태에서 진행할 반복 행동과 던전을 수동으로 선택해야 했습니다. 하지만 새로운 오프라인 보상에서는 가장 최근에 선택한 반복 행동과 던전이 자동으로 오프라인 리소스 등을 생성하는 역할을 하게 됩니다.
+
+<b>이 변경 사항의 일환으로 '나태' 기능이 개편되었습니다:</b>
+
+1. '루프'와 '던전'의 기존 오프라인 보상이 제거되었습니다.
+
+2. 새로운 오프라인 보상 루프가 자동으로 해제되므로 '도플갱어 업그레이드'가 제거되었습니다. '도플갱어 소환'은 이전과 같이 계속 작동합니다.
+
+3. 이제 오프라인 보상에 나태 설정이 반영되어 온라인 진행도를 더욱 충실하게 재현합니다. 이벤트 던전 등 일부 예외를 제외한 대부분의 행동에 적용됩니다.
+
+4. 진행도를 더 충실하게 재현한다는 것의 일환으로, 새로운 던전 오프라인 보상은 장비에 경험치를 부여합니다.
+
+5. 나태가 더 이상 단축키 슬롯과 연동되지 않습니다. 대신 던전, 루프, 기타를 위한 독립적인 나태 대기열을 사용합니다. 'Q' 단축키를 사용하여 이 대기열에 행동을 추가할 수 있습니다.
+
+6. 나태를 간단하게 조정할 수 있는 새로운 오버레이 기능이 추가되었습니다. 'O' 단축키로 열고 닫을 수 있습니다.
+
+
+<b>스킬 타이밍 문제 해결:</b>
+
+던전에 오프라인 보상을 도입하는 과정에서 아들과 적이 동시에 스킬을 사용할 때 발생하는 문제를 해결했습니다.
+
+이로 인해 스킬이 0의 데미지를 주던 문제가 해결되었지만, 오랫동안 사용되어 온 정신 지배 기술에도 영향을 미쳤습니다.
+
+신중한 검토 끝에 해당 기술을 재현하기로 결정했습니다. 이제부터 보스를 처치한 후, 보스는 앞쪽이 아닌 뒤쪽에 아들을 소환하게 됩니다. 보스가 죽으면 소환된 모든 아들도 함께 사망합니다. 소환 주기보다 간격이 느리기만 하다면 어떤 스킬이든 작동할 것입니다.
+
+
+<b>나태로 인한 던전 간격 건너뛰기 제거:</b>
+
+기존에 나태는 단축키 클릭을 자동화하는 기능으로 구현되었습니다.
+
+그 결과 플레이어가 수동으로 수행할 수 있는 작업이 자동화되어 던전 간격을 건너뛸 수 있었습니다.
+
+새롭게 제작된 나태는 콘텐츠를 자동으로 처리하는 기능으로 구현되었습니다.
+
+그 결과 대기열 분리와 오프라인 보상이 가능해졌지만, 던전 간격은 무시되지 않습니다.
+
+이 변경으로 인해 나태 사용 시 기본 던전 간격이 3초에서 1초로 단축되었습니다.
+
+
+<b>오프라인 보상:</b>
+
+오프라인 보상 개편을 반영하여 이전 버전의 '오프라인 적 수'가 변경되었습니다.
+
+오프라인 보상에서 얻는 값은 시간이 지남에 따라 감소합니다.
+
+오프라인 보상의 기본값은 첫째 날 오프라인 시 50%, 둘째 날 40%, 셋째 날 30%, 넷째 날 20%, 5일 이상은 10%로 감소합니다.
+
+가산 수정자를 사용하면 값이 최소값으로 줄어드는 데 걸리는 시간이 늘어납니다. 예를 들어 '+1'은 +1시간이 더 걸린다는 의미입니다.
+
+곱셈 수정자는 오프라인 보상에서 얻는 최대값(기본 50%)을 증가시킵니다.
+
+자세한 내용은 도움말 섹션에서 확인할 수 있습니다.
+
+
+<b>단축키 슬롯:</b>
+
+단축키 슬롯이 더 이상 나태나 나태 템플릿에 사용되지 않습니다. 대신 이제 실제 단축키로 작동합니다!
+
+이전 버전에서는 제한된 단축키 슬롯 수가 나태 템플릿 슬롯을 구매하는 이유 중 하나였기 때문에, 나태 템플릿 슬롯을 초기 상태로 재설정하고 루비를 환불해 드립니다. 원하시는 경우 다시 구매하실 수 있습니다.
+
+향후 업데이트에서는 단축키를 통해 신성한 의식과 어둠의 의식을 수행할 수 있도록 지원할 계획입니다. 또한 단축키 템플릿도 구현할 계획입니다.
+
+
+<b>루비의 퀘스트 배율 제한:</b>
+
+퀘스트 보상 배율이 증가하면 보상으로 주어지는 루비도 함께 곱해집니다. 높은 배율을 사용하면 다량의 루비를 획득할 수 있었습니다.
+
+Your Chronicle은 게임을 더 오래 플레이함으로써 과금 없이도 루비를 얻을 수 있도록 설계되었습니다. 루비를 얻는 방법 중 하나는 퀘스트를 수행하는 것이지만, 퀘스트 배율이 획득 가능한 루비 양에 영향을 미칠 것으로는 예상하지 못했습니다. 획득하는 루비의 균형이 무너지면 게임 운영 자체에 영향을 미칠 수 있습니다.
+
+대단히 죄송하지만, 루비 보상에 대한 퀘스트 배율을 제한하고자 합니다.
+
+구체적으로는 배율이 5배에 도달할 때까지는 이전과 같이 작동하며, 그 이후에는 5배로 상한이 적용됩니다.
+
+또한 상점의 '퀘스트 보상 보너스'가 원래 상태로 되돌아치며, 전체 금액에 해당하는 루비 티켓을 받게 됩니다. (원하시는 경우 다시 구매하실 수 있습니다)
+
+저희의 선견지명 부족으로 인해 불편을 끼쳐드려 진심으로 사과드립니다. 너른 양해 부탁드립니다.
+
+
+<B>예상보다 훨씬 늦은 업데이트였지만, 성공적으로 v2.1.0을 출시하게 되어 기쁩니다!</B>
+
+테스트 버전을 플레이해주시고, 제안과 버그 제보를 보내주시며, 디스코드 커뮤니티를 지켜주신 모든 Your Chronicle 플레이어 여러분께 감사드립니다!
+
+앞으로도 Your Chronicle을 흥미진진하게 만들기 위해 최선을 다할 것이며, 여러분과 함께해 나아가기를 기대합니다!","Your Chronicle을 플레이해 주셔서 감사합니다. 저희는 사무라이 게임즈입니다!
+
+<b>예상보다 시간이 더 걸렸지만, 오프라인 보너스 시스템을 업데이트하게 되었다는 기쁜 소식을 전해드립니다!</b>
+
+이번 변경은 게임의 모바일 버전 플레이 가시성을 높이고 온라인과 오프라인 플레이 간의 균형을 개선하기 위한 것입니다. 기존 오프라인 보너스에서는 오프라인 상태에서 진행할 반복 행동과 던전을 수동으로 선택해야 했습니다. 하지만 새로운 오프라인 보너스에서는 가장 최근에 선택한 반복 행동과 던전이 자동으로 오프라인 리소스 등을 생성하는 역할을 하게 됩니다.
+
+<b>이 변경 사항의 일환으로 '나태' 기능이 개편되었습니다:</b>
+
+1. '루프'와 '던전'의 기존 오프라인 보너스가 제거되었습니다.
+
+2. 새로운 오프라인 보너스 루프가 자동으로 해제되므로 '도플갱어 업그레이드'가 제거되었습니다. '도플갱어 소환'은 이전과 같이 계속 작동합니다.
+
+3. 이제 오프라인 보너스에 나태 설정이 반영되어 온라인 진행도를 더욱 충실하게 재현합니다. 이벤트 던전 등 일부 예외를 제외한 대부분의 행동에 적용됩니다.
+
+4. 진행도를 더 충실하게 재현한다는 것의 일환으로, 새로운 던전 오프라인 보너스는 장비에 경험치를 부여합니다.
+
+5. 나태가 더 이상 단축키 슬롯과 연동되지 않습니다. 대신 던전, 루프, 기타를 위한 독립적인 나태 대기열을 사용합니다. 'Q' 단축키를 사용하여 이 대기열에 행동을 추가할 수 있습니다.
+
+6. 나태를 간단하게 조정할 수 있는 새로운 오버레이 기능이 추가되었습니다. 'O' 단축키로 열고 닫을 수 있습니다.
+
+
+<b>스킬 타이밍 문제 해결:</b>
+
+던전에 오프라인 보너스를 도입하는 과정에서 아들과 적이 동시에 스킬을 사용할 때 발생하는 문제를 해결했습니다.
+
+이로 인해 스킬이 0의 데미지를 주던 문제가 해결되었지만, 오랫동안 사용되어 온 정신 지배 기술에도 영향을 미쳤습니다.
+
+신중한 검토 끝에 해당 기술을 재현하기로 결정했습니다. 이제부터 보스를 처치한 후, 보스는 앞쪽이 아닌 뒤쪽에 아들을 소환하게 됩니다. 보스가 죽으면 소환된 모든 아들도 함께 사망합니다. 소환 주기보다 간격이 느리기만 하다면 어떤 스킬이든 작동할 것입니다.
+
+
+<b>나태로 인한 던전 간격 건너뛰기 제거:</b>
+
+기존에 나태는 단축키 클릭을 자동화하는 기능으로 구현되었습니다.
+
+그 결과 플레이어가 수동으로 수행할 수 있는 작업이 자동화되어 던전 간격을 건너뛸 수 있었습니다.
+
+새롭게 제작된 나태는 콘텐츠를 자동으로 처리하는 기능으로 구현되었습니다.
+
+그 결과 대기열 분리와 오프라인 보너스가 가능해졌지만, 던전 간격은 무시되지 않습니다.
+
+이 변경으로 인해 나태 사용 시 기본 던전 간격이 3초에서 1초로 단축되었습니다.
+
+
+<b>오프라인 보너스:</b>
+
+오프라인 보너스 개편을 반영하여 이전 버전의 '오프라인 적 수'가 변경되었습니다.
+
+오프라인 보너스에서 얻는 값은 시간이 지남에 따라 감소합니다.
+
+오프라인 보너스의 기본값은 첫째 날 오프라인 시 50%, 둘째 날 40%, 셋째 날 30%, 넷째 날 20%, 5일 이상은 10%로 감소합니다.
+
+가산 수정자를 사용하면 값이 최소값으로 줄어드는 데 걸리는 시간이 늘어납니다. 예를 들어 '+1'은 +1시간이 더 걸린다는 의미입니다.
+
+곱셈 수정자는 오프라인 보너스에서 얻는 최대값(기본 50%)을 증가시킵니다.
+
+자세한 내용은 도움말 섹션에서 확인할 수 있습니다.
+
+
+<b>단축키 슬롯:</b>
+
+단축키 슬롯이 더 이상 나태나 나태 템플릿에 사용되지 않습니다. 대신 이제 실제 단축키로 작동합니다!
+
+이전 버전에서는 제한된 단축키 슬롯 수가 나태 템플릿 슬롯을 구매하는 이유 중 하나였기 때문에, 나태 템플릿 슬롯을 초기 상태로 재설정하고 루비를 환불해 드립니다. 원하시는 경우 다시 구매하실 수 있습니다.
+
+향후 업데이트에서는 단축키를 통해 신성한 의식과 어둠의 의식을 수행할 수 있도록 지원할 계획입니다. 또한 단축키 템플릿도 구현할 계획입니다.
+
+
+<b>루비의 퀘스트 배율 제한:</b>
+
+퀘스트 보상 배율이 증가하면 보상으로 주어지는 루비도 함께 곱해집니다. 높은 배율을 사용하면 다량의 루비를 획득할 수 있었습니다.
+
+Your Chronicle은 게임을 더 오래 플레이함으로써 과금 없이도 루비를 얻을 수 있도록 설계되었습니다. 루비를 얻는 방법 중 하나는 퀘스트를 수행하는 것이지만, 퀘스트 배율이 획득 가능한 루비 양에 영향을 미칠 것으로는 예상하지 못했습니다. 획득하는 루비의 균형이 무너지면 게임 운영 자체에 영향을 미칠 수 있습니다.
+
+대단히 죄송하지만, 루비 보상에 대한 퀘스트 배율을 제한하고자 합니다.
+
+구체적으로는 배율이 5배에 도달할 때까지는 이전과 같이 작동하며, 그 이후에는 5배로 상한이 적용됩니다.
+
+또한 상점의 '퀘스트 보상 보너스'가 원래 상태로 되돌아치며, 전체 금액에 해당하는 루비 티켓을 받게 됩니다. (원하시는 경우 다시 구매하실 수 있습니다)
+
+저희의 선견지명 부족으로 인해 불편을 끼쳐드려 진심으로 사과드립니다. 너른 양해 부탁드립니다.
+
+
+<B>예상보다 훨씬 늦은 업데이트였지만, 성공적으로 v2.1.0을 출시하게 되어 기쁩니다!</B>
+
+테스트 버전을 플레이해주시고, 제안과 버그 제보를 보내주시며, 디스코드 커뮤니티를 지켜주신 모든 Your Chronicle 플레이어 여러분께 감사드립니다!
+
+앞으로도 Your Chronicle을 흥미진진하게 만들기 위해 최선을 다할 것이며, 여러분과 함께해 나아가기를 기대합니다!"
+other/YC_AnnounceSection.csv,version2_5_6,Explanation,"バージョン2.5.6にて複数の調整を実施いたしました。
+中でも既存の仕様に変更が生じた「宿命」と「錬金術」について、下記にまとめさせていただきます。
+仕様変更によりご不便をおかけいたしますが、何卒ご理解のほどよろしくお願いいたします。
+
+[ 宿命について ]
+従来は、宿命転換のループアクションによって、運命300,000を宿命に変換していました。
+バージョン2.5.6ではこのループアクションを廃止し、運命が上限を超えた際に自動的に宿命へ変換される仕様へと変更いたしました。
+変換効率については、ループアクション効果などの補正がかからないことを考慮し、運命70,000につき宿命1が生成されるバランスとなっております。
+自動で変換されるのは、宿命転換(アップグレードアクション)をクリアした後からになります。
+宿命転換は宿命を使用する一部のアクションが出現した際に、同時に出現します。
+
+[ 錬金術について ]
+以下のような仕様変更を行いました。
+- ミックススコアの計算式の変更
+- セットボーナスの調整
+- 一部オーブの効果統合
+- タロットのTier計算式の変更
+- オーブテンプレートの仕様変更
+
+[ ミックススコア ]
+(v2.5.5以前) 最低4.3Bのミックススコアが必要
+(v2.5.6以降) 最低5Mのミックススコアが必要
+※最高ランクのオーブを生成するために必要なミックススコアに大きな変化はありません。
+
+[ セットボーナス ]
+(v2.5.5以前) → (v2.5.6以降)
+- 紅蓮のオーブ
+1. ステータス: +20% -> 50%
+3. ステータス: +60% -> 100%
+5. ステータス: +100% -> 200%
+
+- 群青のオーブ
+1. インスタントアクション, ループアクション、ダンジョン 効果: +2% -> +5%
+2. インスタントアクション, ループアクション、ダンジョン 効果: +4% -> +10%
+3. インスタントアクション, ループアクション、ダンジョン: 効果 +6% -> +15%
+
+- 黄金のオーブ
+1. ステータス: +10% -> +30%
+3. ステータス: +70% -> +120%
+
+- 深緑のオーブ
+1. ドロップ率: +10% -> +20%
+
+[ 一部オーブの効果の統合 ]
+3種類の種の最大値が統合されて1種類になりました。
+3種類の陣形の持続時間が統合されて1種類になりました。
+既存のオーブの効果に変更はなく、新たに生成されるオーブから変更が適用されます。
+
+[ タロットのTierの計算式 ]
+(v2.5.5以前)
+Tier1 効果 x1, コスト x1
+Tier2 効果 x2, コスト x10 (効率 2/10)
+
+(v2.5.6以降)
+Tier1 効果 x1, コスト x1
+Tier2 効果 x2, コスト x2.22 (効率 9/10)
+Tier3 効果 x3, コスト x3.75 (効率 8/10)
+Tier4 効果 x4, コスト x5.71 (効率 7/10)
+Tier5 効果 x5, コスト x8.33 (効率 6/10)
+Tier6 効果 x6, コスト x12.00 (効率 5/10)
+Tier7 効果 x7, コスト x17.50 (効率 4/10)
+Tier8 効果 x8, コスト x26.67 (効率 3/10)
+Tier9 効果 x9, コスト x45.00 (効率 2/10)
+Tier10 効果 x10, コスト x100.00 (効率 1/10)
+
+同じTierのカードを10枚以上購入すると、次のTierが解放されます
+
+[ オーブテンプレート ]
+(v2.5.5以前)
+オーブテンプレートは、錬金術で、現在のオーブ一覧のコピーを保存できる機能です。
+テンプレートを選択することで、現在のオーブの代わりに、保存したオーブの効果を発揮させることができます。
+ただし、テンプレートのオーブは、錬成を行っても編集することはできず、あくまでも現在のオーブのコピーを保存、呼び出しができる機能となります。
+
+(v2.5.6以降)
+オーブを錬成した際、どのオーブテンプレートにオーブをセットするか選択することができます。
+錬成したオーブはどれか一つのオーブテンプレートにのみセットすることができます。","버전 2.5.6에서 여러 가지 조정이 이루어졌습니다.
+그중에서도 기존 메커니즘이 수정된 '숙명'과 '연금술'의 변경 사항을 아래와 같이 요약해 드립니다.
+이번 변경으로 불편을 드려 죄송하며, 너른 양해를 부탁드립니다.
+
+[ 숙명 정보 ]
+기존에는 '숙명 전환(반복 행동)'을 통해 운명 300,000을 숙명 1개로 변환했습니다.
+버전 2.5.6에서는 이 반복 행동이 삭제되었으며, 이제 운명이 상한을 초과할 경우 시스템이 자동으로 운명을 숙명으로 변환합니다.
+반복 행동 효과 같은 배율 보정이 적용되지 않는 점을 고려하여, 운명 70,000당 숙명 1이 생성되도록 변환율이 조정되었습니다.
+자동 변환은 '숙명 전환(업그레이드 액션)'을 완료한 이후부터 활성화됩니다.
+숙명 전환은 숙명을 사용하는 일부 액션이 등장할 때 함께 나타납니다.
+
+[ 연금술 정보 ]
+연금술 시스템에 다음과 같은 변경 사항이 적용되었습니다:
+- 믹스 점수 계산 공식 조정
+- 세트 효과 변경
+- 일부 보주 효과 통합
+- 타롯 등급(Tier) 계산 공식 변경
+- 보주 템플릿 사양 변경
+
+[ 믹스 점수 ]
+(v2.5.5 이전) 최소 필요 믹스 점수: 4.3B
+(v2.5.6 이후) 최소 필요 믹스 점수: 5M
+*가장 등급이 높은 보주를 제작하는 데 필요한 믹스 점수에는 큰 변화가 없습니다.
+
+[ 세트 효과 ]
+(v2.5.5 이전) → (v2.5.6 이후)
+홍련의 보주
+1. 능력치: +20% → +50%
+3. 능력치: +60% → +100%
+5. 능력치: +100% → +200%
+
+군청의 보주
+1. 즉시 액션, 반복 행동, 던전 효과: +2% → +5%
+2. 즉시 액션, 반복 행동, 던전 효과: +4% → +10%
+3. 즉시 액션, 반복 행동, 던전 효과: +6% → +15%
+
+황금의 보주
+1. 능력치: +10% → +30%
+3. 능력치: +70% → +120%
+
+심록의 보주
+1. 드롭률: +10% → +20%
+
+[ 일부 보주 효과 통합 ]
+3종류의 씨앗 최대치가 하나로 통합되었습니다.
+3종류의 진형 지속 시간도 하나로 통합되었습니다.
+이 변경 사항은 새로 생성되는 보주에만 적용되며, 기존 보주에는 영향을 미치지 않습니다.
+
+[ 타롯 등급 계산 공식 ]
+(v2.5.5 이전)
+Tier1 효과 x1, 비용 x1
+Tier2 효과 x2, 비용 x10 (효율 2/10)
+
+(v2.5.6 이후)
+Tier1 효과 x1, 비용 x1
+Tier2 효과 x2, 비용 x2.22 (효율 9/10)
+Tier3 효과 x3, 비용 x3.75 (효율 8/10)
+Tier4 효과 x4, 비용 x5.71 (효율 7/10)
+Tier5 효과 x5, 비용 x8.33 (효율 6/10)
+Tier6 효과 x6, 비용 x12.00 (효율 5/10)
+Tier7 효과 x7, 비용 x17.50 (효율 4/10)
+Tier8 효과 x8, 비용 x26.67 (효율 3/10)
+Tier9 효과 x9, 비용 x45.00 (효율 2/10)
+Tier10 효과 x10, 비용 x100.00 (효율 1/10)
+
+동일 등급의 카드를 10장 이상 구매하면 다음 등급이 해제됩니다.
+
+[ 보주 템플릿 ]
+(v2.5.5 이전)
+보주 템플릿을 사용하면 태블릿에 있는 현재 보주의 복사본을 저장할 수 있습니다. 템플릿을 선택하면 현재 보주 대신 저장된 보주의 효과가 적용되도록 할 수 있습니다.
+단, 템플릿 보주는 연성을 통해 편집할 수 없으며, 현재 보주의 복사본을 저장하고 불러오는 기능으로만 작동합니다.
+
+(v2.5.6 이후)
+보주를 연성할 때, 해당 보주를 어떤 보주 템플릿에 설정할지 선택할 수 있습니다.
+연성한 보주는 보주 템플릿 중 단 한 곳에만 설정할 수 있습니다.","버전 2.5.6에서 여러 가지 조정이 이루어졌습니다.
+그중에서도 기존 메커니즘이 수정된 '숙명'과 '연금술'의 변경 사항을 아래와 같이 요약해 드립니다.
+이번 변경으로 불편을 드려 죄송하며, 너른 양해를 부탁드립니다.
+
+[ 숙명 정보 ]
+기존에는 '숙명 전환(반복 행동)'을 통해 운명 300,000을 숙명 1개로 변환했습니다.
+버전 2.5.6에서는 이 반복 행동이 삭제되었으며, 이제 운명이 상한을 초과할 경우 시스템이 자동으로 운명을 숙명으로 변환합니다.
+반복 행동 효과 같은 배율 보정이 적용되지 않는 점을 고려하여, 운명 70,000당 숙명 1이 생성되도록 변환율이 조정되었습니다.
+자동 변환은 '숙명 전환(업그레이드 액션)'을 완료한 이후부터 활성화됩니다.
+숙명 전환은 숙명을 사용하는 일부 액션이 등장할 때 함께 나타납니다.
+
+[ 연금술 정보 ]
+연금술 시스템에 다음과 같은 변경 사항이 적용되었습니다:
+- 믹스 점수 계산 공식 조정
+- 세트 효과 변경
+- 일부 보주 효과 통합
+- 타롯 등급(등급) 계산 공식 변경
+- 보주 템플릿 사양 변경
+
+[ 믹스 점수 ]
+(v2.5.5 이전) 최소 필요 믹스 점수: 4.3B
+(v2.5.6 이후) 최소 필요 믹스 점수: 5M
+*가장 등급이 높은 보주를 제작하는 데 필요한 믹스 점수에는 큰 변화가 없습니다.
+
+[ 세트 효과 ]
+(v2.5.5 이전) → (v2.5.6 이후)
+홍련의 보주
+1. 능력치: +20% → +50%
+3. 능력치: +60% → +100%
+5. 능력치: +100% → +200%
+
+군청의 보주
+1. 즉시 행동, 반복 행동, 던전 효과: +2% → +5%
+2. 즉시 행동, 반복 행동, 던전 효과: +4% → +10%
+3. 즉시 행동, 반복 행동, 던전 효과: +6% → +15%
+
+황금의 보주
+1. 능력치: +10% → +30%
+3. 능력치: +70% → +120%
+
+심록의 보주
+1. 드롭률: +10% → +20%
+
+[ 일부 보주 효과 통합 ]
+3종류의 씨앗 최대치가 하나로 통합되었습니다.
+3종류의 진형 지속 시간도 하나로 통합되었습니다.
+이 변경 사항은 새로 생성되는 보주에만 적용되며, 기존 보주에는 영향을 미치지 않습니다.
+
+[ 타롯 등급 계산 공식 ]
+(v2.5.5 이전)
+Tier1 효과 x1, 비용 x1
+Tier2 효과 x2, 비용 x10 (효율 2/10)
+
+(v2.5.6 이후)
+Tier1 효과 x1, 비용 x1
+Tier2 효과 x2, 비용 x2.22 (효율 9/10)
+Tier3 효과 x3, 비용 x3.75 (효율 8/10)
+Tier4 효과 x4, 비용 x5.71 (효율 7/10)
+Tier5 효과 x5, 비용 x8.33 (효율 6/10)
+Tier6 효과 x6, 비용 x12.00 (효율 5/10)
+Tier7 효과 x7, 비용 x17.50 (효율 4/10)
+Tier8 효과 x8, 비용 x26.67 (효율 3/10)
+Tier9 효과 x9, 비용 x45.00 (효율 2/10)
+Tier10 효과 x10, 비용 x100.00 (효율 1/10)
+
+동일 등급의 카드를 10장 이상 구매하면 다음 등급이 해제됩니다.
+
+[ 보주 템플릿 ]
+(v2.5.5 이전)
+보주 템플릿을 사용하면 플레이트에 있는 현재 보주의 복사본을 저장할 수 있습니다. 템플릿을 선택하면 현재 보주 대신 저장된 보주의 효과가 적용되도록 할 수 있습니다.
+단, 템플릿 보주는 연성을 통해 편집할 수 없으며, 현재 보주의 복사본을 저장하고 불러오는 기능으로만 작동합니다.
+
+(v2.5.6 이후)
+보주를 연성할 때, 해당 보주를 어떤 보주 템플릿에 설정할지 선택할 수 있습니다.
+연성한 보주는 보주 템플릿 중 단 한 곳에만 설정할 수 있습니다."
+other/YC_HelpSection.csv,instant,Title,インスタントアクション,즉시 액션,즉시 행동
+other/YC_HelpSection.csv,type_skill,Title,属性の相性,원소 속성,속성 상성
+other/YC_HelpSection.csv,alchemy_orb_selection,Explanation,"錬成したオーブを、プレートにセットするか、そのまま ""砕く"" かを選択します。
+プレートにセットする場合、もともとセットされていたオーブは砕かれます。
+オーブを砕いた時、そのオーブと同じタイプの ""ダスト"" を入手します。
+ダストは ""タロットカード"" で使用するリソースです。
+ランクの高いオーブを砕くほど、多くのダストを入手できます。","           연성을 거치면 무작위 종류와 티어의 보주를 획득하게 되며, 티어는 믹스 점수에 따라 달라집니다. 태블릿에는 보주를 배치할 수 있는 슬롯이 5개 있으며, 연성된 보주를 슬롯에 장착할지 아니면 ""부수""고 갈아버릴지 선택할 수 있습니다. 보주를 부수면 해당 종류의 ""가루""를 얻을 수 있습니다. 이 가루는 타로 카드를 뽑는 데 사용되는 자원입니다. 더 높은 랭크의 보주를 부술수록 더 많은 가루를 얻을 수 있습니다.
+","           연성을 거치면 무작위 종류와 티어의 보주를 획득하게 되며, 티어는 믹스 점수에 따라 달라집니다. 플레이트에는 보주를 배치할 수 있는 슬롯이 5개 있으며, 연성된 보주를 슬롯에 장착할지 아니면 ""부수""고 갈아버릴지 선택할 수 있습니다. 보주를 부수면 해당 종류의 ""가루""를 얻을 수 있습니다. 이 가루는 타로 카드를 뽑는 데 사용되는 자원입니다. 더 높은 랭크의 보주를 부술수록 더 많은 가루를 얻을 수 있습니다.
+"
+other/YC_HelpSection.csv,alchemy_plate,Title,プレート,"태블릿
+","플레이트
+"
+other/YC_HelpSection.csv,offline_bonus_formula,Title,オフラインボーナスの計算式,오프라인 보상 공식,오프라인 보너스 공식
+other/yc_version_list.csv,2.5.0,name,"- [ Add ] 新しいクロニクル
+- [ Add ] インターバルを統計情報に追加
+- [ Add ] 支援者の方の情報を追加 (Mojito, Dametri)
+- [ Modify ] 物語派生図をリメイク
+- [ Modify ] 装備のレベルが高い時のテキストを修正
+- [ Modify ] クロニクルタブでクロニクルの名前を条件付きで表示するように変更
+- [ Modify ] クロニクルガイド選択の条件がリセットされないように変更
+- [ Modify ] 守護者の名称変更
+- [ Fix ] 全体攻撃がノルンのトレーニングに影響を与えないバグの修正
+- [ Fix ] 転生時にオフラインボーナスがかかるバグの修正
+- [ Fix ] リソースに効果を追加する味方の効果の表示","- [ Add ] 신규 연대기 추가
+- [ Add ] 통계에 공격 속도 추가
+- [ Add ] 후원자 정보 추가 (Mojito, Dametri)
+- [ Modify ] 스토리 흐름 리메이크
+- [ Modify ] 높은 장비 레벨에 대한 텍스트 수정
+- [ Modify ] 이제 연대기 페이지에서 연대기 이름이 조건부로 표시됨
+- [ Modify ] 연대기 가이드 선택 조건이 초기화되지 않도록 변경
+- [ Modify ] 제2 수호자의 이름 변경
+- [ Fix ] 광역 공격이 노른 훈련에 영향을 주지 않던 버그 수정
+- [ Fix ] 환생 시 오프라인 보상이 적용되던 버그 수정
+- [ Fix ] 자원에 효과를 추가하는 아군 효과 표시 수정","- [ 추가 ] 신규 연대기 추가
+- [ 추가 ] 통계에 공격 속도 추가
+- [ 추가 ] 후원자 정보 추가 (Mojito, Dametri)
+- [ 수정 ] 스토리 흐름 리메이크
+- [ 수정 ] 높은 장비 레벨에 대한 텍스트 수정
+- [ 수정 ] 이제 연대기 페이지에서 연대기 이름이 조건부로 표시됨
+- [ 수정 ] 연대기 가이드 선택 조건이 초기화되지 않도록 변경
+- [ 수정 ] 제2 수호자의 이름 변경
+- [ 수정 ] 광역 공격이 노른 훈련에 영향을 주지 않던 버그 수정
+- [ 수정 ] 환생 시 오프라인 보너스가 적용되던 버그 수정
+- [ 수정 ] 자원에 효과를 추가하는 아군 효과 표시 수정"
+other/yc_version_list.csv,2.4.0,name,"- [ Add ] 新エリア
+- [ Modify ] 転生時にごく短時間のオフラインボーナスが発生する現象を修正
+- [ Fix ] 暴食で、Aボタンで未開放のCookを使用できるバグを修正
+- [ Fix ] ロード時にオーブテンプレートが非選択状態となるバグの修正
+- [ Fix ] オーブテンプレートを怠惰に入れると怠惰が停止するバグの修正","- [ Add ] 신규 지역 추가
+- [ Modify ] 환생 시 아주 짧은 오프라인 보상 지급
+- [ Fix ] 폭식에서 A 버튼을 눌러 미구현 요리를 사용할 수 있던 버그 수정
+- [ Fix ] 로드 시 보주 템플릿 선택이 해제되던 버그 수정
+- [ Fix ] 나태에 보주 템플릿을 추가하면 나태가 멈추던 버그 수정","- [ 추가 ] 신규 지역 추가
+- [ 수정 ] 환생 시 아주 짧은 오프라인 보너스 지급
+- [ 수정 ] 폭식에서 A 버튼을 눌러 미구현 요리를 사용할 수 있던 버그 수정
+- [ 수정 ] 로드 시 보주 템플릿 선택이 해제되던 버그 수정
+- [ 수정 ] 나태에 보주 템플릿을 추가하면 나태가 멈추던 버그 수정"
+other/yc_version_list.csv,2.3.7,name,"- [ Add ] 支援者の方の情報を追加 (Fridrod)
+- [ Modify ] 表記ゆれなどの修正 (最初のエリアは町ではなく村に統一)
+- [ Fix ] オフラインボーナスバグ","- [ Add ] 후원자 정보 추가 (Fridrod)
+- [ Add ] 일부 던전 설명 추가
+- [ Fix ] 오프라인 보상 수정","- [ 추가 ] 후원자 정보 추가 (Fridrod)
+- [ 추가 ] 일부 던전 설명 추가
+- [ 수정 ] 오프라인 보너스 수정"
+other/yc_version_list.csv,2.3.4,name,"- [ Add ] 支援者の方の情報を追加 (NerdyNagol)
+- [ Fix ] オフラインボーナスが機能しないバグの修正","- [ Add ] 후원자 정보 추가 (NerdyNagol)
+- [ Fix ] 오프라인 보상이 작동하지 않던 버그 수정","- [ 추가 ] 후원자 정보 추가 (NerdyNagol)
+- [ 수정 ] 오프라인 보너스가 작동하지 않던 버그 수정"
+other/yc_version_list.csv,2.2.10,name,"- [ Fix ] クロニクル5のガイドの軽微な修正
+- [ Fix ] オフラインボーナスが原因でゲームが起動できないバグの修正
+- [ Fix ] アップグレードアクションを怠惰上で複数回実行できるバグの修正","- [ Fix ] 연대기 5 가이드의 사소한 오류 수정
+- [ Fix ] 오프라인 보상으로 인해 게임이 실행되지 않는 버그 수정
+- [ Fix ] 나태에서 업그레이드 액션이 여러 번 실행되는 버그 수정","- [ 수정 ] 연대기 5 가이드의 사소한 오류 수정
+- [ 수정 ] 오프라인 보너스로 인해 게임이 실행되지 않는 버그 수정
+- [ 수정 ] 나태에서 업그레이드 액션이 여러 번 실행되는 버그 수정"
+other/yc_version_list.csv,2.2.0,name,"- [ Add ] 新エリア
+- [ Add ] 新要素
+- [ Add ] 中国語版
+- [ Add ] オートサモン/レベルアップをオフラインボーナスに追加
+- [ Add ] セーブデータ自動バックアップ
+- [ Modify ] ループアクションのインターバル倍率の仕様変更
+(インターバルに倍率がかかった場合でも、プログレスエフェクト/コストにより増減するリソース量が一定になります。)","- [ Add ] 신규 지역 추가
+- [ Add ] 신규 요소 추가
+- [ Add ] 중국어 버전 추가
+- [ Add ] 오프라인 보상에 자동 소환/레벨업 추가
+- [ Add ] 세이브 데이터 자동 백업 추가
+- [ Modify ] 반복 행동의 간격 배율 사양 변경
+(간격에 배율이 적용되더라도 진행 효과/비용에 의해 증가/감소하는 자원량은 일정하게 유지됩니다.)","- [ 추가 ] 신규 지역 추가
+- [ 추가 ] 신규 요소 추가
+- [ 추가 ] 중국어 버전 추가
+- [ 추가 ] 오프라인 보너스에 자동 소환/레벨업 추가
+- [ 추가 ] 세이브 데이터 자동 백업 추가
+- [ 수정 ] 반복 행동의 간격 배율 사양 변경
+(간격에 배율이 적용되더라도 진행 효과/비용에 의해 증가/감소하는 자원량은 일정하게 유지됩니다.)"
+other/yc_version_list.csv,2.1.8,name,"- [ Fix ] クエストの更新バグ
+- [ Fix ] 暴食が未開放のアイテムも消費してしまうバグ
+- [ Fix ] 悪者の都市が誤った条件で解放されてしまうバグ
+- [ Fix ] クエストの星の数が再起動で変化してしまうバグ
+- [ Fix ] 消費アイテムがオフラインボーナスの間に機能してしまうバグ
+- [ Fix ] メモリリークを軽減
+- [ Fix ] 聖なる儀式が解放前に実行されるバグを修正
+- [ Fix ] 銅の宝箱の動画広告の説明文を修正
+- [ Fix ] フォルダー名のサイズを修正
+- [ Fix ] 全体ログのダブルクォーテーションマークを修正
+- [ Fix ] 統計情報の見出し","- [ Fix ] 퀘스트 새로고침 버그 수정
+- [ Fix ] 잠긴 콘텐츠를 소모하는 폭식 버그 수정
+- [ Fix ] 사악한 도시가 잘못된 타이밍에 해금되는 버그 수정
+- [ Fix ] 재시작 후 퀘스트의 별이 바뀌는 버그 수정
+- [ Fix ] 오프라인 보상 중 소모품이 작동하는 버그 수정
+- [ Fix ] 메모리 누수 현상 완화
+- [ Fix ] 해금 전에 신성한 의식을 수행할 수 있는 버그 수정
+- [ Fix ] 구리 상자 광고 툴팁 수정
+- [ Fix ] 폴더 이름 크기 수정
+- [ Fix ] 전체 로그의 큰따옴표 수정","- [ 수정 ] 퀘스트 새로고침 버그 수정
+- [ 수정 ] 잠긴 콘텐츠를 소모하는 폭식 버그 수정
+- [ 수정 ] 사악한 도시가 잘못된 타이밍에 해금되는 버그 수정
+- [ 수정 ] 재시작 후 퀘스트의 별이 바뀌는 버그 수정
+- [ 수정 ] 오프라인 보너스 중 소모품이 작동하는 버그 수정
+- [ 수정 ] 메모리 누수 현상 완화
+- [ 수정 ] 해금 전에 신성한 의식을 수행할 수 있는 버그 수정
+- [ 수정 ] 구리 상자 광고 툴팁 수정
+- [ 수정 ] 폴더 이름 크기 수정
+- [ 수정 ] 전체 로그의 큰따옴표 수정"
+other/yc_version_list.csv,1.4.2,name,"ver1.5.0にて、転生時の経験値の計算式を修正します。
+
+- バグと文章の修正
+- パッシブスキルに文字列検索を追加
+- ダンジョンのオフラインボーナスの解禁条件を変更
+- テンプレートの名前を変更する機能の追加
+- 統計量の追加
+- ルーティンを、効果が最大に達していたら止まるように修正
+- スクアッドに全て追加する機能を追加
+- リソースがいっぱいだったら太文字にするように修正
+- ダークリチュアルに確認画面を追加","ver1.5.0부터 환생 계산 방식이 수정될 예정임을 알려드립니다;(
+
+- 일부 버그 및 오탈자가 수정되었습니다.
+- 패시브 스킬 문자열 검색 기능이 추가되었습니다.
+- 던전 오프라인 보상 조건이 수정되었습니다.
+- 템플릿 이름을 변경하는 기능이 추가되었습니다.
+- 통계 항목이 추가되었습니다.
+- 효과가 최대치에 도달하면 일과가 중단되도록 수정되었습니다.
+- 소대에 ""모두 추가"" 기능이 추가되었습니다.
+- 자원이 가득 찼을 때 자원 이름이 굵게 표시되도록 수정되었습니다.
+- 어둠의 의식 전 확인 화면이 추가되었습니다.","ver1.5.0부터 환생 계산 방식이 수정될 예정임을 알려드립니다;(
+
+- 일부 버그 및 오탈자가 수정되었습니다.
+- 패시브 스킬 문자열 검색 기능이 추가되었습니다.
+- 던전 오프라인 보너스 조건이 수정되었습니다.
+- 템플릿 이름을 변경하는 기능이 추가되었습니다.
+- 통계 항목이 추가되었습니다.
+- 효과가 최대치에 도달하면 일과가 중단되도록 수정되었습니다.
+- 소대에 ""모두 추가"" 기능이 추가되었습니다.
+- 자원이 가득 찼을 때 자원 이름이 굵게 표시되도록 수정되었습니다.
+- 어둠의 의식 전 확인 화면이 추가되었습니다."
+other/yc_version_list.csv,1.2.0,name,"- 新しいクロニクルの追加
+- 付加効果の追加
+- ゲームバランスの修正
+- バグの修正
+- 詳しくはDiscordをご覧ください。","- 연대기가 추가되었습니다.
+- 부가 효과가 추가되었습니다.
+- 게임 밸런스가 조정되었습니다.
+- 버그가 수정되었습니다.
+- 자세한 내용은 디스코드를 참고하세요.","- 연대기가 추가되었습니다.
+- 추가 효과가 추가되었습니다.
+- 게임 밸런스가 조정되었습니다.
+- 버그가 수정되었습니다.
+- 자세한 내용은 디스코드를 참고하세요."
+other/yc_version_list.csv,1.0.1,name,"- バグとゲームバランスの修正
+- インスタントアクションにショートカットの追加、レベルアップウィンドゥにマックスフィルターを追加","- 버그 및 게임 밸런스가 수정되었습니다.
+- 즉시 액션에 단축키가 추가되었고, 레벨업 탭에 최대치 필터가 추가되었습니다.","- 버그 및 게임 밸런스가 수정되었습니다.
+- 즉시 행동에 단축키가 추가되었고, 레벨업 탭에 최대치 필터가 추가되었습니다."
+translation/Translation_Additional_Effect_Name.csv,aoe_m,name,全体攻撃,광역,전체 공격
+translation/Translation_Additional_Effect_Name.csv,drain_m,name,ドレイン,흡혈,드레인
+translation/Translation_Additional_Effect_Name.csv,maxhp_base,name,HP+,생명력+,HP+
+translation/Translation_Additional_Effect_Name.csv,atk_base,name,PAtk+,물리공격+,PAtk+
+translation/Translation_Additional_Effect_Name.csv,def_base,name,PDef+,물리방어+,PDef+
+translation/Translation_Additional_Effect_Name.csv,matk_base,name,MAtk+,마법공격+,MAtk+
+translation/Translation_Additional_Effect_Name.csv,mdef_base,name,MDef+,마법방어+,MDef+
+translation/Translation_Additional_Effect_Name.csv,power_weapon,name,武器の力,무기의 가호,무기의 힘
+translation/Translation_Additional_Effect_Name.csv,power_weapon,description,,공격력이 5% x (현재 부대의 무기 속성 총합)만큼 증가합니다. 효과는 곱연산으로 적용됩니다.,파티 내 무기 속성 수 x 5%의 위력 배율이 적용됩니다. 이 효과가 여러 개 발동하면 곱연산으로 적용됩니다.
+translation/Translation_Additional_Effect_Name.csv,power_fire,name,火の力,불의 가호,불의 힘
+translation/Translation_Additional_Effect_Name.csv,power_fire,description,,공격력이 5% x (현재 부대의 화 속성 총합)만큼 증가합니다. 효과는 곱연산으로 적용됩니다.,파티 내 불 속성 수 x 5%의 위력 배율이 적용됩니다. 이 효과가 여러 개 발동하면 곱연산으로 적용됩니다.
+translation/Translation_Additional_Effect_Name.csv,power_water,name,水の力,물의 가호,물의 힘
+translation/Translation_Additional_Effect_Name.csv,power_water,description,,공격력이 5% x (현재 부대의 수 속성 총합)만큼 증가합니다. 효과는 곱연산으로 적용됩니다.,파티 내 물 속성 수 x 5%의 위력 배율이 적용됩니다. 이 효과가 여러 개 발동하면 곱연산으로 적용됩니다.
+translation/Translation_Additional_Effect_Name.csv,power_wind,name,風の力,바람의 가호,바람의 힘
+translation/Translation_Additional_Effect_Name.csv,power_wind,description,,공격력이 5% x (현재 부대의 풍 속성 총합)만큼 증가합니다. 효과는 곱연산으로 적용됩니다.,파티 내 바람 속성 수 x 5%의 위력 배율이 적용됩니다. 이 효과가 여러 개 발동하면 곱연산으로 적용됩니다.
+translation/Translation_Additional_Effect_Name.csv,power_earth,name,土の力,대지의 가호,땅의 힘
+translation/Translation_Additional_Effect_Name.csv,power_earth,description,,공격력이 5% x (현재 부대의 토 속성 총합)만큼 증가합니다. 효과는 곱연산으로 적용됩니다.,파티 내 땅 속성 수 x 5%의 위력 배율이 적용됩니다. 이 효과가 여러 개 발동하면 곱연산으로 적용됩니다.
+translation/Translation_Additional_Effect_Name.csv,power_thunder,name,雷の力,번개의 가호,번개의 힘
+translation/Translation_Additional_Effect_Name.csv,power_ice,name,氷の力,얼음의 가호,얼음의 힘
+translation/Translation_Additional_Effect_Name.csv,power_light,name,光の力,빛의 가호,빛의 힘
+translation/Translation_Additional_Effect_Name.csv,power_dark,name,闇の力,어둠의 가호,어둠의 힘
+translation/Translation_Additional_Effect_Name.csv,formation_effect_p,name,増強-物理,강화 - 물리,강화-물리
+translation/Translation_Attribute_Name.csv,fire,name,火,화염,불
+translation/Translation_Attribute_Name.csv,earth,name,土,대지,땅
+translation/Translation_Attribute_Name.csv,dark,name,闇,암흑,어둠
+translation/Translation_Dungeon_BattleLog.csv,BreakHeatScales_sentence,name,水魔法により炎熱の鱗が鎮火された！,수속성 마법이 열화의 비늘을 잠재웠다!,물 마법이 열화의 비늘을 잠재웠다!
+translation/Translation_Dungeon_DungeonName.csv,A4Dungeon3,description,響き渡る土の魔力が、石にさえ命を与えたようだ。,공명하는 대지의 마력이 돌덩이 자체에도 생명을 불어넣은 것 같다.,공명하는 땅의 마력이 돌덩이 자체에도 생명을 불어넣은 것 같다.
+translation/Translation_Dungeon_DungeonName.csv,avatarStrife_Chronicle8,name,精霊の泉,정령의 사당,정령의 샘
+translation/Translation_Dungeon_DungeonName.csv,fireMagicClassPrimary,name,火魔術の授業 - 初級,화염 마법 수업 - 초급,불 마법 수업 - 초급
+translation/Translation_Dungeon_DungeonName.csv,fireMagicClassPrimary,description,火属性は最強の攻撃属性だが、自分や仲間を傷つけないよう注意が必要だ。,"화염은 최고의 공격 속성이지만, 자신이나 아군이 다치지 않도록 조심해야 합니다.","불 속성은 가장 강력한 공격 속성이지만, 자신이나 아군을 다치게 하지 않도록 주의해야 합니다."
+translation/Translation_Dungeon_DungeonName.csv,fireMagicClassIntermediate,name,火魔術の授業 - 中級,화염 마법 수업 - 중급,불 마법 수업 - 중급
+translation/Translation_Dungeon_DungeonName.csv,fireMagicClassIntermediate,description,量、密度、制御。この３つを極めた時、真の炎術師と呼ばれるだろう。,"화력, 밀도, 그리고 제어. 이 세 가지를 마스터해야 비로소 진정한 화염술사라 불릴 수 있습니다.","양, 밀도, 제어. 이 세 가지를 극한까지 익혔을 때 비로소 진정한 화염술사라 불릴 것입니다."
+translation/Translation_Dungeon_DungeonName.csv,fireMagicClassAdvanced,name,火魔術の授業 - 上級,화염 마법 수업 - 상급,불 마법 수업 - 상급
+translation/Translation_Dungeon_DungeonName.csv,fireMagicClassAdvanced,description,真の旅人の証とは、選んだ属性を自在に使いこなすこと。火を操り、敵の魔法を焼き払え。,진정한 숙련가의 증거는 자신이 선택한 속성을 자유자재로 다루는 것입니다. 불꽃으로 적의 마법을 불태워버리십시오.,진정한 여행자의 증거는 선택한 속성을 자유자재로 다루는 것입니다. 불을 다루어 적의 마법을 불태우십시오.
+translation/Translation_Dungeon_DungeonName.csv,waterMagicClassPrimary,name,水魔術の授業 - 初級,수류 마법 수업 - 초급,물 마법 수업 - 초급
+translation/Translation_Dungeon_DungeonName.csv,waterMagicClassPrimary,description,水属性は魔法の癒し手に好まれるが、攻撃力は一般的に低い。,"물은 힐러들이 선호하는 속성이지만, 대개 공격 능력은 약합니다.","물 속성은 마법으로 치유하는 이들이 선호하지만, 대체로 공격력은 낮습니다."
+translation/Translation_Dungeon_DungeonName.csv,waterMagicClassIntermediate,name,水魔術の授業 - 中級,수류 마법 수업 - 중급,물 마법 수업 - 중급
+translation/Translation_Dungeon_DungeonName.csv,waterMagicClassIntermediate,description,癒し手といえど自身を守る術を知るべきだ。精密な制御を極め、鋭利な刃を形成し、敵を切り裂け。,힐러라 할지라도 자신을 지킬 줄 알아야 합니다. 섬세한 제어를 연마하여 가장 날카로운 검날을 만들고 적을 베어버리십시오.,치유하는 이라도 자신을 지킬 방법은 알아야 합니다. 정밀한 제어를 익혀 날카로운 칼날을 만들고 적을 베어내십시오.
+translation/Translation_Dungeon_DungeonName.csv,waterMagicClassAdvanced,name,水魔術の授業 - 上級,수류 마법 수업 - 상급,물 마법 수업 - 상급
+translation/Translation_Dungeon_DungeonName.csv,waterMagicClassAdvanced,description,多くの魔物は水を基盤とした生き物だ。窮地に陥った水術師はその特性を逆手に取り、生き延びる。,대부분의 마물은 물 기반의 생명체입니다. 절체절명의 순간에 물의 마법사는 이 점을 이용해 살아남습니다.,많은 마물은 물을 기반으로 한 생명체입니다. 궁지에 몰린 물 마법사는 그 특성을 역이용하여 살아남습니다.
+translation/Translation_Dungeon_DungeonName.csv,windMagicClassPrimary,name,風魔術の授業 - 初級,질풍 마법 수업 - 초급,바람 마법 수업 - 초급
+translation/Translation_Dungeon_DungeonName.csv,windMagicClassPrimary,description,熟練の風術師の俊敏さは戦士の憧れだ。,숙련된 바람의 마법사가 지닌 신속함은 전사들이 부러워하는 능력입니다.,숙련된 바람 마법사의 민첩함은 전사들의 동경을 받습니다.
+translation/Translation_Dungeon_DungeonName.csv,windMagicClassIntermediate,name,風魔術の授業 - 中級,질풍 마법 수업 - 중급,바람 마법 수업 - 중급
+translation/Translation_Dungeon_DungeonName.csv,windMagicClassIntermediate,description,自然界において、竜巻は鋭さではなく力強さで知られている。風術師もまた、同じように振る舞える。,자연 속에서 토네이도는 날카로움보다는 멈출 수 없는 힘으로 유명합니다. 바람의 마법사인 당신도 그렇게 할 수 있습니다.,자연에서 회오리바람은 날카로움보다 강력한 힘으로 알려져 있습니다. 바람 마법사도 같은 힘을 발휘할 수 있습니다.
+translation/Translation_Dungeon_DungeonName.csv,windMagicClassAdvanced,name,風魔術の授業 - 上級,질풍 마법 수업 - 상급,바람 마법 수업 - 상급
+translation/Translation_Dungeon_DungeonName.csv,windMagicClassAdvanced,description,風属性は支援役としても重宝される。仲間たちを俊敏にし、武器を鋭利にする力は、どんな冒険者パーティにも魅力的だ。,바람 속성은 서포터 역할로도 탐나는 능력입니다. 모든 아군을 날렵하고 치명적으로 만드는 것은 어떤 모험 파티에게도 매력적인 요소입니다.,바람 속성은 지원 역할로도 귀하게 여겨집니다. 아군을 민첩하게 하고 무기를 날카롭게 하는 힘은 어떤 모험가 파티에게나 매력적입니다.
+translation/Translation_Dungeon_DungeonName.csv,earthMagicClassPrimary,name,土魔術の授業 - 初級,대지 마법 수업 - 초급,땅 마법 수업 - 초급
+translation/Translation_Dungeon_DungeonName.csv,earthMagicClassPrimary,description,重い石を速く撃つのは単純だが、侮れない。,"무겁고 빠른 돌을 날리는 것은 단순하지만, 결코 과소평가해서는 안 됩니다.",무거운 돌을 빠르게 날리는 것은 단순하지만 얕볼 수 없습니다.
+translation/Translation_Dungeon_DungeonName.csv,earthMagicClassIntermediate,name,土魔術の授業 - 中級,토속 마법 수업 - 중급,땅 마법 수업 - 중급
+translation/Translation_Dungeon_DungeonName.csv,earthMagicClassIntermediate,description,山のごとき圧倒的な力を用いれば、敵の動きを止めることができる。,산과 같은 압도적인 힘으로 적의 발을 묶을 수 있습니다.,산과 같은 압도적인 힘으로 적의 움직임을 멈출 수 있습니다.
+translation/Translation_Dungeon_DungeonName.csv,earthMagicClassAdvanced,name,土魔術の授業 - 上級,토속 마법 수업 - 상급,땅 마법 수업 - 상급
+translation/Translation_Dungeon_DungeonName.csv,earthMagicClassAdvanced,description,熟練の土術師は強力な防御役であり、大地を隆起させ戦場を分断し、支配する。,숙련된 대지 마법사는 대지를 솟구치게 하여 전장을 갈라놓고 지배하는 강력한 방어자입니다.,숙련된 땅 마법사는 강력한 방어자입니다. 대지를 솟구치게 하여 전장을 갈라놓고 지배합니다.
+translation/Translation_Dungeon_EnemyName.csv,fireMagicTeacher1,name,火魔術の先生,화염 마법 교관,불 마법 교관
+translation/Translation_Dungeon_EnemyName.csv,fireMagicTeacher2,name,火魔術の先生,화염 마법 교관,불 마법 교관
+translation/Translation_Dungeon_EnemyName.csv,fireMagicTeacher3,name,火魔術の先生,화염 마법 교관,불 마법 교관
+translation/Translation_Dungeon_EnemyName.csv,waterMagicTeacher1,name,水魔術の先生,수냉 마법 교관,물 마법 교관
+translation/Translation_Dungeon_EnemyName.csv,waterMagicTeacher2,name,水魔術の先生,수냉 마법 교관,물 마법 교관
+translation/Translation_Dungeon_EnemyName.csv,waterMagicTeacher3,name,水魔術の先生,수냉 마법 교관,물 마법 교관
+translation/Translation_Dungeon_EnemyName.csv,earthMagicTeacher1,name,土魔術の先生,대지 마법 교관,땅 마법 교관
+translation/Translation_Dungeon_EnemyName.csv,earthMagicTeacher2,name,土魔術の先生,대지 마법 교관,땅 마법 교관
+translation/Translation_Dungeon_EnemyName.csv,earthMagicTeacher3,name,土魔術の先生,대지 마법 교관,땅 마법 교관
+translation/Translation_Dungeon_EnemyName.csv,A14_boss_token_water,name,ブルーベリーパイ,블루베리,블루베리 파이
+translation/Translation_Dungeon_EnemySkillName.csv,HydroBlast,name,ハイドロブレード,하이드로 블래스트,하이드로 블레이드
+translation/Translation_Dungeon_EnemySkillName.csv,FireBall,name,ファイアーボール,파이어 볼,파이어볼
+translation/Translation_Dungeon_EnemySkillName.csv,WaterBall,name,ウォーターボール,워터 볼,워터볼
+translation/Translation_Dungeon_SentenceOnUnlock.csv,unnatural_wall,description,不自然に土で埋められた壁を発見した。 土魔法を使って壁を調べてみよう。,흙으로 부자연스럽게 메워진 벽을 발견했다. 토속 마법을 사용해 벽을 조사해 보자.,흙으로 부자연스럽게 메워진 벽을 발견했다. 땅 마법을 사용해 벽을 조사해 보자.
+translation/Translation_Effect_Single.csv,research_drop_chance,name,リサーチドロップ率,연구 획득 확률,연구 드롭률
+translation/Translation_Effect_Single.csv,offline_factor_m,name,オフラインボーナスへの乗算倍率,오프라인 보상 곱연산 계수,오프라인 보너스 곱연산 계수
+translation/Translation_Effect_Single.csv,offline_factor_a,name,オフラインボーナスへの加算倍率,오프라인 보상 합연산 계수,오프라인 보너스 합연산 계수
+translation/Translation_Element_Name.csv,reincarnation,name,転生の儀式,환생의 의식,환생 의식
+translation/Translation_Element_Name.csv,additional_effect,name,付加効果,부가 효과,추가 효과
+translation/Translation_Equipment_FilterName.csv,additinalEffect,name,付加効果,부가 효과,추가 효과
+translation/Translation_Equipment_Name.csv,earthArmor,description,土の魔力を纏ったミスリルの鎧。防具鍛冶に人生をつぎ込んだ人物の最高傑作と言えるだろう。,대지의 마력을 두른 미스릴 갑옷. 방어구 대장장이의 길에 인생을 바친 이의 최고 명작이라 할 수 있다.,땅의 마력을 두른 미스릴 갑옷. 방어구 대장장이의 길에 인생을 바친 이의 최고 명작이라 할 수 있다.
+translation/Translation_Equipment_Name.csv,magmaRod,description,燃え滾るマグマをその中に宿したロッド。火と土の魔力を強化できる。,내부에 타오르는 마그마를 품은 로드. 화속성과 토속성 마법을 강화해 준다.,안에 끓어오르는 마그마를 품은 로드. 불과 땅의 마력을 강화할 수 있다.
+translation/Translation_Folder_Dungeon.csv,demon_castle,name,魔大陸,마왕성,마대륙
+translation/Translation_Folder_Upgrade.csv,basement_room,name,地下室,지하 방,지하실
+translation/Translation_Folder_Upgrade.csv,demon_empire,name,魔大陸,마왕국,마대륙
+translation/Translation_Folder_Upgrade.csv,abandonedTemple,name,廃棄神殿,망각의 신전,버려진 신전
+translation/Translation_Folder_Upgrade.csv,A13BaseOfG,name,天才派の家,천재학파의 저택,천재학파의 집
+translation/Translation_Folder_Upgrade.csv,A15ancientHall,name,古代の広間,고대의 전당,고대의 홀
+translation/Translation_Loop_Action_Name.csv,energyRecovery,name,気力回復,스테미나 회복,기력 회복
+translation/Translation_Loop_Action_Name.csv,createFireMagicStone,name,火魔石を作る,화염 마석 생성,불 마석 만들기
+translation/Translation_Loop_Action_Name.csv,createWaterMagicStone,name,水魔石を作る,수룡 마석 생성,물 마석 만들기
+translation/Translation_Loop_Action_Name.csv,createWindMagicStone,name,風魔石を作る,풍마석 생성,바람 마석 만들기
+translation/Translation_Loop_Action_Name.csv,createEarthMagicStone,name,土魔石を作る,토마석 생성,땅 마석 만들기
+translation/Translation_Option_OptionName.csv,showAdditionalEffectNameOnTooltip,name,付加効果 ,부가 효과,추가 효과
+translation/Translation_Option_OptionName.csv,showAdditionalEffectNameOnTooltip,description,チェックすることでポップアップに付加効果のアイコンではなく名前を表示します。,체크하면 툴팁에 아이콘 대신 부가 효과의 이름이 표시됩니다.,체크하면 툴팁에 아이콘 대신 추가 효과의 이름이 표시됩니다.
+translation/Translation_Other_Name.csv,ProgressSlider_quest,name,プログレスエフェクト,진행,진행 효과
+translation/Translation_Other_Name.csv,CompleteSlider_quest,name,コンプリートエフェクト,완료,완료 효과
+translation/Translation_Other_Name.csv,Offline_Bonus,name,オフラインボーナス,오프라인 보상,오프라인 보너스
+translation/Translation_Other_Name.csv,Additional_Effect,name,付加効果一覧,부가 효과,추가 효과
+translation/Translation_Other_Name.csv,Automation_slot,name,装備自動化スロット,자동화 슬롯,장비 자동화 슬롯
+translation/Translation_Other_Name.csv,Research_chance,name,リサーチドロップ率,연구 확률,연구 드롭률
+translation/Translation_Other_Name.csv,Additional_Effect_Name,name,付加効果,부가 효과,추가 효과
+translation/Translation_Other_Name.csv,QuitGameTooltip2,name,オフラインボーナスは以下の設定で行われます。,오프라인 보상은 다음 설정에 따라 적용됩니다:,오프라인 보너스는 다음 설정에 따라 적용됩니다:
+translation/Translation_Pride_Name.csv,noAdditionalEffectA,name,付加効果なんていらない,부가 효과는 필요 없어,추가 효과는 필요 없어
+translation/Translation_Pride_Name.csv,noAdditionalEffectA,description,付加効果が無効になります。推奨レベル：ED4クリア後,"부가 효과가 비활성화됩니다.
+이 도전에 도전하기 전에 ED4를 클리어하는 것을 권장합니다.","추가 효과가 비활성화됩니다.
+이 도전에 도전하기 전에 ED4를 클리어하는 것을 권장합니다."
+translation/Translation_Pride_Name.csv,noAdditionalEffectB,name,付加効果なんていらない,부가 효과는 필요 없어,추가 효과는 필요 없어
+translation/Translation_Pride_Name.csv,noAdditionalEffectB,description,付加効果が無効になります。,부가 효과가 비활성화됩니다.,추가 효과가 비활성화됩니다.
+translation/Translation_Pride_Name.csv,noAdditionalEffectC,name,付加効果なんていらない,부가 효과는 필요 없어,추가 효과는 필요 없어
+translation/Translation_Pride_Name.csv,noAdditionalEffectC,description,付加効果が無効になります。,부가 효과가 비활성화됩니다.,추가 효과가 비활성화됩니다.
+translation/Translation_Pride_Name.csv,noAdditionalEffectD,name,付加効果なんていらない,부가 효과는 필요 없어,추가 효과는 필요 없어
+translation/Translation_Pride_Name.csv,noAdditionalEffectD,description,付加効果が無効になります。,부가 효과가 비활성화됩니다.,추가 효과가 비활성화됩니다.
+translation/Translation_Pride_Name.csv,noAdditionalEffectE,name,付加効果なんていらない,부가 효과는 필요 없어,추가 효과는 필요 없어
+translation/Translation_Pride_Name.csv,noAdditionalEffectE,description,付加効果が無効になります。,부가 효과가 비활성화됩니다.,추가 효과가 비활성화됩니다.
+translation/Translation_Pride_Name.csv,noAdditionalEffectF,name,付加効果なんていらない,부가 효과는 필요 없어,추가 효과는 필요 없어
+translation/Translation_Pride_Name.csv,noAdditionalEffectF,description,付加効果が無効になります。,부가 효과가 비활성화됩니다.,추가 효과가 비활성화됩니다.
+translation/Translation_Pride_Name.csv,noAdditionalEffectG,name,付加効果なんていらない,부가 효과는 필요 없어,추가 효과는 필요 없어
+translation/Translation_Pride_Name.csv,noAdditionalEffectG,description,付加効果が無効になります。,부가 효과가 비활성화됩니다.,추가 효과가 비활성화됩니다.
+translation/Translation_Pride_Name.csv,noAdditionalEffectH,name,付加効果なんていらない,부가 효과는 필요 없어,추가 효과는 필요 없어
+translation/Translation_Pride_Name.csv,noAdditionalEffectH,description,付加効果が無効になります。,부가 효과가 비활성화됩니다.,추가 효과가 비활성화됩니다.
+translation/Translation_Resource_Name.csv,fire,name,火,화염,불
+translation/Translation_Resource_Name.csv,fire,description,魔法によって召喚された火。,마법으로 소환된 화염입니다.,마법으로 소환된 불입니다.
+translation/Translation_Resource_Name.csv,earth,name,土,대지,땅
+translation/Translation_Resource_Name.csv,earth,description,魔法によって召喚された土。,마법으로 소환된 대지입니다.,마법으로 소환된 땅입니다.
+translation/Translation_Resource_Name.csv,manure,description,土の魔力を宿したふんでできた肥料。植物の健やかな成長を助ける。,대지에 마력을 불어넣은 똥으로 만들어 식물의 건강한 성장을 돕는 비료.,땅의 마력이 깃든 똥으로 만든 비료. 식물이 건강하게 자라도록 돕는다.
+translation/Translation_Resource_Name.csv,artificialArm,description,火の魔力が宿る金属製の義手で、意志に応じて動く。,화염 마력이 깃들어 의지대로 움직일 수 있는 금속 의수.,불의 마력이 깃들어 의지대로 움직일 수 있는 금속 의수.
+translation/Translation_Resource_Name.csv,fireMagicStone,name,火魔石,화마석,불 마석
+translation/Translation_Resource_Name.csv,waterMagicStone,name,水魔石,수마석,물 마석
+translation/Translation_Resource_Name.csv,windMagicStone,name,風魔石,풍마석,바람 마석
+translation/Translation_Resource_Name.csv,earthMagicStone,name,土魔石,토마석,땅 마석
+translation/Translation_Resource_Name.csv,earthMagicStone,description,土の魔力を発する鉱石。,대지의 마력을 발산하는 광석.,땅의 마력을 발산하는 광석.
+translation/Translation_Routine_Name.csv,fireCap,name,火魔力上限拡張,화속성 마력 상한 확장,불 마력 상한 확장
+translation/Translation_Routine_Name.csv,fireRegen,name,火魔力回復効率,화속성 마력 회복 효율,불 마력 회복 효율
+translation/Translation_Routine_Name.csv,fireConversion,name,火魔力変換,화속성 마력 변환,불 마력 변환
+translation/Translation_Routine_Name.csv,waterCap,name,水魔力上限拡張,수속성 마력 상한 확장,물 마력 상한 확장
+translation/Translation_Routine_Name.csv,waterRegen,name,水魔力回復効率,수속성 마력 회복 효율,물 마력 회복 효율
+translation/Translation_Routine_Name.csv,waterConversion,name,水魔力変換,수속성 마력 변환,물 마력 변환
+translation/Translation_Routine_Name.csv,windCap,name,風魔力上限拡張,풍속성 마력 상한 확장,바람 마력 상한 확장
+translation/Translation_Routine_Name.csv,windRegen,name,風魔力回復効率,풍속성 마력 회복 효율,바람 마력 회복 효율
+translation/Translation_Routine_Name.csv,windConversion,name,風魔力変換,풍속성 마력 변환,바람 마력 변환
+translation/Translation_Routine_Name.csv,earthCap,name,土魔力上限拡張,토속성 마력 상한 확장,땅 마력 상한 확장
+translation/Translation_Routine_Name.csv,earthRegen,name,土魔力回復効率,토속성 마력 회복 효율,땅 마력 회복 효율
+translation/Translation_Routine_Name.csv,earthConversion,name,土魔力変換,토속성 마력 변환,땅 마력 변환
+translation/Translation_Routine_Name.csv,lightCap,name,光魔力上限拡張,광속성 마력 상한 확장,빛 마력 상한 확장
+translation/Translation_Routine_Name.csv,lightRegen,name,光魔力回復効率,광속성 마력 회복 효율,빛 마력 회복 효율
+translation/Translation_Routine_Name.csv,lightConversion,name,光魔力変換,광속성 마력 변환,빛 마력 변환
+translation/Translation_Routine_Name.csv,darkCap,name,闇魔力上限拡張,암속성 마력 상한 확장,어둠 마력 상한 확장
+translation/Translation_Sentence_All.csv,SacredRitualAnnounce,name,聖なる儀式を行いました。,{0}이(가) 신성한 의식을 거행했습니다.,신성한 의식을 거행했습니다.
+translation/Translation_Sentence_All.csv,CalculatingOfflineBonus,name,オフラインボーナスを計算しています...,오프라인 보상을 계산하는 중...,오프라인 보너스를 계산하는 중...
+translation/Translation_Sentence_All.csv,Zero_OfflineBonus,name,オフラインボーナスはありませんでした。,오프라인 보상이 없습니다.,오프라인 보너스가 없습니다.
+translation/Translation_Sentence_All.csv,Footer_OfflineBonus,name,--- オフラインボーナス ---,--- 오프라인 보상 ---,--- 오프라인 보너스 ---
+translation/Translation_Statistics_Label.csv,offlineBonus,name,オフラインボーナス,오프라인 보상,오프라인 보너스
+translation/Translation_Tooltip_Name.csv,crystal_convertor,name,クリスタルコンバーター,수정 변환기,크리스탈 변환기
+translation/Translation_Upgrade_Action_Name.csv,read_fire_spellbook,name,火の魔導書,화염 마도서 읽기,불의 마도서 읽기
+translation/Translation_Upgrade_Action_Name.csv,read_fire_spellbook,description,火の魔導書を読んで火魔法を習得する。習得までに多くのひらめきが必要そうだ。,화염 마도서를 읽어 화염 마법을 배웁니다. 배우려면 많은 영감이 필요합니다.,불의 마도서를 읽어 불 마법을 배웁니다. 배우려면 많은 영감이 필요합니다.
+translation/Translation_Upgrade_Action_Name.csv,read_water_spellbook,name,水の魔導書,수류 마도서 읽기,물의 마도서 읽기
+translation/Translation_Upgrade_Action_Name.csv,read_water_spellbook,description,水の魔導書を読んで水魔法を習得する。習得までに多くのひらめきが必要そうだ。,수류 마도서를 읽어 물 마법을 배웁니다. 배우려면 많은 영감이 필요합니다.,물의 마도서를 읽어 물 마법을 배웁니다. 배우려면 많은 영감이 필요합니다.
+translation/Translation_Upgrade_Action_Name.csv,read_earth_spellbook,name,土の魔導書,대지의 마도서 읽기,땅의 마도서 읽기
+translation/Translation_Upgrade_Action_Name.csv,read_earth_spellbook,description,土の魔導書を読んで土魔法を習得する。習得までに多くのひらめきが必要そうだ。,대지의 마도서를 읽어 대지 마법을 배웁니다. 배우려면 많은 영감이 필요합니다.,땅의 마도서를 읽어 땅 마법을 배웁니다. 배우려면 많은 영감이 필요합니다.
+translation/Translation_Upgrade_Action_Name.csv,A1EventG3A,description,土魔法が作物の育成に役立つってお母さんが言ってたの！でも、私土属性の適性はないみたい...。,엄마가 토속 마법이 작물 키우는 데 도움이 된대! 하지만 난 토속 마법을 쓸 줄 몰라...,엄마가 땅 마법이 작물 키우는 데 도움이 된다고 했어! 하지만 난 땅 속성에 적성이 없는 것 같아...
+translation/Translation_Upgrade_Action_Name.csv,A1EventG4A,description,こんなにたくさん、ありがとう。そうだよね、土魔法が無くても、普通に育成すればいいんだもん！元気出たよ！,"정말 고마워. 네 말이 맞아, 토속 마법이 없어도 그냥 평범하게 기르면 되는 거였어! 기운이 나네!","정말 고마워. 네 말이 맞아, 땅 마법이 없어도 그냥 평범하게 기르면 되는 거였어! 기운이 나네!"
+translation/Translation_Upgrade_Action_Name.csv,A2EventD1,name,森の小屋,숲의 오두막,숲속 오두막
+translation/Translation_Upgrade_Action_Name.csv,A2EventF1,description,"行商人さんがやっと着いてね。ちょっと仕込みが遅れてるんだ。悪いけど今は忙しいよ！それとも何だ？あんた、手伝ってくれるかい？（ルーティン > エナジーにて""火魔力上限拡張""のレベルを上げる必要があるだろう。）","미안하지만 지금은 좀 바빠! 행상인이 드디어 도착해서 재료 손질이 조금 늦어졌거든. 미안하지만 지금은 바빠! 아니면... 네가 좀 도와줄래? (일과 > 에너 지원에서 ""화염 마력 상한 확장""의 레벨을 올려야 할 것이다.)","행상인이 이제야 도착해서 재료 준비가 좀 늦어지고 있어. 미안하지만 지금은 바빠! 아니면... 네가 도와주려는 거야? (일과 > 에너지에서 ""불 마력 상한 확장""의 레벨을 올려야 할 것이다.)"
+translation/Translation_Upgrade_Action_Name.csv,talkReceptionistsE2,description,砂漠は熱いし、水場が少ないです。気を付けてくださいね。オアシスを魔物に占拠されているなら、水魔法が必要かもしれません。,사막은 덥고 물도 부족하니 조심하셔야 해요. 오아시스가 마물들에게 점거당했다면 생존을 위해 수속성 마법이 필요할지도 몰라요.,사막은 덥고 물도 부족하니 조심하셔야 해요. 오아시스가 마물들에게 점거당했다면 생존을 위해 물 마법이 필요할지도 몰라요.
+translation/Translation_Upgrade_Action_Name.csv,bossEventD4,description,土の魔力は持ってるか？よしよし。良いハーブってのは土の魔力を豊富に含んで育つんだ。,"대지의 마력을 다룰 줄 아나? 좋아, 아주 좋아. 최고급 약초는 대지의 마력을 듬뿍 머금고 자라나거든.","땅의 마력을 다룰 줄 아나? 좋아, 아주 좋아. 최고급 약초는 땅의 마력을 듬뿍 머금고 자라나거든."
+translation/Translation_Upgrade_Action_Name.csv,historyBook10,description,決戦は魔大陸にて行われた。勇者たちはたったの五人で魔物の群れを切り裂き、魔王の元へと進んだ。,결전은 마왕국에서 치러졌다. 용사들은 단 다섯 명이서 마물의 무리를 뚫고 마왕의 곁으로 나아갔다.,결전은 마대륙에서 치러졌다. 용사들은 단 다섯 명이서 마물의 무리를 뚫고 마왕의 곁으로 나아갔다.
+translation/Translation_Upgrade_Action_Name.csv,historyBook12,description,消耗した五人の勇者は撤退を決めた。魔大陸を分断する大渓谷に架かる唯一の橋を落とすことによって一時的に侵攻を防ぐことにした。,지칠 대로 지친 다섯 용사는 후퇴를 결정했다. 우리와 마왕국을 가르는 대협곡 위에 놓인 유일한 다리를 끊어 마족의 진격을 일시적으로 막아내기로 한 것이다.,지칠 대로 지친 다섯 용사는 후퇴를 결정했다. 우리와 마대륙을 가르는 대협곡 위에 놓인 유일한 다리를 끊어 마족의 진격을 일시적으로 막아내기로 한 것이다.
+translation/Translation_Upgrade_Action_Name.csv,A5EventB4,description,魔大陸に行きたいの？そんなの私には無理よ！いくら風の精霊でも、人間を運ぶことはできないわ！,마왕국에 가고 싶다고? 그건 나도 도와줄 수 없어! 바람의 정령들이 아무리 힘을 합쳐도 인간을 태우고 날 수는 없다고!,마대륙에 가고 싶다고? 그건 나도 도와줄 수 없어! 바람의 정령들이 아무리 힘을 합쳐도 인간을 태우고 날 수는 없다고!
+translation/Translation_Upgrade_Action_Name.csv,A5EventC1,name,土の精霊と話す 1/3,대지의 정령과 대화하기 1/3,땅의 정령과 대화하기 1/3
+translation/Translation_Upgrade_Action_Name.csv,A5EventC1,description,おいら土の精霊！なぁ土が元気ないんだ。人間って頭いいだろ？人間のつくる薬なら土を元気にできるんじゃないかな？,난 대지의 정령이야! 흙이 많이 힘들어 보여. 인간들은 머리가 좋잖아? 흙을 활력 있게 만들어 줄 약 같은 거라도 가지고 있어?,난 땅의 정령이야! 흙이 많이 힘들어 보여. 인간들은 머리가 좋잖아? 흙을 활력 있게 만들어 줄 약 같은 거라도 가지고 있어?
+translation/Translation_Upgrade_Action_Name.csv,A5EventC2,name,土の精霊と話す 2/3,대지의 정령과 대화하기 2/3,땅의 정령과 대화하기 2/3
+translation/Translation_Upgrade_Action_Name.csv,A5EventC3,name,土の精霊と話す 3/3,대지의 정령과 대화하기 3/3,땅의 정령과 대화하기 3/3
+translation/Translation_Upgrade_Action_Name.csv,A5EventC4,name,土の精霊と話す 1/2,대지의 정령과 대화하기 1/2,땅의 정령과 대화하기 1/2
+translation/Translation_Upgrade_Action_Name.csv,A5EventC5,name,土の精霊と話す 2/2,대지의 정령과 대화하기 2/2,땅의 정령과 대화하기 2/2
+translation/Translation_Upgrade_Action_Name.csv,A8EventD4,description,あっちの地方は魔大陸に近くてたいへんだよね、でも、勇者の物語とかあこがれるなー。,"저쪽 동네는 마왕국과 가까워서 힘들겠지만, 난 용사들의 이야기가 정말 동경스럽더라고.","저쪽 동네는 마대륙과 가까워서 힘들겠지만, 난 용사들의 이야기가 정말 동경스럽더라고."
+translation/Translation_Upgrade_Action_Name.csv,A8EventQ2,name,水魔法使いと話す 2/4,물의 마법사와 대화하기 2/4,물 마법사와 대화하기 2/4
+translation/Translation_Upgrade_Action_Name.csv,A8EventQ3,name,水魔法使いと話す 3/4,물의 마법사와 대화하기 3/4,물 마법사와 대화하기 3/4
+translation/Translation_Upgrade_Action_Name.csv,A8EventQ4,name,水魔法使いと話す 4/4,물의 마법사와 대화하기 4/4,물 마법사와 대화하기 4/4
+translation/Translation_Upgrade_Action_Name.csv,advancedFireSpellbook,name,火の上級魔導書,화염 상급 마도서,불의 상급 마도서
+translation/Translation_Upgrade_Action_Name.csv,advancedFireSpellbook,description,火の魔導書を読んで火魔法を習得する。習得までに多くのひらめきが必要そうだ。,화염 마도서를 읽고 화염 마법을 익힌다. 깨달음을 얻는 데 많은 영감이 필요할 것 같다.,불의 마도서를 읽고 불 마법을 익힌다. 깨달음을 얻는 데 많은 영감이 필요할 것 같다.
+translation/Translation_Upgrade_Action_Name.csv,advancedWaterSpellbook,name,水の上級魔導書,수냉 상급 마도서,물의 상급 마도서
+translation/Translation_Upgrade_Action_Name.csv,advancedWindSpellbook,name,風の上級魔導書,질풍 상급 마도서,바람의 상급 마도서
+translation/Translation_Upgrade_Action_Name.csv,advancedEarthSpellbook,name,土の上級魔導書,대지 상급 마도서,땅의 상급 마도서
+translation/Translation_Upgrade_Action_Name.csv,advancedEarthSpellbook,description,土の魔導書を読んで土魔法を習得する。習得までに多くのひらめきが必要そうだ。,대지의 마도서를 읽고 대지 마법을 익힌다. 깨달음을 얻는 데 많은 영감이 필요할 것 같다.,땅의 마도서를 읽고 땅 마법을 익힌다. 깨달음을 얻는 데 많은 영감이 필요할 것 같다.
+translation/Translation_Upgrade_Action_Name.csv,autoLevelUpSlot1_ar,name,オートレベルアップスロット,자동 레벨 업 슬롯,자동 레벨업 슬롯
+translation/Translation_Upgrade_Action_Name.csv,autoSummonAmount_ar,name,オートサモン 効率+,자동 소환+,자동 소환 효율+
+translation/Translation_Upgrade_Action_Name.csv,autoLevelUpAmount_ar,name,オートレベルアップ 効率+,자동 레벨업+,자동 레벨업 효율+
+translation/Translation_Upgrade_Action_Name.csv,habitMul1_sin,name,習慣 効率+,습관+,습관 효율+
+translation/Translation_Upgrade_Action_Name.csv,basementRoom,name,地下室,지하 방,지하실
+translation/Translation_Upgrade_Action_Name.csv,crimsonNecklaceFenia,name,深紅のネックレス,심홍의 목걸이,진홍빛 목걸이
+translation/Translation_Upgrade_Action_Name.csv,autoSummonAmount2_ar,name,オートサモン 効率+,자동 소환+,자동 소환 효율+
+translation/Translation_Upgrade_Action_Name.csv,autoLevelUpAmount2_ar,name,オートレベルアップ 効率+,자동 레벨업+,자동 레벨업 효율+
+translation/Translation_Upgrade_Action_Name.csv,habitMul2_sin,name,習慣 効率+,습관+,습관 효율+
+translation/Translation_Upgrade_Action_Name.csv,C4A5EventF1,name,土の大精霊と話す 1/4,대지의 대정령과 대화하기 1/4,땅의 대정령과 대화하기 1/4
+translation/Translation_Upgrade_Action_Name.csv,C4A5EventF2,name,土の大精霊と話す 2/4,대지의 대정령과 대화하기 2/4,땅의 대정령과 대화하기 2/4
+translation/Translation_Upgrade_Action_Name.csv,C4A5EventF3,name,土の大精霊と話す 3/4,대지의 대정령과 대화하기 3/4,땅의 대정령과 대화하기 3/4
+translation/Translation_Upgrade_Action_Name.csv,C4A5EventF4,name,土の大精霊と話す 4/4,대지의 대정령과 대화하기 4/4,땅의 대정령과 대화하기 4/4
+translation/Translation_Upgrade_Action_Name.csv,C4A5EventF5,name,土の精霊の力,대지의 정령의 힘,땅의 정령의 힘
+translation/Translation_Upgrade_Action_Name.csv,C4A5EventF5,description,土の大精霊の力を受け取る。,대지의 대정령의 힘을 받아들인다.,땅의 대정령의 힘을 받아들인다.
+translation/Translation_Upgrade_Action_Name.csv,habitMul3_sin,name,習慣 効率+,습관+,습관 효율+
+translation/Translation_Upgrade_Action_Name.csv,unlockGuardianDungeon2,name,次の守護者を解放する,다음 수호자 각성,다음 수호자 해방하기
+translation/Translation_Upgrade_Action_Name.csv,A10EventC2_NamelessGod,description,廃棄神殿で見たような、名も知らぬ神だったはずだと伝える。,"폐기된 신전에서 보았던 것 같은, 이름 없는 신의 모습이었을 것이라고 전한다.","버려진 신전에서 보았던 것 같은, 이름 없는 신의 모습이었을 것이라고 전한다."
+translation/Translation_Upgrade_Action_Name.csv,unlockGuardianDungeon3,name,次の守護者を解放する,다음 수호자 해제,다음 수호자 해방하기
+translation/Translation_Upgrade_Action_Name.csv,habitMul4_sin,name,習慣 効率+,습관+,습관 효율+
+translation/Translation_Upgrade_Action_Name.csv,habitMul5_sin,name,習慣 効率+,습관+,습관 효율+
+translation/Translation_Upgrade_Action_Name.csv,unlockGuardianDungeon4,name,次の守護者を解放する,다음 수호자 해제,다음 수호자 해방하기
+translation/Translation_Upgrade_Action_Name.csv,swordsmithForge,name,剣の鍛冶屋,검장이의 대장간,검 대장간
+translation/Translation_Upgrade_Action_Name.csv,spearsmithForge,name,槍の鍛冶屋,창장이의 대장간,창 대장간
+translation/Translation_Upgrade_Action_Name.csv,armorsmithForge,name,防具鍛冶屋,갑옷장이의 대장간,방어구 대장간
+translation/Translation_Upgrade_Action_Name.csv,talkArmorsmithA6,description,お前さんは旅人か？珍しいもンだ。しっかし風魔法が使えるってのは良いもんだな。俺らは火魔法以外からっきしだからよォ。,너는 여행자 붕가? 이 근처에선 보기 드문 손님이네. 바람 마법을 쓸 수 있다니 좋겠어. 우린 화염 마법 빼곤 문외한이라 말이지.,자네는 여행자인가? 보기 드문 손님이군. 그나저나 바람 마법을 쓸 수 있다니 좋겠어. 우린 불 마법 말고는 전혀 쓸 줄 몰라서 말이지.
+translation/Translation_Upgrade_Action_Name.csv,fireArmorRecipe,name,ファイアーアーマーのレシピ,화염 갑옷 제조법,파이어 아머 제조법
+translation/Translation_Upgrade_Action_Name.csv,waterArmorRecipe,name,ウォーターアーマーのレシピ,수류 갑옷 제조법,워터 아머 제조법
+translation/Translation_Upgrade_Action_Name.csv,windArmorRecipe,name,ウインドアーマーのレシピ,질풍 갑옷 제조법,윈드 아머 제조법
+translation/Translation_Upgrade_Action_Name.csv,earthArmorRecipe,name,アースアーマーのレシピ,대지 갑옷 제조법,어스 아머 제조법
+translation/Translation_Upgrade_Action_Name.csv,unlockGuardianDungeon5,name,次の守護者を解放する,다음 수호자 해제,다음 수호자 해방하기
+translation/Translation_Upgrade_Action_Name.csv,habitMul6_sin,name,習慣 効率+,습관+,습관 효율+
+translation/Translation_Upgrade_Action_Name.csv,A12TalkCheerfulMerchant,description,この里には「ホットストーン」と呼ばれる便利な石があるらしい。なんと、火の魔法や薪を使わずとも火力や熱源にすることができるという。,"이 마을에는 ""핫 스톤""이라고 불리는 유용한 돌이 있대. 놀랍게도 화염 마법이나 장작 없이도 불과 열을 낼 수 있다고 하더라고.","이 마을에는 ""핫 스톤""이라고 불리는 유용한 돌이 있대. 놀랍게도 불 마법이나 장작 없이도 불과 열을 낼 수 있다고 하더라고."
+translation/Translation_Upgrade_Action_Name.csv,A13HatBoy_E2,description,申し訳ないのですが、正直なところ古典魔法派についてはよく知らないのです。,"죄송하지만, 솔직히 고전마법파에 대해서는 잘 모릅니다.","죄송하지만, 솔직히 고전 마법파에 대해서는 잘 모릅니다."
+translation/Translation_Upgrade_Action_Name.csv,A13Quarrel_T1,description,よいか、今回の冒険者にはワシら魔法理論派の協力をしてもらうんじゃ。我々の理論の深さを体験することは、彼の冒険の助けとなるであろう。,"잘 듣게, 이번에는 저 모험가에게 우리 마법이론파와 협력해 달라고 할 것이야. 우리 이론의 깊이를 체감하는 것은 그의 모험에도 큰 도움이 될 테니 말이지.","잘 듣게, 이번에는 저 모험가에게 우리 마법 이론파와 협력해 달라고 할 것이야. 우리 이론의 깊이를 체감하는 것은 그의 모험에도 큰 도움이 될 테니 말이지."
+translation/Translation_Upgrade_Action_Name.csv,A13Quarrel_P1,description,お二人のことは深く尊敬しております。しかし、彼が実戦に臨むのであれば、我々実用魔法派の技術が彼の最大の武器となるでしょう。,"두 분 모두 깊이 존경하고 있습니다. 하지만 그가 실전의 무대에 선다면, 우리 실용마법파의 기술이 가장 강력한 무기가 될 것입니다.","두 분 모두 깊이 존경하고 있습니다. 하지만 그가 실전의 무대에 선다면, 우리 실용 마법파의 기술이 가장 강력한 무기가 될 것입니다."
+translation/Translation_Upgrade_Action_Name.csv,A13Quarrel_T2,description,我々魔法理論派の代表者として、協力をお願いしたい。名前はワイズグローブ、魔法の理論と知識の深淵を求める者よ。,"마법이론파의 대표로서 협력을 부탁하고 싶군. 내 이름은 와이즈그로브, 마법 이론과 지식의 심연을 추구하는 자다.","마법 이론파의 대표로서 협력을 부탁하고 싶군. 내 이름은 와이즈그로브, 마법 이론과 지식의 심연을 추구하는 자다."
+translation/Translation_Upgrade_Action_Name.csv,A13Quarrel_T2,description,魔法理論派は魔法の原理の解明を目的とする派閥じゃ。誰もが多かれ少なかれ魔法を使えるが...実際のところ原理ははっきりしておらんのじゃ。,마법이론파는 마법의 원리를 규명하는 것을 목적으로 하는 파벌이지. 누구나 다소의 차이는 있지만 마법을 쓸 수 있지 않나... 하지만 실제로는 그 원리가 그리 명확하지 않단 말이야.,마법 이론파는 마법의 원리를 규명하는 것을 목적으로 하는 파벌이지. 누구나 다소의 차이는 있지만 마법을 쓸 수 있지 않나... 하지만 실제로는 그 원리가 그리 명확하지 않단 말이야.
+translation/Translation_Upgrade_Action_Name.csv,A13Quarrel_P2,description,私はフランツ、実用魔法派代表。実用魔法派は、魔法を現実世界に役立てることを目的とした派閥です。,"저는 실용마법파의 대표, 프란츠입니다. 실용마법파는 마법을 현실 세계에 유용하게 쓰는 것을 목적으로 하는 파벌입니다.","저는 실용 마법파의 대표, 프란츠입니다. 실용 마법파는 마법을 현실 세계에 유용하게 쓰는 것을 목적으로 하는 파벌입니다."
+translation/Translation_Upgrade_Action_Name.csv,A13Quarrel_P2,description,あなたにとっても、実用魔法派で得られる技術は今後の冒険の役に立つでしょう。,당신에게도 실용마법파에서 얻게 되는 기술은 앞으로의 모험에 큰 도움이 될 것입니다.,당신에게도 실용 마법파에서 얻게 되는 기술은 앞으로의 모험에 큰 도움이 될 것입니다.
+translation/Translation_Upgrade_Action_Name.csv,A13Quarrel_C2,description,ふふ、私はエルイシア。古典魔法派代表のエルイシアよ。過去の遺物には、解明できない謎が多いことは知っているかしら？,"후후, 난 엘루시아. 고전마법파의 대표 엘루시아예요. 과거의 유물에는 아직도 밝혀지지 않은 수수께끼가 많다는 거, 알고 있나요?","후후, 난 엘루시아. 고전 마법파의 대표 엘루시아예요. 과거의 유물에는 아직도 밝혀지지 않은 수수께끼가 많다는 거, 알고 있나요?"
+translation/Translation_Upgrade_Action_Name.csv,A13Pick_T1,name,魔法理論派を選ぶ,마법이론파 선택,마법 이론파 선택
+translation/Translation_Upgrade_Action_Name.csv,A13Pick_P1,name,実用魔法派を選ぶ,실용마법파 선택,실용 마법파 선택
+translation/Translation_Upgrade_Action_Name.csv,A13Pick_C1,name,古典魔法派を選ぶ,고전마법파 선택,고전 마법파 선택
+translation/Translation_Upgrade_Action_Name.csv,A13Pick_G2,name,ムキムキの男,근육질 남성,근육질 남자
+translation/Translation_Upgrade_Action_Name.csv,A13Chore_P4,description,やっぱり団長は正しかった！団長は騎士としての経験を活かして次々と成果を出していって、遂に実用魔法派でも代表者になっちまった。,"역시 단장님의 선택이 맞았어! 단장님은 기사 시절의 경험을 살려 차례차례 성과를 내시더니, 결국 실용마법파의 대표 자리까지 오르셨지.","역시 단장님의 선택이 맞았어! 단장님은 기사 시절의 경험을 살려 차례차례 성과를 내시더니, 결국 실용 마법파의 대표 자리까지 오르셨지."
+translation/Translation_Upgrade_Action_Name.csv,A13Chore_G_HelpP,description,いえ、お気になさらず。実用魔法派としての研究のことで、少し。,"아, 신경 쓰지 마십시오. 실용마법파의 연구에 대해 조금 고민하던 참이라.","아, 신경 쓰지 마십시오. 실용 마법파의 연구에 대해 조금 고민하던 참이라."
+translation/Translation_Upgrade_Action_Name.csv,A13BookFireEarth,name,火・土属性複合魔法の書 - 1,화·토 속성 복합 마법서 - 1,불·땅 속성 복합 마법서 - 1
+translation/Translation_Upgrade_Action_Name.csv,A13BookEarthWater,name,土・水属性複合魔法の書 - 1,토/수 속성 복합 마법서 - 1,땅·물 속성 복합 마법서 - 1
+translation/Translation_Upgrade_Action_Name.csv,A13BookWaterWind,name,水・風属性複合魔法の書 - 1,수/풍 속성 복합 마법서 - 1,물·바람 속성 복합 마법서 - 1
+translation/Translation_Upgrade_Action_Name.csv,A13BookWindFire,name,風・火属性複合魔法の書 - 1,풍/화 속성 복합 마법서 - 1,바람·불 속성 복합 마법서 - 1
+translation/Translation_Upgrade_Action_Name.csv,A13BookFireWater,name,火・水属性複合魔法の書 - 1,화/수 속성 복합 마법서 - 1,불·물 속성 복합 마법서 - 1
+translation/Translation_Upgrade_Action_Name.csv,A13BookWindEarth,name,風・土属性複合魔法の書 - 1,풍/토 속성 복합 마법서 - 1,바람·땅 속성 복합 마법서 - 1
+translation/Translation_Upgrade_Action_Name.csv,A13Competition_T1,description,まず最初に発表していただくのは、実用魔法派のフランツ様です！,가장 먼저 발표해 주실 분은 실용마법파의 프란츠 님입니다!,가장 먼저 발표해 주실 분은 실용 마법파의 프란츠 님입니다!
+translation/Translation_Upgrade_Action_Name.csv,A13Competition_T3,description,結果は...「Bランク」です！さすがは実用魔法派、隙のない安定した結果です！,결과는... 「B랭크」입니다! 과연 실용마법파답게 틈 없는 안정적인 결과네요!,결과는... 「B랭크」입니다! 과연 실용 마법파답게 틈 없는 안정적인 결과네요!
+translation/Translation_Upgrade_Action_Name.csv,A13Competition_T3,description,それでは続きまして、古典魔法派エルイシア様です！,"그럼 계속해서, 고전마법파의 엘이시아 님입니다!","그럼 계속해서, 고전 마법파의 엘이시아 님입니다!"
+translation/Translation_Upgrade_Action_Name.csv,A13Competition_P15,description,実用魔法派の「アンチマジック・ワンド」です！どの派閥も素晴らしい成果だったのですが、史上初のＳランクであることと、そのランクに恥じぬ完成度で見事一番となりました！,"실용마법파의 ""안티매직 완드""입니다! 모든 파벌의 성과가 훌륭했지만, 사상 최초의 S랭크라는 점과 그에 걸맞은 완성도로 당당히 1위를 차지했습니다!","실용 마법파의 ""안티매직 완드""입니다! 모든 파벌의 성과가 훌륭했지만, 사상 최초의 S랭크라는 점과 그에 걸맞은 완성도로 당당히 1위를 차지했습니다!"
+translation/Translation_Upgrade_Action_Name.csv,A13Competition_C1,description,まず最初に発表していただくのは、魔法理論派のワイズグローブ様です！,가장 먼저 발표할 분은 마법이론파의 와이즈그로브 님입니다!,가장 먼저 발표할 분은 마법 이론파의 와이즈그로브 님입니다!
+translation/Translation_Upgrade_Action_Name.csv,A13CreatePlate6,description,感謝いたします。今後は実用魔法派の象徴として、今回のアルカナフォーラムで作成した杖を飾ろうと思います。,감사합니다. 앞으로는 이번 아르카나 포럼에서 제작한 지팡이를 실용마법파의 상징으로 전시해 두어야겠습니다.,감사합니다. 앞으로는 이번 아르카나 포럼에서 제작한 지팡이를 실용 마법파의 상징으로 전시해 두어야겠습니다.
+translation/Translation_Upgrade_Action_Name.csv,A13_ancientSteleIce2,name,古代文字,룬,고대 문자
+translation/Translation_Upgrade_Action_Name.csv,A13_ancientSteleThunder2,name,古代文字,룬,고대 문자
+translation/Translation_Upgrade_Action_Name.csv,A14MrGourmetAfterRecipe,name,ミスターグルメと話す 1/4,미식가 1/4,미식가와 대화하기 1/4
+translation/Translation_Upgrade_Action_Name.csv,A14MrGourmetAfterRecipe,name,ミスターグルメと話す 2/4,미식가 2/4,미식가와 대화하기 2/4
+translation/Translation_Upgrade_Action_Name.csv,A14MrGourmetAfterRecipe,name,ミスターグルメと話す 3/4,미스터 구르메 3/4,미식가와 대화하기 3/4
+translation/Translation_Upgrade_Action_Name.csv,A14MrGourmetAfterRecipe,name,ミスターグルメと話す 4/4,미스터 구르메 4/4,미식가와 대화하기 4/4
+translation/Translation_Upgrade_Action_Name.csv,A14EvilWitch2,description,植物というのは土の魔力を吸って成長しているからねぇ。特に魔力が濃い環境では、マンドラゴラのようなものが上手く育つというわけさね。,식물은 대지의 마력을 흡수하며 자라거든. 특히 맨드레이크는 마력이 풍부한 환경에서 아주 잘 자란단다.,식물은 땅의 마력을 흡수하며 자라거든. 특히 맨드레이크는 마력이 풍부한 환경에서 아주 잘 자란단다.
+translation/Translation_Upgrade_Action_Name.csv,talkNarviF,description,魔王は現代最強の闇属性魔術師よ。彼の操る闇の精霊なら、奇跡だって起こせるかもしれないわ。,그는 아마 현존하는 가장 강력한 암속성 마술사일 거야. 그가 부리는 어둠의 정령들은 기적을 일으킬 수 있지.,그는 아마 현존하는 가장 강력한 어둠 속성 마술사일 거야. 그가 부리는 어둠의 정령들은 기적을 일으킬 수 있지.
+translation/Translation_Upgrade_Action_Name.csv,talkNornC7C,name,ノルンと話す 1/3,노른과 대화하기 1/2,노른과 대화하기 1/3
+translation/Translation_Upgrade_Action_Name.csv,talkNornC7C,name,ノルンと話す 2/3,노른과 대화하기 2/2,노른과 대화하기 2/3
+translation/Translation_Upgrade_Action_Name.csv,A15talkEarthWizard,name,土魔法使いと話す 1/3,대지 마법사와 대화하기 1/3,땅 마법사와 대화하기 1/3
+translation/Translation_Upgrade_Action_Name.csv,A15talkEarthWizard,name,土魔法使いと話す 2/3,대지 마법사와 대화하기 2/3,땅 마법사와 대화하기 2/3
+translation/Translation_Upgrade_Action_Name.csv,A15talkEarthWizard,name,土魔法使いと話す 3/3,대지 마법사와 대화하기 3/3,땅 마법사와 대화하기 3/3
+translation/Translation_Upgrade_Action_Name.csv,A15talkEarthWizard,description,私たち土魔法使いは、建築や地表を整えるのが専門ですからね。,우리 대지 마법사들은 주로 건물을 짓거나 지표면을 다듬는 일만 하니까요.,우리 땅 마법사들은 주로 건물을 짓거나 지표면을 다듬는 일만 하니까요.
+translation/Translation_Upgrade_Action_Name.csv,A15_autoSummon_AW,name,オートサモン 効率+,자동 소환 효율 +,자동 소환 효율+
+translation/Translation_Wrath_Sentence.csv,CostLabel,name,コスト,소모값,비용

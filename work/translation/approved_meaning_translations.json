@@ -1,0 +1,29 @@
+[
+  {
+    "group_id": "JA-a80e935966dc",
+    "tables": ["[Translation]Dungeon_EnemyName"],
+    "field": "description",
+    "ja": "トレントを操り相手の動きを妨害し、熟成した果汁をばらまき混乱させる。",
+    "ko": "트렌트를 조종해 적의 움직임을 방해하고, 숙성된 과즙을 뿌려 혼란에 빠뜨린다.",
+    "decision": "사용자 승인: 1번 권장안. 액체 수식을 제거하고 果汁를 과즙으로 번역.",
+    "approved_date": "2026-12-11"
+  },
+  {
+    "group_id": "JA-397422ad9ff5",
+    "tables": ["[Translation]Upgrade_Action_Name", "[Translation]Instant_Action_Name"],
+    "field": "description",
+    "ja": "オートレベルアップにより一度にレベルアップできる量を増やす。\n注意：スロット数は増えません",
+    "ko": "자동 레벨업 시 한 번에 올릴 수 있는 양을 늘립니다.\n참고: 자동 레벨업 슬롯 수는 증가하지 않습니다.",
+    "decision": "사용자 승인: 2번 권장안. 씨앗 비용 증가로 단정하지 않고 일본어의 1회 처리량 설명을 유지.",
+    "approved_date": "2026-12-11"
+  },
+  {
+    "group_id": "JA-af3df91477da",
+    "tables": ["[Translation]Upgrade_Action_Name"],
+    "field": "description",
+    "ja": "どうしてもうまく動かない部分があってな、そこにちょうどアイツが現れたんだ。自分のことを「解放者」とは名乗っていたが。",
+    "ko": "도저히 제대로 작동하지 않는 부분이 있었는데, 마침 그때 그 녀석이 나타났지. 스스로를 ‘해방자’라고 부르더군.",
+    "decision": "사용자 승인: 3번 일본어 표현 유지. 해방자 단체는 다른 일본어 대사에 실제로 존재하지만 알더의 이 발언에 집단 소속 설명을 추가하지 않음.",
+    "approved_date": "2026-12-11"
+  }
+]

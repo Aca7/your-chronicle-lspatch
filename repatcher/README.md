@@ -1,51 +1,46 @@
 # Your Chronicle 한국어패치기
 
-[한국어패치기 v0.2.1 다운로드](https://github.com/Aca7/your-chronicle-lspatch/releases/tag/korean-patcher-v0.2.1)
+현재 배포판은 **v0.2.4 일본어 원문 기준 번역 정리판**입니다.
 
-C# / Windows Forms로 만든 Windows 10/11 x64용 단일 EXE 약 3.53MB입니다. Windows 기본 .NET Framework 4.x를 사용합니다. Python이나 최신 .NET 런타임을 추가로 설치할 필요가 없습니다. 기본 Framework가 제거되거나 손상된 환경에서는 실행되지 않습니다.
+1. 게임과 Steam 업데이트가 끝난 뒤 게임을 완전히 종료합니다.
+2. [v0.2.4 ZIP](https://github.com/Aca7/your-chronicle-lspatch/releases/download/korean-patcher-v0.2.4/YourChronicle-KoreanPatcher-v0.2.4.zip)을 풀고 `한국어패치기.exe`를 실행합니다.
+3. 게임 폴더를 확인하고 **한국어패치 적용**을 누릅니다. 필요한 경우 관리자 권한을 허용합니다.
+4. 완료 후 게임을 직접 실행합니다.
 
-## 사용법
+Windows 10/11 x64 기본 .NET Framework 4.x를 사용하는 단일 EXE입니다. Python·최신 .NET 런타임·별도 패치 ZIP은 필요하지 않습니다. 인터넷 연결·로그인·게임 자동 실행 기능은 없습니다. 기본 Framework가 제거되거나 손상된 환경에서는 실행되지 않습니다.
 
-1. Steam 업데이트가 끝나면 게임을 완전히 종료합니다.
-2. `한국어패치기.exe`를 실행합니다. 별도 한글패치 ZIP은 필요하지 않습니다.
-3. 자동으로 찾은 게임 폴더를 확인하고 **한국어패치 적용**을 누릅니다. 필요한 경우 관리자 권한을 허용합니다.
-4. 결과와 건너뛴 항목을 확인한 뒤 게임을 직접 실행합니다.
+## 이번 배포판
 
-검증한 변경 사항만 파일별로 직접 적용하며 원본 백업은 만들지 않습니다. 적용 중에는 게임을 실행하거나 도구를 닫지 마세요. 복구는 Steam 게임 파일 무결성 검사를 사용합니다. 여러 파일 교체 중 전원이 꺼지는 상황까지 묶어서 복구하는 기능은 없습니다.
+일본어 원문과 도움말을 기준으로 549개 번역 필드를 정리했습니다. 확정 이름은 **그림힐트·엘루이시아·일사·이오나·길링**이며, 속성·마법 수업·교관·칭호·추가 효과·시스템 용어를 맞췄습니다. 승인된 세 의미 교정과 YC 기반 KOR 아이콘도 포함합니다.
+
+[배포 설명](RELEASE_NOTES.md) · [일본어 기준](../docs/JAPANESE_TRANSLATION_STANDARD.md) · [용어집](../work/translation/japanese_help_glossary.csv) · [변경 전후](../work/translation/japanese_help_term_repairs.csv)
 
 ## 마이너 업데이트 처리
 
-- 기존 r3 / 2.8.1 번역·폰트 팩은 그대로 사용하고, 2.8.2 추가·변경 문구 9필드를 별도 CSV로 내장합니다. 지역명 혼용은 명시된 용어집으로 정리하며 새 행동 표식은 빨간색·배치를 유지한 채 `New`로 표시합니다.
-- 게임 버전 번호나 파일 전체 해시가 달라졌다는 이유로 차단하지 않습니다. 현재 클라이언트 파일을 읽어 호환되는 객체와 문구만 교체합니다.
-- 번역표는 같은 테이블·ID·필드 안에서 원문을 대조합니다. 신규·변경 문구는 기존 한글 또는 원문을 유지합니다. 내장 폰트 범위 밖의 문구는 원문을 사용합니다.
-- UI는 객체 타입·스크립트·게임 오브젝트 이름·기존 원문 해시가 확인될 때 문자열만 교체합니다. 새 원문이나 불명확한 매칭은 건너뜁니다. 위치·정렬·스타일 등 나머지 바이트는 보존합니다.
-- 한글 폰트는 호환되는 폰트·아틀라스·머티리얼 객체 3개만 이식합니다. 파일 전체를 과거 버전으로 덮어쓰지 않습니다.
-- 현재 버전 이력, 새 행·객체·참조 및 번역 이외 데이터를 보존합니다. 해석할 수 없는 번역표나 UI 항목, 없어진 보조 파일은 건너뛰고 결과에 표시합니다.
-- 폰트의 필수 참조·직렬화 구조가 달라 안전하게 한글을 표시할 수 없거나 필수 파일을 해석할 수 없으면 중단합니다. 모든 향후 버전의 호환을 보장하지 않습니다.
-- 검사 중 Steam이 파일을 바꾸거나 게임이 실행되면 실제 적용을 중단합니다. 저장 후 객체별 변경 범위도 다시 검증합니다.
-
-인터넷 연결·로그인·게임 자동 실행 기능은 없습니다. 출처 및 라이브러리·폰트 라이선스는 EXE의 **출처 · 라이선스**에 포함되어 있습니다. 번역 자체가 갱신되면 새 번역 데이터를 넣어 도구를 다시 빌드해야 합니다.
+- 현재 클라이언트에서 호환되는 번역표·UI·폰트 객체만 처리합니다. 버전 번호나 파일 전체 해시만으로 차단하지 않습니다.
+- 번역표는 동일 테이블·ID·필드의 일본어 원문을 우선 대조합니다. 영어가 같아도 일본어가 바뀌면 옛 번역을 재사용하지 않습니다.
+- 현재 버전 이력과 새 행·객체·참조·게임 수치를 보존합니다. 지원하지 않는 항목은 건너뛰고 결과에 표시합니다.
+- 필수 폰트 참조·직렬화 구조가 달라 안전하게 표시할 수 없으면 쓰기 전에 중단합니다. 모든 향후 버전의 호환을 보장하지 않습니다.
+- 원본 백업은 만들지 않으며 복구는 Steam 게임 파일 무결성 검사로 합니다. 적용 중에는 게임이나 패치기를 종료하지 마세요.
 
 ## 빌드
 
-개발할 때만 Python/UnityPy, 검증된 r3 자산, AssetsTools.NET 3.0.5 net40이 필요합니다.
+개발 환경에만 Python/UnityPy, 검증된 r3 자산과 AssetsTools.NET 3.0.5 net40이 필요합니다.
 
-1. r3 릴리스의 `your-chronicle-windows-2.8.1-ko-r3.zip`을 별도 폴더에 풉니다. `build-manifest.json`과 `YourChronicle_Data`의 위치를 유지합니다.
-2. Python 환경에 `UnityPy`를 설치하고 저장소 `work/tools`를 `PYTHONPATH`에 포함합니다. 기존 개발 환경에서는 `pydeps`도 포함합니다.
-3. `python repatcher/export_data.py --assets <압축을 푼 폴더>/YourChronicle_Data`로 기존 r3 `data.gz`를 준비합니다. 기존 번역 내용은 바꾸지 않습니다.
-4. 원문 매칭 메타데이터 `ui-sources.gz`는 소스 저장소에 포함되어 있습니다. 다시 생성하려면 `python repatcher/export_ui_sources.py --assets <r3 자산 폴더>`를 실행합니다. 이는 원문 해시·객체 식별 정보이며 번역·폰트 자산이 아닙니다.
-5. NuGet `AssetsTools.NET` 3.0.5 패키지의 `lib/net40/AssetsTools.NET.dll`을 준비합니다.
-6. PowerShell에서 `./repatcher/build.ps1 -AssetsToolsPath <DLL 경로>`를 실행합니다. 옵션을 생략하면 사용자 NuGet 전역 캐시에서 찾습니다. Windows의 .NET Framework C# 컴파일러를 사용합니다.
+1. r3 릴리스 ZIP을 별도 폴더에 풀고 `build-manifest.json`과 `YourChronicle_Data`의 위치를 유지합니다.
+2. Python에 UnityPy를 설치하고 `work/tools`, `repatcher`를 `PYTHONPATH`에 추가합니다.
+3. `python repatcher/export_data.py --assets <r3 Data 폴더>`로 검증된 기본 `data.gz`를 만듭니다. 기본 팩을 번역 수정본으로 덮어쓰지 않습니다.
+4. 검토 규칙을 수정한 경우 `python repatcher/review_japanese_terms.py`로 CSV를 재생성하고 변경 전후를 확인합니다. 원문 매칭 정보 `ui-sources.gz`는 저장소에 포함되어 있습니다.
+5. 현재 `repatcher/YourChronicle.ico`는 KOR 표시를 추가한 사용자 수정본입니다. 게임 원본을 별도로 추출하려면 `./repatcher/extract_game_icon.ps1 -GameExe <YourChronicle.exe 경로> -Output <별도 ICO 경로>`를 실행합니다.
+6. PowerShell에서 `./repatcher/build.ps1 -AssetsToolsPath <AssetsTools.NET.dll 경로>`를 실행합니다. 옵션을 생략하면 NuGet 전역 캐시에서 찾습니다. Windows 기본 .NET Framework C# 컴파일러를 사용합니다.
 7. `repatcher/dist/한국어패치기.exe` 하나를 배포합니다.
 
-`windows_2.8.2_additions.csv`와 `place_names.windows_2.8.2.csv`도 빌드 시 EXE에 내장합니다. 번역 원문·일문·한국어와 장소명 변경 목록, 가벼운 대조 범위는 [2.8.2 번역 검토 기록](../docs/WINDOWS_2.8.2_TRANSLATION_NOTES.md)에 정리합니다. 기본 번역·폰트 팩을 재생성하거나 덮어쓰지 않고 메모리에서 추가 번역과 표기 규칙을 적용합니다.
+일반 빌드는 현재 추가 번역·장소명·일본어 검토 CSV를 모두 내장합니다. 아이콘만 갱신할 때는 `-PreserveEmbeddedResourcesFrom <기존 EXE>`로 이전 내장 데이터를 유지할 수 있습니다. v0.2.4 통합판은 이 옵션 없이 빌드합니다.
 
 ## 검증
 
-`verify.ps1 -GamePath <게임 폴더>`는 자산을 별도 폴더에 복사해 실제 교체와 두 번째 실행의 무변경, 원본 해시 보존을 검사합니다. 실제 게임에는 적용하지 않습니다.
+- `verify.ps1 -GamePath <게임 폴더>`: 격리된 복사본의 실제 교체·재적용 무변경·게임 원본 해시 보존.
+- `audit_result.py <원본 Data> <시험 Data> [r3 Data]`: 독립 UnityPy 구현으로 모든 번역·원문·행·게임 데이터·객체·변경 범위를 대조합니다.
+- `minor_regression.py <원본 Data>`: 새 객체·외부 참조·행·변경 UI·해석 불가 표·없는 보조 파일 및 필수 폰트 불일치를 시험합니다.
 
-`audit_result.py <원본 Data 폴더> <시험 적용 Data 폴더>`는 별도 UnityPy 구현으로 행·게임 데이터·객체 ID·현재 버전 이력 보존과 변경 범위를 대조합니다. 기준 번역은 `output-r3`입니다.
-
-`minor_regression.py <원본 Data 폴더>`는 새 객체·외부 참조·행, 변경된 UI 문구, 해석할 수 없는 번역표와 없어진 보조 파일을 섞은 시험 데이터를 만듭니다. 가능한 부분만 적용하고 새 데이터를 보존하는지 검사하며, 폰트 참조가 실제로 맞지 않을 때는 쓰기 전에 중단되는지 확인합니다.
-
-개발용 옵션: `--self-test`, `--stage <Data 폴더> <새 출력 폴더>`, `--apply <게임 폴더>`, `--report <결과 파일>`. `--stage`는 입력 자산을 바꾸지 않습니다. `--apply`는 지정한 게임 폴더를 직접 수정합니다.
+개발 옵션: `--self-test`, `--stage <Data> <새 출력 폴더>`, `--apply <게임 폴더>`, `--report <결과 파일>`. `--stage`는 입력 파일을 바꾸지 않습니다. `--apply`는 지정한 게임 폴더에 직접 적용합니다.

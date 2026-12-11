@@ -13,17 +13,26 @@ namespace ChronicleRepatcher {
 internal sealed class FieldIndex {
     private readonly Dictionary<string,string>[] maps={new Dictionary<string,string>(),new Dictionary<string,string>(),new Dictionary<string,string>(),new Dictionary<string,string>()};
     private readonly Dictionary<string,string> contexts=new Dictionary<string,string>();
+    private readonly Dictionary<string,string> pairs=new Dictionary<string,string>();
     internal const string RowPrefix="\u001eROW\u001f";
     internal static string Compact(string s){return Regex.Replace(s,@"\s+","");}
     internal static string Typography(string s){s=s.ToLowerInvariant().Replace('’','\'');s=Regex.Replace(s,@"\b(\w+)'s\b","$1");return Regex.Replace(s,@"[^\w{}]+"," ").Trim();}
-    internal FieldIndex(List<Translation> entries){foreach(Translation t in entries){if(t.En.StartsWith(RowPrefix,StringComparison.Ordinal)){string key=t.Id+"\0"+t.En,old;if(contexts.TryGetValue(key,out old)){if(old!=t.Ko)contexts[key]=null;}else contexts.Add(key,t.Ko);continue;}Add(0,t.Id,t.En,t.Ko);Add(1,t.Id,t.Ja,t.Ko);Add(2,t.Id,t.En,t.Ko);Add(3,t.Id,t.Ja,t.Ko);}}
+    internal FieldIndex(List<Translation> entries){foreach(Translation t in entries){if(t.En.StartsWith(RowPrefix,StringComparison.Ordinal)){Put(contexts,t.Id+"\0"+t.En,t.Ko);continue;}if(t.Ja.Length>0)Put(pairs,t.Id+"\0"+Compact(t.Ja)+"\0"+Compact(t.En),t.Ko);Add(0,t.Id,t.En,t.Ko);Add(1,t.Id,t.Ja,t.Ko);Add(2,t.Id,t.En,t.Ko);Add(3,t.Id,t.Ja,t.Ko);}}
+    private static void Put(Dictionary<string,string> map,string key,string ko){string old;if(map.TryGetValue(key,out old)){if(old!=ko)map[key]=null;}else map.Add(key,ko);}
     private void Add(int map,string id,string text,string ko){
         if(text.Length==0)return;string key=id+"\0"+(map<2?Compact(text):Typography(text));string old;
         if(maps[map].TryGetValue(key,out old)){if(old!=ko)maps[map][key]=null;}else maps[map].Add(key,ko);
     }
     internal string Match(string id,string en,string ja){
         if(en.StartsWith(RowPrefix,StringComparison.Ordinal)){string ko;return contexts.TryGetValue(id+"\0"+en,out ko)?ko:null;}
-        for(int i=0;i<4;i++){string text=(i%2==0?en:ja);if(text.Length==0)continue;
+        // Japanese is authoritative. An unchanged English cell cannot authorize
+        // an old translation when the Japanese source has changed.
+        if(ja.Length>0){
+            string value;
+            if(pairs.TryGetValue(id+"\0"+Compact(ja)+"\0"+Compact(en),out value)&&value!=null)return value;
+            return maps[1].TryGetValue(id+"\0"+Compact(ja),out value)?value:null;
+        }
+        for(int i=0;i<4;i+=2){string text=en;if(text.Length==0)continue;
             string value;if(maps[i].TryGetValue(id+"\0"+(i<2?Compact(text):Typography(text)),out value)&&value!=null)return value;
         }return null;
     }
@@ -67,7 +76,7 @@ internal sealed partial class Engine {
     }
     private static string[] Slots(string s){return Regex.Matches(s,@"(?<!\{)\{\d+(?:,\s*-?\d+)?(?::[^{}]*)?\}(?!\})").Cast<Match>().Select(m=>m.Value).OrderBy(x=>x,StringComparer.Ordinal).ToArray();}
     private static bool SameSlots(string a,string b){return Slots(a).SequenceEqual(Slots(b));}
-    internal static bool ValidSlots(string en,string ja,string ko){return (en.Length==0&&ja.Length==0)||(en.Length>0&&SameSlots(en,ko))||(ja.Length>0&&SameSlots(ja,ko));}
+    internal static bool ValidSlots(string en,string ja,string ko){return ja.Length>0?SameSlots(ja,ko):en.Length==0||SameSlots(en,ko);}
     private static byte[] XorKey(string name,string script,out string plain){
         if(!name.StartsWith("[Translation]",StringComparison.Ordinal)){plain=script.TrimStart('\ufeff');return null;}
         byte[] b=Convert.FromBase64String(script), known=Encoding.ASCII.GetBytes("id,US na");
@@ -127,8 +136,8 @@ internal sealed partial class Engine {
                         if(blank&&ko==null)continue;
                         if(ko!=null&&!ValidSlots(en,ja,ko))ko=null;
                         if(ko!=null)result.Matched++;
-                        else {ko=Hangul(old)?old:(en.Length>0?en:ja);result.Original++;}
-                        if(ko.Any(c=>c>='가'&&c<='힣'&&!data.Hangul.Contains(c))){ko=en.Length>0?en:ja;result.Skip("내장 폰트 범위 밖 문구 원문 유지: "+name);}
+                        else {ko=Hangul(old)?old:(ja.Length>0?ja:en);result.Original++;}
+                        if(ko.Any(c=>c>='가'&&c<='힣'&&!data.Hangul.Contains(c))){ko=ja.Length>0?ja:en;result.Skip("내장 폰트 범위 밖 문구 원문 유지: "+name);}
                         if(old!=ko){while(row.Count<=g.Zh)row.Add("");row[g.Zh]=ko;allowed.Add(i+":"+g.Zh);result.Changed++;}
                         if(name=="backers"&&(g.Name=="UpgradeName"||g.Name=="UpgradeDescription")&&g.En>=0){while(row.Count<=g.En)row.Add("");if(row[g.En]!=ko){row[g.En]=ko;allowed.Add(i+":"+g.En);}}
                     }

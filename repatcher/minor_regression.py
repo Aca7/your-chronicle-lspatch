@@ -47,10 +47,10 @@ for name,ids in [('resources.assets',[bad_id]),('sharedassets0.assets',[22,569,9
     if name=='resources.assets':
         plain,_=decode_text_asset(str(bv[option_id].peek_name()),text(bv[option_id].read().m_Script));rows=list(csv.reader(io.StringIO(plain)))
         assert rows[-1][headers.index('id')]=='minor-regression-option'
-        assert rows[-1][headers.index('CN name')]=='New minor option {0}'
+        assert rows[-1][headers.index('CN name')]=='新しい設定 {0}'
         assert av[option_id].get_raw_data()!=bv[option_id].get_raw_data()
     close_environment(a);close_environment(b)
 # A real font-reference incompatibility must reject before writing any candidate.
 e=UnityPy.load(str(source/'sharedassets0.assets'));font=next(o for o in e.objects if o.path_id==568);raw=bytearray(font.get_raw_data());struct.pack_into('<q',raw,20,999998);font.set_raw_data(raw);save(e,source/'sharedassets0.assets')
 rejected=test/'rejected';run(source,rejected,1);assert not rejected.exists()
-print('PASS: changed UI/malformed table/missing optional asset skipped; other translations restored; new row kept in English; new objects/history/dependencies preserved; incompatible font rejected before output')
+print('PASS: changed UI/malformed table/missing optional asset skipped; other translations restored; new row kept in Japanese; new objects/history/dependencies preserved; incompatible font rejected before output')

@@ -38,10 +38,34 @@ work/translation/releases/yc-2.7.13-ko-v1.004-ko-universal/*.apk
 work/tools/pc_scene_labels_assets_tools/bin/
 work/tools/pc_scene_labels_assets_tools/obj/
 
-# Generated standalone Windows repatcher files and isolated validation fixtures.
+# Local Windows build inputs, dependencies, extraction and release binaries.
+/pydeps/
+/baseline-v1.011/
+/dist/
+/install-r2/
+/install-r3/
+/english-all*.json
+/static-english-all*.json
+/untranslated-audit.json
+/matching-review.json
+/recovered-fields.json
+/r3-static-review.json
+/output/
+/output-*/
+/*.zip
+/new-fields.json
+/.github-session/
+/publish_windows.ps1
+
+# Generated standalone repatcher binaries, packs and validation fixtures.
 /repatcher/data.gz
 /repatcher/dist/
 /repatcher/test-*/
 /repatcher/*-test*.txt
 /repatcher/preview.png
 /repatcher/publish.ps1
+/repatcher-main/
+
+# One-off diagnostics tied to this local Steam installation.
+/diagnose_father.py
+/verify_compat.py

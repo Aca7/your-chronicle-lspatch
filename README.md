@@ -1,12 +1,12 @@
 # Your Chronicle 한글 패치 프로젝트
 
-## Aca7 Windows 한국어패치기
+## Aca7 Windows 한국어패치기 v0.2.4
 
-- [한국어패치기 v0.2.1 다운로드 (약 3.53MB)](https://github.com/Aca7/your-chronicle-lspatch/releases/tag/korean-patcher-v0.2.1)
-- [C# 소스 코드·빌드 방법·사용법](repatcher/README.md)
-- [Windows 2.8.1 r3 한국어 패치 및 재적용기 릴리스](https://github.com/Aca7/your-chronicle-lspatch/releases/tag/windows-2.8.1-r3)
+- [한국어패치기 다운로드](https://github.com/Aca7/your-chronicle-lspatch/releases/tag/korean-patcher-v0.2.4)
+- [변경 사항](repatcher/RELEASE_NOTES.md) · [사용법·빌드 방법](repatcher/README.md)
+- [일본어 번역 기준](docs/JAPANESE_TRANSLATION_STANDARD.md) · [용어집](work/translation/japanese_help_glossary.csv)
 
-Windows 10/11 x64 기본 .NET Framework 4.x를 사용하는 단일 EXE입니다. 2.8.2를 포함한 마이너 업데이트에서 호환되는 객체·문구만 한국어로 복원하고, 현재 버전 이력과 새 게임 데이터를 보존합니다. v0.2.1은 2.8.2 추가·변경 문구 번역, 학원도시 등 장소명 통일과 빨간 New 표식을 함께 반영한 통합판입니다. 기존 r3 번역·폰트 팩에 추가 번역 CSV를 함께 내장합니다. [번역·검토 기록](docs/WINDOWS_2.8.2_TRANSLATION_NOTES.md)을 확인하실 수 있습니다.
+일본어 원문과 도움말을 기준으로 549개 번역 필드를 정리하고, 캐릭터명·칭호·속성·마법 수업·교관·시스템 용어를 통일했습니다. 승인된 의미 교정과 사용자 수정 YC KOR 아이콘을 포함합니다. Windows 10/11 x64 기본 .NET Framework 4.x용 단일 EXE이며, 별도 Python·최신 .NET 설치는 필요하지 않습니다.
 
 원본 번역·도구: [gilsek/your-chronicle-lspatch](https://github.com/gilsek/your-chronicle-lspatch). Windows 호환·추가 번역 및 한국어패치기: [Aca7](https://github.com/Aca7). 아래는 원본 프로젝트의 기존 안내입니다.
 

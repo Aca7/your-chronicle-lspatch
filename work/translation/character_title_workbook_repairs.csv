@@ -1,0 +1,98 @@
+﻿source_file,key,field,ja,ko_before,ko
+other/yc_version_list.csv,2.2.7,name,"- [ Fix ] ED2と3のガイドでエレメンタルマスター取得により進行不能になるバグ
+- [ Fix ] ""ミスターグルメと話す""アクションの怠惰の設定
+- [ Fix ] ""聖都""で""謎の男と話す""アクションが出現しないバグ
+- [ Modify ] 内部的にクラウドセーブの実装を修正","- [ Fix ] ED2 및 ED3 가이드에서 정령술사를 획득하면 진행이 불가능해지는 버그 수정
+- [ Fix ] 미식가와의 대화 액션에 대한 나태 설정 수정
+- [ Fix ] ""성도시""에서 ""수상한 남자"" 액션이 나타나지 않는 버그 수정
+- [ Modify ] 내부 클라우드 저장 기능 구현","- [ 수정 ] ED2 및 ED3 가이드에서 정령술의 대가를 획득하면 진행이 불가능해지는 버그 수정
+- [ 수정 ] 미식가와의 대화 액션에 대한 나태 설정 수정
+- [ 수정 ] ""성도시""에서 ""수상한 남자"" 액션이 나타나지 않는 버그 수정
+- [ 수정 ] 내부 클라우드 저장 기능 구현"
+translation/Translation_Dungeon_DungeonName.csv,swordClassIntermediate,description,一太刀で闘いを終わらせる。剛腕の剣士も好んだ型だ。,단 한 번의 강력한 베기로 승부를 끝낸다. 근육질 검사도 즐겨 쓰던 초식이다.,단 한 번의 강력한 베기로 승부를 끝낸다. 강완의 검사도 즐겨 쓰던 초식이다.
+translation/Translation_Dungeon_EnemyName.csv,student9,name,グリムヒルト,그림힐드,그림힐트
+translation/Translation_Title_Name.csv,forestPeople,name,森の民,숲의 레인저,숲의 주민
+translation/Translation_Title_Name.csv,requiescat,name,鎮魂の担い手,레퀴엠,진혼을 짊어진 자
+translation/Translation_Title_Name.csv,blessingOfTheFlame,name,炎竜の加護,화염의 가호,화염룡의 가호
+translation/Translation_Title_Name.csv,apprenticeWarrior,name,見習い戦士,수련생 전사,견습 전사
+translation/Translation_Title_Name.csv,apprenticeSorcerer,name,見習い魔術師,수련생 마법사,견습 마법사
+translation/Translation_Title_Name.csv,apprenticeTamer,name,見習いテイマー,수련생 조련사,견습 조련사
+translation/Translation_Title_Name.csv,masterOfMuscle,name,マッスル道場師範代,근육의 달인,근육 도장 사범대리
+translation/Translation_Title_Name.csv,senseOfVillain,name,悪の直感,악당의 감각,악의 직감
+translation/Translation_Title_Name.csv,successorToTheSwift,name,神速の後継者,신속의 후예,신속의 계승자
+translation/Translation_Title_Name.csv,fireMaster,name,ファイアーマスター,화염 지배자,불의 달인
+translation/Translation_Title_Name.csv,waterMaster,name,ウォーターマスター,격류 지배자,물의 달인
+translation/Translation_Title_Name.csv,windMaster,name,ウインドマスター,질풍 지배자,바람의 달인
+translation/Translation_Title_Name.csv,earthMaster,name,アースマスター,대지 지배자,땅의 달인
+translation/Translation_Title_Name.csv,thunderMaster,name,サンダーマスター,뇌전 지배자,번개의 달인
+translation/Translation_Title_Name.csv,iceMaster,name,アイスマスター,빙한 지배자,얼음의 달인
+translation/Translation_Title_Name.csv,lightMaster,name,ライトマスター,광명 지배자,빛의 달인
+translation/Translation_Title_Name.csv,darkMaster,name,ダークマスター,암흑 지배자,어둠의 달인
+translation/Translation_Upgrade_Action_Name.csv,tournament3win1,name,イルザと話す,일사(이)와 대화하기 1/4,일사와 대화하기 1/4
+translation/Translation_Upgrade_Action_Name.csv,tournament9win4,name,グリムヒルトと話す,그림힐드와 대화하기 4/4,그림힐트와 대화하기 4/4
+translation/Translation_Upgrade_Action_Name.csv,meniasDiary4,description,旅の途中、彼女は何度か宝石を生成する魔法を使用して見せた。エレメンタルマスターの魔力によって生成された宝石は、かなり高純度の魔力を帯びていた。,"마왕에게 가는 도중, 그녀는 마법을 사용해 보석을 만들어내기 위해 여러 번 멈춰 섰다. 정령술사의 마법으로 만들어진 보석은 꽤 높은 수준의 순도를 지니고 있었다.","마왕에게 가는 도중, 그녀는 마법을 사용해 보석을 만들어내기 위해 여러 번 멈춰 섰다. 정령술의 대가의 마법으로 만들어진 보석은 꽤 높은 수준의 순도를 지니고 있었다."
+translation/Translation_Upgrade_Action_Name.csv,C4A5EventD1,description,エレメンタルマスターには切り札があります。それは、「根源魔法」。,정령술사에게는 '근원 마법'이라는 비장의 수단이 있다.,정령술의 대가에게는 '근원 마법'이라는 비장의 수단이 있다.
+translation/Translation_Upgrade_Action_Name.csv,C4A5EventD2,description,この世に理を生み出す魔法。精霊が認めたエレメンタルマスターにのみ、一度だけ使用することが許された魔法です。,이 세상의 이치를 빚어내는 마법. 정령에게 인정받은 정령술사만이 일생에 단 한 번 사용할 수 있도록 허락된 마법이다.,이 세상의 이치를 빚어내는 마법. 정령에게 인정받은 정령술의 대가만이 일생에 단 한 번 사용할 수 있도록 허락된 마법이다.
+translation/Translation_Upgrade_Action_Name.csv,C4A5EventE1,description,昔話をしましょう。原初のエレメンタルマスターは、根源魔法で「調和」、「継承」、「制約」の理を生み出しました。,"옛이야기를 하나 해주지. 태초의 정령술사는 근원 마법으로 '조화', '계승', '제약'의 이치를 만들어냈다.","옛이야기를 하나 해주지. 태초의 정령술의 대가는 근원 마법으로 '조화', '계승', '제약'의 이치를 만들어냈다."
+translation/Translation_Upgrade_Action_Name.csv,C4A5EventE3,description,さらに、自分の死後に新たなエレメンタルマスターが生まれるように、私たち精霊が悲しくないように、自分と同じ能力を持った人が生まれるように願いました。,"게다가 자신이 죽은 뒤에도 새로운 정령술사가 태어나기를, 우리 정령들이 슬퍼하지 않도록 자신과 같은 능력을 지닌 사람이 태어나기를 빌어주었다.","게다가 자신이 죽은 뒤에도 새로운 정령술의 대가가 태어나기를, 우리 정령들이 슬퍼하지 않도록 자신과 같은 능력을 지닌 사람이 태어나기를 빌어주었다."
+translation/Translation_Upgrade_Action_Name.csv,C4A5EventE4,description,そして最後に、この強大すぎる力に溺れないように、根源魔法は生涯で一度しか使えないという制約を生み出しました。これが、エレメンタルマスターの根源となっているのです。,"그리고 마지막으로, 이 너무나도 강대한 힘에 휩쓸리지 않도록 근원 마법은 평생에 단 한 번만 쓸 수 있다는 제약을 만들어냈다. 이것이 바로 정령술사의 뿌리가 되는 근원이다.","그리고 마지막으로, 이 너무나도 강대한 힘에 휩쓸리지 않도록 근원 마법은 평생에 단 한 번만 쓸 수 있다는 제약을 만들어냈다. 이것이 바로 정령술의 대가의 뿌리가 되는 근원이다."
+translation/Translation_Upgrade_Action_Name.csv,demonKingsNoteC41,description,部下が魔力の多い小娘を攫ってきた。どうやらその小娘はエレメンタルマスターと同郷の者らしい。,부하가 마력이 가득한 어린 소녀를 납치해 왔다. 아무래도 그 소녀는 정령술사와 같은 고향 출신인 모양이다.,부하가 마력이 가득한 어린 소녀를 납치해 왔다. 아무래도 그 소녀는 정령술의 대가와 같은 고향 출신인 모양이다.
+translation/Translation_Upgrade_Action_Name.csv,demonKingsNoteC42,description,エレメンタルマスターの自由を奪うため、魔力を奪い続けてきたが、小娘を人質にすることで以前より協力的になった。,"정령술사의 자유를 빼앗기 위해 마력을 계속해서 빼앗아 왔지만, 소녀를 인질로 잡은 이후로는 예전보다 훨씬 협조적으로 변했다.","정령술의 대가의 자유를 빼앗기 위해 마력을 계속해서 빼앗아 왔지만, 소녀를 인질로 잡은 이후로는 예전보다 훨씬 협조적으로 변했다."
+translation/Translation_Upgrade_Action_Name.csv,A9EventU3,description,ギリングはベストラの姿を見て驚きの表情を浮かべた。そして生きていてくれて良かったとつぶやき、彼女を抱きしめた。,"기링은 베스트라를 보고 깜짝 놀랐다. 그는 그녀를 껴안으며 ""살아있어 정말 다행이야""라고 속삭였다.","길링은 베스트라를 보고 깜짝 놀랐다. 그는 그녀를 껴안으며 ""살아있어 정말 다행이야""라고 속삭였다."
+translation/Translation_Upgrade_Action_Name.csv,A9EventU6,name,ギリングと話す,기링과 대화하기,길링과 대화하기
+translation/Translation_Upgrade_Action_Name.csv,A9EventM6,name,ギリングが姿を現した,기링의 등장,길링의 등장
+translation/Translation_Upgrade_Action_Name.csv,A9EventM6,description,青年は自らが見たことを語り、グリフォンの羽を見せた。そして内に秘めていた思いを吐露した。,기링은 자신이 본 것에 대해 이야기했다. 그는 그리폰의 깃털을 보여주며 자신의 생각을 나누었다.,길링은 자신이 본 것에 대해 이야기했다. 그는 그리폰의 깃털을 보여주며 자신의 생각을 나누었다.
+translation/Translation_Upgrade_Action_Name.csv,A9EventM10,description,お前たちに外の世界とのことは任せる。大切な集落の民を守るため、集落を代表して外の世界と関わるのだ。,"기링, 베스트라, 바깥세상과의 일은 너희에게 맡기마. 마을을 대표해 바깥세상과 교류하며 이 소중한 마을 사람들을 지켜다오.","길링, 베스트라, 바깥세상과의 일은 너희에게 맡기마. 마을을 대표해 바깥세상과 교류하며 이 소중한 마을 사람들을 지켜다오."
+translation/Translation_Upgrade_Action_Name.csv,A9EventM11,description,青年と少女はいきなりのことに困惑した。だが、...大切な人を守るため、二人は決意を固めた。,갑작스러운 상황에 기링과 베스트라는 당황했지만... 곧 마음을 다잡고 소중한 사람들을 지키기로 받아들였다.,갑작스러운 상황에 길링과 베스트라는 당황했지만... 곧 마음을 다잡고 소중한 사람들을 지키기로 받아들였다.
+translation/Translation_Upgrade_Action_Name.csv,A9EventR2,description,それに彼も。その、じつは彼にプロポーズされまして、大きくなったら嫁に迎えるから待ってろって。,그리고 그 사람도... 사실 기링이 어른이 되면 내 아내로 삼을 테니 기다려 달라고 청혼했답니다.,그리고 그 사람도... 사실 길링이 어른이 되면 내 아내로 삼을 테니 기다려 달라고 청혼했답니다.
+translation/Translation_Upgrade_Action_Name.csv,A9EventS1,name,ギリングと話す 1/3,기링과 대화하기 1/3,길링과 대화하기 1/3
+translation/Translation_Upgrade_Action_Name.csv,A9EventS2,name,ギリングと話す 2/3,기링과 대화하기 2/3,길링과 대화하기 2/3
+translation/Translation_Upgrade_Action_Name.csv,A9EventS3,name,ギリングと話す 3/3,기링과 대화하기 3/3,길링과 대화하기 3/3
+translation/Translation_Upgrade_Action_Name.csv,C5NornEventALT5,description,剛腕の剣士と、その息子は救い出した母親の療養のため、故郷の村に戻った。一般的に、魔王へ挑んだのはこの四人の勇者とされている。,근육질 검사는 아들과 함께 고향으로 돌아가 구출된 아내의 요양을 도왔다. 마침내 마왕에게 맞선 이들이 바로 이 네 명의 용사라고 칭송받게 되었다.,강완의 검사는 아들과 함께 고향으로 돌아가 구출된 아내의 요양을 도왔다. 마침내 마왕에게 맞선 이들이 바로 이 네 명의 용사라고 칭송받게 되었다.
+translation/Translation_Upgrade_Action_Name.csv,C5IariEventALT4,description,剛腕の剣士と、その息子は救い出した母親の療養のため、故郷の村に戻った。草花の魔術師も同じく故郷の村へと戻った。この五人の勇者によって世界は平和を取り戻したのだ。,우람한 검사는 아들과 함께 구출한 아내의 요양을 위해 고향 마을로 돌아갔다. 풀꽃의 마법사도 마찬가지로 고향 마을로 돌아갔다. 이 다섯 명의 용사 덕분에 세계는 평화를 되찾았다.,강완의 검사는 아들과 함께 구출한 아내의 요양을 위해 고향 마을로 돌아갔다. 풀꽃의 마법사도 마찬가지로 고향 마을로 돌아갔다. 이 다섯 명의 용사 덕분에 세계는 평화를 되찾았다.
+translation/Translation_Upgrade_Action_Name.csv,C5FeniaEventALT4,description,剛腕の剣士と、その息子は救い出した母親の療養のため、故郷の村に戻った。草花の魔術師も同じく故郷の村へと戻った。この五人の勇者によって世界は平和を取り戻したのだ。,우람한 검사는 아들과 함께 구출한 아내의 요양을 위해 고향 마을로 돌아갔다. 풀꽃의 마법사도 마찬가지로 고향 마을로 돌아갔다. 이 다섯 명의 용사 덕분에 세계는 평화를 되찾았다.,강완의 검사는 아들과 함께 구출한 아내의 요양을 위해 고향 마을로 돌아갔다. 풀꽃의 마법사도 마찬가지로 고향 마을로 돌아갔다. 이 다섯 명의 용사 덕분에 세계는 평화를 되찾았다.
+translation/Translation_Upgrade_Action_Name.csv,A10EventI3,description,神速の槍使いは剛腕の剣士に憧れて、強さだけを求めてついてきていた。しかし剛腕の剣士は利き腕を失ってしまった。,"신속의 창술사는 애초에 강골의 검사의 강함에 반해, 오직 힘만을 좇아 그를 따르고 있었다. 하지만 강골의 검사는 주 사용 팔을 잃고 말았다.","신속의 창술사는 애초에 강완의 검사의 강함에 반해, 오직 힘만을 좇아 그를 따르고 있었다. 하지만 강완의 검사는 주 사용 팔을 잃고 말았다."
+translation/Translation_Upgrade_Action_Name.csv,A10EventI4,description,失望してしまったのか、それとも落ちぶれる剛腕の剣士を見たくなかったのか。彼は無言でパーティーから去った。,"실망했던 것일까, 아니면 몰락한 강골의 검사의 모습을 차마 볼 수 없었던 것일까. 그는 말없이 파티를 떠났다.","실망했던 것일까, 아니면 몰락한 강완의 검사의 모습을 차마 볼 수 없었던 것일까. 그는 말없이 파티를 떠났다."
+translation/Translation_Upgrade_Action_Name.csv,A10EventI5,description,もしかしたら、剛腕の剣士が無茶を言ってエレメンタルマスターを連れ戻そうとすることを察したのかもしれない。,어쩌면 신속의 창술사는 근육질 검사가 무모하게도 원소술사를 구하려 들 것이라는 걸 직감했는지도 모른다.,어쩌면 신속의 창술사는 강완의 검사가 무모하게도 정령술의 대가를 구하려 들 것이라는 걸 직감했는지도 모른다.
+translation/Translation_Upgrade_Action_Name.csv,A10EventI6,description,アークビショップである私と、神速の槍使いが去れば魔王に再度挑むことは不可能に近いだろう。憧れた剛腕の剣士が無駄死にをしないように、彼なりに考えての行動だったのかもしれない。,"대주교인 나와 신속의 창술사마저 파티를 떠난다면, 마왕에게 다시 도전하는 것은 거의 불가능에 가까워질 터였다. 어쩌면 신속의 창술사는 그만의 방식으로, 동경하던 근육질 검사가 개죽음을 당하는 것을 막으려 했던 것일지도 모른다.","대주교인 나와 신속의 창술사마저 파티를 떠난다면, 마왕에게 다시 도전하는 것은 거의 불가능에 가까워질 터였다. 어쩌면 신속의 창술사는 그만의 방식으로, 동경하던 강완의 검사가 개죽음을 당하는 것을 막으려 했던 것일지도 모른다."
+translation/Translation_Upgrade_Action_Name.csv,A10EventI7,description,そして残されたのは剛腕の剣士と氷の魔帝。氷の魔帝は嘆く剛腕の剣士に対して、「できることは調べてみせる、だから一度村に戻ってあげて。子供に両親がいないなんてあってはならないから。」と諭した。,"남은 것은 근육질 검사와 얼음의 대마법사뿐이었다. 얼음의 대마법사는 슬퍼하는 근육질 검사에게 ""내가 방법을 찾아볼 테니, 자네는 마을로 돌아가게. 마을에 아이를 혼자 둘 수는 없잖나""라며 타일렀다.","남은 것은 강완의 검사와 얼음의 마제뿐이었다. 얼음의 마제는 슬퍼하는 강완의 검사에게 ""내가 방법을 찾아볼 테니, 자네는 마을로 돌아가게. 마을에 아이를 혼자 둘 수는 없잖나""라며 타일렀다."
+translation/Translation_Upgrade_Action_Name.csv,A10EventI8,description,決別からしばらく経ったが、氷の魔帝は着実に魔王を倒す手段を調べているようだ。魔王討伐には、エレメンタルマスターから授かった、このサファイアの宝石が必要だとの連絡があった。,"파티가 해체된 지 꽤 시간이 흘렀지만, 얼음의 대마법사는 여전히 묵묵히 마왕을 쓰러뜨릴 방법을 조사하고 있는 모양이다. 마왕을 토벌하려면 원소술사에게 받은 사파이어 보석이 필요할 것이라는 전갈을 받았다.","파티가 해체된 지 꽤 시간이 흘렀지만, 얼음의 마제는 여전히 묵묵히 마왕을 쓰러뜨릴 방법을 조사하고 있는 모양이다. 마왕을 토벌하려면 정령술의 대가에게 받은 사파이어 보석이 필요할 것이라는 전갈을 받았다."
+translation/Translation_Upgrade_Action_Name.csv,A10EventI9,description,サファイアの宝石を持たせて娘を学園都市に送ろうと思う。きっと彼女にはいい経験になるだろう。氷の魔帝の娘と友達になれたら、親としても喜ばしいことだと思う。,"나는 사파이어 보석을 들려 딸을 학원 도시로 보낼 생각이다. 분명 아이에게 좋은 경험이 될 것이다. 아버지로서, 얼음의 대마법사의 딸과 친구가 될 수 있다면 그보다 더 기쁜 일은 없을 것이다.","나는 사파이어 보석을 들려 딸을 학원 도시로 보낼 생각이다. 분명 아이에게 좋은 경험이 될 것이다. 아버지로서, 얼음의 마제의 딸과 친구가 될 수 있다면 그보다 더 기쁜 일은 없을 것이다."
+translation/Translation_Upgrade_Action_Name.csv,A10EventR_ElementMasterDies3,description,魔王は盤石だったはずだ。なのにあのタイミングでエレメンタルマスターが死に、次世代に継承されるのは、あまりにも不自然だ。,"마왕은 그야말로 철옹성 같았을 텐데. 하필 그런 타이밍에 정령술사가 죽고 다음 세대로 계승되다니, 너무도 부자연스럽지 않나.","마왕은 그야말로 철옹성 같았을 텐데. 하필 그런 타이밍에 정령술의 대가가 죽고 다음 세대로 계승되다니, 너무도 부자연스럽지 않나."
+translation/Translation_Upgrade_Action_Name.csv,C6TalkEmblaB1,description,いえ、忘れてても仕方ありませんから。...その、昔、ノルンちゃんをいじめてた悪ガキ集団なので...。,"...아냐, 잊어버렸어도 할 수 없지. ...그게, 옛날에 노르니를 괴롭히던 불량배 무리였거든...","...아냐, 잊어버렸어도 할 수 없지. ...그게, 옛날에 노른을 괴롭히던 불량배 무리였거든..."
+translation/Translation_Upgrade_Action_Name.csv,C6TalkEmblaB1,description,ノルンちゃんの大切にしているお花を、奪ってやろうと提案したのは私なんです。本当にごめんなさい。,노르니가 소중히 여기던 꽃을 빼앗자고 제안한 건 나였어. 정말 미안해.,노른이 소중히 여기던 꽃을 빼앗자고 제안한 건 나였어. 정말 미안해.
+translation/Translation_Upgrade_Action_Name.csv,C6TalkEmblaB1,description,後悔していました...。謝る前に、貴方たちとは会えなくなってしまいましたから...。こうして謝ることができただけ、幸運なものです。,후회하고 있었어... 하지만 사과하기도 전에 너랑 노르니가 떠나버려서... 이렇게라도 너한테 사과할 수 있게 돼서 다행이야.,후회하고 있었어... 하지만 사과하기도 전에 너랑 노른이 떠나버려서... 이렇게라도 너한테 사과할 수 있게 돼서 다행이야.
+translation/Translation_Upgrade_Action_Name.csv,C6SigurdsSoliloquyFather,description,...みんなに語られる勇者に、あの剛腕の剣士に憧れた。俺にはなくて、あいつにはあるもの。,"...모두가 말하던 그 용자, 그 우람한 팔의 검사를 동경했었다. 나에게는 없고, 그 녀석에게는 있는 것.","...모두가 말하던 그 용자, 그 강완의 검사를 동경했었다. 나에게는 없고, 그 녀석에게는 있는 것."
+translation/Translation_Upgrade_Action_Name.csv,A13Quarrel_C2,description,ふふ、私はエルイシア。古典魔法派代表のエルイシアよ。過去の遺物には、解明できない謎が多いことは知っているかしら？,"후후, 난 엘루시아. 고전 마법파의 대표 엘루시아예요. 과거의 유물에는 아직도 밝혀지지 않은 수수께끼가 많다는 거, 알고 있나요?","후후, 난 엘루이시아. 고전 마법파의 대표 엘루이시아예요. 과거의 유물에는 아직도 밝혀지지 않은 수수께끼가 많다는 거, 알고 있나요?"
+translation/Translation_Upgrade_Action_Name.csv,A13Chore_C2,description,古典魔法派のお手伝い？エルイシア様が？なるほどね。全然聞かされていないが、エルイシア様が依頼をするとなると相当有能なのだろうね。よろしく頼むよ。オーパーツを集めてくれるかい？,"고전 마법파를 도우러 왔다고? 엘이시아 님께서? 그렇구나. 전혀 전해 듣지 못했지만, 엘이시아 님께서 의뢰할 정도라면 엄청난 유능한 인재겠지. 앞으로 잘 부탁해. 혹시 오파츠를 좀 모아줄 수 있을까?","고전 마법파를 도우러 왔다고? 엘루이시아 님께서? 그렇구나. 전혀 전해 듣지 못했지만, 엘루이시아 님께서 의뢰할 정도라면 엄청난 유능한 인재겠지. 앞으로 잘 부탁해. 혹시 오파츠를 좀 모아줄 수 있을까?"
+translation/Translation_Upgrade_Action_Name.csv,A13Chore_C2,description,聞いていない？まあきっとエルイシア様も知らないだろうからね。あのお方はオーパーツそのものにしか興味がないのさ。,"아직 못 들었어? 뭐, 엘이시아 님도 모르실 테니 당연하겠지만 말이야. 그분은 오파츠 그 자체에만 관심이 있으시거든.","아직 못 들었어? 뭐, 엘루이시아 님도 모르실 테니 당연하겠지만 말이야. 그분은 오파츠 그 자체에만 관심이 있으시거든."
+translation/Translation_Upgrade_Action_Name.csv,A13Chore_C2,description,だから今回の企画も製作も全部僕たち任せ！ほんっと、エルイシア様のお役に立てるなんて、これ以上の喜びは無いよね。,"그래서 이번 기획도 제작도 전부 우리들한테 맡겨버리신 거야! 정말이지, 엘이시아 님께 도움이 될 수 있다니 이보다 더 기쁜 일이 어디 있겠어.","그래서 이번 기획도 제작도 전부 우리들한테 맡겨버리신 거야! 정말이지, 엘루이시아 님께 도움이 될 수 있다니 이보다 더 기쁜 일이 어디 있겠어."
+translation/Translation_Upgrade_Action_Name.csv,A13Chore_C3,description,エルイシア様のことじゃ、きっと深い意味は無いのじゃろうが、やらねばならぬ。,"엘이시아 님의 성격상 분명 깊은 뜻은 없으시겠지만, 그래도 우리가 움직여야지.","엘루이시아 님의 성격상 분명 깊은 뜻은 없으시겠지만, 그래도 우리가 움직여야지."
+translation/Translation_Upgrade_Action_Name.csv,A13Chore_C3,description,どれだけ見ても、オーパーツ自体の魅力は分からぬな。もちろんオーパーツの技術的価値には魅力を感じる。じゃがエルイシア様のようにオーパーツ自体に魅力を感じることは無いの。,아무리 들여다봐도 오파츠 자체의 매력은 잘 모르겠단 말이야. 물론 오파츠가 가진 기술적 가치는 매력적이지만 말이지. 하지만 엘이시아 님처럼 오파츠 그 자체에 푹 빠지게 되지는 않는단 말이야.,아무리 들여다봐도 오파츠 자체의 매력은 잘 모르겠단 말이야. 물론 오파츠가 가진 기술적 가치는 매력적이지만 말이지. 하지만 엘루이시아 님처럼 오파츠 그 자체에 푹 빠지게 되지는 않는단 말이야.
+translation/Translation_Upgrade_Action_Name.csv,A13Competition_T3,description,それでは続きまして、古典魔法派エルイシア様です！,"그럼 계속해서, 고전 마법파의 엘이시아 님입니다!","그럼 계속해서, 고전 마법파의 엘루이시아 님입니다!"
+translation/Translation_Upgrade_Action_Name.csv,A13Competition_P3,description,続いては、古典魔法派のエルイシア様、お願いします！,"다음으로, 고전 마법파의 엘루시아 님의 발표를 들어보겠습니다!","이어서, 고전 마법파의 엘루이시아 님, 부탁드립니다!"
+translation/Translation_Upgrade_Action_Name.csv,A13Competition_GB3,description,続いては、古典魔法派のエルイシア様、お願いします！,"이어서, 실용 마법파의 프란츠 님 부탁드립니다!","이어서, 고전 마법파의 엘루이시아 님, 부탁드립니다!"
+translation/Translation_Upgrade_Action_Name.csv,A14EvilWitch2,description,それこそエレメンタルマスター級とは言わないが、高度な魔法技術が必要だからねぇ。,"정령술사 수준까지는 아니더라도, 꽤 고도의 마법 기술이 필요하거든.","정령술의 대가 수준까지는 아니더라도, 꽤 고도의 마법 기술이 필요하거든."
+translation/Translation_Upgrade_Action_Name.csv,talkNarviB,description,計画は破綻ね。グリムヒルトのやつに勝って、あの女を始末できるはずが...。,내 계획이 수포로 돌아갔어. 그림힐드를 쓰러뜨리고 그 계집을 없애버렸어야 했는데...,내 계획이 수포로 돌아갔어. 그림힐트를 쓰러뜨리고 그 계집을 없애버렸어야 했는데...
+translation/Translation_Upgrade_Action_Name.csv,talkNarviF,description,あなたは剛腕の剣士とエレメンタルマスターの息子よね？なら、それだけ強いのも納得ね。,"너, 근육질 검사와 정령술의 대가의 아들이지? 훗, 그러니 그렇게 강할 수밖에.","너, 강완의 검사와 정령술의 대가의 아들이지? 훗, 그러니 그렇게 강할 수밖에."
+translation/Translation_Upgrade_Action_Name.csv,giveCollectorD,description,エレメンタルマスターの力が結晶化した魔法の宝石。その価値は、計り知れない。,정령술사의 힘이 결정화된 마법의 보석. 그 가치는 헤아릴 수 없다.,정령술의 대가의 힘이 결정화된 마법의 보석. 그 가치는 헤아릴 수 없다.
+translation/Translation_Upgrade_Action_Name.csv,giveCollectorE,description,エレメンタルマスターの力が結晶化した魔法の宝石。その価値は、計り知れない。,정령술사의 힘이 결정화된 마법의 보석. 그 가치는 헤아릴 수 없다.,정령술의 대가의 힘이 결정화된 마법의 보석. 그 가치는 헤아릴 수 없다.
+translation/Translation_Upgrade_Action_Name.csv,giveCollectorF,description,エレメンタルマスターの力が結晶化した魔法の宝石。その価値は、計り知れない。,정령술사의 힘이 결정화된 마법의 보석. 그 가치는 헤아릴 수 없다.,정령술의 대가의 힘이 결정화된 마법의 보석. 그 가치는 헤아릴 수 없다.
+translation/Translation_Upgrade_Action_Name.csv,giveCollectorG,description,エレメンタルマスターの力が結晶化した魔法の宝石。その価値は、計り知れない。,정령술사의 힘이 결정화된 마법의 보석. 그 가치는 헤아릴 수 없다.,정령술의 대가의 힘이 결정화된 마법의 보석. 그 가치는 헤아릴 수 없다.
+translation/Translation_Upgrade_Action_Name.csv,talkCollectorD,description,なるほど、すべての謎が解けた。これを創れるのは、エレメンタルマスターただ一人。本人の手によるものなら、これはもう値段などという尺度では測れない。,이제야 모든 게 이해되는군. 이런 물건을 만들 수 있는 건 정령술사뿐이지. 그런 인물이 만든 것이라면 그야말로 값을 매길 수 없는 보물이야.,이제야 모든 게 이해되는군. 이런 물건을 만들 수 있는 건 정령술의 대가뿐이지. 그런 인물이 만든 것이라면 그야말로 값을 매길 수 없는 보물이야.
+translation/Translation_Upgrade_Action_Name.csv,collectorRewardD,description,剣王が著した本。タイトルから詩的センスは感じられないが、強くなりたい者にとっては宝の山だ。彼が剛腕の剣士の師だったという噂もある。,"검왕이 저술한 책. 제목에서부터 시적 감각은 찾아볼 수 없지만, 강해지고 싶은 이들에게는 보물과도 같은 내용이 담겨 있다. 그가 근육질 검사의 스승이었다는 소문이 있다.","검왕이 저술한 책. 제목에서부터 시적 감각은 찾아볼 수 없지만, 강해지고 싶은 이들에게는 보물과도 같은 내용이 담겨 있다. 그가 강완의 검사의 스승이었다는 소문이 있다."
+translation/Translation_Upgrade_Action_Name.csv,researcherBookB,description,ははは、今では彼女は「氷の魔帝」と呼ばれている。まだ若干の未熟さがあるが、私の小さな弟子がうまくやっているのを聞けるのは嬉しいことだ。,"하하하, 이제 다들 그녀를 '대마법사'라 부르는구나. 아직 풋내기를 벗어나지 못했지만, 나의 작은 제자가 잘 지내고 있다는 소식을 들으니 기쁘다.","하하하, 이제 다들 그녀를 '얼음의 마제'라 부르는구나. 아직 풋내기를 벗어나지 못했지만, 나의 작은 제자가 잘 지내고 있다는 소식을 들으니 기쁘다."
+translation/Translation_Upgrade_Action_Name.csv,talkLorem,description,私はエレメンタルマスターと剛腕の剣士の息子です。魔王に助けを求めるわけにはいきません。母は捕らえられてしまったのですから。,나는 정령술사와 근육질 검사의 아들이야. 마왕에게 도움을 청할 수는 없어. 그는 내 어머니를 납치했다고.,나는 정령술의 대가와 강완의 검사의 아들이야. 마왕에게 도움을 청할 수는 없어. 그는 내 어머니를 납치했다고.
+translation/Translation_Upgrade_Action_Name.csv,talkWithOldLadyC7B,description,私は彼女の面倒を見ることができるが、お前はユミルの後継者を見つける必要がある。このような症状を治せるのはエレメンタルマスターだけだ。,"그 아이를 돌봐줄 순 있지만, 유밀의 후계자를 찾아야 해. 이런 증상을 치료할 수 있는 건 정령술사뿐이거든.","그 아이를 돌봐줄 순 있지만, 유밀의 후계자를 찾아야 해. 이런 증상을 치료할 수 있는 건 정령술의 대가뿐이거든."
+translation/Translation_Upgrade_Action_Name.csv,talkY,description,私は最初から精霊だったわけではないのです。私のことはイオナと呼んでください。,내가 처음부터 정령이었던 것은 아니랍니다. 나를 연아라고 불러줘요.,내가 처음부터 정령이었던 것은 아니랍니다. 나를 이오나라고 불러줘요.
+translation/Translation_Upgrade_Action_Name.csv,talkY,name,イオナと話す 1/7,연아와 대화하기 1/7,이오나와 대화하기 1/7
+translation/Translation_Upgrade_Action_Name.csv,talkY,name,イオナと話す 2/7,연아와 대화하기 2/7,이오나와 대화하기 2/7
+translation/Translation_Upgrade_Action_Name.csv,talkY,name,イオナと話す 3/7,연아와 대화하기 3/7,이오나와 대화하기 3/7
+translation/Translation_Upgrade_Action_Name.csv,talkY,name,イオナと話す 4/7,여나와 대화하기 4/7,이오나와 대화하기 4/7
+translation/Translation_Upgrade_Action_Name.csv,talkY,name,イオナと話す 5/7,여나와 대화하기 5/7,이오나와 대화하기 5/7
+translation/Translation_Upgrade_Action_Name.csv,talkY,name,イオナと話す 6/7,여나와 대화하기 6/7,이오나와 대화하기 6/7
+translation/Translation_Upgrade_Action_Name.csv,talkY,name,イオナと話す 7/7,여나와 대화하기 7/7,이오나와 대화하기 7/7
+translation/Translation_Upgrade_Action_Name.csv,talkYB,name,イオナ 1/3,여나 1/3,이오나 1/3
+translation/Translation_Upgrade_Action_Name.csv,talkYB,name,イオナ 2/3,여나 2/3,이오나 2/3
+translation/Translation_Upgrade_Action_Name.csv,talkYB,name,イオナ 3/3,여나 3/3,이오나 3/3
+translation/Translation_Upgrade_Action_Name.csv,monsterEventH,description,なかなかよく調べているじゃないか。剛腕の剣士の息子が、これほどテイマーとしての才を持っているとはな。正直、感心したぞ。,"조사를 아주 꼼꼼하게 마쳤더군요! 근육질 검사의 아들이 이토록 뛰어난 조련사의 재능을 가졌을 줄이야, 정말 놀랍습니다.","조사를 아주 꼼꼼하게 마쳤더군요! 강완의 검사의 아들이 이토록 뛰어난 조련사의 재능을 가졌을 줄이야, 정말 놀랍습니다."

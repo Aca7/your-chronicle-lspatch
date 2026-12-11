@@ -34,7 +34,7 @@ internal sealed class UiCatalog {
 }
 internal sealed partial class Engine {
     private static bool NewBadge(string asset,UiRule rule){return (asset=="level1"||asset=="sharedassets1.assets")&&rule.GameObject=="[Text (TMP)]new"&&rule.KoHash==Hash(Encoding.UTF8.GetBytes("신규"));}
-    private static string DesiredUiText(string asset,UiRule rule,string ko){return NewBadge(asset,rule)?"New":LanguageRules.NormalizePlaces(ko);}
+    private static string DesiredUiText(string asset,UiRule rule,string ko){return NewBadge(asset,rule)?"New":LanguageRules.NormalizeUi(ko);}
     private static bool SameExternals(AssetsFile a,AssetsFile b){return a.Metadata.Externals.Select(x=>x.PathName+"\0"+x.Guid+"\0"+x.Type).SequenceEqual(b.Metadata.Externals.Select(x=>x.PathName+"\0"+x.Guid+"\0"+x.Type));}
     private static bool CompatibleType(AssetsFile a,AssetFileInfo x,AssetsFile b,AssetFileInfo y){
         if(x==null||y==null||x.GetTypeId(a)!=y.GetTypeId(b))return false;

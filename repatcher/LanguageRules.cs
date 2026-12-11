@@ -25,5 +25,6 @@ internal static class LanguageRules {
         return aliases.OrderByDescending(x=>x.Key.Length).ToList();
     }
     internal static string NormalizePlaces(string value){foreach(var rule in Places)value=value.Replace(rule.Key,rule.Value);return value;}
+    internal static string NormalizeUi(string value){return NormalizePlaces(value).Replace("화염구","파이어볼");}
 }
 }

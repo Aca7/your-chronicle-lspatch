@@ -1,0 +1,2188 @@
+﻿table,id,field,en,ja,ko_before,ko,reason
+UniqueEquipmentNameList,,name,Sword of Thunder,雷の剣,천둥의 검,번개의 검,일본어 원문·도움말 용어 직접 대조
+UniqueEquipmentNameList,,name,Dress of Fire,火のドレス,화염의 드레스,불의 드레스,일본어 원문·도움말 용어 직접 대조
+UniqueEquipmentNameList,,name,Leggings of Fire Magic,火の魔法のレギンス,화염 마법의 레깅스,불 마법의 레깅스,일본어 원문·도움말 용어 직접 대조
+YC_AnnounceSection,version2_1_0,Explanation,"Thank you for playing Your Chronicle, we are Samurai Games!
+
+<b>It's taken longer than we anticipated, but we are very happy to announce that we have updated the offline bonus!</b>
+
+This change is intended to improve the playability of the mobile version of the game and to improve the balance between online and offline play. In the original offline bonus, you would manually choose which Loop Action and Dungeon to work offline. However, in the new Offline Bonus, the most recently selected Loop Action and Dungeon will automatically the ones that generate offline resources, etc.
+
+<b>As part of this change, the ""Sloth"" feature has been overhauled:</b>
+
+1. The old offline bonuses for ""loop"" and ""dungeon"" have been removed.
+
+2. The new offline bonus loop is automatically unlocked, so ""Upgrade doppleganger"" has been removed. ""Summon doppleganger"" will continue to function as before.
+
+3. The offline bonus now reflects your sloth settings to more faithfully reproduce your online progress. This should work for most actions, with some exceptions for things such as event dungeons.
+
+4. Part of reproducing progress more faithfully means the new offline bonus for dungeons will grant experience to equipment.
+
+5. Sloth is no longer linked to shortcut slots. Instead, it uses independent sloth queues for Dungeon, Loop, and Other. The hotkey ""Q"" can be used to add actions to these queues.
+
+6. A new overlay feature has been added to make simple adjustments to sloth. You can open and close it with the hotkey ""O"".
+
+
+<b>Solved problems with skill timing:</b>
+
+In the process of introducing offline bonuses to dungeons, we have eliminated the issues that arise when allies and enemies use their skills at the same time.
+
+This fixed the problem of skills doing zero damage, but also affected the technique with Brain Domination that has been used for so long.
+
+After careful consideration, we decided to replicate the technique. From now on, after defeating the boss, it will summon allies to the back instead of the front. When the boss dies, all of the summoned allies will also die. Any skill should work for this, as long as the interval is slower than summon.
+
+
+<b>Elimination of dungeon interval skipping due to sloth:</b>
+
+Previously, sloth was implemented as feature to automate shortcut clicks.
+
+As a result, operations that could be performed manually by the player could be automated and dungeon intervals could be skipped.
+
+The remade sloth is implemented as a feature to automatically process content.
+
+As a result, queue separation and offline bonuses are now possible, but dungeon intervals are not ignored.
+
+Due to this change, the base dungeon interval with sloth has been reduced from 3 seconds to 1 second.
+
+
+<b>Offline Bonus:</b>
+
+""Offline Enemy Number"" in previous versions has been changed to reflect the remake of the offline bonus.
+
+The value gained from Offline Bonus will decay over time.
+
+The base value of Offline Bonus is reduced to 50% for the first day offline, 40% for the second day, 30% for the third day, 20% the fourth day, and 10% for 5 days or longer.
+
+Additive modification will make it take longer for the value to diminish to the minimum value. For example, ""+1"" means it will take +1 hour longer.
+
+Multiplicative modification increases the maximum value obtained from offline bonus (50% by default).
+
+Further details can be found in the help section.
+
+
+<b>Shortcut Slots:</b>
+
+Shortcut slots are no longer used for Sloth or sloth templates. Instead, they will now function as actual shortcuts!
+
+Because the limited number of shortcut slots was one of the reasons for purchasing a sloth template slot in previous versions, we are resetting sloth template slots to their initial state and refunding rubies. If you wish to repurchase them, you can.
+
+In a future update, we plan to allow shortcuts to perform sacred and dark rituals with shortcuts. We also plan to implement a shortcut template.
+
+
+<b>Restrictions on Quest Multiplier for Rubies:</b>
+
+When quest reward multipliers are increased, rubies rewarded are also multiplied. With high multipliers, it was possible to obtain a large number of rubies.
+
+Your Chronicle was designed so that, by playing the game longer, you can obtain rubies without having to pay for them. One of the ways to get rubies is by doing quests, but we did not anticipate that the multiplier for quests would affect the amount of rubies you could get. If the balance of rubies earned is disrupted, it could affect the operation of the game itself.
+
+We are very sorry, but we will limit the quest multiplier for ruby rewards.
+
+Specifically, the game will continue to function as before until the multiplier reaches 5x, after which it will be capped at 5x.
+
+In addition, the ""Quest Reward Bonus"" in Shop will be returned to its original state, and you will receive ruby tickets for the full amount. (You can repurchase it if you choose)
+
+We apologize for any inconvenience caused by our lack of foresight. We hope you will understand.
+
+
+<B>Although the update was much later than we had anticipated, we are happy to have successfully released v2.1.0!</B>
+
+We would like to thank everyone who played the test version, made suggestions and bug reports, kept the Discord community going, and all Your Chronicle players!
+
+We will continue to do our best to make Your Chronicle interesting, and we look forward to working with you!","Your Chronicleをプレイしていただきありがとうございます。Samurai Gamesです。
+
+予想していたよりも時間がかかってしまいましたが、新オフラインボーナスを作成しました！
+これは以前より指摘のあった、オンライン放置とオフライン放置のパワーバランスに加えて、モバイル版におけるプレイ感を向上させることを目的としています。
+以前のオフラインボーナスでは、ループアクションとダンジョンは別画面でオフラインで機能するものを一つ選ぶ仕様でした。
+しかし新オフラインボーナスでは、最後に選択したループアクションとダンジョンが、オフラインの間に獲得したであろうリソースなどを再現する仕組みとなっています。
+それに伴い怠惰もリメイクされています。
+
+
+[ 仕様に変更のあった機能 ]
+・ループアクション
+以前のループアクションのオフラインボーナスは廃止となり、より忠実にオフラインの間の進捗を再現する新オフラインボーナスに統合されました。
+・ダンジョン
+以前のダンジョンのオフラインボーナスは廃止となり、より忠実にオフラインの間の進捗を再現する新オフラインボーナスに統合されました。
+一部のイベントダンジョンを除き、ほとんどのダンジョンにオフラインボーナスが適応されます。
+・怠惰
+怠惰はリメイクされ、ショートカットスロットと連動しない形となり、また新オフラインボーナスが反映されるようになりました。
+ダンジョン、ループアクション、それ以外のコンテンツはキューと呼ばれる異なる設定に登録することができ、それぞれ独立して動作させることができます。
+""Q""キーで怠惰キューにコンテンツを登録することができます。
+怠惰オーバーレイという、どんな画面からでも怠惰の設定を変更できる機能が追加されました。画面上の”怠惰”ボタンを押すか、”O""キーを押すことで開閉することができます。
+v2.0までのバージョンの怠惰スロット、怠惰テンプレートの内容との互換性はありません。
+・ドッペルゲンガー
+ループアクションのオフラインボーナスが最初から解放されることにより、ドッペルゲンガー強化は廃止となります。
+ドッペルゲンガー召喚はこれまで通り機能します。
+・装備
+新オフラインボーナスではダンジョンでの進捗をそのまま再現するため、装備への経験値も入ります。
+
+
+[ 同士討ちの解消 ]
+ダンジョンにオフラインボーナスを導入する過程で、味方と敵が同時にスキルを使用する状況が無くなりました。
+これによりいくつかの不具合が修正されたのですが、ブレインドミネーションを使用したテクニックもそのうちの一つだと考えられます。
+検討を重ねた結果、この度はこのテクニックを存続させることにいたしました。
+これからは、当該のボスを一度倒した後は、ボスはモンスターを自分の後ろに召喚するのではなく、前に召喚するようになります。
+ボスを失った敵は味方は全滅するという仕様上、召喚の以前のテクニックは存続いたします。
+
+
+[ 怠惰によるダンジョンのインターバルスキップの廃止について ]
+以前の怠惰は「クリックを自動化する機能」として実装されていました。
+その結果プレイヤーが手動で行える操作については自動化することができ、ダンジョンのインターバルをスキップできていました。
+リメイクされた怠惰は「コンテンツを繋げ、自動化する機能」として実装されています。
+その結果キューの分離やオフラインボーナスが可能になりましたが、ダンジョンのインターバルは反映されています。
+この仕様の変更により、「怠惰起動中はダンジョンのベースのインターバルを3秒から1秒にする」という調整がされています。
+この1秒という数字はベースの数字のため、ダンジョンリセットのスピードへの倍率も反映されます。
+
+
+[ オフラインボーナスへの倍率について ]
+以前のバージョンの""オフラインボーナスの敵の数""への倍率はオフラインボーナスのリメイクに伴い変更されました。
+オフラインボーナスの敵の数(加算) => オフラインボーナスへの加算倍率
+オフラインボーナスの敵の数(乗算) => オフラインボーナスへの乗算倍率
+
+オフラインボーナスで得られる報酬は、時間が経つにつれその上昇量が減衰します。
+1日目に50%、2日目に40%、3日目に30%、4日目に20%、5日目以降は10%かかります。
+
+加算倍率は、オフラインボーナスが減衰するのにかかる時間を延ばします。加算倍率+1は1時間延ばすことを意味します。
+もしも加算倍率が+24あった場合減衰するのが24時間遅くなるため、
+1日と6時間以内は50%, 2日と12時間以内は40%, 3日と18時間以内は30％、5日以内は20％、6日目以降は10%となります。
+乗算倍率はオフラインボーナスの最大倍率を増やします(一日目50%の50%という部分です)
+詳細はヘルプセクションに記載されています。
+
+[ ショートカットについて ]
+ショートカットは怠惰に使用されない形となり、本来の意味のショートカットの機能となりました。
+その結果怠惰テンプレートでショートカットの内容を保存しない状況となっているため、今後のアップデートでショートカットテンプレートを実装する予定です。
+以前のバージョンにおいては怠惰テンプレートスロットを購入する理由の一つがショートカットのテンプレート機能であったことを踏まえて、以前怠惰テンプレートを購入されているプレイヤーの方には、ルビーチケットを送らせていただいております。
+また、アップデートで聖なる儀式や闇の儀式などをショートカットに登録する機能を追加する予定です。
+
+
+[ クエストのルビーへの倍率の制限について ]
+クエストの倍率を上げると、報酬で出現するルビーにも倍率がかかるため、非常に高い倍率を利用した場合は多くのルビーを入手することが可能でした。
+Your Chronicleはゲームを長くプレイすることで、課金することなくルビーを入手できるというデザインがされています。
+クエストからルビーが得られるというのもその一種なのですが、クエストへの倍率がルビー獲得量へ影響するという事態を想定できておりませんでした。
+ルビー獲得量のバランスが崩れてしまうとゲーム運営そのものへの影響が懸念されます。
+大変申し訳ないのですが、クエストのルビーへの倍率のみ制限させていただきます。
+具体的には、倍率5倍までは以前通り機能し、それ以降は5倍が反映されるというものになります。
+また、ショップの""クエスト報酬アップ""は未購入状態へ戻し、その分のルビーチケットをお送りいたします。
+私の見通しの甘さにより、ご不便をおかけして申し訳ございません。ご理解いただけると幸いです。
+
+
+予想していたよりもアップデートが大幅に遅れてしまいましたが、無事にv2.1.0をリリースできたことを嬉しく思います。
+テスト版をプレイしてくれた方、提案やバグ報告をしてくれた方、Discordコミュニティを盛り上げてくれた方、そして全てのYour Chronicleプレイヤーの方に感謝いたします！
+今後もYour Chronicleをおもしろくできるよう、全力を尽くしてまいりますので、どうぞよろしくお願いいたします！","Your Chronicle을 플레이해 주셔서 감사합니다. 저희는 사무라이 게임즈입니다!
+
+<b>예상보다 시간이 더 걸렸지만, 오프라인 보상 시스템을 업데이트하게 되었다는 기쁜 소식을 전해드립니다!</b>
+
+이번 변경은 게임의 모바일 버전 플레이 가시성을 높이고 온라인과 오프라인 플레이 간의 균형을 개선하기 위한 것입니다. 기존 오프라인 보상에서는 오프라인 상태에서 진행할 반복 행동과 던전을 수동으로 선택해야 했습니다. 하지만 새로운 오프라인 보상에서는 가장 최근에 선택한 반복 행동과 던전이 자동으로 오프라인 리소스 등을 생성하는 역할을 하게 됩니다.
+
+<b>이 변경 사항의 일환으로 '나태' 기능이 개편되었습니다:</b>
+
+1. '루프'와 '던전'의 기존 오프라인 보상이 제거되었습니다.
+
+2. 새로운 오프라인 보상 루프가 자동으로 해제되므로 '도플갱어 업그레이드'가 제거되었습니다. '도플갱어 소환'은 이전과 같이 계속 작동합니다.
+
+3. 이제 오프라인 보상에 나태 설정이 반영되어 온라인 진행도를 더욱 충실하게 재현합니다. 이벤트 던전 등 일부 예외를 제외한 대부분의 행동에 적용됩니다.
+
+4. 진행도를 더 충실하게 재현한다는 것의 일환으로, 새로운 던전 오프라인 보상은 장비에 경험치를 부여합니다.
+
+5. 나태가 더 이상 단축키 슬롯과 연동되지 않습니다. 대신 던전, 루프, 기타를 위한 독립적인 나태 대기열을 사용합니다. 'Q' 단축키를 사용하여 이 대기열에 행동을 추가할 수 있습니다.
+
+6. 나태를 간단하게 조정할 수 있는 새로운 오버레이 기능이 추가되었습니다. 'O' 단축키로 열고 닫을 수 있습니다.
+
+
+<b>스킬 타이밍 문제 해결:</b>
+
+던전에 오프라인 보상을 도입하는 과정에서 아들과 적이 동시에 스킬을 사용할 때 발생하는 문제를 해결했습니다.
+
+이로 인해 스킬이 0의 데미지를 주던 문제가 해결되었지만, 오랫동안 사용되어 온 정신 지배 기술에도 영향을 미쳤습니다.
+
+신중한 검토 끝에 해당 기술을 재현하기로 결정했습니다. 이제부터 보스를 처치한 후, 보스는 앞쪽이 아닌 뒤쪽에 아들을 소환하게 됩니다. 보스가 죽으면 소환된 모든 아들도 함께 사망합니다. 소환 주기보다 간격이 느리기만 하다면 어떤 스킬이든 작동할 것입니다.
+
+
+<b>나태로 인한 던전 간격 건너뛰기 제거:</b>
+
+기존에 나태는 단축키 클릭을 자동화하는 기능으로 구현되었습니다.
+
+그 결과 플레이어가 수동으로 수행할 수 있는 작업이 자동화되어 던전 간격을 건너뛸 수 있었습니다.
+
+새롭게 제작된 나태는 콘텐츠를 자동으로 처리하는 기능으로 구현되었습니다.
+
+그 결과 대기열 분리와 오프라인 보상이 가능해졌지만, 던전 간격은 무시되지 않습니다.
+
+이 변경으로 인해 나태 사용 시 기본 던전 간격이 3초에서 1초로 단축되었습니다.
+
+
+<b>오프라인 보상:</b>
+
+오프라인 보상 개편을 반영하여 이전 버전의 '오프라인 적 수'가 변경되었습니다.
+
+오프라인 보상에서 얻는 값은 시간이 지남에 따라 감소합니다.
+
+오프라인 보상의 기본값은 첫째 날 오프라인 시 50%, 둘째 날 40%, 셋째 날 30%, 넷째 날 20%, 5일 이상은 10%로 감소합니다.
+
+가산 수정자를 사용하면 값이 최소값으로 줄어드는 데 걸리는 시간이 늘어납니다. 예를 들어 '+1'은 +1시간이 더 걸린다는 의미입니다.
+
+곱셈 수정자는 오프라인 보상에서 얻는 최대값(기본 50%)을 증가시킵니다.
+
+자세한 내용은 도움말 섹션에서 확인할 수 있습니다.
+
+
+<b>단축키 슬롯:</b>
+
+단축키 슬롯이 더 이상 나태나 나태 템플릿에 사용되지 않습니다. 대신 이제 실제 단축키로 작동합니다!
+
+이전 버전에서는 제한된 단축키 슬롯 수가 나태 템플릿 슬롯을 구매하는 이유 중 하나였기 때문에, 나태 템플릿 슬롯을 초기 상태로 재설정하고 루비를 환불해 드립니다. 원하시는 경우 다시 구매하실 수 있습니다.
+
+향후 업데이트에서는 단축키를 통해 신성한 의식과 어둠의 의식을 수행할 수 있도록 지원할 계획입니다. 또한 단축키 템플릿도 구현할 계획입니다.
+
+
+<b>루비의 퀘스트 배율 제한:</b>
+
+퀘스트 보상 배율이 증가하면 보상으로 주어지는 루비도 함께 곱해집니다. 높은 배율을 사용하면 다량의 루비를 획득할 수 있었습니다.
+
+Your Chronicle은 게임을 더 오래 플레이함으로써 과금 없이도 루비를 얻을 수 있도록 설계되었습니다. 루비를 얻는 방법 중 하나는 퀘스트를 수행하는 것이지만, 퀘스트 배율이 획득 가능한 루비 양에 영향을 미칠 것으로는 예상하지 못했습니다. 획득하는 루비의 균형이 무너지면 게임 운영 자체에 영향을 미칠 수 있습니다.
+
+대단히 죄송하지만, 루비 보상에 대한 퀘스트 배율을 제한하고자 합니다.
+
+구체적으로는 배율이 5배에 도달할 때까지는 이전과 같이 작동하며, 그 이후에는 5배로 상한이 적용됩니다.
+
+또한 상점의 '퀘스트 보상 보너스'가 원래 상태로 되돌아치며, 전체 금액에 해당하는 루비 티켓을 받게 됩니다. (원하시는 경우 다시 구매하실 수 있습니다)
+
+저희의 선견지명 부족으로 인해 불편을 끼쳐드려 진심으로 사과드립니다. 너른 양해 부탁드립니다.
+
+
+<B>예상보다 훨씬 늦은 업데이트였지만, 성공적으로 v2.1.0을 출시하게 되어 기쁩니다!</B>
+
+테스트 버전을 플레이해주시고, 제안과 버그 제보를 보내주시며, 디스코드 커뮤니티를 지켜주신 모든 Your Chronicle 플레이어 여러분께 감사드립니다!
+
+앞으로도 Your Chronicle을 흥미진진하게 만들기 위해 최선을 다할 것이며, 여러분과 함께해 나아가기를 기대합니다!","Your Chronicle을 플레이해 주셔서 감사합니다. 저희는 사무라이 게임즈입니다!
+
+<b>예상보다 시간이 더 걸렸지만, 오프라인 보너스 시스템을 업데이트하게 되었다는 기쁜 소식을 전해드립니다!</b>
+
+이번 변경은 게임의 모바일 버전 플레이 가시성을 높이고 온라인과 오프라인 플레이 간의 균형을 개선하기 위한 것입니다. 기존 오프라인 보너스에서는 오프라인 상태에서 진행할 반복 행동과 던전을 수동으로 선택해야 했습니다. 하지만 새로운 오프라인 보너스에서는 가장 최근에 선택한 반복 행동과 던전이 자동으로 오프라인 자원 등을 생성하는 역할을 하게 됩니다.
+
+<b>이 변경 사항의 일환으로 '나태' 기능이 개편되었습니다:</b>
+
+1. '루프'와 '던전'의 기존 오프라인 보너스가 제거되었습니다.
+
+2. 새로운 오프라인 보너스 루프가 자동으로 해제되므로 '도플갱어 업그레이드'가 제거되었습니다. '도플갱어 소환'은 이전과 같이 계속 작동합니다.
+
+3. 이제 오프라인 보너스에 나태 설정이 반영되어 온라인 진행도를 더욱 충실하게 재현합니다. 이벤트 던전 등 일부 예외를 제외한 대부분의 행동에 적용됩니다.
+
+4. 진행도를 더 충실하게 재현한다는 것의 일환으로, 새로운 던전 오프라인 보너스는 장비에 경험치를 부여합니다.
+
+5. 나태가 더 이상 단축키 슬롯과 연동되지 않습니다. 대신 던전, 루프, 기타를 위한 독립적인 나태 대기열을 사용합니다. 'Q' 단축키를 사용하여 이 대기열에 행동을 추가할 수 있습니다.
+
+6. 나태를 간단하게 조정할 수 있는 새로운 오버레이 기능이 추가되었습니다. 'O' 단축키로 열고 닫을 수 있습니다.
+
+
+<b>스킬 타이밍 문제 해결:</b>
+
+던전에 오프라인 보너스를 도입하는 과정에서 아들과 적이 동시에 스킬을 사용할 때 발생하는 문제를 해결했습니다.
+
+이로 인해 스킬이 0의 데미지를 주던 문제가 해결되었지만, 오랫동안 사용되어 온 정신 지배 기술에도 영향을 미쳤습니다.
+
+신중한 검토 끝에 해당 기술을 재현하기로 결정했습니다. 이제부터 보스를 처치한 후, 보스는 앞쪽이 아닌 뒤쪽에 아들을 소환하게 됩니다. 보스가 죽으면 소환된 모든 아들도 함께 사망합니다. 소환 주기보다 간격이 느리기만 하다면 어떤 스킬이든 작동할 것입니다.
+
+
+<b>나태로 인한 던전 간격 건너뛰기 제거:</b>
+
+기존에 나태는 단축키 클릭을 자동화하는 기능으로 구현되었습니다.
+
+그 결과 플레이어가 수동으로 수행할 수 있는 작업이 자동화되어 던전 간격을 건너뛸 수 있었습니다.
+
+새롭게 제작된 나태는 콘텐츠를 자동으로 처리하는 기능으로 구현되었습니다.
+
+그 결과 대기열 분리와 오프라인 보너스가 가능해졌지만, 던전 간격은 무시되지 않습니다.
+
+이 변경으로 인해 나태 사용 시 기본 던전 간격이 3초에서 1초로 단축되었습니다.
+
+
+<b>오프라인 보너스:</b>
+
+오프라인 보너스 개편을 반영하여 이전 버전의 '오프라인 적 수'가 변경되었습니다.
+
+오프라인 보너스에서 얻는 값은 시간이 지남에 따라 감소합니다.
+
+오프라인 보너스의 기본값은 첫째 날 오프라인 시 50%, 둘째 날 40%, 셋째 날 30%, 넷째 날 20%, 5일 이상은 10%로 감소합니다.
+
+가산 수정자를 사용하면 값이 최소값으로 줄어드는 데 걸리는 시간이 늘어납니다. 예를 들어 '+1'은 +1시간이 더 걸린다는 의미입니다.
+
+곱셈 수정자는 오프라인 보너스에서 얻는 최대값(기본 50%)을 증가시킵니다.
+
+자세한 내용은 도움말 섹션에서 확인할 수 있습니다.
+
+
+<b>단축키 슬롯:</b>
+
+단축키 슬롯이 더 이상 나태나 나태 템플릿에 사용되지 않습니다. 대신 이제 실제 단축키로 작동합니다!
+
+이전 버전에서는 제한된 단축키 슬롯 수가 나태 템플릿 슬롯을 구매하는 이유 중 하나였기 때문에, 나태 템플릿 슬롯을 초기 상태로 재설정하고 루비를 환불해 드립니다. 원하시는 경우 다시 구매하실 수 있습니다.
+
+향후 업데이트에서는 단축키를 통해 신성한 의식과 어둠의 의식을 수행할 수 있도록 지원할 계획입니다. 또한 단축키 템플릿도 구현할 계획입니다.
+
+
+<b>루비의 퀘스트 배율 제한:</b>
+
+퀘스트 보상 배율이 증가하면 보상으로 주어지는 루비도 함께 곱해집니다. 높은 배율을 사용하면 다량의 루비를 획득할 수 있었습니다.
+
+Your Chronicle은 게임을 더 오래 플레이함으로써 과금 없이도 루비를 얻을 수 있도록 설계되었습니다. 루비를 얻는 방법 중 하나는 퀘스트를 수행하는 것이지만, 퀘스트 배율이 획득 가능한 루비 양에 영향을 미칠 것으로는 예상하지 못했습니다. 획득하는 루비의 균형이 무너지면 게임 운영 자체에 영향을 미칠 수 있습니다.
+
+대단히 죄송하지만, 루비 보상에 대한 퀘스트 배율을 제한하고자 합니다.
+
+구체적으로는 배율이 5배에 도달할 때까지는 이전과 같이 작동하며, 그 이후에는 5배로 상한이 적용됩니다.
+
+또한 상점의 '퀘스트 보상 보너스'가 원래 상태로 되돌아치며, 전체 금액에 해당하는 루비 티켓을 받게 됩니다. (원하시는 경우 다시 구매하실 수 있습니다)
+
+저희의 선견지명 부족으로 인해 불편을 끼쳐드려 진심으로 사과드립니다. 너른 양해 부탁드립니다.
+
+
+<B>예상보다 훨씬 늦은 업데이트였지만, 성공적으로 v2.1.0을 출시하게 되어 기쁩니다!</B>
+
+테스트 버전을 플레이해주시고, 제안과 버그 제보를 보내주시며, 디스코드 커뮤니티를 지켜주신 모든 Your Chronicle 플레이어 여러분께 감사드립니다!
+
+앞으로도 Your Chronicle을 흥미진진하게 만들기 위해 최선을 다할 것이며, 여러분과 함께해 나아가기를 기대합니다!",일본어 원문·도움말 용어 직접 대조
+YC_AnnounceSection,version2_5_6,Explanation,"Several adjustments have been made in version 2.5.6.
+Among them, we have summarized below the changes made to ""Fate"" and ""Alchemy,"" which involve modifications to existing mechanics.
+We apologize for any inconvenience caused by these changes and appreciate your understanding.
+
+[ About Fate ]
+Previously, Fate Conversion (Loop Action) was used to convert 300,000 Destiny into 1 Fate.
+In version 2.5.6, this loop action has been removed, and the system now automatically converts Destiny into Fate when it exceeds the cap.
+Considering that no multipliers such as loop action effects are applied, the conversion rate is balanced so that 1 Fate is generated from 70,000 Destiny.
+The automatic conversion will only occur after the Fate Conversion (Upgrade Action) has been completed.
+The Fate Conversion will appear at the same time when some actions that use Fate appear.
+
+[ About Alchemy ]
+The following changes have been made to the alchemy system:
+- Adjustment to the Mix Score calculation formula
+- Changes to set bonuses
+- Integration of some orb effects
+- Changes to the calculation formula for Tarot tiers
+- Changes to orb template specifications
+
+[ Mix Score ]
+(v2.5.5 and earlier) Minimum required Mix Score: 4.3B
+(v2.5.6 and later) Minimum required Mix Score: 5M
+*There is no major change to the Mix Score required to create the highest-ranked orbs.
+
+[ Set Bonuses ]
+(v2.5.5 and earlier) → (v2.5.6 and later)
+Crimson Orb
+1. Status: +20% → +50%
+3. Status: +60% → +100%
+5. Status: +100% → +200%
+
+Cerulean Orb
+1. Instant Action, Loop Action, Dungeon Effect: +2% → +5%
+2. Instant Action, Loop Action, Dungeon Effect: +4% → +10%
+3. Instant Action, Loop Action, Dungeon Effect: +6% → +15%
+
+Golden Orb
+1. Status: +10% → +30%
+3. Status: +70% → +120%
+
+Emerald Orb
+1. Drop Rate: +10% → +20%
+
+[ Integration of Some Orb Effects ]
+The max of the 3 types of Seeds has been unified into a single type.
+The duration of the 3 types of Formations has also been unified into a single type.
+These changes apply only to newly generated orbs; existing orbs are unaffected.
+
+[ Tarot Tier Calculation Formula ]
+(v2.5.5 and earlier)
+Tier1 Effect x1, Cost x1
+Tier2 Effect x2, Cost x10 (Efficiency 2/10)
+
+(v2.5.6 and later)
+Tier1 Effect x1, Cost x1
+Tier2 Effect x2, Cost x2.22 (Efficiency 9/10)
+Tier3 Effect x3, Cost x3.75 (Efficiency 8/10)
+Tier4 Effect x4, Cost x5.71 (Efficiency 7/10)
+Tier5 Effect x5, Cost x8.33 (Efficiency 6/10)
+Tier6 Effect x6, Cost x12.00 (Efficiency 5/10)
+Tier7 Effect x7, Cost x17.50 (Efficiency 4/10)
+Tier8 Effect x8, Cost x26.67 (Efficiency 3/10)
+Tier9 Effect x9, Cost x45.00 (Efficiency 2/10)
+Tier10 Effect x10, Cost x100.00 (Efficiency 1/10)
+
+When you purchase 10 or more cards of the same tier, the next tier will be unlocked.
+
+[ Orb Template ]
+(v2.5.5 and earlier)
+Orb Template allows you to save a copy of the current Orbs in your Tablet. By selecting a template, you can make the saved orb take effect instead of the current orb.
+However, the template orbs cannot be edited by transmutation; it is only a function that allows you to save and load a copy of the current Orbs.
+
+(v2.5.6 and later)
+When you transmute an orb, you can choose which orb template to set the orb to.
+You can only set the orb you have transmuted to one of the orb templates.","バージョン2.5.6にて複数の調整を実施いたしました。
+中でも既存の仕様に変更が生じた「宿命」と「錬金術」について、下記にまとめさせていただきます。
+仕様変更によりご不便をおかけいたしますが、何卒ご理解のほどよろしくお願いいたします。
+
+[ 宿命について ]
+従来は、宿命転換のループアクションによって、運命300,000を宿命に変換していました。
+バージョン2.5.6ではこのループアクションを廃止し、運命が上限を超えた際に自動的に宿命へ変換される仕様へと変更いたしました。
+変換効率については、ループアクション効果などの補正がかからないことを考慮し、運命70,000につき宿命1が生成されるバランスとなっております。
+自動で変換されるのは、宿命転換(アップグレードアクション)をクリアした後からになります。
+宿命転換は宿命を使用する一部のアクションが出現した際に、同時に出現します。
+
+[ 錬金術について ]
+以下のような仕様変更を行いました。
+- ミックススコアの計算式の変更
+- セットボーナスの調整
+- 一部オーブの効果統合
+- タロットのTier計算式の変更
+- オーブテンプレートの仕様変更
+
+[ ミックススコア ]
+(v2.5.5以前) 最低4.3Bのミックススコアが必要
+(v2.5.6以降) 最低5Mのミックススコアが必要
+※最高ランクのオーブを生成するために必要なミックススコアに大きな変化はありません。
+
+[ セットボーナス ]
+(v2.5.5以前) → (v2.5.6以降)
+- 紅蓮のオーブ
+1. ステータス: +20% -> 50%
+3. ステータス: +60% -> 100%
+5. ステータス: +100% -> 200%
+
+- 群青のオーブ
+1. インスタントアクション, ループアクション、ダンジョン 効果: +2% -> +5%
+2. インスタントアクション, ループアクション、ダンジョン 効果: +4% -> +10%
+3. インスタントアクション, ループアクション、ダンジョン: 効果 +6% -> +15%
+
+- 黄金のオーブ
+1. ステータス: +10% -> +30%
+3. ステータス: +70% -> +120%
+
+- 深緑のオーブ
+1. ドロップ率: +10% -> +20%
+
+[ 一部オーブの効果の統合 ]
+3種類の種の最大値が統合されて1種類になりました。
+3種類の陣形の持続時間が統合されて1種類になりました。
+既存のオーブの効果に変更はなく、新たに生成されるオーブから変更が適用されます。
+
+[ タロットのTierの計算式 ]
+(v2.5.5以前)
+Tier1 効果 x1, コスト x1
+Tier2 効果 x2, コスト x10 (効率 2/10)
+
+(v2.5.6以降)
+Tier1 効果 x1, コスト x1
+Tier2 効果 x2, コスト x2.22 (効率 9/10)
+Tier3 効果 x3, コスト x3.75 (効率 8/10)
+Tier4 効果 x4, コスト x5.71 (効率 7/10)
+Tier5 効果 x5, コスト x8.33 (効率 6/10)
+Tier6 効果 x6, コスト x12.00 (効率 5/10)
+Tier7 効果 x7, コスト x17.50 (効率 4/10)
+Tier8 効果 x8, コスト x26.67 (効率 3/10)
+Tier9 効果 x9, コスト x45.00 (効率 2/10)
+Tier10 効果 x10, コスト x100.00 (効率 1/10)
+
+同じTierのカードを10枚以上購入すると、次のTierが解放されます
+
+[ オーブテンプレート ]
+(v2.5.5以前)
+オーブテンプレートは、錬金術で、現在のオーブ一覧のコピーを保存できる機能です。
+テンプレートを選択することで、現在のオーブの代わりに、保存したオーブの効果を発揮させることができます。
+ただし、テンプレートのオーブは、錬成を行っても編集することはできず、あくまでも現在のオーブのコピーを保存、呼び出しができる機能となります。
+
+(v2.5.6以降)
+オーブを錬成した際、どのオーブテンプレートにオーブをセットするか選択することができます。
+錬成したオーブはどれか一つのオーブテンプレートにのみセットすることができます。","버전 2.5.6에서 여러 가지 조정이 이루어졌습니다.
+그중에서도 기존 메커니즘이 수정된 '숙명'과 '연금술'의 변경 사항을 아래와 같이 요약해 드립니다.
+이번 변경으로 불편을 드려 죄송하며, 너른 양해를 부탁드립니다.
+
+[ 숙명 정보 ]
+기존에는 '숙명 전환(반복 행동)'을 통해 운명 300,000을 숙명 1개로 변환했습니다.
+버전 2.5.6에서는 이 반복 행동이 삭제되었으며, 이제 운명이 상한을 초과할 경우 시스템이 자동으로 운명을 숙명으로 변환합니다.
+반복 행동 효과 같은 배율 보정이 적용되지 않는 점을 고려하여, 운명 70,000당 숙명 1이 생성되도록 변환율이 조정되었습니다.
+자동 변환은 '숙명 전환(업그레이드 액션)'을 완료한 이후부터 활성화됩니다.
+숙명 전환은 숙명을 사용하는 일부 액션이 등장할 때 함께 나타납니다.
+
+[ 연금술 정보 ]
+연금술 시스템에 다음과 같은 변경 사항이 적용되었습니다:
+- 믹스 점수 계산 공식 조정
+- 세트 효과 변경
+- 일부 보주 효과 통합
+- 타롯 등급(등급) 계산 공식 변경
+- 보주 템플릿 사양 변경
+
+[ 믹스 점수 ]
+(v2.5.5 이전) 최소 필요 믹스 점수: 4.3B
+(v2.5.6 이후) 최소 필요 믹스 점수: 5M
+*가장 등급이 높은 보주를 제작하는 데 필요한 믹스 점수에는 큰 변화가 없습니다.
+
+[ 세트 효과 ]
+(v2.5.5 이전) → (v2.5.6 이후)
+홍련의 보주
+1. 능력치: +20% → +50%
+3. 능력치: +60% → +100%
+5. 능력치: +100% → +200%
+
+군청의 보주
+1. 즉시 액션, 반복 행동, 던전 효과: +2% → +5%
+2. 즉시 액션, 반복 행동, 던전 효과: +4% → +10%
+3. 즉시 액션, 반복 행동, 던전 효과: +6% → +15%
+
+황금의 보주
+1. 능력치: +10% → +30%
+3. 능력치: +70% → +120%
+
+심록의 보주
+1. 드롭률: +10% → +20%
+
+[ 일부 보주 효과 통합 ]
+3종류의 씨앗 최대치가 하나로 통합되었습니다.
+3종류의 진형 지속 시간도 하나로 통합되었습니다.
+이 변경 사항은 새로 생성되는 보주에만 적용되며, 기존 보주에는 영향을 미치지 않습니다.
+
+[ 타롯 등급 계산 공식 ]
+(v2.5.5 이전)
+Tier1 효과 x1, 비용 x1
+Tier2 효과 x2, 비용 x10 (효율 2/10)
+
+(v2.5.6 이후)
+Tier1 효과 x1, 비용 x1
+Tier2 효과 x2, 비용 x2.22 (효율 9/10)
+Tier3 효과 x3, 비용 x3.75 (효율 8/10)
+Tier4 효과 x4, 비용 x5.71 (효율 7/10)
+Tier5 효과 x5, 비용 x8.33 (효율 6/10)
+Tier6 효과 x6, 비용 x12.00 (효율 5/10)
+Tier7 효과 x7, 비용 x17.50 (효율 4/10)
+Tier8 효과 x8, 비용 x26.67 (효율 3/10)
+Tier9 효과 x9, 비용 x45.00 (효율 2/10)
+Tier10 효과 x10, 비용 x100.00 (효율 1/10)
+
+동일 등급의 카드를 10장 이상 구매하면 다음 등급이 해제됩니다.
+
+[ 보주 템플릿 ]
+(v2.5.5 이전)
+보주 템플릿을 사용하면 태블릿에 있는 현재 보주의 복사본을 저장할 수 있습니다. 템플릿을 선택하면 현재 보주 대신 저장된 보주의 효과가 적용되도록 할 수 있습니다.
+단, 템플릿 보주는 연성을 통해 편집할 수 없으며, 현재 보주의 복사본을 저장하고 불러오는 기능으로만 작동합니다.
+
+(v2.5.6 이후)
+보주를 연성할 때, 해당 보주를 어떤 보주 템플릿에 설정할지 선택할 수 있습니다.
+연성한 보주는 보주 템플릿 중 단 한 곳에만 설정할 수 있습니다.","버전 2.5.6에서 여러 가지 조정이 이루어졌습니다.
+그중에서도 기존 메커니즘이 수정된 '숙명'과 '연금술'의 변경 사항을 아래와 같이 요약해 드립니다.
+이번 변경으로 불편을 드려 죄송하며, 너른 양해를 부탁드립니다.
+
+[ 숙명 정보 ]
+기존에는 '숙명 전환(반복 행동)'을 통해 운명 300,000을 숙명 1개로 변환했습니다.
+버전 2.5.6에서는 이 반복 행동이 삭제되었으며, 이제 운명이 상한을 초과할 경우 시스템이 자동으로 운명을 숙명으로 변환합니다.
+반복 행동 효과 같은 배율 보정이 적용되지 않는 점을 고려하여, 운명 70,000당 숙명 1이 생성되도록 변환율이 조정되었습니다.
+자동 변환은 '숙명 전환(업그레이드 액션)'을 완료한 이후부터 활성화됩니다.
+숙명 전환은 숙명을 사용하는 일부 액션이 등장할 때 함께 나타납니다.
+
+[ 연금술 정보 ]
+연금술 시스템에 다음과 같은 변경 사항이 적용되었습니다:
+- 믹스 점수 계산 공식 조정
+- 세트 효과 변경
+- 일부 보주 효과 통합
+- 타롯 등급(등급) 계산 공식 변경
+- 보주 템플릿 사양 변경
+
+[ 믹스 점수 ]
+(v2.5.5 이전) 최소 필요 믹스 점수: 4.3B
+(v2.5.6 이후) 최소 필요 믹스 점수: 5M
+*가장 등급이 높은 보주를 제작하는 데 필요한 믹스 점수에는 큰 변화가 없습니다.
+
+[ 세트 효과 ]
+(v2.5.5 이전) → (v2.5.6 이후)
+홍련의 보주
+1. 능력치: +20% → +50%
+3. 능력치: +60% → +100%
+5. 능력치: +100% → +200%
+
+군청의 보주
+1. 즉시 행동, 반복 행동, 던전 효과: +2% → +5%
+2. 즉시 행동, 반복 행동, 던전 효과: +4% → +10%
+3. 즉시 행동, 반복 행동, 던전 효과: +6% → +15%
+
+황금의 보주
+1. 능력치: +10% → +30%
+3. 능력치: +70% → +120%
+
+심록의 보주
+1. 드롭률: +10% → +20%
+
+[ 일부 보주 효과 통합 ]
+3종류의 씨앗 최대치가 하나로 통합되었습니다.
+3종류의 진형 지속 시간도 하나로 통합되었습니다.
+이 변경 사항은 새로 생성되는 보주에만 적용되며, 기존 보주에는 영향을 미치지 않습니다.
+
+[ 타롯 등급 계산 공식 ]
+(v2.5.5 이전)
+Tier1 효과 x1, 비용 x1
+Tier2 효과 x2, 비용 x10 (효율 2/10)
+
+(v2.5.6 이후)
+Tier1 효과 x1, 비용 x1
+Tier2 효과 x2, 비용 x2.22 (효율 9/10)
+Tier3 효과 x3, 비용 x3.75 (효율 8/10)
+Tier4 효과 x4, 비용 x5.71 (효율 7/10)
+Tier5 효과 x5, 비용 x8.33 (효율 6/10)
+Tier6 효과 x6, 비용 x12.00 (효율 5/10)
+Tier7 효과 x7, 비용 x17.50 (효율 4/10)
+Tier8 효과 x8, 비용 x26.67 (효율 3/10)
+Tier9 효과 x9, 비용 x45.00 (효율 2/10)
+Tier10 효과 x10, 비용 x100.00 (효율 1/10)
+
+동일 등급의 카드를 10장 이상 구매하면 다음 등급이 해제됩니다.
+
+[ 보주 템플릿 ]
+(v2.5.5 이전)
+보주 템플릿을 사용하면 플레이트에 있는 현재 보주의 복사본을 저장할 수 있습니다. 템플릿을 선택하면 현재 보주 대신 저장된 보주의 효과가 적용되도록 할 수 있습니다.
+단, 템플릿 보주는 연성을 통해 편집할 수 없으며, 현재 보주의 복사본을 저장하고 불러오는 기능으로만 작동합니다.
+
+(v2.5.6 이후)
+보주를 연성할 때, 해당 보주를 어떤 보주 템플릿에 설정할지 선택할 수 있습니다.
+연성한 보주는 보주 템플릿 중 단 한 곳에만 설정할 수 있습니다.",일본어 원문·도움말 용어 직접 대조
+YC_HelpSection,instant,Explanation,"            Click to pay the cost and get the effect immediately. You can repeat Instant Actions as many times as you want.
+
+            To use an Instant Action multiple times, press the [A] key on PC or tap ""Use All"" on touch screens. This will use the Instant Action 4000x by default. You can change the default value in the options.
+
+            To set an Instant Action to a Shortcut Slot press [Shift] + [Number] on PC or tap any shortcut and “Select “ to choose your desired action on touch screens. You can also lock any Instant Actions to the top of the list by pressing [Right Click] on PC, this highlighting will persist even if you close the game.
+","クリックするとコストを支払い、エフェクトを得ることができます。
+何度でも実行することができます。
+
+一度に複数回実行するには、""PC操作ではホバーしながら「A」キーを押す"" / ""タッチ操作では「全て使う」をタップ""します。
+
+スロットを所持している場合、インスタントアクションはショートカットに設定することができます。","            클릭하여 비용을 지불하고 즉시 효과를 얻습니다. 즉시 액션은 원하는 만큼 반복해서 실행할 수 있습니다.
+
+            즉시 액션을 여러 번 사용하려면 PC에서는 [A] 키를 누르고, 터치 화면에서는 ""모두 사용""을 터치하세요. 기본적으로 즉시 액션이 4000회 사용됩니다. 옵션에서 기본값을 변경할 수 있습니다.
+
+            즉시 액션을 단축키 슬롯에 등록하려면 PC에서는 [Shift] + [숫자]를 누르고, 터치 화면에서는 아무 단축키나 터치한 뒤 ""선택""을 눌러 원하는 액션을 고르세요. PC에서 [우클릭]을 눌러 특정 즉시 액션을 목록 최상단에 고정할 수도 있으며, 이 강조 표시는 게임을 종료해도 유지됩니다.
+","            클릭하여 비용을 지불하고 즉시 효과를 얻습니다. 즉시 행동은 원하는 만큼 반복해서 실행할 수 있습니다.
+
+            즉시 행동을 여러 번 사용하려면 PC에서는 [A] 키를 누르고, 터치 화면에서는 ""모두 사용""을 터치하세요. 기본적으로 즉시 행동이 4000회 사용됩니다. 옵션에서 기본값을 변경할 수 있습니다.
+
+            즉시 행동을 단축키 슬롯에 등록하려면 PC에서는 [Shift] + [숫자]를 누르고, 터치 화면에서는 아무 단축키나 터치한 뒤 ""선택""을 눌러 원하는 액션을 고르세요. PC에서 [우클릭]을 눌러 특정 즉시 행동을 목록 최상단에 고정할 수도 있으며, 이 강조 표시는 게임을 종료해도 유지됩니다.
+",일본어 원문·도움말 용어 직접 대조
+YC_HelpSection,main_party,Explanation,"Form your party!
+
+            Choose up to 10 allies to form a party, the first 5 will actively participate in battle with their Stats, Skills and Passive Abilities. The last 5 will only contribute with their passive abilities. Strive to mix and match your available allies for optimal performance in different situations. Your Party’s total luck gives a bonus to Research Drop Amount. Party Templates can save your desired party to make this process more convenient
+
+            You can learn new Skills and assign them to an ally, but only if they have the required number of Stars and all the corresponding Attributes, you can see the number of Stars and the Attributes of an ally by hovering over them. ""You"" and other human characters can use all Skills. Most skills, that are not default, cost some resource when used, you can check a Skill’s cost by hovering over it.
+
+            If no Skill has been assigned, the Default Skill will be used. Allies each have their own Default Skill. The Default Skill will also be used whenever you don't have the cost required of the Assigned Skill. You can make an ally always use their Default Skill by checking the [Disable Set Skill] option in [Options].
+
+            Titles are gained from doing various activities and give a variety of powerful passive bonuses. You can only have one title active at a time.
+
+            Some allies have Passive Skills that increase a resource’s cap. Removing them from your party won't reduce your current resources, only their max.
+","パーティーを編成します。
+最大5人の味方が戦闘に参加でき、それ以上の味方を参加させた場合はパッシブスキルのみが発動します。
+「スキル」を所持している場合、各味方にスキルをセットすることができます。
+そのキャラのレア度以下で、キャラの持つ「属性」と一致しているスキルをセットすることが可能です。
+「You」とNpcキャラは全てのスキルを扱えます。スキルがセットされていない場合は、キャラ固有のデフォルトスキルを発動します。
+また、スキルの発動にはコストが必要なものが多いです。セットしてあるスキルのコストが払えない場合、コストの必要ないデフォルトスキルを発動します。
+味方のパッシブスキルでリソースの上限を上昇させる効果がありますが、その味方をパーティーから外しても現在の所持リソースは切り捨てられません。
+
+PC版では「S」キーを押すことでパーティ編集のモードを変更できます。","파티를 편성하세요!
+
+            최대 10명의 동료를 선택하여 파티를 구성할 수 있으며, 처음 5명은 능력치, 스킬, 패시브 어빌리티를 가지고 전투에 적극적으로 참여합니다. 나머지 5명은 패시브 어빌리티로만 기여합니다. 다양한 상황에서 최적의 성능을 낼 수 있도록 보유한 동료들을 조합해 보세요. 파티의 총 행운은 연구 자료 드롭량에 보너스를 줍니다. 파티 템플릿을 사용하면 원하는 파티를 저장하여 이 과정을 더욱 편리하게 만들 수 있습니다.
+
+            새로운 스킬을 배워 동료에게 할당할 수 있지만, 해당 동료가 필요한 수의 별과 모든 상응하는 속성을 가지고 있는 경우에만 가능합니다. 동료 위에 마우스를 올리면 별의 수와 속성을 확인할 수 있습니다. ""나"" 및 기타 인간 캐릭터는 모든 스킬을 사용할 수 있습니다. 기본 스킬이 아닌 대부분의 스킬은 사용할 때 자원이 소모되며, 스킬 위에 마우스를 올려 소모 비용을 확인할 수 있습니다.
+
+            할당된 스킬이 없는 경우 기본 스킬이 사용됩니다. 동료들은 각각 자신만의 기본 스킬을 가지고 있습니다. 또한 할당된 스킬에 필요한 비용이 부족할 때마다 기본 스킬이 사용됩니다. [옵션]에서 [설정 스킬 비활성화] 옵션을 체크하면 동료가 항상 기본 스킬을 사용하도록 만들 수 있습니다.
+
+            칭호는 다양한 활동을 통해 획득하며 강력한 패시브 보너스를 제공합니다. 한 번에 하나의 칭호만 활성화할 수 있습니다.
+
+            일부 동료는 자원 상한을 증가시키는 패시브 스킬을 가지고 있습니다. 파티에서 이들을 제외하더라도 현재 보유한 자원은 줄어들지 않으며, 최대치만 줄어듭니다.
+","파티를 편성하세요!
+
+            최대 10명의 동료를 선택하여 파티를 구성할 수 있으며, 처음 5명은 능력치, 스킬, 패시브 스킬을 가지고 전투에 적극적으로 참여합니다. 나머지 5명은 패시브 스킬로만 기여합니다. 다양한 상황에서 최적의 성능을 낼 수 있도록 보유한 동료들을 조합해 보세요. 파티의 총 행운은 연구 드롭량에 보너스를 줍니다. 파티 템플릿을 사용하면 원하는 파티를 저장하여 이 과정을 더욱 편리하게 만들 수 있습니다.
+
+            새로운 스킬을 배워 동료에게 할당할 수 있지만, 해당 동료가 필요한 수의 별과 모든 상응하는 속성을 가지고 있는 경우에만 가능합니다. 동료 위에 마우스를 올리면 별의 수와 속성을 확인할 수 있습니다. ""나"" 및 기타 인간 캐릭터는 모든 스킬을 사용할 수 있습니다. 기본 스킬이 아닌 대부분의 스킬은 사용할 때 자원이 소모되며, 스킬 위에 마우스를 올려 소모 비용을 확인할 수 있습니다.
+
+            할당된 스킬이 없는 경우 기본 스킬이 사용됩니다. 동료들은 각각 자신만의 기본 스킬을 가지고 있습니다. 또한 할당된 스킬에 필요한 비용이 부족할 때마다 기본 스킬이 사용됩니다. [옵션]에서 [설정 스킬 비활성화] 옵션을 체크하면 동료가 항상 기본 스킬을 사용하도록 만들 수 있습니다.
+
+            칭호는 다양한 활동을 통해 획득하며 강력한 패시브 보너스를 제공합니다. 한 번에 하나의 칭호만 활성화할 수 있습니다.
+
+            일부 동료는 자원 상한을 증가시키는 패시브 스킬을 가지고 있습니다. 파티에서 이들을 제외하더라도 현재 보유한 자원은 줄어들지 않으며, 최대치만 줄어듭니다.
+",일본어 원문·도움말 용어 직접 대조
+YC_HelpSection,additional_effect,Explanation,"[Physical formation]
+<size=19><sprite=""AdditionalEffects"" name=""penetrate_p""></size> Penetrate ...
+This increases the ally’s physical/magical attack by 50%. When the ally defeats the enemy, it attacks the next enemy for 5% of extra damage.
+<size=19><sprite=""AdditionalEffects"" name=""guard_break_p""></size> Guard Break ...
+The ally ignores 50% of the enemy´s physical/magical defense.
+<size=19><sprite=""AdditionalEffects"" name=""def_p""></size> Toughness ...
+This increases the ally's physical defense by 50%. 
+
+[Magical formation]
+<size=19><sprite=""AdditionalEffects"" name=""aoe_m""></size> AoE ...
+This increases the ally’s physical/magical attack by 50%. When the ally attacks the enemy, it attacks other enemies for 5% of the original attack.
+<size=19><sprite=""AdditionalEffects"" name=""drain_m""></size> Drain ...
+When the ally attacks the enemy, the ally recovers hp for 5% of that damage. 
+<size=19><sprite=""AdditionalEffects"" name=""mdef_m""></size> Blessing ...
+This increases the ally's magical defense by 50%.
+
+[Friendly formation]
+<size=19><sprite=""AdditionalEffects"" name=""luck_f""></size> Luck ...
+When the ally defeats the enemy, the research drop chance increases by 5%.
+<size=19><sprite=""AdditionalEffects"" name=""collect_f""></size> Collection ...
+When the ally defeats the enemy, the resource drop chance increases by 5%. Special drops such as chests are not affected by this ability.
+<size=19><sprite=""AdditionalEffects"" name=""attach_atk_f""></size> Atk-Attachment ...
+The ally increases physical/magical attack by 50% of the next ally when it attacks. 
+<size=19><sprite=""AdditionalEffects"" name=""attach_def_f""></size> Def-Attachment ...
+The ally increases physical/magical defense by 50% of the next ally when it attacks. 
+
+[Etc]
+<size=19><sprite=""AdditionalEffects"" name=""maxhp_base""></size> Hp+ ...
+This increases the ally's hp by 10%.
+<size=19><sprite=""AdditionalEffects"" name=""atk_base""></size> PAtk+ ...
+This increases the ally's physical attack by 10%. 
+<size=19><sprite=""AdditionalEffects"" name=""def_base""></size> PDef+ ...
+This increases the ally's physical defense by 10%. 
+<size=19><sprite=""AdditionalEffects"" name=""matk_base""></size> MAtk+ ...
+This increases the ally's magical attack by 10%.
+<size=19><sprite=""AdditionalEffects"" name=""mdef_base""></size> MDef+ ...
+This increases the ally's magical defense by 10%.
+<size=19><sprite=""AdditionalEffects"" name=""maintain_formation""></size> Maintenance ...
+This increases the duration of the current formation by 0.5s when the ally attacks. 
+<size=19><sprite=""AdditionalEffects"" name=""recover_formation""></size> Rebuilding ...
+This decreases the cooltime of all formation by 0.5s when the ally attacks. 
+<size=19><sprite=""AdditionalEffects"" name=""power_weapon""></size> Power-Weapon ...
+This increases the ally’s physical/magical attack by 5% x (the number of Weapon attribute of the current party).
+<size=19><sprite=""AdditionalEffects"" name=""power_fire""></size> Power-Fire ...
+This increases the ally’s physical/magical attack by 5% x (the number of Fire attribute of the current party). 
+<size=19><sprite=""AdditionalEffects"" name=""power_water""></size> Power-Water ...
+This increases the ally’s physical/magical attack by 5% x (the number of Water attribute of the current party). 
+<size=19><sprite=""AdditionalEffects"" name=""power_wind""></size> Power-Wind ...
+This increases the ally’s physical/magical attack by 5% x (the number of Wind attribute of the current party). 
+<size=19><sprite=""AdditionalEffects"" name=""power_earth""></size> Power-Earth ...
+This increases the ally’s physical/magical attack by 5% x (the number of Earth attribute of the current party). 
+<size=19><sprite=""AdditionalEffects"" name=""power_thunder""></size> Power-Thunder ...
+This increases the ally’s physical/magical attack by 10% x (the number of Thunder attribute of the current party). 
+<size=19><sprite=""AdditionalEffects"" name=""power_ice""></size> Power-Ice ...
+This increases the ally’s physical/magical attack by 10% x (the number of Ice attribute of the current party). 
+<size=19><sprite=""AdditionalEffects"" name=""power_light""></size> Power-Light ...
+This increases the ally’s physical/magical attack by 10% x (the number of Light attribute of the current party). 
+<size=19><sprite=""AdditionalEffects"" name=""power_dark""></size> Power-Dark ...
+This increases the ally’s physical/magical attack by 10% x (the number of Dark attribute of the current party). ","[物理陣形]
+<size=19><sprite=""AdditionalEffects"" name=""penetrate_p""></size> 貫通 ...
+威力を50%上昇させます。もしもこの攻撃で敵を倒したら、余剰ダメージの5%を次の敵に与えます。
+<size=19><sprite=""AdditionalEffects"" name=""guard_break_p""></size> ガードブレイク ...
+攻撃する際、敵の物理防御/魔法防御を50%下げます。二つ発揮した場合は75%下げます。
+<size=19><sprite=""AdditionalEffects"" name=""def_p""></size> 堅牢 ...
+物理防御が50%上昇します。二つ発揮した場合は125%上昇します。
+
+[魔法陣形]
+<size=19><sprite=""AdditionalEffects"" name=""aoe_m""></size> 全体攻撃 ...
+威力を50%上昇させます。攻撃するとき、同時に他の敵にも5%の威力で攻撃します。
+<size=19><sprite=""AdditionalEffects"" name=""drain_m""></size> ドレイン ...
+敵に与えたダメージ5%分HPを回復します。二つ発揮した場合10%回復します。
+<size=19><sprite=""AdditionalEffects"" name=""mdef_m""></size> 加護 ...
+魔法防御が50%上昇します。二つ発揮した場合は125%上昇します。
+
+[友愛陣形]
+<size=19><sprite=""AdditionalEffects"" name=""luck_f""></size> 幸運 ...
+この攻撃で敵を倒した場合リサーチのドロップ率が5%上昇します。二つ発揮した場合は10%上昇します。
+<size=19><sprite=""AdditionalEffects"" name=""collect_f""></size> 収集 ...
+この攻撃で敵を倒した場合リソースのドロップ率が5%上昇します。二つ発揮した場合は10%上昇します。チェストなど特別なドロップはこの能力によって影響されません。
+<size=19><sprite=""AdditionalEffects"" name=""attach_atk_f""></size> 攻撃付加 ...
+次の味方の物理攻撃・魔法攻撃を50%上昇させます。二つ発揮した場合は125%上昇します。
+<size=19><sprite=""AdditionalEffects"" name=""attach_def_f""></size> 防御付加 ...
+次の味方の物理防御・魔法防御を50%上昇させます。二つ発揮した場合は125%上昇します。
+
+[Etc]
+<size=19><sprite=""AdditionalEffects"" name=""maxhp_base""></size> HP+ ...
+自身のHPを10%上昇させます。二つ発揮した場合は21%上昇します。
+<size=19><sprite=""AdditionalEffects"" name=""atk_base""></size> PAtk+ ...
+自身の物理攻撃を10%上昇させます。二つ発揮した場合は21%上昇します。
+<size=19><sprite=""AdditionalEffects"" name=""def_base""></size> PDef+ ...
+自身の物理防御を10%上昇させます。二つ発揮した場合は21%上昇します。
+<size=19><sprite=""AdditionalEffects"" name=""matk_base""></size> MAtk+ ...
+自身の魔法攻撃を10%上昇させます。二つ発揮した場合は21%上昇します。
+<size=19><sprite=""AdditionalEffects"" name=""mdef_base""></size> MDef+ ...
+自身の魔法防御を10%上昇させます。二つ発揮した場合は21%上昇します。
+<size=19><sprite=""AdditionalEffects"" name=""maintain_formation""></size> 陣形維持 ...
+攻撃した際、現在の陣形の持続時間を0.5秒増加させます。二つ発揮した場合は1秒増加させます。
+<size=19><sprite=""AdditionalEffects"" name=""recover_formation""></size> 陣形回復 ...
+攻撃した際、全ての陣形のクールダウンを0.5秒減少させます。二つ発揮した場合は1秒減少させます。
+<size=19><sprite=""AdditionalEffects"" name=""power_weapon""></size> 武器の力 ...
+パーティ内の武器属性の数x5%の威力倍率がかかります。この効果が複数発揮した場合は乗算的に働きます。
+<size=19><sprite=""AdditionalEffects"" name=""power_fire""></size> 火の力 ...
+パーティ内の火属性の数x5%の威力倍率がかかります。この効果が複数発揮した場合は乗算的に働きます。
+<size=19><sprite=""AdditionalEffects"" name=""power_water""></size> 水の力 ...
+パーティ内の水属性の数x5%の威力倍率がかかります。この効果が複数発揮した場合は乗算的に働きます。
+<size=19><sprite=""AdditionalEffects"" name=""power_wind""></size> 風の力 ...
+パーティ内の風属性の数x5%の威力倍率がかかります。この効果が複数発揮した場合は乗算的に働きます。
+<size=19><sprite=""AdditionalEffects"" name=""power_earth""></size> 土の力 ...
+パーティ内の土属性の数x5%の威力倍率がかかります。この効果が複数発揮した場合は乗算的に働きます。
+<size=19><sprite=""AdditionalEffects"" name=""power_thunder""></size> 雷の力 ...
+パーティ内の雷属性の数x10%の威力倍率がかかります。この効果が複数発揮した場合は乗算的に働きます。
+<size=19><sprite=""AdditionalEffects"" name=""power_ice""></size> 氷の力 ...
+パーティ内の氷属性の数x10%の威力倍率がかかります。この効果が複数発揮した場合は乗算的に働きます。
+<size=19><sprite=""AdditionalEffects"" name=""power_light""></size> 光の力 ...
+パーティ内の光属性の数x10%の威力倍率がかかります。この効果が複数発揮した場合は乗算的に働きます。
+<size=19><sprite=""AdditionalEffects"" name=""power_dark""></size> 闇の力 ...
+パーティ内の闇属性の数x10%の威力倍率がかかります。この効果が複数発揮した場合は乗算的に働きます。","[물리 진형]
+<size=19><sprite=""AdditionalEffects"" name=""penetrate_p""></size> 관통 ...
+아군의 물리/마법 공격력을 50% 증가시킵니다. 아군이 적을 처치하면 추가 피해의 5%만큼 다음 적을 공격합니다.
+<size=19><sprite=""AdditionalEffects"" name=""guard_break_p""></size> 가드 브레이크 ...
+아군이 적의 물리/마법 방어력을 50% 무시합니다.
+<size=19><sprite=""AdditionalEffects"" name=""def_p""></size> 맷집 ...
+아군의 물리 방어력을 50% 증가시킵니다.
+
+[마법 진형]
+<size=19><sprite=""AdditionalEffects"" name=""aoe_m""></size> 광역 ...
+아군의 물리/마법 공격력을 50% 증가시킵니다. 아군이 적을 공격할 때, 원래 공격력의 5%로 다른 적들을 공격합니다.
+<size=19><sprite=""AdditionalEffects"" name=""drain_m""></size> 흡혈 ...
+아군이 적을 공격할 때, 해당 피해량의 5%만큼 HP를 회복합니다.
+<size=19><sprite=""AdditionalEffects"" name=""mdef_m""></size> 축복 ...
+아군의 마법 방어력을 50% 증가시킵니다.
+
+[우애 진형]
+<size=19><sprite=""AdditionalEffects"" name=""luck_f""></size> 행운 ...
+아군이 적을 처치할 때, 연구 드롭 확률이 5% 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""collect_f""></size> 수집 ...
+아군이 적을 처치할 때, 리소스 드롭 확률이 5% 증가합니다. 상자와 같은 특수 드롭은 이 능력의 영향을 받지 않습니다.
+<size=19><sprite=""AdditionalEffects"" name=""attach_atk_f""></size> 공격 부착 ...
+공격 시 다음 아군의 물리/마법 공격력을 자신의 50%만큼 증가시킵니다.
+<size=19><sprite=""AdditionalEffects"" name=""attach_def_f""></size> 방어 부착 ...
+공격 시 다음 아군의 물리/마법 방어력을 자신의 50%만큼 증가시킵니다.
+
+[기타]
+<size=19><sprite=""AdditionalEffects"" name=""maxhp_base""></size> HP+ ...
+아군의 HP를 10% 증가시킵니다.
+<size=19><sprite=""AdditionalEffects"" name=""atk_base""></size> PAtk+ ...
+아군의 물리 공격력을 10% 증가시킵니다.
+<size=19><sprite=""AdditionalEffects"" name=""def_base""></size> PDef+ ...
+아군의 물리 방어력을 10% 증가시킵니다.
+<size=19><sprite=""AdditionalEffects"" name=""matk_base""></size> MAtk+ ...
+아군의 마법 공격력을 10% 증가시킵니다.
+<size=19><sprite=""AdditionalEffects"" name=""mdef_base""></size> MDef+ ...
+아군의 마법 방어력을 10% 증가시킵니다.
+<size=19><sprite=""AdditionalEffects"" name=""maintain_formation""></size> 유지 ...
+아군이 공격할 때 현재 진형의 지속 시간이 0.5초 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""recover_formation""></size> 재구축 ...
+아군이 공격할 때 모든 진형의 재사용 대기시간이 0.5초 감소합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_weapon""></size> 무기의 힘 ...
+현재 파티의 무기 속성 수 x 5%만큼 아군의 물리/마법 공격력이 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_fire""></size> 화염의 힘 ...
+현재 파티의 화염 속성 수 x 5%만큼 아군의 물리/마법 공격력이 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_water""></size> 물의 힘 ...
+현재 파티의 물 속성 수 x 5%만큼 아군의 물리/마법 공격력이 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_wind""></size> 바람의 힘 ...
+현재 파티의 바람 속성 수 x 5%만큼 아군의 물리/마법 공격력이 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_earth""></size> 대지의 힘 ...
+현재 파티의 대지 속성 수 x 5%만큼 아군의 물리/마법 공격력이 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_thunder""></size> 번개의 힘 ...
+현재 파티의 번개 속성 수 x 10%만큼 아군의 물리/마법 공격력이 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_ice""></size> 얼음의 힘 ...
+현재 파티의 얼음 속성 수 x 10%만큼 아군의 물리/마법 공격력이 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_light""></size> 빛의 힘 ...
+현재 파티의 빛 속성 수 x 10%만큼 아군의 물리/마법 공격력이 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_dark""></size> 어둠의 힘 ...
+현재 파티의 어둠 속성 수 x 10%만큼 아군의 물리/마법 공격력이 증가합니다.","[물리 진형]
+<size=19><sprite=""AdditionalEffects"" name=""penetrate_p""></size> 관통 ...
+위력이 50% 증가합니다. 이 공격으로 적을 처치하면 초과 피해량의 5%를 다음 적에게 줍니다.
+<size=19><sprite=""AdditionalEffects"" name=""guard_break_p""></size> 가드 브레이크 ...
+공격할 때 적의 물리/마법 방어력을 50% 낮춥니다. 효과가 두 개 발동하면 75% 낮춥니다.
+<size=19><sprite=""AdditionalEffects"" name=""def_p""></size> 견고 ...
+물리 방어력이 50% 증가합니다. 효과가 두 개 발동하면 125% 증가합니다.
+
+[마법 진형]
+<size=19><sprite=""AdditionalEffects"" name=""aoe_m""></size> 전체 공격 ...
+위력이 50% 증가합니다. 공격할 때 다른 적들도 동시에 5%의 위력으로 공격합니다.
+<size=19><sprite=""AdditionalEffects"" name=""drain_m""></size> 드레인 ...
+적에게 준 피해량의 5%만큼 HP를 회복합니다. 효과가 두 개 발동하면 10%를 회복합니다.
+<size=19><sprite=""AdditionalEffects"" name=""mdef_m""></size> 가호 ...
+마법 방어력이 50% 증가합니다. 효과가 두 개 발동하면 125% 증가합니다.
+
+[우애 진형]
+<size=19><sprite=""AdditionalEffects"" name=""luck_f""></size> 행운 ...
+이 공격으로 적을 처치하면 연구 드롭률이 5% 증가합니다. 효과가 두 개 발동하면 10% 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""collect_f""></size> 수집 ...
+이 공격으로 적을 처치하면 자원 드롭률이 5% 증가합니다. 효과가 두 개 발동하면 10% 증가합니다. 상자 등의 특별한 드롭은 이 능력의 영향을 받지 않습니다.
+<size=19><sprite=""AdditionalEffects"" name=""attach_atk_f""></size> 공격 부가 ...
+다음 아군의 물리 공격력과 마법 공격력을 50% 증가시킵니다. 효과가 두 개 발동하면 125% 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""attach_def_f""></size> 방어 부가 ...
+다음 아군의 물리 방어력과 마법 방어력을 50% 증가시킵니다. 효과가 두 개 발동하면 125% 증가합니다.
+
+[기타]
+<size=19><sprite=""AdditionalEffects"" name=""maxhp_base""></size> HP+ ...
+자신의 HP가 10% 증가합니다. 효과가 두 개 발동하면 21% 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""atk_base""></size> PAtk+ ...
+자신의 물리 공격력이 10% 증가합니다. 효과가 두 개 발동하면 21% 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""def_base""></size> PDef+ ...
+자신의 물리 방어력이 10% 증가합니다. 효과가 두 개 발동하면 21% 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""matk_base""></size> MAtk+ ...
+자신의 마법 공격력이 10% 증가합니다. 효과가 두 개 발동하면 21% 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""mdef_base""></size> MDef+ ...
+자신의 마법 방어력이 10% 증가합니다. 효과가 두 개 발동하면 21% 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""maintain_formation""></size> 진형 유지 ...
+공격할 때 현재 진형의 지속 시간이 0.5초 증가합니다. 효과가 두 개 발동하면 1초 증가합니다.
+<size=19><sprite=""AdditionalEffects"" name=""recover_formation""></size> 진형 회복 ...
+공격할 때 모든 진형의 재사용 대기시간이 0.5초 감소합니다. 효과가 두 개 발동하면 1초 감소합니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_weapon""></size> 무기의 힘 ...
+파티 내 무기 속성 수 x 5%의 위력 배율이 적용됩니다. 이 효과가 여러 개 발동하면 곱연산으로 적용됩니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_fire""></size> 불의 힘 ...
+파티 내 불 속성 수 x 5%의 위력 배율이 적용됩니다. 이 효과가 여러 개 발동하면 곱연산으로 적용됩니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_water""></size> 물의 힘 ...
+파티 내 물 속성 수 x 5%의 위력 배율이 적용됩니다. 이 효과가 여러 개 발동하면 곱연산으로 적용됩니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_wind""></size> 바람의 힘 ...
+파티 내 바람 속성 수 x 5%의 위력 배율이 적용됩니다. 이 효과가 여러 개 발동하면 곱연산으로 적용됩니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_earth""></size> 땅의 힘 ...
+파티 내 땅 속성 수 x 5%의 위력 배율이 적용됩니다. 이 효과가 여러 개 발동하면 곱연산으로 적용됩니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_thunder""></size> 번개의 힘 ...
+파티 내 번개 속성 수 x 10%의 위력 배율이 적용됩니다. 이 효과가 여러 개 발동하면 곱연산으로 적용됩니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_ice""></size> 얼음의 힘 ...
+파티 내 얼음 속성 수 x 10%의 위력 배율이 적용됩니다. 이 효과가 여러 개 발동하면 곱연산으로 적용됩니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_light""></size> 빛의 힘 ...
+파티 내 빛 속성 수 x 10%의 위력 배율이 적용됩니다. 이 효과가 여러 개 발동하면 곱연산으로 적용됩니다.
+<size=19><sprite=""AdditionalEffects"" name=""power_dark""></size> 어둠의 힘 ...
+파티 내 어둠 속성 수 x 10%의 위력 배율이 적용됩니다. 이 효과가 여러 개 발동하면 곱연산으로 적용됩니다.",일본어 원문·도움말 용어 직접 대조
+YC_HelpSection,wrath_additional_effect,Explanation,"[Etc]
+<size=19><sprite=""AdditionalEffects"" name=""formation_effect_p""></size> Reinforce-Physical ...
+When included in the party, increases the effect of Physical formation by 5%. (Such as Physical Attack +20%, Physical Defense +20%, etc.)
+If two are active, the effect increases by 10%. When increased by 10%, +20% * 1.1 = +22%.
+
+<size=19><sprite=""AdditionalEffects"" name=""formation_effect_m""></size> Reinforce-Magical ...
+When included in the party, increases the effect of Magical formation by 5%. (Such as Magical Attack +20%, Magical Defense +20%, etc.)
+If two are active, the effect increases by 10%. When increased by 10%, +20% * 1.1 = +22%.
+
+<size=19><sprite=""AdditionalEffects"" name=""formation_effect_f""></size> Reinforce-Friendly ...
+When included in the party, increases the effect of Friendly formation by 5%. (Such as Research Drop Chance +10%, etc.)
+If two are active, the effect increases by 10%. When increased by 10%, +10% * 1.1 = +11%.
+
+<size=19><sprite=""AdditionalEffects"" name=""additional_effect_p""></size> Echo-Physical ...
+When included in the party, increases the multiplier of AdditionalEffects that activate only when Physical formation is active by 1%.
+For example, if there are 3 Echo-Physical in the party and the attacking ally has 5 Penetrate, the attack multiplier becomes (1.5 * 1.03) ^ 5 = 8.8.
+
+<size=19><sprite=""AdditionalEffects"" name=""additional_effect_m""></size> Echo-Magical ...
+When included in the party, increases the multiplier of AdditionalEffects that activate only when Magical formation is active by 1%.
+For example, if there are 3 Echo-Magical in the party and the attacking ally has 5 AoE, the attack multiplier becomes (1.5 * 1.03) ^ 5 = 8.8.
+
+<size=19><sprite=""AdditionalEffects"" name=""additional_effect_f""></size> Echo-Friendly ...
+When included in the party, increases the multiplier of AdditionalEffects that activate only when Friendly formation is active by 1%.
+For example, if there are 3 Echo-Friendly in the party and the attacking ally has 5 Atk-Attachment, the attack multiplier becomes (1.5 * 1.03) ^ 5 = 8.8.","[Etc]
+<size=19><sprite=""AdditionalEffects"" name=""formation_effect_p""></size> 増強-物理 ...
+パーティに編成時、物理陣形の効果を5％上昇させます。(物理攻撃+20%、物理防御+20%などです)
+二つ発揮した場合は10%上昇します。10%上昇した場合、+20% * 1.1 = +22%となります。
+
+<size=19><sprite=""AdditionalEffects"" name=""formation_effect_m""></size> 増強-魔法 ...
+パーティに編成時、魔法陣形の効果を5％上昇させます。(魔法攻撃+20%、魔法防御+20%などです)
+二つ発揮した場合は10%上昇します。10%上昇した場合、+20% * 1.1 = +22%となります。
+
+<size=19><sprite=""AdditionalEffects"" name=""formation_effect_f""></size> 増強-友愛 ...
+パーティに編成時、友愛陣形の効果を5％上昇させます。(リサーチドロップ率+10%などです)
+二つ発揮した場合は10%上昇します。10%上昇した場合、+10% * 1.1 = +11%となります。
+
+<size=19><sprite=""AdditionalEffects"" name=""additional_effect_p""></size> 反響-物理 ...
+パーティに編成時、物理陣形が有効なときにのみ発揮される付加効果の倍率を1％上昇させます。
+例えば反響-物理がパーティに3つあり、攻撃している味方が貫通を5つ所持している場合、攻撃倍率は (1.5 * 1.03) ^ 5 ≒ 8.8となります。 
+
+<size=19><sprite=""AdditionalEffects"" name=""additional_effect_m""></size> 反響-魔法 ...
+パーティに編成時、魔法陣形が有効なときにのみ発揮される付加効果の倍率を1％上昇させます。
+例えば反響-魔法がパーティに3つあり、攻撃している味方が全体攻撃を5つ所持している場合、攻撃倍率は (1.5 * 1.03) ^ 5 ≒ 8.8となります。 
+
+<size=19><sprite=""AdditionalEffects"" name=""additional_effect_f""></size> 反響-友愛 ...
+パーティに編成時、友愛陣形が有効なときにのみ発揮される付加効果の倍率を1％上昇させます。
+例えば反響-友愛がパーティに3つあり、攻撃している味方が攻撃付加を5つ所持している場合、攻撃倍率は (1.5 * 1.03) ^ 5 ≒ 8.8となります。 ","[기타]
+<size=19><sprite=""AdditionalEffects"" name=""formation_effect_p""></size> 강화-물리 ...
+파티에 편성 시, 물리 진형의 효과가 5% 증가합니다. (물리 공격력 +20%, 물리 방어력 +20% 등)
+2개가 발휘될 경우 효과가 10% 증가합니다. 10% 증가 시, +20% * 1.1 = +22%가 됩니다.
+
+<size=19><sprite=""AdditionalEffects"" name=""formation_effect_m""></size> 강화-마법 ...
+파티에 편성 시, 마법 진형의 효과가 5% 증가합니다. (마법 공격력 +20%, 마법 방어력 +20% 등)
+2개가 발휘될 경우 효과가 10% 증가합니다. 10% 증가 시, +20% * 1.1 = +22%가 됩니다.
+
+<size=19><sprite=""AdditionalEffects"" name=""formation_effect_f""></size> 강화-우애 ...
+파티에 편성 시, 우애 진형의 효과가 5% 증가합니다. (연구 드롭률 +10% 등)
+2개가 발휘될 경우 효과가 10% 증가합니다. 10% 증가 시, +10% * 1.1 = +11%가 됩니다.
+
+<size=19><sprite=""AdditionalEffects"" name=""additional_effect_p""></size> 메아리-물리 ...
+파티에 편성 시, 물리 진형이 활성화되었을 때만 발휘되는 부가 효과의 배율이 1% 증가합니다.
+예를 들어 파티에 메아리-물리가 3개 있고 공격 중인 아군이 관통을 5개 보유한 경우, 공격 배율은 (1.5 * 1.03) ^ 5 = 8.8이 됩니다.
+
+<size=19><sprite=""AdditionalEffects"" name=""additional_effect_m""></size> 메아리-마법 ...
+파티에 편성 시, 마법 진형이 활성화되었을 때만 발휘되는 부가 효과의 배율이 1% 증가합니다.
+예를 들어 파티에 메아리-마법이 3개 있고 공격 중인 아군이 광역을 5개 보유한 경우, 공격 배율은 (1.5 * 1.03) ^ 5 = 8.8이 됩니다.
+
+<size=19><sprite=""AdditionalEffects"" name=""additional_effect_f""></size> 메아리-우애 ...
+파티에 편성 시, 우애 진형이 활성화되었을 때만 발휘되는 부가 효과의 배율이 1% 증가합니다.
+예를 들어 파티에 메아리-우애가 3개 있고 공격 중인 아군이 공격 부착을 5개 보유한 경우, 공격 배율은 (1.5 * 1.03) ^ 5 = 8.8이 됩니다.","[기타]
+<size=19><sprite=""AdditionalEffects"" name=""formation_effect_p""></size> 강화-물리 ...
+파티에 편성 시, 물리 진형의 효과가 5% 증가합니다. (물리 공격력 +20%, 물리 방어력 +20% 등)
+2개가 발휘될 경우 효과가 10% 증가합니다. 10% 증가 시, +20% * 1.1 = +22%가 됩니다.
+
+<size=19><sprite=""AdditionalEffects"" name=""formation_effect_m""></size> 강화-마법 ...
+파티에 편성 시, 마법 진형의 효과가 5% 증가합니다. (마법 공격력 +20%, 마법 방어력 +20% 등)
+2개가 발휘될 경우 효과가 10% 증가합니다. 10% 증가 시, +20% * 1.1 = +22%가 됩니다.
+
+<size=19><sprite=""AdditionalEffects"" name=""formation_effect_f""></size> 강화-우애 ...
+파티에 편성 시, 우애 진형의 효과가 5% 증가합니다. (연구 드롭률 +10% 등)
+2개가 발휘될 경우 효과가 10% 증가합니다. 10% 증가 시, +10% * 1.1 = +11%가 됩니다.
+
+<size=19><sprite=""AdditionalEffects"" name=""additional_effect_p""></size> 메아리-물리 ...
+파티에 편성 시, 물리 진형이 활성화되었을 때만 발휘되는 추가 효과의 배율이 1% 증가합니다.
+예를 들어 파티에 메아리-물리가 3개 있고 공격 중인 아군이 관통을 5개 보유한 경우, 공격 배율은 (1.5 * 1.03) ^ 5 ≒ 8.8이 됩니다.
+
+<size=19><sprite=""AdditionalEffects"" name=""additional_effect_m""></size> 메아리-마법 ...
+파티에 편성 시, 마법 진형이 활성화되었을 때만 발휘되는 추가 효과의 배율이 1% 증가합니다.
+예를 들어 파티에 메아리-마법이 3개 있고 공격 중인 아군이 전체 공격을 5개 보유한 경우, 공격 배율은 (1.5 * 1.03) ^ 5 ≒ 8.8이 됩니다.
+
+<size=19><sprite=""AdditionalEffects"" name=""additional_effect_f""></size> 메아리-우애 ...
+파티에 편성 시, 우애 진형이 활성화되었을 때만 발휘되는 추가 효과의 배율이 1% 증가합니다.
+예를 들어 파티에 메아리-우애가 3개 있고 공격 중인 아군이 공격 부가을 5개 보유한 경우, 공격 배율은 (1.5 * 1.03) ^ 5 ≒ 8.8이 됩니다.",일본어 원문·도움말 용어 직접 대조
+YC_HelpSection,routine,Explanation,"Allocate Habits Points to train yourself.
+
+           You can assign Habit Points to different Routines to gain effects every time the bar is filled completely. The time it takes to fill the bars depends on the Routine and on your Habit Efficiency. Habit Efficiency is the strength of each of your Habit Points, if you have a higher efficiency or assign more habit points the bar will fill faster. 
+
+           At maximum fill speed, the bar will remain full and say it is ""Capped"", this means you’re getting the effect 30 times per second. This is the maximum possible fill speed for any Routine, so assigning more Points or having more Efficiency will make no difference after this point. 
+
+Your Habit Points will work for you when offline. 
+
+Read subcategories for details on more complex routines. 
+
+[ Hot keys for PC ] 
+To quickly assign or remove habit points, hover over a routine and: 
+Press [A] to allocate all unassigned habit points. 
+Press [R] to remove all habit points on the visible page. 
+Press [Z] to remove all habit points assigned to the routine. 
+Press [S] to allocate one habit point. 
+Press [X] to remove one habit point.","「習慣」を割り振って各種ゲージを貯めましょう。
+割り振る習慣が多いほど、貯まるスピードが上がります。
+ゲージが最大になるとレベルが上がり、エフェクトを得ることができます。コストや効果、インターバルの計算式は各種内容によって異なります。
+習慣はランクが1上がるごとに1増えますので、ランクと習慣の数は一致します。
+一部のルーティンは習慣を必要としないものもあります。
+
+【PC版でのホットキー】
+各種ルーティンにカーソルを合わせ、
+「A」キーを押すと、残りの習慣を全てそこに割り振ります。
+「S」キーを押すと、習慣をそこに1割り振ります。
+「Z」キーを押すと、そこに割り振られた習慣を全て外します。
+「X」キーを押すと、そこに割り振られた習慣を1外します。
+
+「R」キーを押すと、そのページ内のルーティンから習慣を全て外します。","습득 포인트를 할당하여 자신을 단련하세요.
+
+           습득 포인트를 다양한 일과에 할당하면 바가 완전히 채워질 때마다 효과를 얻을 수 있습니다. 바를 채우는 데 걸리는 시간은 일과과 습득 효율에 따라 다릅니다. 습득 효율은 각 습득 포인트의 위력으로, 효율이 높거나 더 많은 습득 포인트를 할당할수록 바가 더 빨리 채워집니다.
+
+           최대 채우기 속도에 도달하면 바가 가득 찬 상태를 유지하며 ""상한 도달"" 상태가 표시됩니다. 이는 초당 30회 효과를 얻고 있음을 의미합니다. 이것이 모든 일과에서 도달할 수 있는 최대 충전 속도이므로, 이 시점 이후에는 포인트를 더 할당하거나 효율을 높여도 아무런 차이가 없습니다.
+
+습득 포인트는 오프라인 상태에서도 작동합니다.
+
+더 복잡한 일과에 대한 자세한 내용은 하위 카테고리를 읽어보세요.
+
+[ PC 단축키 ] 
+습득 포인트를 빠르게 할당하거나 제거하려면 일과 위에 마우스를 올리고: 
+[A]를 누르면 할당되지 않은 모든 습득 포인트가 할당됩니다. 
+[R]을 누르면 현재 보이는 페이지의 모든 습득 포인트가 제거됩니다. 
+[Z]를 누르면 해당 일과에 할당된 모든 습득 포인트가 제거됩니다. 
+[S]를 누르면 습득 포인트 1개가 할당됩니다. 
+[X]를 누르면 습득 포인트 1개가 제거됩니다.","습관을 할당하여 자신을 단련하세요.
+
+           습관을 다양한 일과에 할당하면 바가 완전히 채워질 때마다 효과를 얻을 수 있습니다. 바를 채우는 데 걸리는 시간은 일과와 습관 효율에 따라 다릅니다. 습관 효율은 각 습관의 위력으로, 효율이 높거나 더 많은 습관을 할당할수록 바가 더 빨리 채워집니다.
+
+           최대 채우기 속도에 도달하면 바가 가득 찬 상태를 유지하며 ""상한 도달"" 상태가 표시됩니다. 이는 초당 30회 효과를 얻고 있음을 의미합니다. 이것이 모든 일과에서 도달할 수 있는 최대 충전 속도이므로, 이 시점 이후에는 포인트를 더 할당하거나 효율을 높여도 아무런 차이가 없습니다.
+
+습관은 오프라인 상태에서도 작동합니다.
+
+더 복잡한 일과에 대한 자세한 내용은 하위 카테고리를 읽어보세요.
+
+[ PC 단축키 ]
+습관을 빠르게 할당하거나 제거하려면 일과 위에 마우스를 올리고:
+[A]를 누르면 할당되지 않은 모든 습관이 할당됩니다.
+[R]을 누르면 현재 보이는 페이지의 모든 습관이 제거됩니다.
+[Z]를 누르면 해당 일과에 할당된 모든 습관이 제거됩니다.
+[S]를 누르면 습관 1개가 할당됩니다.
+[X]를 누르면 습관 1개가 제거됩니다.",일본어 원문·도움말 용어 직접 대조
+YC_HelpSection,class_routine,Explanation,"Assign Habit Points to earn ""Class Points"" and to level up class routines.
+
+           Every Class Routine gives you 1 class point upon completion, as you accumulate points you’ll get Class Talent, not to be confused with [Talent] from Dark Ritual. Class Talent is based on the total number of class points. It is a multiplier to Dark Ritual.
+
+           Class Points are lost when you perform a Dark Ritual, but 10% of the base Class Talent value is retained [see class talent tooltip]. Lost “Class Points” are converted into ""Proficiency"".
+
+           Proficiency increases the speed of each Class Routine independently. The maximum Proficiency increase is +10% per Dark Ritual (at 10,000 levels) and maximum Proficiency is +100%.
+
+           As Class Routines level up, the effect gained will eventually diminish. It will take longer for this to happen as you increase your Rank.
+","ルーティンを実行すると「クラスポイント」を獲得できます。 
+クラスポイントの総量から「クラスタレント」を計算し、闇の儀式に倍率を掛けます。
+闇の儀式を実行するとクラスポイントはリセットされますが、習得した才能は最大10％まで持ち越すことができます。
+闇の儀式を行うと、各種ルーティンのレベルが失われますが、増加したレベルの一部を「熟練度」として引き継ぐことができます。
+熟練度は100％まで上げることができ、熟練度が高いほど、そのルーティンの速度が倍増します。
+クラスルーティンで得られる効果の上昇はあるレベルから減衰を始めます。そのレベルは現在のランクと等しいです。","습득 포인트를 할당하여 ""클래스 포인트""를 획득하고 클래스 일과의 레벨을 올리세요.
+
+           모든 클래스 일과는 완료 시 클래스 포인트 1개를 부여하며, 포인트를 축적하면 어둠의 의식의 [재능]과는 다른 클래스 재능을 획득하게 됩니다. 클래스 재능은 클래스 포인트의 총합을 기반으로 하며, 어둠의 의식에 대한 배율로 작용합니다.
+
+           어둠의 의식을 수행하면 클래스 포인트는 사라지지만, 기본 클래스 재능 값의 10%는 유지됩니다 [클래스 재능 툴팁 참조]. 잃어버린 ""클래스 포인트""는 ""숙련도""로 변환됩니다.
+
+           숙련도는 각 클래스 일과의 속도를 개별적으로 증가시킵니다. 최대 숙련도 증가량은 어둠의 의식당 +10%(10,000레벨 시)이며, 최대 숙련도는 +100%입니다.
+
+           클래스 일과의 레벨이 올라갈수록 얻는 효과는 점차 감소하게 됩니다. 랭크를 높이면 이 현상이 나타나는 데 걸리는 시간이 길어집니다.
+","습관을 할당하여 ""클래스 포인트""를 획득하고 클래스 일과의 레벨을 올리세요.
+
+           모든 클래스 일과는 완료 시 클래스 포인트 1개를 부여하며, 포인트를 축적하면 어둠의 의식의 [재능]과는 다른 클래스 재능을 획득하게 됩니다. 클래스 재능은 클래스 포인트의 총합을 기반으로 하며, 어둠의 의식에 대한 배율로 작용합니다.
+
+           어둠의 의식을 수행하면 클래스 포인트는 사라지지만, 기본 클래스 재능 값의 10%는 유지됩니다 [클래스 재능 툴팁 참조]. 잃어버린 ""클래스 포인트""는 ""숙련도""로 변환됩니다.
+
+           숙련도는 각 클래스 일과의 속도를 개별적으로 증가시킵니다. 최대 숙련도 증가량은 어둠의 의식당 +10%(10,000레벨 시)이며, 최대 숙련도는 +100%입니다.
+
+           클래스 일과의 레벨이 올라갈수록 얻는 효과는 점차 감소하게 됩니다. 랭크를 높이면 이 현상이 나타나는 데 걸리는 시간이 길어집니다.
+",일본어 원문·도움말 용어 직접 대조
+YC_HelpSection,alchemy_orb_selection,Explanation,"           On Transmutation you’ll get an Orb of a random type and Tier, the latter depending on your mix score. Your Tablet has 5 slots for placing Orbs, you’ll be able to choose whether to set the transmuted orb on a Slot or to ""Smash"" it. When you smash an Orb, you will obtain an amount of ""Dust"" of it’s Type. This Dust is a resource used to draw Tarot Cards. Smashing a higher-ranked Orb yields more Dust.
+","錬成したオーブを、プレートにセットするか、そのまま ""砕く"" かを選択します。
+プレートにセットする場合、もともとセットされていたオーブは砕かれます。
+オーブを砕いた時、そのオーブと同じタイプの ""ダスト"" を入手します。
+ダストは ""タロットカード"" で使用するリソースです。
+ランクの高いオーブを砕くほど、多くのダストを入手できます。","           연성을 거치면 무작위 종류와 티어의 보주를 획득하게 되며, 티어는 믹스 점수에 따라 달라집니다. 태블릿에는 보주를 배치할 수 있는 슬롯이 5개 있으며, 연성된 보주를 슬롯에 장착할지 아니면 ""부수""고 갈아버릴지 선택할 수 있습니다. 보주를 부수면 해당 종류의 ""가루""를 얻을 수 있습니다. 이 가루는 타로 카드를 뽑는 데 사용되는 자원입니다. 더 높은 랭크의 보주를 부술수록 더 많은 가루를 얻을 수 있습니다.
+","           연성을 거치면 무작위 종류와 티어의 보주를 획득하게 되며, 티어는 믹스 점수에 따라 달라집니다. 플레이트에는 보주를 배치할 수 있는 슬롯이 5개 있으며, 연성된 보주를 슬롯에 장착할지 아니면 ""부수""고 갈아버릴지 선택할 수 있습니다. 보주를 부수면 해당 종류의 ""가루""를 얻을 수 있습니다. 이 가루는 타로 카드를 뽑는 데 사용되는 자원입니다. 더 높은 랭크의 보주를 부술수록 더 많은 가루를 얻을 수 있습니다.
+",일본어 원문·도움말 용어 직접 대조
+YC_HelpSection,envy_formula,Explanation,"[ Sin drop chance multiplier ]
+
+
+(Exp factor) * (Time factor)
+
+
+[ Exp factor ]
+
+Log[(total exp / 10000000), 2]
+
+
+[ Time factor ]
+10 * (second_from_last_reincarnation) / 864000) (second_from_last_reincarnation < 864000)
+10 + Log(second_from_last_reincarnation / 864000, 3) (second_from_last_reincarnation >= 864000)
+
+[ Envy level up cost ]
+Complaints = 1, 1.1, 1.2, 1.3 ....
+(2nd or later routines requires 10 complaints at first)
+
+[ Envy level multiplier for speed ]
+210%, 441%, 926.1%, 1944.81% ....
+
+[ Strategy speed multiplier ]
+(Speed multiplier) = 
+1 + (second_from_last_dark_ritual / 3600) (second_from_last_dark_ritual <= 36000)
+10 + (((second_from_last_dark_ritual - 32400) / 3600)^0.4) (second_from_last_dark_ritual > 36000)
+","[Sinドロップチャンスの倍率]
+(Sinドロップチャンスの倍率) = (経験値倍率) * (時間倍率)
+(経験値倍率) = Log((合計経験値 / 10000000), 2)
+(時間倍率) = 
+10 * (転生後の秒数) / 864000) (転生後の秒数 < 864000)
+10 + Log(転生後の秒数 / 864000, 3) (転生後の秒数 >= 864000)
+
+[嫉妬レベル上昇のためのコスト]
+(不満) = 1, 1.1, 1.2, 1.3 ....
+(二つ目以降のルーティンは、最初に10の不満を必要とします。)
+
+[嫉妬レベルのスピードへの倍率]
+210%, 441%, 926.1%, 1944.81% ....
+
+[戦略のスピードへの倍率]
+(スピードへの倍率) = 
+1 + (闇の儀式後の秒数 / 3600) (闇の儀式後の秒数 <= 36000)
+10 + (((闇の儀式後の秒数 - 32400) / 3600)^0.4) (闇の儀式後の秒数 > 36000)","[ 원죄 드롭 확률 배율 ]
+
+
+(경험치 계수) * (시간 계수)
+
+
+[ 경험치 계수 ]
+
+Log[(총 경험치 / 10000000), 2]
+
+
+[ 시간 계수 ]
+10 * (마지막 환생 이후 경과 시간(초)) / 864000) (마지막 환생 이후 경과 시간(초) < 864000)
+10 + Log(마지막 환생 이후 경과 시간(초) / 864000, 3) (마지막 환생 이후 경과 시간(초) >= 864000)
+
+[ 질투 레벨 업 비용 ]
+불만 = 1, 1.1, 1.2, 1.3 ....
+(2회차 이후 일과는 처음에 불만 10이 필요합니다)
+
+[ 속도에 대한 질투 레벨 배율 ]
+210%, 441%, 926.1%, 1944.81% ....
+
+[ 전략 속도 배율 ]
+(속도 배율) = 
+1 + (마지막 어둠의 의식 이후 경과 시간(초) / 3600) (마지막 어둠의 의식 이후 경과 시간(초) <= 36000)
+10 + (((마지막 어둠의 의식 이후 경과 시간(초) - 32400) / 3600)^0.4) (마지막 어둠의 의식 이후 경과 시간(초) > 36000)","[ 원죄 드롭 확률 배율 ]
+
+
+(경험치 계수) * (시간 계수)
+
+
+[ 경험치 계수 ]
+
+Log[(총 경험치 / 10000000), 2]
+
+
+[ 시간 계수 ]
+10 * (마지막 환생 이후 경과 시간(초)) / 864000) (마지막 환생 이후 경과 시간(초) < 864000)
+10 + Log(마지막 환생 이후 경과 시간(초) / 864000, 3) (마지막 환생 이후 경과 시간(초) >= 864000)
+
+[ 질투 레벨업 비용 ]
+불만 = 1, 1.1, 1.2, 1.3 ....
+(2회차 이후 일과는 처음에 불만 10이 필요합니다)
+
+[ 속도에 대한 질투 레벨 배율 ]
+210%, 441%, 926.1%, 1944.81% ....
+
+[ 전략 속도 배율 ]
+(속도 배율) = 
+1 + (마지막 어둠의 의식 이후 경과 시간(초) / 3600) (마지막 어둠의 의식 이후 경과 시간(초) <= 36000)
+10 + (((마지막 어둠의 의식 이후 경과 시간(초) - 32400) / 3600)^0.4) (마지막 어둠의 의식 이후 경과 시간(초) > 36000)",일본어 원문·도움말 용어 직접 대조
+YC_HelpSection,instant,Title,Instant Action,インスタントアクション,즉시 액션,즉시 행동,일본어 원문·도움말 용어 직접 대조
+YC_HelpSection,type_skill,Title,Elemental Attributes,属性の相性,원소 속성,속성 상성,일본어 원문·도움말 용어 직접 대조
+YC_HelpSection,alchemy_plate,Title,"Tablet
+",プレート,"태블릿
+","플레이트
+",일본어 원문·도움말 용어 직접 대조
+YC_HelpSection,offline_bonus_formula,Title,Offline Bonus Formula,オフラインボーナスの計算式,오프라인 보상 공식,오프라인 보너스 공식,일본어 원문·도움말 용어 직접 대조
+[Translation]Additional_Effect_Name,power_weapon,description,ROWdescription   name Power-Weapon 武器の力 ,,공격력이 5% x (현재 부대의 무기 속성 총합)만큼 증가합니다. 효과는 곱연산으로 적용됩니다.,파티 내 무기 속성 수 x 5%의 위력 배율이 적용됩니다. 이 효과가 여러 개 발동하면 곱연산으로 적용됩니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Additional_Effect_Name,power_fire,description,ROWdescription   name Power-Fire 火の力 ,,공격력이 5% x (현재 부대의 화 속성 총합)만큼 증가합니다. 효과는 곱연산으로 적용됩니다.,파티 내 불 속성 수 x 5%의 위력 배율이 적용됩니다. 이 효과가 여러 개 발동하면 곱연산으로 적용됩니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Additional_Effect_Name,power_water,description,ROWdescription   name Power-Water 水の力 ,,공격력이 5% x (현재 부대의 수 속성 총합)만큼 증가합니다. 효과는 곱연산으로 적용됩니다.,파티 내 물 속성 수 x 5%의 위력 배율이 적용됩니다. 이 효과가 여러 개 발동하면 곱연산으로 적용됩니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Additional_Effect_Name,power_wind,description,ROWdescription   name Power-Wind 風の力 ,,공격력이 5% x (현재 부대의 풍 속성 총합)만큼 증가합니다. 효과는 곱연산으로 적용됩니다.,파티 내 바람 속성 수 x 5%의 위력 배율이 적용됩니다. 이 효과가 여러 개 발동하면 곱연산으로 적용됩니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Additional_Effect_Name,power_earth,description,ROWdescription   name Power-Earth 土の力 ,,공격력이 5% x (현재 부대의 토 속성 총합)만큼 증가합니다. 효과는 곱연산으로 적용됩니다.,파티 내 땅 속성 수 x 5%의 위력 배율이 적용됩니다. 이 효과가 여러 개 발동하면 곱연산으로 적용됩니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Additional_Effect_Name,aoe_m,name,AoE,全体攻撃,광역,전체 공격,일본어 원문·도움말 용어 직접 대조
+[Translation]Additional_Effect_Name,drain_m,name,Drain,ドレイン,흡혈,드레인,일본어 원문·도움말 용어 직접 대조
+[Translation]Additional_Effect_Name,maxhp_base,name,Hp+,HP+,생명력+,HP+,일본어 원문·도움말 용어 직접 대조
+[Translation]Additional_Effect_Name,atk_base,name,PAtk+,PAtk+,물리공격+,PAtk+,일본어 원문·도움말 용어 직접 대조
+[Translation]Additional_Effect_Name,def_base,name,PDef+,PDef+,물리방어+,PDef+,일본어 원문·도움말 용어 직접 대조
+[Translation]Additional_Effect_Name,matk_base,name,MAtk+,MAtk+,마법공격+,MAtk+,일본어 원문·도움말 용어 직접 대조
+[Translation]Additional_Effect_Name,mdef_base,name,MDef+,MDef+,마법방어+,MDef+,일본어 원문·도움말 용어 직접 대조
+[Translation]Additional_Effect_Name,power_weapon,name,Power-Weapon,武器の力,무기의 가호,무기의 힘,일본어 원문·도움말 용어 직접 대조
+[Translation]Additional_Effect_Name,power_fire,name,Power-Fire,火の力,불의 가호,불의 힘,일본어 원문·도움말 용어 직접 대조
+[Translation]Additional_Effect_Name,power_water,name,Power-Water,水の力,물의 가호,물의 힘,일본어 원문·도움말 용어 직접 대조
+[Translation]Additional_Effect_Name,power_wind,name,Power-Wind,風の力,바람의 가호,바람의 힘,일본어 원문·도움말 용어 직접 대조
+[Translation]Additional_Effect_Name,power_earth,name,Power-Earth,土の力,대지의 가호,땅의 힘,일본어 원문·도움말 용어 직접 대조
+[Translation]Additional_Effect_Name,power_thunder,name,Power-Thunder,雷の力,번개의 가호,번개의 힘,일본어 원문·도움말 용어 직접 대조
+[Translation]Additional_Effect_Name,power_ice,name,Power-Ice,氷の力,얼음의 가호,얼음의 힘,일본어 원문·도움말 용어 직접 대조
+[Translation]Additional_Effect_Name,power_light,name,Power-Light,光の力,빛의 가호,빛의 힘,일본어 원문·도움말 용어 직접 대조
+[Translation]Additional_Effect_Name,power_dark,name,Power-Dark,闇の力,어둠의 가호,어둠의 힘,일본어 원문·도움말 용어 직접 대조
+[Translation]Additional_Effect_Name,formation_effect_p,name,Reinforce-Physical,増強-物理,강화 - 물리,강화-물리,일본어 원문·도움말 용어 직접 대조
+[Translation]Alchemy_Sentence,transmutationUnavailableNoTime,name,Under cooldown,クールダウン中です。,쿨다운 중입니다.,재사용 대기시간 중입니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Announcement_All,fatherA,name,"You can increase stats with ""seeds"". Use them in the ""Level Up"" section of the ""Party"" tab.","""種""はステータスを上げるのに使う。""パーティ""タブにある""レベルアップ""で使うことができる。","""씨앗""으로 능력치를 높일 수 있습니다. ""파티"" 탭의 ""레벨 업"" 메뉴에서 사용하세요.","""씨앗""으로 능력치를 높일 수 있습니다. ""파티"" 탭의 ""레벨업"" 메뉴에서 사용하세요.",일본어 원문·도움말 용어 직접 대조
+[Translation]Attribute_Name,fire,name,Fire,火,화염,불,일본어 원문·도움말 용어 직접 대조
+[Translation]Attribute_Name,earth,name,Earth,土,대지,땅,일본어 원문·도움말 용어 직접 대조
+[Translation]Attribute_Name,dark,name,Dark,闇,암흑,어둠,일본어 원문·도움말 용어 직접 대조
+[Translation]Chronicle_Name,chronicleB,name,A Moment of Peace,ひとときのやすらぎ,잠시 동안의 평화,잠시의 평온,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_BattleLog,FatherA_sen,name,"You can increase stats with ""seeds"". Use them in the ""Level Up"" section of the ""Party"" tab.","""種""はステータスを上げるのに使う。""パーティ""タブにある""レベルアップ""で使うことができる。","""씨앗""으로 능력치를 높일 수 있습니다. ""파티"" 탭의 ""레벨 업"" 메뉴에서 사용하세요.","""씨앗""으로 능력치를 높일 수 있습니다. ""파티"" 탭의 ""레벨업"" 메뉴에서 사용하세요.",일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_BattleLog,FatherA_dunB,name,"They can be used in the ""Level Up"" section of the ""Party"" tab.","""パーティ""タブにある""レベルアップ""で使うことができる。","""파티"" 탭의 ""레벨 업"" 항목에서 사용할 수 있습니다.","""파티"" 탭의 ""레벨업"" 항목에서 사용할 수 있습니다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_BattleLog,BreakHeatScales_sentence,name,The water magic extinguished the Heat Scales!,水魔法により炎熱の鱗が鎮火された！,수속성 마법이 열화의 비늘을 잠재웠다!,물 마법이 열화의 비늘을 잠재웠다!,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,A4Dungeon3,description,It seems that the resonating earth magic has given life to even stone itself.,響き渡る土の魔力が、石にさえ命を与えたようだ。,공명하는 대지의 마력이 돌덩이 자체에도 생명을 불어넣은 것 같다.,공명하는 땅의 마력이 돌덩이 자체에도 생명을 불어넣은 것 같다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,A13Dungeon1,description,Ancient ruins filled with strange artifacts. Magical researchers constantly analyze it.,古の遺跡には奇妙なアーティファクトが眠っている。魔法研究者たちは絶えず解析に勤しんでいる。,기묘한 유물들로 가득한 고대 유적입니다. 마법 연구자들이 끊임없이 분석을 이어가고 있습니다.,기묘한 아티팩트들로 가득한 고대 유적입니다. 마법 연구자들이 끊임없이 분석을 이어가고 있습니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,swordClassIntermediate,description,One powerful slash can end a fight. A style favored even by the Muscular Swordsman  himself.,一太刀で闘いを終わらせる。剛腕の剣士も好んだ型だ。,단 한 번의 강력한 베기로 승부를 끝낸다. 근육질 검사도 즐겨 쓰던 초식이다.,단 한 번의 강력한 베기로 승부를 끝낸다. 강완의 검사도 즐겨 쓰던 초식이다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,fireMagicClassPrimary,description,"Fire is the premiere offensive attribute, just be cautious to not hurt yourself or your allies.",火属性は最強の攻撃属性だが、自分や仲間を傷つけないよう注意が必要だ。,"화염은 최고의 공격 속성이지만, 자신이나 아군이 다치지 않도록 조심해야 합니다.","불 속성은 가장 강력한 공격 속성이지만, 자신이나 아군을 다치게 하지 않도록 주의해야 합니다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,fireMagicClassIntermediate,description,"Volume, density and control. Master those three aspects, and you'll be able to call yourself a true fire sorcerer.",量、密度、制御。この３つを極めた時、真の炎術師と呼ばれるだろう。,"화력, 밀도, 그리고 제어. 이 세 가지를 마스터해야 비로소 진정한 화염술사라 불릴 수 있습니다.","양, 밀도, 제어. 이 세 가지를 극한까지 익혔을 때 비로소 진정한 화염술사라 불릴 것입니다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,fireMagicClassAdvanced,description,The mark of a true journeyman is being able to use their chosen attribute in any way. Use fire to burn any magic that's used against you.,真の旅人の証とは、選んだ属性を自在に使いこなすこと。火を操り、敵の魔法を焼き払え。,진정한 숙련가의 증거는 자신이 선택한 속성을 자유자재로 다루는 것입니다. 불꽃으로 적의 마법을 불태워버리십시오.,진정한 여행자의 증거는 선택한 속성을 자유자재로 다루는 것입니다. 불을 다루어 적의 마법을 불태우십시오.,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,waterMagicClassPrimary,description,"Water is an attribute favored by magical healers, its offensive capacity, generally, is weak.",水属性は魔法の癒し手に好まれるが、攻撃力は一般的に低い。,"물은 힐러들이 선호하는 속성이지만, 대개 공격 능력은 약합니다.","물 속성은 마법으로 치유하는 이들이 선호하지만, 대체로 공격력은 낮습니다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,waterMagicClassIntermediate,description,"Even a healer should know how to protect themselves. Hone your fine control, make the sharpest of edges and cut through your foe.",癒し手といえど自身を守る術を知るべきだ。精密な制御を極め、鋭利な刃を形成し、敵を切り裂け。,힐러라 할지라도 자신을 지킬 줄 알아야 합니다. 섬세한 제어를 연마하여 가장 날카로운 검날을 만들고 적을 베어버리십시오.,치유하는 이라도 자신을 지킬 방법은 알아야 합니다. 정밀한 제어를 익혀 날카로운 칼날을 만들고 적을 베어내십시오.,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,waterMagicClassAdvanced,description,"Most monsters are water based liforms, in desperate situations, a water mage will leverage that for their survival.",多くの魔物は水を基盤とした生き物だ。窮地に陥った水術師はその特性を逆手に取り、生き延びる。,대부분의 마물은 물 기반의 생명체입니다. 절체절명의 순간에 물의 마법사는 이 점을 이용해 살아남습니다.,많은 마물은 물을 기반으로 한 생명체입니다. 궁지에 몰린 물 마법사는 그 특성을 역이용하여 살아남습니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,windMagicClassPrimary,description,Warriors envy the swiftness of proficient wind mages.,熟練の風術師の俊敏さは戦士の憧れだ。,숙련된 바람의 마법사가 지닌 신속함은 전사들이 부러워하는 능력입니다.,숙련된 바람 마법사의 민첩함은 전사들의 동경을 받습니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,windMagicClassIntermediate,description,"In nature, tornadoes are not known for their cutting edge but for their unstoppable force. As a wind mage, you can do the same.",自然界において、竜巻は鋭さではなく力強さで知られている。風術師もまた、同じように振る舞える。,자연 속에서 토네이도는 날카로움보다는 멈출 수 없는 힘으로 유명합니다. 바람의 마법사인 당신도 그렇게 할 수 있습니다.,자연에서 회오리바람은 날카로움보다 강력한 힘으로 알려져 있습니다. 바람 마법사도 같은 힘을 발휘할 수 있습니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,windMagicClassAdvanced,description,The wind attribute is also coveted in a supporting role. Making all your allies swift and deadly is an alluring prospect for any adventuring team.,風属性は支援役としても重宝される。仲間たちを俊敏にし、武器を鋭利にする力は、どんな冒険者パーティにも魅力的だ。,바람 속성은 서포터 역할로도 탐나는 능력입니다. 모든 아군을 날렵하고 치명적으로 만드는 것은 어떤 모험 파티에게도 매력적인 요소입니다.,바람 속성은 지원 역할로도 귀하게 여겨집니다. 아군을 민첩하게 하고 무기를 날카롭게 하는 힘은 어떤 모험가 파티에게나 매력적입니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,earthMagicClassPrimary,description,"Shooting a heavy and fast stone is simple, but shouldn't be underestimated.",重い石を速く撃つのは単純だが、侮れない。,"무겁고 빠른 돌을 날리는 것은 단순하지만, 결코 과소평가해서는 안 됩니다.",무거운 돌을 빠르게 날리는 것은 단순하지만 얕볼 수 없습니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,earthMagicClassIntermediate,description,You can harness the crushing force of mountains to stop your foes.,山のごとき圧倒的な力を用いれば、敵の動きを止めることができる。,산과 같은 압도적인 힘으로 적의 발을 묶을 수 있습니다.,산과 같은 압도적인 힘으로 적의 움직임을 멈출 수 있습니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,earthMagicClassAdvanced,description,"A master earth mage is a formidable defender, using raised earth to divide and control the battlefield.",熟練の土術師は強力な防御役であり、大地を隆起させ戦場を分断し、支配する。,숙련된 대지 마법사는 대지를 솟구치게 하여 전장을 갈라놓고 지배하는 강력한 방어자입니다.,숙련된 땅 마법사는 강력한 방어자입니다. 대지를 솟구치게 하여 전장을 갈라놓고 지배합니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,monstersFlock,name,Monster Flock,魔物の群れ,마물 떼,마물 무리,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,avatarStrife_Chronicle8,name,Spirit Shrine,精霊の泉,정령의 사당,정령의 샘,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,fireMagicClassPrimary,name,Fire Magic Class - Primary,火魔術の授業 - 初級,화염 마법 수업 - 초급,불 마법 수업 - 초급,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,fireMagicClassIntermediate,name,Fire Magic Class - Intermediate,火魔術の授業 - 中級,화염 마법 수업 - 중급,불 마법 수업 - 중급,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,fireMagicClassAdvanced,name,Fire Magic Class - Advanced,火魔術の授業 - 上級,화염 마법 수업 - 상급,불 마법 수업 - 상급,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,waterMagicClassPrimary,name,Water Magic Class - Primary,水魔術の授業 - 初級,수류 마법 수업 - 초급,물 마법 수업 - 초급,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,waterMagicClassIntermediate,name,Water Magic Class - Intermediate,水魔術の授業 - 中級,수류 마법 수업 - 중급,물 마법 수업 - 중급,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,waterMagicClassAdvanced,name,Water Magic Class - Advanced,水魔術の授業 - 上級,수류 마법 수업 - 상급,물 마법 수업 - 상급,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,windMagicClassPrimary,name,Wind Magic Class - Primary,風魔術の授業 - 初級,질풍 마법 수업 - 초급,바람 마법 수업 - 초급,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,windMagicClassIntermediate,name,Wind Magic Class - Intermediate,風魔術の授業 - 中級,질풍 마법 수업 - 중급,바람 마법 수업 - 중급,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,windMagicClassAdvanced,name,Wind Magic Class - Advanced,風魔術の授業 - 上級,질풍 마법 수업 - 상급,바람 마법 수업 - 상급,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,earthMagicClassPrimary,name,Earth Magic Class - Primary,土魔術の授業 - 初級,대지 마법 수업 - 초급,땅 마법 수업 - 초급,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,earthMagicClassIntermediate,name,Earth Magic Class - Intermediate,土魔術の授業 - 中級,토속 마법 수업 - 중급,땅 마법 수업 - 중급,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_DungeonName,earthMagicClassAdvanced,name,Earth Magic Class - Advanced,土魔術の授業 - 上級,토속 마법 수업 - 상급,땅 마법 수업 - 상급,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_EnemyName,elderTreant,description,It manipulates Treants to obstruct the movement of its opponents as well as spray overripe fruit juice to confuse them.,トレントを操り相手の動きを妨害し、熟成した果汁をばらまき混乱させる。,"트렌트들을 조종해 적의 이동을 방해하고, 잘 익은 과일즙을 뿌려 혼란에 빠뜨린다.","트렌트를 조종해 적의 움직임을 방해하고, 숙성된 과즙을 뿌려 혼란에 빠뜨린다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_EnemyName,elderTreantB,description,It manipulates Treants of liquid to obstruct the movement of its opponents as well as spray aged juice to confuse them.,トレントを操り相手の動きを妨害し、熟成した果汁をばらまき混乱させる。,"액체로 된 트렌트를 조종해 적의 이동을 방해하고, 숙성된 수액을 뿌려 혼란스럽게 만듭니다.","트렌트를 조종해 적의 움직임을 방해하고, 숙성된 과즙을 뿌려 혼란에 빠뜨린다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_EnemyName,student9,name,Grimhild,グリムヒルト,그림힐드,그림힐트,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_EnemyName,fireMagicTeacher1,name,Fire Magic Teacher,火魔術の先生,화염 마법 교관,불 마법 교관,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_EnemyName,fireMagicTeacher2,name,Fire Magic Teacher,火魔術の先生,화염 마법 교관,불 마법 교관,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_EnemyName,fireMagicTeacher3,name,Fire Magic Teacher,火魔術の先生,화염 마법 교관,불 마법 교관,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_EnemyName,waterMagicTeacher1,name,Water Magic Teacher,水魔術の先生,수냉 마법 교관,물 마법 교관,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_EnemyName,waterMagicTeacher2,name,Water Magic Teacher,水魔術の先生,수냉 마법 교관,물 마법 교관,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_EnemyName,waterMagicTeacher3,name,Water Magic Teacher,水魔術の先生,수냉 마법 교관,물 마법 교관,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_EnemyName,earthMagicTeacher1,name,Earth Magic Teacher,土魔術の先生,대지 마법 교관,땅 마법 교관,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_EnemyName,earthMagicTeacher2,name,Earth Magic Teacher,土魔術の先生,대지 마법 교관,땅 마법 교관,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_EnemyName,earthMagicTeacher3,name,Earth Magic Teacher,土魔術の先生,대지 마법 교관,땅 마법 교관,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_EnemyName,A14_boss_token_water,name,Blueberry,ブルーベリーパイ,블루베리,블루베리 파이,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_EnemySkillName,HydroBlast,name,Hydro Blast,ハイドロブレード,하이드로 블래스트,하이드로 블레이드,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_EnemySkillName,AboutLevelUp,name,About Level Up,レベルアップについて,레벨 업에 대하여,레벨업에 대하여,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_EnemySkillName,FireBall,name,Fire Ball,ファイアーボール,파이어 볼,파이어볼,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_EnemySkillName,WaterBall,name,Water Ball,ウォーターボール,워터 볼,워터볼,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_EnemySkillName,pinning,name,Pinning,ピン,핀,고정,일본어 원문·도움말 용어 직접 대조
+[Translation]Dungeon_SentenceOnUnlock,unnatural_wall,description,You find a wall that is unnaturally covered in dirt. Let's use earth magic to examine the wall.,不自然に土で埋められた壁を発見した。 土魔法を使って壁を調べてみよう。,흙으로 부자연스럽게 메워진 벽을 발견했다. 토속 마법을 사용해 벽을 조사해 보자.,흙으로 부자연스럽게 메워진 벽을 발견했다. 땅 마법을 사용해 벽을 조사해 보자.,일본어 원문·도움말 용어 직접 대조
+[Translation]Effect_Single,research_drop_chance,name,Research drop chance,リサーチドロップ率,연구 획득 확률,연구 드롭률,일본어 원문·도움말 용어 직접 대조
+[Translation]Effect_Single,offline_factor_m,name,Multiplicative factor for Offline Bonus,オフラインボーナスへの乗算倍率,오프라인 보상 곱연산 계수,오프라인 보너스 곱연산 배율,일본어 원문·도움말 용어 직접 대조
+[Translation]Effect_Single,offline_factor_a,name,Additive factor for Offline Bonus,オフラインボーナスへの加算倍率,오프라인 보상 합연산 계수,오프라인 보너스 가산 배율,일본어 원문·도움말 용어 직접 대조
+[Translation]Effect_Single,seeds_drop_amount,name,Seeds drop amount,種のドロップ量,씨앗 획득량,씨앗 드롭량,일본어 원문·도움말 용어 직접 대조
+[Translation]Effect_Single,formation_cooldown,name,Formation cooldown,陣形のクールダウン,진형 쿨다운,진형 재사용 대기시간,일본어 원문·도움말 용어 직접 대조
+[Translation]Element_Name,levelUp_party,name,Level Up,レベルアップ,레벨 업,레벨업,일본어 원문·도움말 용어 직접 대조
+[Translation]Element_Name,reincarnation,name,Reincarnation Ritual,転生の儀式,환생의 의식,환생 의식,일본어 원문·도움말 용어 직접 대조
+[Translation]Element_Name,additional_effect,name,Additional Effect,付加効果,부가 효과,추가 효과,일본어 원문·도움말 용어 직접 대조
+[Translation]Equipment_FilterName,additinalEffect,name,Additional Effect,付加効果,부가 효과,추가 효과,일본어 원문·도움말 용어 직접 대조
+[Translation]Equipment_Name,earthArmor,description,Mithril armor imbued with earth magic. It is the masterpiece of one who has devoted his life to armor smithing.,土の魔力を纏ったミスリルの鎧。防具鍛冶に人生をつぎ込んだ人物の最高傑作と言えるだろう。,대지의 마력을 두른 미스릴 갑옷. 방어구 대장장이의 길에 인생을 바친 이의 최고 명작이라 할 수 있다.,땅의 마력을 두른 미스릴 갑옷. 방어구 대장장이의 길에 인생을 바친 이의 최고 명작이라 할 수 있다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Equipment_Name,magmaRod,description,A rod with burning magma inside. It can strengthen fire and earth magic.,燃え滾るマグマをその中に宿したロッド。火と土の魔力を強化できる。,내부에 타오르는 마그마를 품은 로드. 화속성과 토속성 마법을 강화해 준다.,안에 끓어오르는 마그마를 품은 로드. 불과 땅의 마력을 강화할 수 있다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Equipment_Name,wandOfMagicP,description,A wand with strong resistance to magical attacks.,魔法攻撃への強力な耐性を持った杖。,마법 공격에 대한 강력한 저항력을 지닌 지팡이.,마법 공격에 대한 강력한 내성을 지닌 지팡이.,일본어 원문·도움말 용어 직접 대조
+[Translation]Folder_Dungeon,demon_castle,name,Demon Capital,魔大陸,마왕성,마대륙,일본어 원문·도움말 용어 직접 대조
+[Translation]Folder_Upgrade,basement_room,name,Basement Room,地下室,지하 방,지하실,일본어 원문·도움말 용어 직접 대조
+[Translation]Folder_Upgrade,demon_empire,name,Demon Kingdom,魔大陸,마왕국,마대륙,일본어 원문·도움말 용어 직접 대조
+[Translation]Folder_Upgrade,abandonedTemple,name,Oblivion Temple,廃棄神殿,망각의 신전,버려진 신전,일본어 원문·도움말 용어 직접 대조
+[Translation]Folder_Upgrade,A13BaseOfG,name,House of Genius School,天才派の家,천재학파의 저택,천재학파의 집,일본어 원문·도움말 용어 직접 대조
+[Translation]Folder_Upgrade,A15ancientHall,name,Ancient Hall,古代の広間,고대의 전당,고대의 홀,일본어 원문·도움말 용어 직접 대조
+[Translation]History_Name,momentOfPeace,name,Moment of Peace,ひとときのやすらぎ,평화의 순간,잠시의 평온,일본어 원문·도움말 용어 직접 대조
+[Translation]Instant_Action_Name,auto_levelup_amount_add_aw,description,"Increase the amount of seeds that Auto Level Up uses each time. 
+NOTE: It doesn't increase the number of Auto Level Up slots.","オートレベルアップにより一度にレベルアップできる量を増やす。
+注意：スロット数は増えません","자동 레벨업 시 한 번에 사용하는 씨앗의 양을 증가시킵니다.
+참고: 자동 레벨업 슬롯 수는 증가하지 않습니다.","자동 레벨업 시 한 번에 올릴 수 있는 양을 늘립니다.
+참고: 자동 레벨업 슬롯 수는 증가하지 않습니다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Log_TagName,orbTemplate,description,Selecting Orb templates.,オーブテンプレートの選択のログ。,오브 템플릿 선택 기록.,보주 템플릿 선택 기록.,일본어 원문·도움말 용어 직접 대조
+[Translation]Log_TagName,orbTemplate,name,Orb Template,オーブテンプレート,오브 템플릿,보주 템플릿,일본어 원문·도움말 용어 직접 대조
+[Translation]Loop_Action_Name,energyRecovery,name,Recover Stamina,気力回復,스테미나 회복,기력 회복,일본어 원문·도움말 용어 직접 대조
+[Translation]Loop_Action_Name,createFireMagicStone,name,Create Fire Magic Stone,火魔石を作る,화염 마석 생성,불 마석 만들기,일본어 원문·도움말 용어 직접 대조
+[Translation]Loop_Action_Name,createWaterMagicStone,name,Create Water Magic Stone,水魔石を作る,수룡 마석 생성,물 마석 만들기,일본어 원문·도움말 용어 직접 대조
+[Translation]Loop_Action_Name,createWindMagicStone,name,Create Wind Magic Stone,風魔石を作る,풍마석 생성,바람 마석 만들기,일본어 원문·도움말 용어 직접 대조
+[Translation]Loop_Action_Name,createEarthMagicStone,name,Create Earth Magic Stone,土魔石を作る,토마석 생성,땅 마석 만들기,일본어 원문·도움말 용어 직접 대조
+[Translation]Option_OptionName,showAdditionalEffectNameOnTooltip,description,Check this to display the names of Additional Effects instead of icons on tooltips.,チェックすることでポップアップに付加効果のアイコンではなく名前を表示します。,체크하면 툴팁에 아이콘 대신 부가 효과의 이름이 표시됩니다.,체크하면 툴팁에 아이콘 대신 추가 효과의 이름이 표시됩니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Option_OptionName,enable_pin,description,Check this to enable pinning and unpinning of various content with right click.,チェックすることで、ピン機能を有効化します。右クリックで要素の固定・解除ができます。,체크하면 우클릭으로 다양한 콘텐츠를 고정하거나 고정 해제할 수 있는 핀 기능이 활성화됩니다.,체크하면 우클릭으로 다양한 콘텐츠를 고정하거나 고정 해제할 수 있는 고정 기능이 활성화됩니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Option_OptionName,showAdditionalEffectNameOnTooltip,name,Additional Effect,付加効果 ,부가 효과,추가 효과,일본어 원문·도움말 용어 직접 대조
+[Translation]Option_OptionName,enable_pin,name,Enable Pins,ピンを有効化,핀 기능 활성화,고정 기능 활성화,일본어 원문·도움말 용어 직접 대조
+[Translation]Other_Name,Description_label,name,[ Description ],[ 概要 ],[ 상세 정보 ],[ 개요 ],일본어 원문·도움말 용어 직접 대조
+[Translation]Other_Name,level_up_cost_label,name,<< level up cost >>,<< レベルアップコスト >>,<< 레벨 업 비용 >>,<< 레벨업 비용 >>,일본어 원문·도움말 용어 직접 대조
+[Translation]Other_Name,ProgressSlider_quest,name,Progress,プログレスエフェクト,진행,진행 효과,일본어 원문·도움말 용어 직접 대조
+[Translation]Other_Name,CompleteSlider_quest,name,Complete,コンプリートエフェクト,완료,완료 효과,일본어 원문·도움말 용어 직접 대조
+[Translation]Other_Name,Offline_Bonus,name,Offline Bonus,オフラインボーナス,오프라인 보상,오프라인 보너스,일본어 원문·도움말 용어 직접 대조
+[Translation]Other_Name,Additional_Effect,name,Additional Effect,付加効果一覧,부가 효과,추가 효과,일본어 원문·도움말 용어 직접 대조
+[Translation]Other_Name,Automation_slot,name,Automation slot,装備自動化スロット,자동화 슬롯,장비 자동화 슬롯,일본어 원문·도움말 용어 직접 대조
+[Translation]Other_Name,regen,name,regen,自動回復,재생,자동 회복,일본어 원문·도움말 용어 직접 대조
+[Translation]Other_Name,Research_chance,name,Research chance,リサーチドロップ率,연구 확률,연구 드롭률,일본어 원문·도움말 용어 직접 대조
+[Translation]Other_Name,activated_autoDevote,name,Auto devote (will),オートやる気使用,자동 헌신(의지),의지 자동 사용,일본어 원문·도움말 용어 직접 대조
+[Translation]Other_Name,description_label,name,[ description ],[ 概要 ],[ 설명 ],[ 개요 ],일본어 원문·도움말 용어 직접 대조
+[Translation]Other_Name,Additional_Effect_Name,name,Additional Effect,付加効果,부가 효과,추가 효과,일본어 원문·도움말 용어 직접 대조
+[Translation]Other_Name,Auto_Devote,name,Auto Devote,オートやる気使用,자동 의지 공헌,의지 자동 사용,일본어 원문·도움말 용어 직접 대조
+[Translation]Other_Name,QuitGameTooltip2,name,Offline bonuses are applied with the following settings:,オフラインボーナスは以下の設定で行われます。,오프라인 보상은 다음 설정에 따라 적용됩니다:,오프라인 보너스는 다음 설정에 따라 적용됩니다:,일본어 원문·도움말 용어 직접 대조
+[Translation]Pride_Name,noAdditionalEffectA,description,"Additional Effects are disabled.
+It is recommended that you clear ED4 before attempting this challenge.",付加効果が無効になります。推奨レベル：ED4クリア後,"부가 효과가 비활성화됩니다.
+이 도전에 도전하기 전에 ED4를 클리어하는 것을 권장합니다.","추가 효과가 비활성화됩니다.
+이 도전에 도전하기 전에 ED4를 클리어하는 것을 권장합니다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Pride_Name,noAdditionalEffectB,description,Additional Effects are disabled.,付加効果が無効になります。,부가 효과가 비활성화됩니다.,추가 효과가 비활성화됩니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Pride_Name,noAdditionalEffectC,description,Additional Effects are disabled.,付加効果が無効になります。,부가 효과가 비활성화됩니다.,추가 효과가 비활성화됩니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Pride_Name,noAdditionalEffectD,description,Additional Effects are disabled.,付加効果が無効になります。,부가 효과가 비활성화됩니다.,추가 효과가 비활성화됩니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Pride_Name,noAdditionalEffectE,description,Additional Effects are disabled.,付加効果が無効になります。,부가 효과가 비활성화됩니다.,추가 효과가 비활성화됩니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Pride_Name,noAdditionalEffectF,description,Additional Effects are disabled.,付加効果が無効になります。,부가 효과가 비활성화됩니다.,추가 효과가 비활성화됩니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Pride_Name,noAdditionalEffectG,description,Additional Effects are disabled.,付加効果が無効になります。,부가 효과가 비활성화됩니다.,추가 효과가 비활성화됩니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Pride_Name,noAdditionalEffectH,description,Additional Effects are disabled.,付加効果が無効になります。,부가 효과가 비활성화됩니다.,추가 효과가 비활성화됩니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Pride_Name,noAdditionalEffectI,description,Additional Effects are disabled.,付加効果が無効になります。,부가 효과가 비활성화됩니다.,추가 효과가 비활성화됩니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Pride_Name,noAdditionalEffectA,name,Don't need Additional Effects,付加効果なんていらない,부가 효과는 필요 없어,추가 효과는 필요 없어,일본어 원문·도움말 용어 직접 대조
+[Translation]Pride_Name,noAdditionalEffectB,name,Don't need Additional Effects,付加効果なんていらない,부가 효과는 필요 없어,추가 효과는 필요 없어,일본어 원문·도움말 용어 직접 대조
+[Translation]Pride_Name,noAdditionalEffectC,name,Don't need Additional Effects,付加効果なんていらない,부가 효과는 필요 없어,추가 효과는 필요 없어,일본어 원문·도움말 용어 직접 대조
+[Translation]Pride_Name,noAdditionalEffectD,name,Don't need Additional Effects,付加効果なんていらない,부가 효과는 필요 없어,추가 효과는 필요 없어,일본어 원문·도움말 용어 직접 대조
+[Translation]Pride_Name,noAdditionalEffectE,name,Don't need Additional Effects,付加効果なんていらない,부가 효과는 필요 없어,추가 효과는 필요 없어,일본어 원문·도움말 용어 직접 대조
+[Translation]Pride_Name,noAdditionalEffectF,name,Don't need Additional Effects,付加効果なんていらない,부가 효과는 필요 없어,추가 효과는 필요 없어,일본어 원문·도움말 용어 직접 대조
+[Translation]Pride_Name,noAdditionalEffectG,name,Don't need Additional Effects,付加効果なんていらない,부가 효과는 필요 없어,추가 효과는 필요 없어,일본어 원문·도움말 용어 직접 대조
+[Translation]Pride_Name,noAdditionalEffectH,name,Don't need Additional Effects,付加効果なんていらない,부가 효과는 필요 없어,추가 효과는 필요 없어,일본어 원문·도움말 용어 직접 대조
+[Translation]Pride_Name,noAdditionalEffectI,name,Don't need Additional Effects,付加効果なんていらない,부가 효과는 필요 없어,추가 효과는 필요 없어,일본어 원문·도움말 용어 직접 대조
+[Translation]Quest_CompleteEffect,equipment_gold_mul,name,Crystal converter efficiency (temporary),クリスタルコンバーター効率,크리스탈 변환 효율 (임시),크리스탈 변환기 효율 (임시),일본어 원문·도움말 용어 직접 대조
+[Translation]Quest_CompleteEffect,equipment_gold_mul_permanent,name,Crystal converter efficiency (permanent),クリスタルコンバーター効率 (永続),크리스탈 변환 효율 (영구),크리스탈 변환기 효율 (영구),일본어 원문·도움말 용어 직접 대조
+[Translation]Quest_CompleteEffectTitle,seed_drop_mul,name,T. Seeds drop amount,種のドロップ量,임시 씨앗 드롭량,씨앗 드롭량 (임시),일본어 원문·도움말 용어 직접 대조
+[Translation]Quest_CompleteEffectTitle,research_drop_mul,name,T. Research drop amount,リサーチのドロップ量,임시 연구 드롭량,연구 드롭량 (임시),일본어 원문·도움말 용어 직접 대조
+[Translation]Quest_CompleteEffectTitle,equipment_gold_mul,name,T. Crystal converter efficiency,クリスタルコンバーター効率,임시 크리스탈 변환 효율,크리스탈 변환기 효율 (임시),일본어 원문·도움말 용어 직접 대조
+[Translation]Quest_CompleteEffectTitle,exp_drop_mul,name,T. Exp drop amount,経験値ドロップ量,임시 경험치 드롭량,경험치 드롭량 (임시),일본어 원문·도움말 용어 직접 대조
+[Translation]Quest_CompleteEffectTitle,sacred_ritual,name,T. Sacred Ritual,聖なる儀式,임시 신성한 의식,신성한 의식 (임시),일본어 원문·도움말 용어 직접 대조
+[Translation]Quest_CompleteEffectTitle,dark_ritual,name,T. Dark Ritual,闇の儀式,임시 어둠의 의식,어둠의 의식 (임시),일본어 원문·도움말 용어 직접 대조
+[Translation]Quest_CompleteEffectTitle,dungeon_reward_mul,name,T. Dungeon reward,ダンジョンの報酬,임시 던전 보상,던전 보상 (임시),일본어 원문·도움말 용어 직접 대조
+[Translation]Quest_CompleteEffectTitle,instant_effect_mul,name,T. Instant action effect,インスタントアクションの効果,임시 즉시 행동 효과,즉시 행동 효과 (임시),일본어 원문·도움말 용어 직접 대조
+[Translation]Quest_CompleteEffectTitle,loop_effct_mul,name,T. Loop action effect,ループアクションの効果,임시 반복 행동 효과,반복 행동 효과 (임시),일본어 원문·도움말 용어 직접 대조
+[Translation]Quest_CompleteEffectTitle,formation_interval_mul,name,T. Formation duration,陣形の持続時間,임시 진형 지속 시간,진형 지속 시간 (임시),일본어 원문·도움말 용어 직접 대조
+[Translation]Quest_CompleteEffectTitle,formation_cooltime_mul,name,T. Formation cooldown,陣形のクールダウン,임시 진형 재사용 대기시간,진형 재사용 대기시간 (임시),일본어 원문·도움말 용어 직접 대조
+[Translation]Resource_Name,fire,description,Fire summoned by magic.,魔法によって召喚された火。,마법으로 소환된 화염입니다.,마법으로 소환된 불입니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Resource_Name,earth,description,Earth summoned by magic.,魔法によって召喚された土。,마법으로 소환된 대지입니다.,마법으로 소환된 땅입니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Resource_Name,manure,description,Fertilizer made by empowering dung with earth magic to help plants grow healthier.,土の魔力を宿したふんでできた肥料。植物の健やかな成長を助ける。,대지에 마력을 불어넣은 똥으로 만들어 식물의 건강한 성장을 돕는 비료.,땅의 마력이 깃든 똥으로 만든 비료. 식물이 건강하게 자라도록 돕는다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Resource_Name,artificialArm,description,A metal arm imbued with fire magic to make it act as a movable prosthetic.,火の魔力が宿る金属製の義手で、意志に応じて動く。,화염 마력이 깃들어 의지대로 움직일 수 있는 금속 의수.,불의 마력이 깃들어 의지대로 움직일 수 있는 금속 의수.,일본어 원문·도움말 용어 직접 대조
+[Translation]Resource_Name,earthMagicStone,description,Ores that emit the magical power of earth.,土の魔力を発する鉱石。,대지의 마력을 발산하는 광석.,땅의 마력을 발산하는 광석.,일본어 원문·도움말 용어 직접 대조
+[Translation]Resource_Name,pieceOfOopart,description,"Not even artifacts are exempt from the flow of time, But perhaps they can be rejoined.",アーティファクトでさえ、時の流れから逃れることはできない。しかし、おそらく再び一つになることができるだろう。,"그 어떤 유물도 시간의 흐름을 거스를 순 없지만, 어쩌면 다시 하나로 모을 수 있을지도 모릅니다.","그 어떤 아티팩트도 시간의 흐름을 거스를 순 없지만, 어쩌면 다시 하나로 모을 수 있을지도 모릅니다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Resource_Name,fire,name,Fire,火,화염,불,일본어 원문·도움말 용어 직접 대조
+[Translation]Resource_Name,earth,name,Earth,土,대지,땅,일본어 원문·도움말 용어 직접 대조
+[Translation]Resource_Name,fireMagicStone,name,Firestone,火魔石,화마석,불 마석,일본어 원문·도움말 용어 직접 대조
+[Translation]Resource_Name,waterMagicStone,name,Waterstone,水魔石,수마석,물 마석,일본어 원문·도움말 용어 직접 대조
+[Translation]Resource_Name,windMagicStone,name,Windstone,風魔石,풍마석,바람 마석,일본어 원문·도움말 용어 직접 대조
+[Translation]Resource_Name,earthMagicStone,name,Earthstone,土魔石,토마석,땅 마석,일본어 원문·도움말 용어 직접 대조
+[Translation]Routine_Name,fireCap,name,Fire Cap Extension,火魔力上限拡張,화속성 마력 상한 확장,불 마력 상한 확장,일본어 원문·도움말 용어 직접 대조
+[Translation]Routine_Name,fireRegen,name,Fire Regeneration Efficiency,火魔力回復効率,화속성 마력 회복 효율,불 마력 회복 효율,일본어 원문·도움말 용어 직접 대조
+[Translation]Routine_Name,fireConversion,name,Fire Magic Conversion,火魔力変換,화속성 마력 변환,불 마력 변환,일본어 원문·도움말 용어 직접 대조
+[Translation]Routine_Name,waterCap,name,Water Cap Extension,水魔力上限拡張,수속성 마력 상한 확장,물 마력 상한 확장,일본어 원문·도움말 용어 직접 대조
+[Translation]Routine_Name,waterRegen,name,Water Regeneration Efficiency,水魔力回復効率,수속성 마력 회복 효율,물 마력 회복 효율,일본어 원문·도움말 용어 직접 대조
+[Translation]Routine_Name,waterConversion,name,Water Magic Conversion,水魔力変換,수속성 마력 변환,물 마력 변환,일본어 원문·도움말 용어 직접 대조
+[Translation]Routine_Name,windCap,name,Wind Cap Extension,風魔力上限拡張,풍속성 마력 상한 확장,바람 마력 상한 확장,일본어 원문·도움말 용어 직접 대조
+[Translation]Routine_Name,windRegen,name,Wind Regeneration Efficiency,風魔力回復効率,풍속성 마력 회복 효율,바람 마력 회복 효율,일본어 원문·도움말 용어 직접 대조
+[Translation]Routine_Name,windConversion,name,Wind Magic Conversion,風魔力変換,풍속성 마력 변환,바람 마력 변환,일본어 원문·도움말 용어 직접 대조
+[Translation]Routine_Name,earthCap,name,Earth Cap Extension,土魔力上限拡張,토속성 마력 상한 확장,땅 마력 상한 확장,일본어 원문·도움말 용어 직접 대조
+[Translation]Routine_Name,earthRegen,name,Earth Regeneration Efficiency,土魔力回復効率,토속성 마력 회복 효율,땅 마력 회복 효율,일본어 원문·도움말 용어 직접 대조
+[Translation]Routine_Name,earthConversion,name,Earth Magic Conversion,土魔力変換,토속성 마력 변환,땅 마력 변환,일본어 원문·도움말 용어 직접 대조
+[Translation]Routine_Name,lightCap,name,Light Cap Extension,光魔力上限拡張,광속성 마력 상한 확장,빛 마력 상한 확장,일본어 원문·도움말 용어 직접 대조
+[Translation]Routine_Name,lightRegen,name,Light Regeneration Efficiency,光魔力回復効率,광속성 마력 회복 효율,빛 마력 회복 효율,일본어 원문·도움말 용어 직접 대조
+[Translation]Routine_Name,lightConversion,name,Light Magic Conversion,光魔力変換,광속성 마력 변환,빛 마력 변환,일본어 원문·도움말 용어 직접 대조
+[Translation]Routine_Name,darkCap,name,Dark Cap Extension,闇魔力上限拡張,암속성 마력 상한 확장,어둠 마력 상한 확장,일본어 원문·도움말 용어 직접 대조
+[Translation]Ruby_Item_Name,autoSummonSlot,description,"Auto Summon Slot +1
+Periodically invest research in a selected party member. Ease the burden of leveling up when grinding a dungeon for leveling up a summon. (can be upgraded in Astral World)","オートサモンスロット +1
+オートサモンスロットがあると、パーティメンバーを選択して、一定時間ごとに自動でリサーチを投入することができます。
+アストラル界で1度に投入できる数を強化できます。","자동 소환 슬롯 +1
+선택한 파티 멤버에게 주기적으로 연구를 투입합니다. 소환수 레벨업을 위해 던전을 돌 때 레벨 업의 부담을 덜어줍니다. (아스트랄 세계에서 업그레이드 가능)","자동 소환 슬롯 +1
+선택한 파티 멤버에게 주기적으로 연구를 투입합니다. 소환수 레벨업을 위해 던전을 돌 때 레벨업의 부담을 덜어줍니다. (아스트랄 세계에서 업그레이드 가능)",일본어 원문·도움말 용어 직접 대조
+[Translation]Ruby_Item_Name,improvedAutoDevote,description,"This enables Auto Devote on multiple ""Will"" routines. Will is used equally for each checked Will routine.",複数のやる気ルーティンをチェックできるようになります。「オートやる気使用」はチェックされているルーティンに等しくやる気を割り振ります。,"여러 ""의지"" 일과에 자동 공헌을 활성화할 수 있습니다. 체크된 의지 일과들에 의지가 균등하게 분배됩니다.","여러 ""의지"" 일과에 의지 자동 사용을 활성화할 수 있습니다. 체크된 의지 일과들에 의지가 균등하게 분배됩니다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Ruby_Item_Name,improvedAutoDevote,name,Improved auto devote,オートやる気使用強化,자동 의지 공헌 강화,의지 자동 사용 강화,일본어 원문·도움말 용어 직접 대조
+[Translation]Sentence_All,PhysicalCostAlly,name,<< physical cost >>,<< フィジカルレベルアップコスト >>,<< 물리 레벨 업 비용 >>,<< 물리 레벨업 비용 >>,일본어 원문·도움말 용어 직접 대조
+[Translation]Sentence_All,PhysicalCostAllyNotCompleted,name,<< physical level up cost(+{0}) >>,<< フィジカルレベルアップコスト(+{0}) >>,<< 물리 레벨 업 비용(+{0}) >>,<< 물리 레벨업 비용(+{0}) >>,일본어 원문·도움말 용어 직접 대조
+[Translation]Sentence_All,MagicalCostAlly,name,<< magical cost >>,<< マジカルレベルアップコスト >>,<< 마법 레벨 업 비용 >>,<< 마법 레벨업 비용 >>,일본어 원문·도움말 용어 직접 대조
+[Translation]Sentence_All,MagicalCostAllyNotCompleted,name,<< magical level up cost(+{0}) >>,<< マジカルレベルアップコスト(+{0}) >>,<< 마법 레벨 업 비용(+{0}) >>,<< 마법 레벨업 비용(+{0}) >>,일본어 원문·도움말 용어 직접 대조
+[Translation]Sentence_All,SpecialCostAlly,name,<< special cost >>,<< スペシャルレベルアップコスト >>,<< 특수 레벨 업 비용 >>,<< 특수 레벨업 비용 >>,일본어 원문·도움말 용어 직접 대조
+[Translation]Sentence_All,SpecialCostAllyNotCompleted,name,<< special level up cost(+{0}) >>,<< スペシャルレベルアップコスト(+{0}) >>,<< 특수 레벨 업 비용(+{0}) >>,<< 특수 레벨업 비용(+{0}) >>,일본어 원문·도움말 용어 직접 대조
+[Translation]Sentence_All,XXX_drop_chance,name,{0} drop chance,{0}のドロップ率,{0} 드롭 확률,{0} 드롭률,일본어 원문·도움말 용어 직접 대조
+[Translation]Sentence_All,LevelUpCost_Label,name,<< level up cost (+{0}) >>,<< レベルアップコスト (+{0}) >>,<< 레벨 업 비용 (+{0}) >>,<< 레벨업 비용 (+{0}) >>,일본어 원문·도움말 용어 직접 대조
+[Translation]Sentence_All,SacredRitualAnnounce,name,{0} performed Sacred Ritual.,聖なる儀式を行いました。,{0}이(가) 신성한 의식을 거행했습니다.,신성한 의식을 거행했습니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Sentence_All,CalculatingOfflineBonus,name,Calculating offline bonus...,オフラインボーナスを計算しています...,오프라인 보상을 계산하는 중...,오프라인 보너스를 계산하는 중...,일본어 원문·도움말 용어 직접 대조
+[Translation]Sentence_All,OnQueueSlotNumberChanged,name,The number of the queue slots will be updated after you edit the cells in Sloth.,キュースロットの数は、次の怠惰の設定変更後に更新されます。,대기열 슬롯 수는 나태에서 칸을 편집한 후에 업데이트됩니다.,대기열 슬롯 수는 나태에서 슬롯을 편집한 후에 업데이트됩니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Sentence_All,Zero_OfflineBonus,name,There was no Offline Bonus.,オフラインボーナスはありませんでした。,오프라인 보상이 없습니다.,오프라인 보너스가 없습니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Sentence_All,Footer_OfflineBonus,name,--- Offline Bonus ---,--- オフラインボーナス ---,--- 오프라인 보상 ---,--- 오프라인 보너스 ---,일본어 원문·도움말 용어 직접 대조
+[Translation]Statistics_Label,resource_regen,name,Regen,自動回復,재생,자동 회복,일본어 원문·도움말 용어 직접 대조
+[Translation]Statistics_Label,offlineBonus,name,Offline Bonus,オフラインボーナス,오프라인 보상,오프라인 보너스,일본어 원문·도움말 용어 직접 대조
+[Translation]Title_Name,forestPeople,name,Forest Ranger,森の民,숲의 레인저,숲의 주민,일본어 원문·도움말 용어 직접 대조
+[Translation]Title_Name,requiescat,name,Requiescat,鎮魂の担い手,레퀴엠,진혼을 짊어진 자,일본어 원문·도움말 용어 직접 대조
+[Translation]Title_Name,blessingOfTheFlame,name,Blessing of the Flame,炎竜の加護,화염의 가호,화염룡의 가호,일본어 원문·도움말 용어 직접 대조
+[Translation]Title_Name,apprenticeWarrior,name,Apprentice Warrior,見習い戦士,수련생 전사,견습 전사,일본어 원문·도움말 용어 직접 대조
+[Translation]Title_Name,apprenticeSorcerer,name,Apprentice Sorcerer,見習い魔術師,수련생 마법사,견습 마법사,일본어 원문·도움말 용어 직접 대조
+[Translation]Title_Name,apprenticeTamer,name,Apprentice Tamer,見習いテイマー,수련생 조련사,견습 조련사,일본어 원문·도움말 용어 직접 대조
+[Translation]Title_Name,masterOfMuscle,name,Master of Muscle,マッスル道場師範代,근육의 달인,근육 도장 사범대리,일본어 원문·도움말 용어 직접 대조
+[Translation]Title_Name,senseOfVillain,name,Sense of Villain,悪の直感,악당의 감각,악의 직감,일본어 원문·도움말 용어 직접 대조
+[Translation]Title_Name,successorToTheSwift,name,Successor to the Swift,神速の後継者,신속의 후예,신속의 계승자,일본어 원문·도움말 용어 직접 대조
+[Translation]Title_Name,fireMaster,name,Fire Master,ファイアーマスター,화염 지배자,불의 달인,일본어 원문·도움말 용어 직접 대조
+[Translation]Title_Name,waterMaster,name,Water Master,ウォーターマスター,격류 지배자,물의 달인,일본어 원문·도움말 용어 직접 대조
+[Translation]Title_Name,windMaster,name,Wind Master,ウインドマスター,질풍 지배자,바람의 달인,일본어 원문·도움말 용어 직접 대조
+[Translation]Title_Name,earthMaster,name,Earth Master,アースマスター,대지 지배자,땅의 달인,일본어 원문·도움말 용어 직접 대조
+[Translation]Title_Name,thunderMaster,name,Thunder Master,サンダーマスター,뇌전 지배자,번개의 달인,일본어 원문·도움말 용어 직접 대조
+[Translation]Title_Name,iceMaster,name,Ice Master,アイスマスター,빙한 지배자,얼음의 달인,일본어 원문·도움말 용어 직접 대조
+[Translation]Title_Name,lightMaster,name,Light Master,ライトマスター,광명 지배자,빛의 달인,일본어 원문·도움말 용어 직접 대조
+[Translation]Title_Name,darkMaster,name,Dark Master,ダークマスター,암흑 지배자,어둠의 달인,일본어 원문·도움말 용어 직접 대조
+[Translation]Tooltip_Name,crystal_convertor,name,Crystal Converter,クリスタルコンバーター,수정 변환기,크리스탈 변환기,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,read_fire_spellbook,description,Learn fire magic by reading the Fire Spellbook. It takes a lot of inspiration to learn.,火の魔導書を読んで火魔法を習得する。習得までに多くのひらめきが必要そうだ。,화염 마도서를 읽어 화염 마법을 배웁니다. 배우려면 많은 영감이 필요합니다.,불의 마도서를 읽어 불 마법을 배웁니다. 배우려면 많은 영감이 필요합니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,read_water_spellbook,description,Learn water magic by reading the Water Spellbook. It takes a lot of inspiration to learn.,水の魔導書を読んで水魔法を習得する。習得までに多くのひらめきが必要そうだ。,수류 마도서를 읽어 물 마법을 배웁니다. 배우려면 많은 영감이 필요합니다.,물의 마도서를 읽어 물 마법을 배웁니다. 배우려면 많은 영감이 필요합니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,read_earth_spellbook,description,Learn earth magic by reading the Earth Spellbook. It takes a lot of inspiration to learn.,土の魔導書を読んで土魔法を習得する。習得までに多くのひらめきが必要そうだ。,대지의 마도서를 읽어 대지 마법을 배웁니다. 배우려면 많은 영감이 필요합니다.,땅의 마도서를 읽어 땅 마법을 배웁니다. 배우려면 많은 영감이 필요합니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A1EventG3A,description,My mother said that earth magic helps grow crops! But I can't use earth magic...,土魔法が作物の育成に役立つってお母さんが言ってたの！でも、私土属性の適性はないみたい...。,엄마가 토속 마법이 작물 키우는 데 도움이 된대! 하지만 난 토속 마법을 쓸 줄 몰라...,엄마가 땅 마법이 작물 키우는 데 도움이 된다고 했어! 하지만 난 땅 속성에 적성이 없는 것 같아...,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A1EventG4A,description,"Thank you so much. You're right, even if we don't have earth magic, we can just grow herbs normally! I feel better now!",こんなにたくさん、ありがとう。そうだよね、土魔法が無くても、普通に育成すればいいんだもん！元気出たよ！,"정말 고마워. 네 말이 맞아, 토속 마법이 없어도 그냥 평범하게 기르면 되는 거였어! 기운이 나네!","정말 고마워. 네 말이 맞아, 땅 마법이 없어도 그냥 평범하게 기르면 되는 거였어! 기운이 나네!",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A1EventG2F,description,"The slime lover didn't come. He'll be studying as usual, so I'll take some tea to him.",スライム愛好家は来なかった。研究しているだろうし、差し入れでも持っていこう。,슬라임 마니아가 오지 않았다. 연구하느라 바쁠 테니 차나 좀 가져다주자.,슬라임 애호가가 오지 않았다. 연구하느라 바쁠 테니 차나 좀 가져다주자.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A2EventF1,description,"Sorry, but I'm busy right now! The peddler finally arrived, but I'm running a little behind. Or, maybe you could help me? ((Go to Routine > Energy and level up ""Fire Cap Extension"".))","行商人さんがやっと着いてね。ちょっと仕込みが遅れてるんだ。悪いけど今は忙しいよ！それとも何だ？あんた、手伝ってくれるかい？（ルーティン > エナジーにて""火魔力上限拡張""のレベルを上げる必要があるだろう。）","미안하지만 지금은 좀 바빠! 행상인이 드디어 도착해서 재료 손질이 조금 늦어졌거든. 미안하지만 지금은 바빠! 아니면... 네가 좀 도와줄래? (일과 > 에너 지원에서 ""화염 마력 상한 확장""의 레벨을 올려야 할 것이다.)","행상인이 이제야 도착해서 재료 준비가 좀 늦어지고 있어. 미안하지만 지금은 바빠! 아니면... 네가 도와주려는 거야? (일과 > 에너지에서 ""불 마력 상한 확장""의 레벨을 올려야 할 것이다.)",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,talkReceptionistsE2,description,"The desert is hot and there aren't many water sources. You'll need to be careful out there. If the Oasis is overrun by monsters, you'll need to use water magic to survive.",砂漠は熱いし、水場が少ないです。気を付けてくださいね。オアシスを魔物に占拠されているなら、水魔法が必要かもしれません。,사막은 덥고 물도 부족하니 조심하셔야 해요. 오아시스가 마물들에게 점거당했다면 생존을 위해 수속성 마법이 필요할지도 몰라요.,사막은 덥고 물도 부족하니 조심하셔야 해요. 오아시스가 마물들에게 점거당했다면 생존을 위해 물 마법이 필요할지도 몰라요.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,bossEventD4,description,"Can you use earth magic? Good, good. The best herbs are grown with earth magic.",土の魔力は持ってるか？よしよし。良いハーブってのは土の魔力を豊富に含んで育つんだ。,"대지의 마력을 다룰 줄 아나? 좋아, 아주 좋아. 최고급 약초는 대지의 마력을 듬뿍 머금고 자라나거든.","땅의 마력을 다룰 줄 아나? 좋아, 아주 좋아. 최고급 약초는 땅의 마력을 듬뿍 머금고 자라나거든.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,historyBook10,description,The decisive battle was held in the Demon Kingdom. All alone the five heroes tore through hordes of demons and proceeded to the Demon King.,決戦は魔大陸にて行われた。勇者たちはたったの五人で魔物の群れを切り裂き、魔王の元へと進んだ。,결전은 마왕국에서 치러졌다. 용사들은 단 다섯 명이서 마물의 무리를 뚫고 마왕의 곁으로 나아갔다.,결전은 마대륙에서 치러졌다. 용사들은 단 다섯 명이서 마물의 무리를 뚫고 마왕의 곁으로 나아갔다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,historyBook12,description,"Exhausted, the five heroes decided to withdraw. They decided to temporarily halt the advance of the demons by destroying the only bridge over the Great Chasm that separates us from the Demon Kingdom.",消耗した五人の勇者は撤退を決めた。魔大陸を分断する大渓谷に架かる唯一の橋を落とすことによって一時的に侵攻を防ぐことにした。,지칠 대로 지친 다섯 용사는 후퇴를 결정했다. 우리와 마왕국을 가르는 대협곡 위에 놓인 유일한 다리를 끊어 마족의 진격을 일시적으로 막아내기로 한 것이다.,지칠 대로 지친 다섯 용사는 후퇴를 결정했다. 우리와 마대륙을 가르는 대협곡 위에 놓인 유일한 다리를 끊어 마족의 진격을 일시적으로 막아내기로 한 것이다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A5EventB4,description,"You want to go to the Demon Kingdom? I can't help you with that! No matter how many wind spirits helped out, we would never be able to carry a human!",魔大陸に行きたいの？そんなの私には無理よ！いくら風の精霊でも、人間を運ぶことはできないわ！,마왕국에 가고 싶다고? 그건 나도 도와줄 수 없어! 바람의 정령들이 아무리 힘을 합쳐도 인간을 태우고 날 수는 없다고!,마대륙에 가고 싶다고? 그건 나도 도와줄 수 없어! 바람의 정령들이 아무리 힘을 합쳐도 인간을 태우고 날 수는 없다고!,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A5EventC1,description,"I am an earth spirit! The soil isn't very healthy. Humans are smart, right? Do you humans have a medicine that can revitalize the soil?",おいら土の精霊！なぁ土が元気ないんだ。人間って頭いいだろ？人間のつくる薬なら土を元気にできるんじゃないかな？,난 대지의 정령이야! 흙이 많이 힘들어 보여. 인간들은 머리가 좋잖아? 흙을 활력 있게 만들어 줄 약 같은 거라도 가지고 있어?,난 땅의 정령이야! 흙이 많이 힘들어 보여. 인간들은 머리가 좋잖아? 흙을 활력 있게 만들어 줄 약 같은 거라도 가지고 있어?,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A8EventD4,description,"It's difficult living so close to the Demon Kingdom, but I'm fascinated by stories of the heroes.",あっちの地方は魔大陸に近くてたいへんだよね、でも、勇者の物語とかあこがれるなー。,"저쪽 동네는 마왕국과 가까워서 힘들겠지만, 난 용사들의 이야기가 정말 동경스럽더라고.","저쪽 동네는 마대륙과 가까워서 힘들겠지만, 난 용사들의 이야기가 정말 동경스럽더라고.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,advancedFireSpellbook,description,Learn new fire magic by reading the Advanced Fire Spellbook. It takes a lot of inspiration to learn.,火の魔導書を読んで火魔法を習得する。習得までに多くのひらめきが必要そうだ。,화염 마도서를 읽고 화염 마법을 익힌다. 깨달음을 얻는 데 많은 영감이 필요할 것 같다.,불의 마도서를 읽고 불 마법을 익힌다. 깨달음을 얻는 데 많은 영감이 필요할 것 같다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,advancedEarthSpellbook,description,Learn new earth magic by reading the Advanced Earth Spellbook. It takes a lot of inspiration to learn.,土の魔導書を読んで土魔法を習得する。習得までに多くのひらめきが必要そうだ。,대지의 마도서를 읽고 대지 마법을 익힌다. 깨달음을 얻는 데 많은 영감이 필요할 것 같다.,땅의 마도서를 읽고 땅 마법을 익힌다. 깨달음을 얻는 데 많은 영감이 필요할 것 같다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,drinkHolyWater,description,Drink holy water in order to develop resistance to poison fog.,聖水を飲んで毒の霧への耐性をつける。,성수를 마셔 독 안개에 대한 저항력을 기른다.,성수를 마셔 독 안개에 대한 내성을 기른다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,autoLevelUpSlot1_ar,description,"Allows you to increase the seed levels of one more creature automatically.
+Auto level up processes every 10 seconds.","「レベルアップ」を自動で行うスロットを得る。（スロット数+1）
+※これによるオートレベルアップは10秒毎に1回実行される。","크리처 한 마리의 씨앗 레벨을 자동으로 올려주는 슬롯을 획득합니다.
+자동 레벨 업은 10초마다 진행됩니다.","크리처 한 마리의 씨앗 레벨을 자동으로 올려주는 슬롯을 획득합니다.
+자동 레벨업은 10초마다 진행됩니다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,offline_research_add1_ar,description,"Increase the stats of ""Additive factor for Offline Bonus"".  See the Offline Bonus page in the Help section for more information.",オフラインボーナス加算倍率を増やす。詳しくはヘルプセクションのオフラインボーナスのページをご覧ください。,"""오프라인 보너스 가산 계수""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요.","""오프라인 보너스 가산 배율""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,autoLevelUpAmount_ar,description,"Increase the amount of seeds that auto level up uses each time. 
+NOTE: It doesn't increase the number of auto level up slots.","オートレベルアップにより一度にレベルアップできる量を増やす。
+注意：スロット数は増えません","자동 레벨업 시 매번 소모되는 씨앗의 양을 증가시킵니다.
+참고: 자동 레벨업 슬롯 수는 증가하지 않습니다.","자동 레벨업 시 한 번에 올릴 수 있는 양을 늘립니다.
+참고: 자동 레벨업 슬롯 수는 증가하지 않습니다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,meniasDiary4,description,"On her way to the Demon King, she stopped several times to use magic and generate gems. The gems produced by Elemental Master's magic possessed a fairly high degree of purity.",旅の途中、彼女は何度か宝石を生成する魔法を使用して見せた。エレメンタルマスターの魔力によって生成された宝石は、かなり高純度の魔力を帯びていた。,"마왕에게 가는 도중, 그녀는 마법을 사용해 보석을 만들어내기 위해 여러 번 멈춰 섰다. 정령술사의 마법으로 만들어진 보석은 꽤 높은 수준의 순도를 지니고 있었다.","마왕에게 가는 도중, 그녀는 마법을 사용해 보석을 만들어내기 위해 여러 번 멈춰 섰다. 정령술의 대가의 마법으로 만들어진 보석은 꽤 높은 수준의 순도를 지니고 있었다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,autoLevelUpAmount2_ar,description,"Increase the amount that auto levels up each time. 
+NOTE: It doesn't increase the number of auto level up slots.","オートレベルアップにより一度にレベルアップできる量を増やす。
+注意：スロット数は増えません","자동 레벨업 시 한 번에 오르는 양을 증가시킵니다.
+참고: 자동 레벨업 슬롯 수는 증가하지 않습니다.","자동 레벨업 시 한 번에 올릴 수 있는 양을 늘립니다.
+참고: 자동 레벨업 슬롯 수는 증가하지 않습니다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,offline_research_add1_sin,description,"Increase the stats of ""Additive factor for Offline Bonus"".  See the Offline Bonus page in the Help section for more information.",オフラインボーナス加算倍率を増やす。詳しくはヘルプセクションのオフラインボーナスのページをご覧ください。,"""오프라인 보너스 가산 계수""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요.","""오프라인 보너스 가산 배율""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C4A5EventD1,description,The Elemental Master has a trump card called Root Magic.,エレメンタルマスターには切り札があります。それは、「根源魔法」。,정령술사에게는 '근원 마법'이라는 비장의 수단이 있다.,정령술의 대가에게는 '근원 마법'이라는 비장의 수단이 있다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C4A5EventD2,description,It is magic that can alter the reality of this world. An Elemental Master recognized by the spirits can only use it once in a lifetime.,この世に理を生み出す魔法。精霊が認めたエレメンタルマスターにのみ、一度だけ使用することが許された魔法です。,이 세상의 이치를 빚어내는 마법. 정령에게 인정받은 정령술사만이 일생에 단 한 번 사용할 수 있도록 허락된 마법이다.,이 세상의 이치를 빚어내는 마법. 정령에게 인정받은 정령술의 대가만이 일생에 단 한 번 사용할 수 있도록 허락된 마법이다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C4A5EventE1,description,"Let me tell you an old story. The first Elemental Master created the principles of Harmony, Inheritance, and Constraint with Root Magic.",昔話をしましょう。原初のエレメンタルマスターは、根源魔法で「調和」、「継承」、「制約」の理を生み出しました。,"옛이야기를 하나 해주지. 태초의 정령술사는 근원 마법으로 '조화', '계승', '제약'의 이치를 만들어냈다.","옛이야기를 하나 해주지. 태초의 정령술의 대가는 근원 마법으로 '조화', '계승', '제약'의 이치를 만들어냈다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C4A5EventE3,description,"His second wish was that a new Elemental Master, with the same abilities, would be born after his death, so that we spirits would not be sad.",さらに、自分の死後に新たなエレメンタルマスターが生まれるように、私たち精霊が悲しくないように、自分と同じ能力を持った人が生まれるように願いました。,"게다가 자신이 죽은 뒤에도 새로운 정령술사가 태어나기를, 우리 정령들이 슬퍼하지 않도록 자신과 같은 능력을 지닌 사람이 태어나기를 빌어주었다.","게다가 자신이 죽은 뒤에도 새로운 정령술의 대가가 태어나기를, 우리 정령들이 슬퍼하지 않도록 자신과 같은 능력을 지닌 사람이 태어나기를 빌어주었다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C4A5EventE4,description,"And finally, to avoid drowning in this overwhelming power, he created the constraint that Root Magic can only be used once in a lifetime. This is the origin of the Elemental Master.",そして最後に、この強大すぎる力に溺れないように、根源魔法は生涯で一度しか使えないという制約を生み出しました。これが、エレメンタルマスターの根源となっているのです。,"그리고 마지막으로, 이 너무나도 강대한 힘에 휩쓸리지 않도록 근원 마법은 평생에 단 한 번만 쓸 수 있다는 제약을 만들어냈다. 이것이 바로 정령술사의 뿌리가 되는 근원이다.","그리고 마지막으로, 이 너무나도 강대한 힘에 휩쓸리지 않도록 근원 마법은 평생에 단 한 번만 쓸 수 있다는 제약을 만들어냈다. 이것이 바로 정령술의 대가의 뿌리가 되는 근원이다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C4A5EventF5,description,Receive the power of the Greater Earth Spirit.,土の大精霊の力を受け取る。,대지의 대정령의 힘을 받아들인다.,땅의 대정령의 힘을 받아들인다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,demonKingsNoteC41,description,My subordinate has kidnapped a little girl with a lot of magical power. It seems that the little girl is from the same Village as the Elemental Master.,部下が魔力の多い小娘を攫ってきた。どうやらその小娘はエレメンタルマスターと同郷の者らしい。,부하가 마력이 가득한 어린 소녀를 납치해 왔다. 아무래도 그 소녀는 정령술사와 같은 고향 출신인 모양이다.,부하가 마력이 가득한 어린 소녀를 납치해 왔다. 아무래도 그 소녀는 정령술의 대가와 같은 고향 출신인 모양이다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,demonKingsNoteC42,description,"We had been draining the Elemental Master's magic power to prevent escape, but ever since the little girl was taken hostage, the Elemental Master has become more cooperative.",エレメンタルマスターの自由を奪うため、魔力を奪い続けてきたが、小娘を人質にすることで以前より協力的になった。,"정령술사의 자유를 빼앗기 위해 마력을 계속해서 빼앗아 왔지만, 소녀를 인질로 잡은 이후로는 예전보다 훨씬 협조적으로 변했다.","정령술의 대가의 자유를 빼앗기 위해 마력을 계속해서 빼앗아 왔지만, 소녀를 인질로 잡은 이후로는 예전보다 훨씬 협조적으로 변했다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A9EventU3,description,"Gilling was surprised to see Bestla. He hugged her and whispered, ""I'm so glad you're alive.""",ギリングはベストラの姿を見て驚きの表情を浮かべた。そして生きていてくれて良かったとつぶやき、彼女を抱きしめた。,"기링은 베스트라를 보고 깜짝 놀랐다. 그는 그녀를 껴안으며 ""살아있어 정말 다행이야""라고 속삭였다.","길링은 베스트라를 보고 깜짝 놀랐다. 그는 그녀를 껴안으며 ""살아있어 정말 다행이야""라고 속삭였다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A9EventM6,description,Gilling talked about what he had seen. He showed the Griffon feather and shared his thoughts.,青年は自らが見たことを語り、グリフォンの羽を見せた。そして内に秘めていた思いを吐露した。,기링은 자신이 본 것에 대해 이야기했다. 그는 그리폰의 깃털을 보여주며 자신의 생각을 나누었다.,길링은 자신이 본 것에 대해 이야기했다. 그는 그리폰의 깃털을 보여주며 자신의 생각을 나누었다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A9EventM10,description,"Gilling, Bestla, I'll leave you to deal with the outside world. On behalf of the village, engage with the outside world to protect the people of this important village.",お前たちに外の世界とのことは任せる。大切な集落の民を守るため、集落を代表して外の世界と関わるのだ。,"기링, 베스트라, 바깥세상과의 일은 너희에게 맡기마. 마을을 대표해 바깥세상과 교류하며 이 소중한 마을 사람들을 지켜다오.","길링, 베스트라, 바깥세상과의 일은 너희에게 맡기마. 마을을 대표해 바깥세상과 교류하며 이 소중한 마을 사람들을 지켜다오.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A9EventM11,description,Gilling and Bestla were confused by the suddenness of the situation...but they quickly made up their minds and accepted to protect their loved ones.,青年と少女はいきなりのことに困惑した。だが、...大切な人を守るため、二人は決意を固めた。,갑작스러운 상황에 기링과 베스트라는 당황했지만... 곧 마음을 다잡고 소중한 사람들을 지키기로 받아들였다.,갑작스러운 상황에 길링과 베스트라는 당황했지만... 곧 마음을 다잡고 소중한 사람들을 지키기로 받아들였다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A9EventR2,description,"And him too...actually, Gilling proposed to me saying, ""When we grow up, be my wife.""",それに彼も。その、じつは彼にプロポーズされまして、大きくなったら嫁に迎えるから待ってろって。,그리고 그 사람도... 사실 기링이 어른이 되면 내 아내로 삼을 테니 기다려 달라고 청혼했답니다.,그리고 그 사람도... 사실 길링이 어른이 되면 내 아내로 삼을 테니 기다려 달라고 청혼했답니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,offline_research_add2_sin,description,"Increase the stats of ""Additive factor for Offline Bonus"".  See the Offline Bonus page in the Help section for more information.",オフラインボーナス加算倍率を増やす。詳しくはヘルプセクションのオフラインボーナスのページをご覧ください。,"""오프라인 보너스 가산 계수""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요.","""오프라인 보너스 가산 배율""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,offline_research_add2_ar,description,"Increase the stats of ""Additive factor for Offline Bonus"".  See the Offline Bonus page in the Help section for more information.",オフラインボーナス加算倍率を増やす。詳しくはヘルプセクションのオフラインボーナスのページをご覧ください。,"""오프라인 보너스 가산 계수""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요.","""오프라인 보너스 가산 배율""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5NornEventALT5,description,"Along with his son, the Muscular Swordsman returned to his hometown to help his rescued wife recuperate. Eventually, it was said that these were the four heroes that challenged the Demon King.",剛腕の剣士と、その息子は救い出した母親の療養のため、故郷の村に戻った。一般的に、魔王へ挑んだのはこの四人の勇者とされている。,근육질 검사는 아들과 함께 고향으로 돌아가 구출된 아내의 요양을 도왔다. 마침내 마왕에게 맞선 이들이 바로 이 네 명의 용사라고 칭송받게 되었다.,강완의 검사는 아들과 함께 고향으로 돌아가 구출된 아내의 요양을 도왔다. 마침내 마왕에게 맞선 이들이 바로 이 네 명의 용사라고 칭송받게 되었다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5IariEventALT4,description,"Along with his son, the Muscular Swordsman returned to his hometown to help his rescued wife recuperate. The Flower Magician also returned to the Village. Thanks to these five heroes, peace was restored to the world.",剛腕の剣士と、その息子は救い出した母親の療養のため、故郷の村に戻った。草花の魔術師も同じく故郷の村へと戻った。この五人の勇者によって世界は平和を取り戻したのだ。,우람한 검사는 아들과 함께 구출한 아내의 요양을 위해 고향 마을로 돌아갔다. 풀꽃의 마법사도 마찬가지로 고향 마을로 돌아갔다. 이 다섯 명의 용사 덕분에 세계는 평화를 되찾았다.,강완의 검사는 아들과 함께 구출한 아내의 요양을 위해 고향 마을로 돌아갔다. 풀꽃의 마법사도 마찬가지로 고향 마을로 돌아갔다. 이 다섯 명의 용사 덕분에 세계는 평화를 되찾았다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5FeniaEventALT4,description,"Along with his son, the Muscular Swordsman returned to his hometown to help his rescued wife recuperate. The Flower Magician also returned to the Village. Thanks to these five heroes, peace was restored to the world.",剛腕の剣士と、その息子は救い出した母親の療養のため、故郷の村に戻った。草花の魔術師も同じく故郷の村へと戻った。この五人の勇者によって世界は平和を取り戻したのだ。,우람한 검사는 아들과 함께 구출한 아내의 요양을 위해 고향 마을로 돌아갔다. 풀꽃의 마법사도 마찬가지로 고향 마을로 돌아갔다. 이 다섯 명의 용사 덕분에 세계는 평화를 되찾았다.,강완의 검사는 아들과 함께 구출한 아내의 요양을 위해 고향 마을로 돌아갔다. 풀꽃의 마법사도 마찬가지로 고향 마을로 돌아갔다. 이 다섯 명의 용사 덕분에 세계는 평화를 되찾았다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A10EventC2_NamelessGod,description,"It must have been an unknown god, as I saw in the abandoned temple.",廃棄神殿で見たような、名も知らぬ神だったはずだと伝える。,"폐기된 신전에서 보았던 것 같은, 이름 없는 신의 모습이었을 것이라고 전한다.","버려진 신전에서 보았던 것 같은, 이름 없는 신의 모습이었을 것이라고 전한다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A10EventI3,description,"The Swift Spearman initially joined the party because he admired the strength of the Muscular Swordsman, but the Muscular Swordsman lost his dominant arm.",神速の槍使いは剛腕の剣士に憧れて、強さだけを求めてついてきていた。しかし剛腕の剣士は利き腕を失ってしまった。,"신속의 창술사는 애초에 강골의 검사의 강함에 반해, 오직 힘만을 좇아 그를 따르고 있었다. 하지만 강골의 검사는 주 사용 팔을 잃고 말았다.","신속의 창술사는 애초에 강완의 검사의 강함에 반해, 오직 힘만을 좇아 그를 따르고 있었다. 하지만 강완의 검사는 주 사용 팔을 잃고 말았다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A10EventI4,description,"Maybe he was discouraged, or maybe he just didn't want to see the Muscular Swordsman in such a state. The Swift Spearman left the party in silence.",失望してしまったのか、それとも落ちぶれる剛腕の剣士を見たくなかったのか。彼は無言でパーティーから去った。,"실망했던 것일까, 아니면 몰락한 강골의 검사의 모습을 차마 볼 수 없었던 것일까. 그는 말없이 파티를 떠났다.","실망했던 것일까, 아니면 몰락한 강완의 검사의 모습을 차마 볼 수 없었던 것일까. 그는 말없이 파티를 떠났다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A10EventI5,description,Perhaps the Swift Spearman sensed that the Muscular Swordsman would attempt to rescue the Elemental Master with reckless abandon.,もしかしたら、剛腕の剣士が無茶を言ってエレメンタルマスターを連れ戻そうとすることを察したのかもしれない。,어쩌면 신속의 창술사는 근육질 검사가 무모하게도 원소술사를 구하려 들 것이라는 걸 직감했는지도 모른다.,어쩌면 신속의 창술사는 강완의 검사가 무모하게도 정령술의 대가를 구하려 들 것이라는 걸 직감했는지도 모른다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A10EventI6,description,"If I, the Archbishop, and the Swift Spearman left the party, it would be nearly impossible to challenge the Demon King again. In his own way, perhaps the Swift Spearman was trying to prevent the Muscular Swordsman from dying in vain.",アークビショップである私と、神速の槍使いが去れば魔王に再度挑むことは不可能に近いだろう。憧れた剛腕の剣士が無駄死にをしないように、彼なりに考えての行動だったのかもしれない。,"대주교인 나와 신속의 창술사마저 파티를 떠난다면, 마왕에게 다시 도전하는 것은 거의 불가능에 가까워질 터였다. 어쩌면 신속의 창술사는 그만의 방식으로, 동경하던 근육질 검사가 개죽음을 당하는 것을 막으려 했던 것일지도 모른다.","대주교인 나와 신속의 창술사마저 파티를 떠난다면, 마왕에게 다시 도전하는 것은 거의 불가능에 가까워질 터였다. 어쩌면 신속의 창술사는 그만의 방식으로, 동경하던 강완의 검사가 개죽음을 당하는 것을 막으려 했던 것일지도 모른다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A10EventI7,description,"Only the Muscular Swordsman and the Archwizard of Ice remained. The Archwizard of Ice told the lamenting Muscular Swordsman, ""I'll see what I can do, but you should go home. You can't leave your child alone in the Village.""",そして残されたのは剛腕の剣士と氷の魔帝。氷の魔帝は嘆く剛腕の剣士に対して、「できることは調べてみせる、だから一度村に戻ってあげて。子供に両親がいないなんてあってはならないから。」と諭した。,"남은 것은 근육질 검사와 얼음의 대마법사뿐이었다. 얼음의 대마법사는 슬퍼하는 근육질 검사에게 ""내가 방법을 찾아볼 테니, 자네는 마을로 돌아가게. 마을에 아이를 혼자 둘 수는 없잖나""라며 타일렀다.","남은 것은 강완의 검사와 얼음의 마제뿐이었다. 얼음의 마제는 슬퍼하는 강완의 검사에게 ""내가 방법을 찾아볼 테니, 자네는 마을로 돌아가게. 마을에 아이를 혼자 둘 수는 없잖나""라며 타일렀다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A10EventI8,description,"It's been a while since we disbanded, but it seems the Archwizard of Ice is still steadily investigating ways to defeat the Demon King. I was informed that the Sapphire Jewel, bestowed to me by the Elemental Master, will be necessary to defeat the Demon King.",決別からしばらく経ったが、氷の魔帝は着実に魔王を倒す手段を調べているようだ。魔王討伐には、エレメンタルマスターから授かった、このサファイアの宝石が必要だとの連絡があった。,"파티가 해체된 지 꽤 시간이 흘렀지만, 얼음의 대마법사는 여전히 묵묵히 마왕을 쓰러뜨릴 방법을 조사하고 있는 모양이다. 마왕을 토벌하려면 원소술사에게 받은 사파이어 보석이 필요할 것이라는 전갈을 받았다.","파티가 해체된 지 꽤 시간이 흘렀지만, 얼음의 마제는 여전히 묵묵히 마왕을 쓰러뜨릴 방법을 조사하고 있는 모양이다. 마왕을 토벌하려면 정령술의 대가에게 받은 사파이어 보석이 필요할 것이라는 전갈을 받았다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A10EventI9,description,"I will be sending my daughter to Academic City with the Sapphire Jewel. This will surely be a good experience for her. As her father, I would be happy if she could become friends with the daughter of the Archwizard of Ice.",サファイアの宝石を持たせて娘を学園都市に送ろうと思う。きっと彼女にはいい経験になるだろう。氷の魔帝の娘と友達になれたら、親としても喜ばしいことだと思う。,"나는 사파이어 보석을 들려 딸을 학원 도시로 보낼 생각이다. 분명 아이에게 좋은 경험이 될 것이다. 아버지로서, 얼음의 대마법사의 딸과 친구가 될 수 있다면 그보다 더 기쁜 일은 없을 것이다.","나는 사파이어 보석을 들려 딸을 학원 도시로 보낼 생각이다. 분명 아이에게 좋은 경험이 될 것이다. 아버지로서, 얼음의 마제의 딸과 친구가 될 수 있다면 그보다 더 기쁜 일은 없을 것이다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A10EventR_ElementMasterDies3,description,"The Demon King must have been as tough as a rock. However, it is unnatural timing for the Elemental Master to die and be passed on to the next generation.",魔王は盤石だったはずだ。なのにあのタイミングでエレメンタルマスターが死に、次世代に継承されるのは、あまりにも不自然だ。,"마왕은 그야말로 철옹성 같았을 텐데. 하필 그런 타이밍에 정령술사가 죽고 다음 세대로 계승되다니, 너무도 부자연스럽지 않나.","마왕은 그야말로 철옹성 같았을 텐데. 하필 그런 타이밍에 정령술의 대가가 죽고 다음 세대로 계승되다니, 너무도 부자연스럽지 않나.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,offline_research_add3_sin,description,"Increase the stats of ""Additive factor for Offline Bonus"".  See the Offline Bonus page in the Help section for more information.",オフラインボーナス加算倍率を増やす。詳しくはヘルプセクションのオフラインボーナスのページをご覧ください。,"""오프라인 보너스 가산 계수""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요.","""오프라인 보너스 가산 배율""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,offline_research_add4_sin,description,"Increase the stats of ""Additive factor for Offline Bonus"".  See the Offline Bonus page in the Help section for more information.",オフラインボーナス加算倍率を増やす。詳しくはヘルプセクションのオフラインボーナスのページをご覧ください。,"""오프라인 보너스 가산 계수""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요.","""오프라인 보너스 가산 배율""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,talkArmorsmithA6,description,You're a traveler? That's rare to see out here. It's good that you're able to use wind magic. We're not good with anything other than fire magic.,お前さんは旅人か？珍しいもンだ。しっかし風魔法が使えるってのは良いもんだな。俺らは火魔法以外からっきしだからよォ。,너는 여행자 붕가? 이 근처에선 보기 드문 손님이네. 바람 마법을 쓸 수 있다니 좋겠어. 우린 화염 마법 빼곤 문외한이라 말이지.,자네는 여행자인가? 보기 드문 손님이군. 그나저나 바람 마법을 쓸 수 있다니 좋겠어. 우린 불 마법 말고는 전혀 쓸 줄 몰라서 말이지.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,offline_research_add5_sin,description,"Increase the stats of ""Additive factor for Offline Bonus"".  See the Offline Bonus page in the Help section for more information.",オフラインボーナス加算倍率を増やす。詳しくはヘルプセクションのオフラインボーナスのページをご覧ください。,"""오프라인 보너스 가산 계수""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요.","""오프라인 보너스 가산 배율""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,offline_research_add3_ar,description,"Increase the stats of ""Additive factor for Offline Bonus"".  See the Offline Bonus page in the Help section for more information.",オフラインボーナス加算倍率を増やす。詳しくはヘルプセクションのオフラインボーナスのページをご覧ください。,"""오프라인 보너스 가산 계수""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요.","""오프라인 보너스 가산 배율""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A12TalkCheerfulMerchant,description,"I heard that there is a useful rock in this village that they call a ""Hot Stone"". Amazingly, they say it can be used to generate fire and heat without the need for fire magic or wood.",この里には「ホットストーン」と呼ばれる便利な石があるらしい。なんと、火の魔法や薪を使わずとも火力や熱源にすることができるという。,"이 마을에는 ""핫 스톤""이라고 불리는 유용한 돌이 있대. 놀랍게도 화염 마법이나 장작 없이도 불과 열을 낼 수 있다고 하더라고.","이 마을에는 ""핫 스톤""이라고 불리는 유용한 돌이 있대. 놀랍게도 불 마법이나 장작 없이도 불과 열을 낼 수 있다고 하더라고.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C6TalkEmblaB1,description,"...nevermind, you've probably forgotten. ...you see, we were the group of delinquents who used to bully Norn...",いえ、忘れてても仕方ありませんから。...その、昔、ノルンちゃんをいじめてた悪ガキ集団なので...。,"...아냐, 잊어버렸어도 할 수 없지. ...그게, 옛날에 노르니를 괴롭히던 불량배 무리였거든...","...아냐, 잊어버렸어도 할 수 없지. ...그게, 옛날에 노른을 괴롭히던 불량배 무리였거든...",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C6TalkEmblaB1,description,I was the one who suggested taking away Norn's beloved flowers. I'm really sorry about that.,ノルンちゃんの大切にしているお花を、奪ってやろうと提案したのは私なんです。本当にごめんなさい。,노르니가 소중히 여기던 꽃을 빼앗자고 제안한 건 나였어. 정말 미안해.,노른이 소중히 여기던 꽃을 빼앗자고 제안한 건 나였어. 정말 미안해.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C6TalkEmblaB1,description,"I regretted what I did... But before I could apologize, both you and Norn were already gone... I'm fortunate that I'm at least able to apologize to you now.",後悔していました...。謝る前に、貴方たちとは会えなくなってしまいましたから...。こうして謝ることができただけ、幸運なものです。,후회하고 있었어... 하지만 사과하기도 전에 너랑 노르니가 떠나버려서... 이렇게라도 너한테 사과할 수 있게 돼서 다행이야.,후회하고 있었어... 하지만 사과하기도 전에 너랑 노른이 떠나버려서... 이렇게라도 너한테 사과할 수 있게 돼서 다행이야.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C6SigurdsSoliloquyFather,description,"...I admired the hero that everyone talked about, the Muscular Swordsman. Everything that I do not possess, he has.",...みんなに語られる勇者に、あの剛腕の剣士に憧れた。俺にはなくて、あいつにはあるもの。,"...모두가 말하던 그 용자, 그 우람한 팔의 검사를 동경했었다. 나에게는 없고, 그 녀석에게는 있는 것.","...모두가 말하던 그 용자, 그 강완의 검사를 동경했었다. 나에게는 없고, 그 녀석에게는 있는 것.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13HatBoy_E2,description,"I am sorry, but I honestly don't know much about the Classical Magic School.",申し訳ないのですが、正直なところ古典魔法派についてはよく知らないのです。,"죄송하지만, 솔직히 고전마법파에 대해서는 잘 모릅니다.","죄송하지만, 솔직히 고전 마법파에 대해서는 잘 모릅니다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Quarrel_T1,description,"Listen, this time the adventurer will cooperate with me and my Magical Theory School. Experiencing the depth of our theory will help him in his adventure.",よいか、今回の冒険者にはワシら魔法理論派の協力をしてもらうんじゃ。我々の理論の深さを体験することは、彼の冒険の助けとなるであろう。,"잘 듣게, 이번에는 저 모험가에게 우리 마법이론파와 협력해 달라고 할 것이야. 우리 이론의 깊이를 체감하는 것은 그의 모험에도 큰 도움이 될 테니 말이지.","잘 듣게, 이번에는 저 모험가에게 우리 마법 이론파와 협력해 달라고 할 것이야. 우리 이론의 깊이를 체감하는 것은 그의 모험에도 큰 도움이 될 테니 말이지.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Quarrel_P1,description,"I have deep respect for both of you. However, if he is to stand in a real battle, the skills of our Practical Magic School will be his greatest weapon.",お二人のことは深く尊敬しております。しかし、彼が実戦に臨むのであれば、我々実用魔法派の技術が彼の最大の武器となるでしょう。,"두 분 모두 깊이 존경하고 있습니다. 하지만 그가 실전의 무대에 선다면, 우리 실용마법파의 기술이 가장 강력한 무기가 될 것입니다.","두 분 모두 깊이 존경하고 있습니다. 하지만 그가 실전의 무대에 선다면, 우리 실용 마법파의 기술이 가장 강력한 무기가 될 것입니다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Quarrel_T2,description,"As a representative of the magical theory school, I would like to ask for your cooperation. My name is Wisegrove, and I am a seeker into the depths of magical theory and knowledge.",我々魔法理論派の代表者として、協力をお願いしたい。名前はワイズグローブ、魔法の理論と知識の深淵を求める者よ。,"마법이론파의 대표로서 협력을 부탁하고 싶군. 내 이름은 와이즈그로브, 마법 이론과 지식의 심연을 추구하는 자다.","마법 이론파의 대표로서 협력을 부탁하고 싶군. 내 이름은 와이즈그로브, 마법 이론과 지식의 심연을 추구하는 자다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Quarrel_T2,description,"The magical theory school is a school dedicated to the elucidation of the principles of magic. Everyone can use magic to a greater or lesser degree, but... But in reality, the principles are not so clear.",魔法理論派は魔法の原理の解明を目的とする派閥じゃ。誰もが多かれ少なかれ魔法を使えるが...実際のところ原理ははっきりしておらんのじゃ。,마법이론파는 마법의 원리를 규명하는 것을 목적으로 하는 파벌이지. 누구나 다소의 차이는 있지만 마법을 쓸 수 있지 않나... 하지만 실제로는 그 원리가 그리 명확하지 않단 말이야.,마법 이론파는 마법의 원리를 규명하는 것을 목적으로 하는 파벌이지. 누구나 다소의 차이는 있지만 마법을 쓸 수 있지 않나... 하지만 실제로는 그 원리가 그리 명확하지 않단 말이야.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Quarrel_P2,description,"I am Franz, representative of the Practical Magic School. The Practical Magic School is a school whose purpose is to apply magic to the real world.",私はフランツ、実用魔法派代表。実用魔法派は、魔法を現実世界に役立てることを目的とした派閥です。,"저는 실용마법파의 대표, 프란츠입니다. 실용마법파는 마법을 현실 세계에 유용하게 쓰는 것을 목적으로 하는 파벌입니다.","저는 실용 마법파의 대표, 프란츠입니다. 실용 마법파는 마법을 현실 세계에 유용하게 쓰는 것을 목적으로 하는 파벌입니다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Quarrel_P2,description,"For you, too, the techniques you will acquire in the Practical Magic school will be useful in your future adventures.",あなたにとっても、実用魔法派で得られる技術は今後の冒険の役に立つでしょう。,당신에게도 실용마법파에서 얻게 되는 기술은 앞으로의 모험에 큰 도움이 될 것입니다.,당신에게도 실용 마법파에서 얻게 되는 기술은 앞으로의 모험에 큰 도움이 될 것입니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Quarrel_C2,description,"I am Eluisia, the representative of the Classical Magic School. Do you know that relics from the past have many unexplained mysteries?",ふふ、私はエルイシア。古典魔法派代表のエルイシアよ。過去の遺物には、解明できない謎が多いことは知っているかしら？,"후후, 난 엘루시아. 고전마법파의 대표 엘루시아예요. 과거의 유물에는 아직도 밝혀지지 않은 수수께끼가 많다는 거, 알고 있나요?","후후, 난 엘루이시아. 고전 마법파의 대표 엘루이시아예요. 과거의 유물에는 아직도 밝혀지지 않은 수수께끼가 많다는 거, 알고 있나요?",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Chore_P1,description,In this forum we intend to develop a wand with strong resistance to magical attacks.,今回のフォーラムでは、私たちは魔法攻撃への強力な耐性を持った杖を開発するつもりです。,이번 포럼에서 우리는 마법 공격에 대한 강력한 저항력을 지닌 지팡이를 개발할 예정입니다.,이번 포럼에서 우리는 마법 공격에 대한 강력한 내성을 지닌 지팡이를 개발할 예정입니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Chore_P1,description,"After all, a strong resistance against demons with increased magical attack power will be necessary.",やはり魔法攻撃力が高まった魔物に対しては、強力な耐性が必要でしょうから。,아무래도 마법 공격력이 더욱 강화된 마물들을 상대하려면 강력한 저항력이 필수적일 테니까요.,아무래도 마법 공격력이 더욱 강화된 마물들을 상대하려면 강력한 내성이 필수적일 테니까요.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Chore_P4,description,"The Commander was right after all! The Commander used his experience as a knight to produce results one after another, and finally he became the representative of the practical magic group.",やっぱり団長は正しかった！団長は騎士としての経験を活かして次々と成果を出していって、遂に実用魔法派でも代表者になっちまった。,"역시 단장님의 선택이 맞았어! 단장님은 기사 시절의 경험을 살려 차례차례 성과를 내시더니, 결국 실용마법파의 대표 자리까지 오르셨지.","역시 단장님의 선택이 맞았어! 단장님은 기사 시절의 경험을 살려 차례차례 성과를 내시더니, 결국 실용 마법파의 대표 자리까지 오르셨지.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Chore_C2,description,"Are you helping out at the Classical Magic School? Eluisia said so? I see. I haven't heard anything about it, but if Lady Eluisia is asking for help, you must be very capable. I'm looking forward to working with you. Would you collect OOPArts for me?",古典魔法派のお手伝い？エルイシア様が？なるほどね。全然聞かされていないが、エルイシア様が依頼をするとなると相当有能なのだろうね。よろしく頼むよ。オーパーツを集めてくれるかい？,"고전 마법파를 도우러 왔다고? 엘이시아 님께서? 그렇구나. 전혀 전해 듣지 못했지만, 엘이시아 님께서 의뢰할 정도라면 엄청난 유능한 인재겠지. 앞으로 잘 부탁해. 혹시 오파츠를 좀 모아줄 수 있을까?","고전 마법파를 도우러 왔다고? 엘루이시아 님께서? 그렇구나. 전혀 전해 듣지 못했지만, 엘루이시아 님께서 의뢰할 정도라면 엄청난 유능한 인재겠지. 앞으로 잘 부탁해. 혹시 오파츠를 좀 모아줄 수 있을까?",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Chore_C2,description,"Haven't you heard about it? Well, I'm sure Lady Eluisia doesn't know about it either. She's only interested in the OOPArts themselves.",聞いていない？まあきっとエルイシア様も知らないだろうからね。あのお方はオーパーツそのものにしか興味がないのさ。,"아직 못 들었어? 뭐, 엘이시아 님도 모르실 테니 당연하겠지만 말이야. 그분은 오파츠 그 자체에만 관심이 있으시거든.","아직 못 들었어? 뭐, 엘루이시아 님도 모르실 테니 당연하겠지만 말이야. 그분은 오파츠 그 자체에만 관심이 있으시거든.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Chore_C2,description,"That's why she left all the planning and policies of this project to us! We are more than happy to be of service to Lady Eluisia, aren't we?",だから今回の企画も製作も全部僕たち任せ！ほんっと、エルイシア様のお役に立てるなんて、これ以上の喜びは無いよね。,"그래서 이번 기획도 제작도 전부 우리들한테 맡겨버리신 거야! 정말이지, 엘이시아 님께 도움이 될 수 있다니 이보다 더 기쁜 일이 어디 있겠어.","그래서 이번 기획도 제작도 전부 우리들한테 맡겨버리신 거야! 정말이지, 엘루이시아 님께 도움이 될 수 있다니 이보다 더 기쁜 일이 어디 있겠어.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Chore_C3,description,"I'm sure that Eluisia doesn't mean anything deep by it, but I have to do it.",エルイシア様のことじゃ、きっと深い意味は無いのじゃろうが、やらねばならぬ。,"엘이시아 님의 성격상 분명 깊은 뜻은 없으시겠지만, 그래도 우리가 움직여야지.","엘루이시아 님의 성격상 분명 깊은 뜻은 없으시겠지만, 그래도 우리가 움직여야지.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Chore_C3,description,"No matter how much I look at them, I don't understand the fascination in the OOPArts themselves. Of course, I am fascinated by the technological value of the OOPArt. But I don't feel the same fascination for them as you do, Lady Eluisia.",どれだけ見ても、オーパーツ自体の魅力は分からぬな。もちろんオーパーツの技術的価値には魅力を感じる。じゃがエルイシア様のようにオーパーツ自体に魅力を感じることは無いの。,아무리 들여다봐도 오파츠 자체의 매력은 잘 모르겠단 말이야. 물론 오파츠가 가진 기술적 가치는 매력적이지만 말이지. 하지만 엘이시아 님처럼 오파츠 그 자체에 푹 빠지게 되지는 않는단 말이야.,아무리 들여다봐도 오파츠 자체의 매력은 잘 모르겠단 말이야. 물론 오파츠가 가진 기술적 가치는 매력적이지만 말이지. 하지만 엘루이시아 님처럼 오파츠 그 자체에 푹 빠지게 되지는 않는단 말이야.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Chore_G_HelpP,description,"Well, don't worry about it. I was just wondering a little about my research as a member of the Practical Magic school.",いえ、お気になさらず。実用魔法派としての研究のことで、少し。,"아, 신경 쓰지 마십시오. 실용마법파의 연구에 대해 조금 고민하던 참이라.","아, 신경 쓰지 마십시오. 실용 마법파의 연구에 대해 조금 고민하던 참이라.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_Common2,description,"The theme of this year's forum is ""Improving the Defense Capability of Magic City. Presentations will be made by representatives from each school. The wands created by each school will be evaluated by the artifact ""Sacred Scales""!",今回のテーマは「魔法都市の防衛力向上」です。発表は各派閥の代表者により行われます。また、各派閥に作成していただいた杖は、アーティファクト「聖なる秤」により、その真価が評価されます！,이번 주제는 「마법도시의 방위력 향상」입니다. 발표는 각 파벌의 대표자분들께서 진행해 주십니다. 또한 각 파벌에서 제작해 주신 지팡이는 아티팩트인 「성스러운 저울」을 통해 그 진가가 평가됩니다!,이번 주제는 「마법도시의 방위력 향상」입니다. 발표는 각 파벌의 대표자분들께서 진행해 주십니다. 또한 각 파벌에서 제작해 주신 지팡이는 아티팩트인 「신성한 저울」을 통해 그 진가가 평가됩니다!,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_T1,description,The first to make a presentation is Franz of the Practical Magic school!,まず最初に発表していただくのは、実用魔法派のフランツ様です！,가장 먼저 발표해 주실 분은 실용마법파의 프란츠 님입니다!,가장 먼저 발표해 주실 분은 실용 마법파의 프란츠 님입니다!,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_T2,description,"This time we have created the ""Anti-Magic Wand,"" a wand with strong resistance to magical attacks.",今回私たちが作成したのは、魔法攻撃への強力な耐性を持った杖、「アンチマジック・ワンド」です。,"이번에 저희가 제작한 것은 마법 공격에 강력한 저항력을 지닌 지팡이, 「안티매직 완드」입니다.","이번에 저희가 제작한 것은 마법 공격에 강력한 내성을 지닌 지팡이, 「안티매직 완드」입니다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_T3,description,"Thank you very much, Mr. Franz of the Practical Magic School! Now please place the Anti-Magic Wand on the sacred scales.",実用魔法派フランツ様、ありがとうございました！ではアンチマジック・ワンドを聖なる秤の上に置いてください。,"실용 마법파의 프란츠 님, 감사합니다! 그럼 안티매직 완드를 성스러운 저울 위에 올려주세요.","실용 마법파의 프란츠 님, 감사합니다! 그럼 안티매직 완드를 신성한 저울 위에 올려주세요.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_T3,description,"The result is... Rank ""B""! That's great for Practical Magic school, the result is seamless and stable!",結果は...「Bランク」です！さすがは実用魔法派、隙のない安定した結果です！,결과는... 「B랭크」입니다! 과연 실용마법파답게 틈 없는 안정적인 결과네요!,결과는... 「B랭크」입니다! 과연 실용 마법파답게 틈 없는 안정적인 결과네요!,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_T3,description,"Now, let's continue with the classical magic school, Eluisia!",それでは続きまして、古典魔法派エルイシア様です！,"그럼 계속해서, 고전마법파의 엘이시아 님입니다!","그럼 계속해서, 고전 마법파의 엘루이시아 님입니다!",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_T5,description,"Rank ""B."" Although it does not directly affect the improvement of our defenses, it seems that the Sacred Scales gave it a high rating!",「Bランク」です！防衛力の向上に直接は影響しませんが、聖なる秤は高い評価をしたようです！,"「B랭크」입니다! 방위력 향상에 직접적인 영향은 없지만, 성스러운 저울은 높게 평가해 준 모양입니다!","「B랭크」입니다! 방위력 향상에 직접적인 영향은 없지만, 신성한 저울은 높게 평가해 준 모양입니다!",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_T7,description,"It is said that there are still some things we don't know about the Sacred Scale, but there is such a thing as an ""S"" rank?",聖なる秤についてはまだ分からないこともあるとされていますが、Sランクなんて存在するんですね。,"성스러운 저울에 대해서는 아직 밝혀지지 않은 부분도 많다고 하는데, S랭크라는 것도 실제로 존재하군요.","신성한 저울에 대해서는 아직 밝혀지지 않은 부분도 많다고 하는데, S랭크라는 것도 실제로 존재하군요.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_T9,description,"Well, well... It's too big to be measured on a sacred scale, but... What you are saying sounds decent. How about this?",これはこれは... 大きすぎて聖なる秤では測れないですが... 言っていることはまともに聞こえます。これはいかがしましょうか？,이거 참… 너무 거대해서 성스러운 저울로는 측정할 수도 없지만… 하시는 말씀은 제법 그럴듯하게 들리네요. 이거 어떻게 해야 할까요?,이거 참… 너무 거대해서 신성한 저울로는 측정할 수도 없지만… 하시는 말씀은 제법 그럴듯하게 들리네요. 이거 어떻게 해야 할까요?,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_P3,description,"Thank you, Wisegrove from the magical theory school! Now place your elemental wand on the sacred scales.",魔法理論派ワイズグローブ様、ありがとうございました！ではエレメンタルワンドを聖なる秤の上に置いてください。,"마법 이론파의 와이즈그로브 님, 감사합니다! 그럼 엘리멘탈 완드를 성스러운 저울 위에 올려놓아 주십시오.","마법 이론파의 와이즈그로브 님, 감사합니다! 그럼 엘리멘탈 완드를 신성한 저울 위에 올려놓아 주십시오.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_P3,description,"The result... Rank ""B"". The Sacred Scales rated the Elemental Wand as B rank! I look forward to a future where even I can freely manipulate attribute magic!",結果は... 「Bランク」です！聖なる秤はエレメンタルワンドをBランクと評価しました！私でも属性魔法を自由に操れるような未来を楽しみにしています！,"결과는... ""B랭크""입니다! 성스러운 저울은 엘리멘탈 완드를 B랭크으로 평가했습니다! 저 같은 사람도 속성 마법을 자유롭게 부릴 수 있는 미래를 기대해 봅니다!","결과는... ""B랭크""입니다! 신성한 저울은 엘리멘탈 완드를 B랭크으로 평가했습니다! 저 같은 사람도 속성 마법을 자유롭게 부릴 수 있는 미래를 기대해 봅니다!",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_P3,description,"Next up, please let's hear from the Classical Magic School, Eluisia!",続いては、古典魔法派のエルイシア様、お願いします！,"다음으로, 고전 마법파의 엘루시아 님의 발표를 들어보겠습니다!","이어서, 고전 마법파의 엘루이시아 님, 부탁드립니다!",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_P5,description,"Rank ""B."" Although it does not directly affect the improvement of our defenses, it seems that the Sacred Scales gave it a high rating!",「Bランク」です！防衛力の向上に直接は影響しませんが、聖なる秤は高い評価をしたようです！,"""B랭크""입니다! 방위력 향상에 직접적인 영향은 주지 않지만, 성스러운 저울이 높게 평가해 준 모양입니다!","""B랭크""입니다! 방위력 향상에 직접적인 영향은 주지 않지만, 신성한 저울이 높게 평가해 준 모양입니다!",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_P6,description,"This time we have created the ""Anti-Magic Wand,"" a wand with strong resistance to magical attacks.",今回私たちが作成したのは、魔法攻撃への強力な耐性を持った杖、「アンチマジック・ワンド」です。,"이번에 저희가 제작한 것은 마법 공격에 강력한 저항력을 지닌 지팡이, ""안티매직 완드""입니다.","이번에 저희가 제작한 것은 마법 공격에 강력한 내성을 지닌 지팡이, ""안티매직 완드""입니다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_P7,description,"Thank you, Mr. Franz from the practical magic school! What judgment will the sacred scales give?",実用魔法派フランツ様、ありがとうございました！聖なる秤はどのような判定を下すのでしょうか！,"실용 마법파의 프란츠 님, 감사합니다! 성스러운 저울은 과연 어떤 판정을 내릴까요!","실용 마법파의 프란츠 님, 감사합니다! 신성한 저울은 과연 어떤 판정을 내릴까요!",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_P7,description,"It is said that there are still some things we don't know about the Sacred Scale, but there is such a thing as an ""S"" rank?",聖なる秤についてはまだ分からないこともあるとされていますが、Sランクなんて存在するんですね。,"성스러운 저울에 대해서는 아직 밝혀지지 않은 점도 많다고 하지만, S랭크라는 게 정말 존재했군요.","신성한 저울에 대해서는 아직 밝혀지지 않은 점도 많다고 하지만, S랭크라는 게 정말 존재했군요.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_P15,description,"This is the ""Anti-Magic Wand"" of the Practical Magic school! All schools had great results, but this is the first time in history that it has been ranked S. It is a perfection that lives up to its rank, making it the number one!",実用魔法派の「アンチマジック・ワンド」です！どの派閥も素晴らしい成果だったのですが、史上初のＳランクであることと、そのランクに恥じぬ完成度で見事一番となりました！,"실용마법파의 ""안티매직 완드""입니다! 모든 파벌의 성과가 훌륭했지만, 사상 최초의 S랭크라는 점과 그에 걸맞은 완성도로 당당히 1위를 차지했습니다!","실용 마법파의 ""안티매직 완드""입니다! 모든 파벌의 성과가 훌륭했지만, 사상 최초의 S랭크라는 점과 그에 걸맞은 완성도로 당당히 1위를 차지했습니다!",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_C1,description,The first to present is Mr. Wisegrove from Magical Theory School!,まず最初に発表していただくのは、魔法理論派のワイズグローブ様です！,가장 먼저 발표할 분은 마법이론파의 와이즈그로브 님입니다!,가장 먼저 발표할 분은 마법 이론파의 와이즈그로브 님입니다!,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_C3,description,"Thank you very much, magical theorist Wisegrove! Now please place the Elemental Wand on the Sacred Scale.",魔法理論派ワイズグローブ様、ありがとうございました！ではエレメンタルワンドを聖なる秤の上に置いてください。,"마법 이론가 와이즈그로브님, 정말 감사합니다! 그럼 엘리멘탈 완드를 성스러운 저울 위에 올려주세요.","마법 이론파 와이즈그로브님, 정말 감사합니다! 그럼 엘리멘탈 완드를 신성한 저울 위에 올려주세요.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_C3,description,"The result is... ""B"" rank! The Sacred Scale rated the Elemental Wand as ""B"" rank! I look forward to a future where even I can freely manipulate attribute magic!",結果は... 「Bランク」です！聖なる秤はエレメンタルワンドをBランクと評価しました！私でも属性魔法を自由に操れるような未来を楽しみにしています！,결과는... 'B랭크'입니다! 성스러운 저울이 엘리멘탈 완드를 B랭크으로 평가했습니다! 저 같은 사람도 속성 마법을 자유롭게 다룰 수 있는 미래가 기대되네요!,결과는... 'B랭크'입니다! 신성한 저울이 엘리멘탈 완드를 B랭크으로 평가했습니다! 저 같은 사람도 속성 마법을 자유롭게 다룰 수 있는 미래가 기대되네요!,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_C4,description,"This time we have created the ""Anti-Magic Wand,"" a wand with strong resistance to magical attacks.",今回私たちが作成したのは、魔法攻撃への強力な耐性を持った杖、「アンチマジック・ワンド」です。,"이번에 저희가 제작한 것은 마법 공격에 대한 강력한 저항력을 지닌 지팡이, '안티매직 완드'입니다.","이번에 저희가 제작한 것은 마법 공격에 대한 강력한 내성을 지닌 지팡이, '안티매직 완드'입니다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_C4,description,"It can dramatically increase the user's magical defense. We researched monsters to create this wand. We have also tested it ourselves many times, and it is now ready to use.",使用者の魔法防御を飛躍的に高めることができます。作成にあたり魔物のリサーチを行いました。また、私たち自身で実証実験も何度も行っており、いますぐに使用可能なほど完成度が高いものとなっています。,"사용자의 마법 방어력을 비약적으로 높여줄 수 있습니다. 제작을 위해 마물 조사를 진행했죠. 또한 저희 스스로 실증 실험도 수없이 거쳤기에, 당장이라도 사용할 수 있을 정도로 완성도가 높습니다.","사용자의 마법 방어력을 비약적으로 높여줄 수 있습니다. 제작을 위해 마물 연구를 진행했죠. 또한 저희 스스로 실증 실험도 수없이 거쳤기에, 당장이라도 사용할 수 있을 정도로 완성도가 높습니다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_C5,description,"Thank you very much, Mr. Franz of the Practical Magic School! Now please place the anti-magic wand on the sacred scales.",実用魔法派フランツ様、ありがとうございました！ではアンチマジック・ワンドを聖なる秤の上に置いてください。,"실용 마법파의 프란츠 님, 감사합니다! 그럼 안티매직 완드를 성스러운 저울 위에 올려주세요.","실용 마법파의 프란츠 님, 감사합니다! 그럼 안티매직 완드를 신성한 저울 위에 올려주세요.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_C7,description,"It is said that there are still some things we don't know about the Sacred Scale, but there is such a thing as an ""S"" rank?",聖なる秤についてはまだ分からないこともあるとされていますが、Sランクなんて存在するんですね。,"성스러운 저울에 대해서는 아직 밝혀지지 않은 점도 많다고 하지만, S랭크라는 것도 존재하군요.","신성한 저울에 대해서는 아직 밝혀지지 않은 점도 많다고 하지만, S랭크라는 것도 존재하군요.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_C9,description,"Well, well... It's too big to be measured on a sacred scale, but... What you are saying sounds decent. How about this?",これはこれは... 大きすぎて聖なる秤では測れないですが... 言っていることはまともに聞こえます。これはいかがしましょうか？,저기요... 너무 커서 성스러운 저울로도 잴 수 없지만... 하시는 말씀은 그럴듯하네요. 이건 어떻게 해야 할까요?,저기요... 너무 커서 신성한 저울로도 잴 수 없지만... 하시는 말씀은 그럴듯하네요. 이건 어떻게 해야 할까요?,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_C15,description,"It is the ""Harvest Wand"" of the Classical Magic School! All schools had great results, but this is the first time in history that it has been ranked S. It is a perfection that lives up to its rank, making it the number one!",古典魔法派の「豊穣の杖」です！どの派閥も素晴らしい成果だったのですが、史上初のＳランクであることと、そのランクに恥じぬ完成度で見事一番となりました！,"바로 고전마법학파의 '풍요의 지팡이'입니다! 모든 학파가 훌륭한 성과를 거두었지만, 역사상 최초의 S랭크이라는 점과 그에 걸맞은 완성도로 당당히 1위를 차지했습니다!","바로 고전 마법파의 '풍요의 지팡이'입니다! 모든 학파가 훌륭한 성과를 거두었지만, 역사상 최초의 S랭크이라는 점과 그에 걸맞은 완성도로 당당히 1위를 차지했습니다!",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13AfterCompetition_Three4,description,"There were parts that just didn't work right, and that's when he showed up. He said that he's from a group that calls themselves ""Liberators"".",どうしてもうまく動かない部分があってな、そこにちょうどアイツが現れたんだ。自分のことを「解放者」とは名乗っていたが。,"도무지 제대로 작동하지 않는 부분이 있었는데, 마침 그때 그 녀석이 나타났지. 자신을 '해방자'라고 부르는 집단 소속이라고 하더군.","도저히 제대로 작동하지 않는 부분이 있었는데, 마침 그때 그 녀석이 나타났지. 스스로를 ‘해방자’라고 부르더군.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13AfterCompetition_Three4,description,"I was convinced that if I used the artificial parts he brought, I would suddenly be able to complete the project!",そいつの持ってきた人造アーティファクトを使えば、急に完成までこぎつけると確信したね！,그 녀석이 가져온 인조 부품을 쓰면 단숨에 완성시킬 수 있을 거라고 확신했다고!,그 녀석이 가져온 인공 아티팩트를 쓰면 단숨에 완성시킬 수 있을 거라고 확신했다고!,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_GA3,description,"Thank you very much, Wisegrove, Magical Theory School! Now please place the Elemental Wand on the Sacred Scale.",魔法理論派ワイズグローブ様、ありがとうございました！ではエレメンタルワンドを聖なる秤の上に置いてください。,"마법 이론파의 와이즈그로브 님, 감사합니다! 그럼 엘리멘탈 완드를 성스러운 저울 위에 올려주세요.","마법 이론파의 와이즈그로브 님, 감사합니다! 그럼 엘리멘탈 완드를 신성한 저울 위에 올려주세요.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_GA3,description,"The result is... ""B"" rank! The Sacred Scale rated the Elemental Wand as B rank! I look forward to a future where even I can freely manipulate attribute magic!",結果は... 「Bランク」です！聖なる秤はエレメンタルワンドをBランクと評価しました！私でも属性魔法を自由に操れるような未来を楽しみにしています！,결과는... 「B랭크」입니다! 성스러운 저울은 엘리멘탈 완드를 B랭크로 평가했습니다! 저라도 속성 마법을 자유롭게 다룰 수 있는 미래를 기대해 봅니다!,결과는... 「B랭크」입니다! 신성한 저울은 엘리멘탈 완드를 B랭크로 평가했습니다! 저라도 속성 마법을 자유롭게 다룰 수 있는 미래를 기대해 봅니다!,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_GA4,description,"This time we have created the ""Anti-Magic Wand,"" a wand with strong resistance to magical attacks.",今回私たちが作成したのは、魔法攻撃への強力な耐性を持った杖、「アンチマジック・ワンド」です。,"이번에 저희가 제작한 것은 마법 공격에 대한 강력한 저항력을 지닌 지팡이, 「안티매직 완드」입니다.","이번에 저희가 제작한 것은 마법 공격에 대한 강력한 내성을 지닌 지팡이, 「안티매직 완드」입니다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_GA4,description,"It can dramatically increase the user's magical defense. We researched monsters to create this wand. We have also tested it ourselves many times, and it is now ready to use.",使用者の魔法防御を飛躍的に高めることができます。作成にあたり魔物のリサーチを行いました。また、私たち自身で実証実験も何度も行っており、いますぐに使用可能なほど完成度が高いものとなっています。,"사용자의 마법 방어력을 비약적으로 높여줄 수 있습니다. 제작을 위해 마물들을 조사했죠. 또한 저희 스스로 실증 실험도 수없이 거쳤기에, 당장이라도 사용 가능한 완성도를 자랑합니다.","사용자의 마법 방어력을 비약적으로 높여줄 수 있습니다. 제작을 위해 마물을 연구했죠. 또한 저희 스스로 실증 실험도 수없이 거쳤기에, 당장이라도 사용 가능한 완성도를 자랑합니다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_GA5,description,"Thank you very much, Mr. Franz of the Practical Magic School! Now please place the anti-magic wand on the sacred scales.",実用魔法派フランツ様、ありがとうございました！ではアンチマジック・ワンドを聖なる秤の上に置いてください。,"실용 마법파의 프란츠 님, 감사합니다! 그럼 안티매직 완드를 성스러운 저울 위에 올려주세요.","실용 마법파의 프란츠 님, 감사합니다! 그럼 안티매직 완드를 신성한 저울 위에 올려주세요.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_GA7,description,"Rank ""B."" Although it does not directly affect the improvement of our defenses, it seems that the Sacred Scales gave us a high rating!",「Bランク」です！防衛力の向上に直接は影響しませんが、聖なる秤は高い評価をしたようです！,"「B랭크」입니다! 방위력 향상에 직접적인 영향은 주지 않지만, 성스러운 저울이 높게 평가해 준 모양입니다!","「B랭크」입니다! 방위력 향상에 직접적인 영향은 주지 않지만, 신성한 저울이 높게 평가해 준 모양입니다!",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_GA9,description,"Well, well... It's too big to be measured on a sacred scale, but... What you are saying sounds decent. How about this?",これはこれは... 大きすぎて聖なる秤では測れないですが... 言っていることはまともに聞こえます。これはいかがしましょうか？,"저기, 저기... 너무 커서 성스러운 저울로는 측정할 수 없지만... 하시는 말씀은 그럴듯하네요. 이걸 어떻게 해야 할까요?","저기, 저기... 너무 커서 신성한 저울로는 측정할 수 없지만... 하시는 말씀은 그럴듯하네요. 이걸 어떻게 해야 할까요?",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13AfterCompetition_GA4,description,"There were parts that just didn't work right, and that's when he showed up. He called himself a ""Liberator"".",どうしてもうまく動かない部分があってな、そこにちょうどアイツが現れたんだ。自分のことを「解放者」とは名乗っていたが。,"도저히 제대로 작동하지 않는 부분이 있었는데, 마침 그때 녀석이 나타났어. 스스로를 ""해방자""라고 부르더군.","도저히 제대로 작동하지 않는 부분이 있었는데, 마침 그때 그 녀석이 나타났지. 스스로를 ‘해방자’라고 부르더군.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_GB3,description,"Thank you very much, Wisegrove of Magical Theory School! Now please place the Elemental Wand on the Sacred Scale.",魔法理論派ワイズグローブ様、ありがとうございました！ではエレメンタルワンドを聖なる秤の上に置いてください。,"마법 이론파의 와이즈그로브 님, 감사합니다! 그럼 엘리멘탈 완드를 성스러운 저울 위에 올려주세요.","마법 이론파의 와이즈그로브 님, 감사합니다! 그럼 엘리멘탈 완드를 신성한 저울 위에 올려주세요.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_GB3,description,"Next up, please, Franz of the Practical Magic School!",続いては、古典魔法派のエルイシア様、お願いします！,"이어서, 실용 마법파의 프란츠 님 부탁드립니다!","이어서, 고전 마법파의 엘루이시아 님, 부탁드립니다!",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_GB4,description,"It can dramatically increase the user's magical defense. We researched monsters to create this wand. We have also tested it ourselves many times, and it is now ready to use.",使用者の魔法防御を飛躍的に高めることができます。作成にあたり魔物のリサーチを行いました。また、私たち自身で実証実験も何度も行っており、いますぐに使用可能なほど完成度が高いものとなっています。,"사용자의 마법 방어력을 비약적으로 높일 수 있습니다. 제작에 앞서 마물들을 조사했죠. 또한 저희 스스로 실증 실험도 수없이 거쳤으며, 당장이라도 사용 가능한 완성도를 자랑합니다.","사용자의 마법 방어력을 비약적으로 높일 수 있습니다. 제작에 앞서 마물을 연구했죠. 또한 저희 스스로 실증 실험도 수없이 거쳤으며, 당장이라도 사용 가능한 완성도를 자랑합니다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_GB5,description,"Thank you very much, Mr. Franz of the Practical Magic School! Now please place the anti-magic wand on the sacred scales.",実用魔法派フランツ様、ありがとうございました！ではアンチマジック・ワンドを聖なる秤の上に置いてください。,"실용 마법파의 프란츠 님, 감사합니다! 그럼 안티매직 완드를 성스러운 저울 위에 올려주세요.","실용 마법파의 프란츠 님, 감사합니다! 그럼 안티매직 완드를 신성한 저울 위에 올려주세요.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Competition_GB7,description,"Another ""A"" rank! It is clear from the perfection of the wand that the sacred scales have not been broken!",またもや「Aランク」です！聖なる秤が壊れてしまったわけではないことは、杖の完成度を見れば明らかです！,또다시 「A랭크」입니다! 성스러운 저울이 고장 난 게 아니라는 건 지팡이의 완성도를 보면 명백합니다!,또다시 「A랭크」입니다! 신성한 저울이 고장 난 게 아니라는 건 지팡이의 완성도를 보면 명백합니다!,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13AfterCompetition_GB4,description,"There were parts that just didn't work right, and that's when he showed up. He called himself ""Liberators"".",どうしてもうまく動かない部分があってな、そこにちょうどアイツが現れたんだ。自分のことを「解放者」とは名乗っていたが。,"도저히 제대로 안 움직이는 부분이 있었는데, 마침 그때 그 녀석이 나타났지. 스스로를 '해방자'라고 부르더라고.","도저히 제대로 작동하지 않는 부분이 있었는데, 마침 그때 그 녀석이 나타났지. 스스로를 ‘해방자’라고 부르더군.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13CreatePlate6,description,"I thank you. From now on, I will display the wand I created in the Arcana Forum as a symbol of the Practical Magic school.",感謝いたします。今後は実用魔法派の象徴として、今回のアルカナフォーラムで作成した杖を飾ろうと思います。,감사합니다. 앞으로는 이번 아르카나 포럼에서 제작한 지팡이를 실용마법파의 상징으로 전시해 두어야겠습니다.,감사합니다. 앞으로는 이번 아르카나 포럼에서 제작한 지팡이를 실용 마법파의 상징으로 전시해 두어야겠습니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13_FiliArcanaForum2,description,Franz from the practical magic school used to be in the Knights!,実用魔法派のフランツは、元は騎士団にいたんだってさ！,실용마법학파의 프란츠는 원래 기사단에 있었다지 뭐야!,실용 마법파의 프란츠는 원래 기사단에 있었다지 뭐야!,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13_FiliArcanaForum2,description,And then there's Eluisia from the classical magic school? I heard that lady has lived a long time and hasn't changed her appearance in years!,あとは、古典魔法派のエルイシアかな？あの人、ずっと長生きしてて何年も姿が変わってないらしいわ！,그리고 고전마법학파의 엘루이시아였나? 그 사람은 엄청 오래 살았는데 몇 년째 모습이 그대로라더라고!,그리고 고전 마법파의 엘루이시아였나? 그 사람은 엄청 오래 살았는데 몇 년째 모습이 그대로라더라고!,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13_AlderGolemResearch,description,"What does liberating something have to do with giving me a artificial artifact...? I see! To liberate the potential of my talent and skill, huh?",何かを解放することと、俺に人造アーティファクトを渡すことに何の関係が...。なるほど！俺の才能と技術の可能性を解放させるためか！,무언가를 해방하는 것과 내게 인조 아티팩트를 건네주는 게 대체 무슨 상관이지...? 그렇군! 내 재능과 기술의 가능성을 해방시키기 위해서인가!,무언가를 해방하는 것과 내게 인공 아티팩트를 건네주는 게 대체 무슨 상관이지...? 그렇군! 내 재능과 기술의 가능성을 해방시키기 위해서인가!,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13_EluisiaArtificialArtifact,description,"Indeed, I would surely be content if I could entirely focus my efforts on Artificial Artifacts instead.",人造アーティファクトを心行くまで研究できれば、きっとワタシも満足できるわね。,"그래, 인조 아티팩트에만 온전히 노력을 집중할 수 있다면 정말이지 만족스러울 텐데.","그래, 인공 아티팩트에만 온전히 노력을 집중할 수 있다면 정말이지 만족스러울 텐데.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13_EluisiaArtificialArtifact,description,"The more Artificial Artifacts obtained, the closer I get to understanding. The more satisfied I become.",人造アーティファクトを手に入れれば入れるほど、私は真実に近づく。そうすればするほど、ワタシは満たされていくの。,"인조 아티팩트를 많이 얻을수록 진실에 더 가까워지고, 내 마음은 더욱 충만해져.","인공 아티팩트를 많이 얻을수록 진실에 더 가까워지고, 내 마음은 더욱 충만해져.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13_EluisiaArtificialArtifact,description,"And perhaps I might share what I discover about Artificial Artifacts, if anything is to be discovered at all.",人造アーティファクトについて何か分かったら、連絡するわね。,"그리고 어쩌면… 인조 아티팩트에 대해 알아낸 것들이 있다면, 무언가 발견되는 대로 너와 공유할지도 모르지.","그리고 어쩌면… 인공 아티팩트에 대해 알아낸 것들이 있다면, 무언가 발견되는 대로 너와 공유할지도 모르지.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A14MadameAfterCookingA,description,You’ve brought something very nostalgic. Did Mr. Gourmet suggest this?,ずいぶんと懐かしいものを出してきたわね。ミスターグルメの入れ知恵かしら？,참으로 그리운 것을 들고 왔네요. 미스터 구르메가 시키기라도 하던가요?,참으로 그리운 것을 들고 왔네요. 미식가가 시키기라도 하던가요?,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A14MadameAfterCookingB,description,You’ve brought something very nostalgic. Did Mr. Gourmet suggest this?,ずいぶんと懐かしいものを出してきたわね。ミスターグルメの入れ知恵かしら？,참으로 그리운 것을 들고 왔네요. 미스터 구르메가 시키기라도 하던가요?,참으로 그리운 것을 들고 왔네요. 미식가가 시키기라도 하던가요?,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A14EvilWitch2,description,"It requires a high level of magical skill, though not necessarily at the level of an Elemental Master.",それこそエレメンタルマスター級とは言わないが、高度な魔法技術が必要だからねぇ。,"정령술사 수준까지는 아니더라도, 꽤 고도의 마법 기술이 필요하거든.","정령술의 대가 수준까지는 아니더라도, 꽤 고도의 마법 기술이 필요하거든.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A14EvilWitch2,description,"Plants grow by absorbing magic from the earth. Mandragora, in particular, thrives in environments rich in magic.",植物というのは土の魔力を吸って成長しているからねぇ。特に魔力が濃い環境では、マンドラゴラのようなものが上手く育つというわけさね。,식물은 대지의 마력을 흡수하며 자라거든. 특히 맨드레이크는 마력이 풍부한 환경에서 아주 잘 자란단다.,식물은 땅의 마력을 흡수하며 자라거든. 특히 맨드레이크는 마력이 풍부한 환경에서 아주 잘 자란단다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,talkNarviB,description,My plan has fallen apart. I should have been able to defeat Grimhild and then get rid of that girl...,計画は破綻ね。グリムヒルトのやつに勝って、あの女を始末できるはずが...。,내 계획이 수포로 돌아갔어. 그림힐드를 쓰러뜨리고 그 계집을 없애버렸어야 했는데...,내 계획이 수포로 돌아갔어. 그림힐트를 쓰러뜨리고 그 계집을 없애버렸어야 했는데...,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,talkNarviF,description,"You're the son of the Muscular Swordsman and the Elemental Master, right? Huh, I can see how you're this strong then.",あなたは剛腕の剣士とエレメンタルマスターの息子よね？なら、それだけ強いのも納得ね。,"너, 근육질 검사와 정령술의 대가의 아들이지? 훗, 그러니 그렇게 강할 수밖에.","너, 강완의 검사와 정령술의 대가의 아들이지? 훗, 그러니 그렇게 강할 수밖에.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,talkNarviF,description,"He is probably the best dark-attribute magician alive, his control of dark spirits can make miracles.",魔王は現代最強の闇属性魔術師よ。彼の操る闇の精霊なら、奇跡だって起こせるかもしれないわ。,그는 아마 현존하는 가장 강력한 암속성 마술사일 거야. 그가 부리는 어둠의 정령들은 기적을 일으킬 수 있지.,그는 아마 현존하는 가장 강력한 어둠 속성 마술사일 거야. 그가 부리는 어둠의 정령들은 기적을 일으킬 수 있지.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,giveCollectorD,description,"The Elemental Master's power crystallized into magical gems, its value is unfathomable.",エレメンタルマスターの力が結晶化した魔法の宝石。その価値は、計り知れない。,정령술사의 힘이 결정화된 마법의 보석. 그 가치는 헤아릴 수 없다.,정령술의 대가의 힘이 결정화된 마법의 보석. 그 가치는 헤아릴 수 없다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,giveCollectorE,description,"The Elemental Master's power crystallized into magical gems, its value is unfathomable.",エレメンタルマスターの力が結晶化した魔法の宝石。その価値は、計り知れない。,정령술사의 힘이 결정화된 마법의 보석. 그 가치는 헤아릴 수 없다.,정령술의 대가의 힘이 결정화된 마법의 보석. 그 가치는 헤아릴 수 없다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,giveCollectorF,description,"The Elemental Master's power crystallized into magical gems, its value is unfathomable",エレメンタルマスターの力が結晶化した魔法の宝石。その価値は、計り知れない。,정령술사의 힘이 결정화된 마법의 보석. 그 가치는 헤아릴 수 없다.,정령술의 대가의 힘이 결정화된 마법의 보석. 그 가치는 헤아릴 수 없다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,giveCollectorG,description,"The Elemental Master's power crystallized into magical gems, its value is unfathomable.",エレメンタルマスターの力が結晶化した魔法の宝石。その価値は、計り知れない。,정령술사의 힘이 결정화된 마법의 보석. 그 가치는 헤아릴 수 없다.,정령술의 대가의 힘이 결정화된 마법의 보석. 그 가치는 헤아릴 수 없다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,talkCollectorD,description,"Now everything makes sense, only the Elemental Master could make something like this. Since it comes from such a character, it's priceless.",なるほど、すべての謎が解けた。これを創れるのは、エレメンタルマスターただ一人。本人の手によるものなら、これはもう値段などという尺度では測れない。,이제야 모든 게 이해되는군. 이런 물건을 만들 수 있는 건 정령술사뿐이지. 그런 인물이 만든 것이라면 그야말로 값을 매길 수 없는 보물이야.,이제야 모든 게 이해되는군. 이런 물건을 만들 수 있는 건 정령술의 대가뿐이지. 그런 인물이 만든 것이라면 그야말로 값을 매길 수 없는 보물이야.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,collectorRewardD,description,"A book authored by the Sword King, by the title you can see why he isn't a poet, but the contents are a boon for people that want to become stronger. There are rumors that he was the master of the Muscular Swordsman.",剣王が著した本。タイトルから詩的センスは感じられないが、強くなりたい者にとっては宝の山だ。彼が剛腕の剣士の師だったという噂もある。,"검왕이 저술한 책. 제목에서부터 시적 감각은 찾아볼 수 없지만, 강해지고 싶은 이들에게는 보물과도 같은 내용이 담겨 있다. 그가 근육질 검사의 스승이었다는 소문이 있다.","검왕이 저술한 책. 제목에서부터 시적 감각은 찾아볼 수 없지만, 강해지고 싶은 이들에게는 보물과도 같은 내용이 담겨 있다. 그가 강완의 검사의 스승이었다는 소문이 있다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,researcherBookB,description,"Hahaha, they are calling her an ""Archwizard"" now, she's still wet behind the ears, but it's good to hear my little pupil doing well.",ははは、今では彼女は「氷の魔帝」と呼ばれている。まだ若干の未熟さがあるが、私の小さな弟子がうまくやっているのを聞けるのは嬉しいことだ。,"하하하, 이제 다들 그녀를 '대마법사'라 부르는구나. 아직 풋내기를 벗어나지 못했지만, 나의 작은 제자가 잘 지내고 있다는 소식을 들으니 기쁘다.","하하하, 이제 다들 그녀를 '얼음의 마제'라 부르는구나. 아직 풋내기를 벗어나지 못했지만, 나의 작은 제자가 잘 지내고 있다는 소식을 들으니 기쁘다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,talkLorem,description,"I'm the son of the Elemental Master and the Muscular Swordsman, I can't just ask the Demon King for help, he has captured my mother.",私はエレメンタルマスターと剛腕の剣士の息子です。魔王に助けを求めるわけにはいきません。母は捕らえられてしまったのですから。,나는 정령술사와 근육질 검사의 아들이야. 마왕에게 도움을 청할 수는 없어. 그는 내 어머니를 납치했다고.,나는 정령술의 대가와 강완의 검사의 아들이야. 마왕에게 도움을 청할 수는 없어. 그는 내 어머니를 납치했다고.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,talkWithOldLadyC7B,description,"I can take care of her, but you'll need to find the successor of Yumir, only the Elemental Master can cure something like this.",私は彼女の面倒を見ることができるが、お前はユミルの後継者を見つける必要がある。このような症状を治せるのはエレメンタルマスターだけだ。,"그 아이를 돌봐줄 순 있지만, 유밀의 후계자를 찾아야 해. 이런 증상을 치료할 수 있는 건 정령술사뿐이거든.","그 아이를 돌봐줄 순 있지만, 유밀의 후계자를 찾아야 해. 이런 증상을 치료할 수 있는 건 정령술의 대가뿐이거든.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,talkY,description,"I wasn't always a spirit, you can call me Yeona.",私は最初から精霊だったわけではないのです。私のことはイオナと呼んでください。,내가 처음부터 정령이었던 것은 아니랍니다. 나를 연아라고 불러줘요.,내가 처음부터 정령이었던 것은 아니랍니다. 나를 이오나라고 불러줘요.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A15talkEarthWizard,description,We earth wizards only really work on making buildings and shaping the surface.,私たち土魔法使いは、建築や地表を整えるのが専門ですからね。,우리 대지 마법사들은 주로 건물을 짓거나 지표면을 다듬는 일만 하니까요.,우리 땅 마법사들은 주로 건물을 짓거나 지표면을 다듬는 일만 하니까요.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,monsterEventH,description,You really have been thorough with your research! It's really astonishing that the son of the Muscular Swordsman has such a talent for being a tamer.,なかなかよく調べているじゃないか。剛腕の剣士の息子が、これほどテイマーとしての才を持っているとはな。正直、感心したぞ。,"조사를 아주 꼼꼼하게 마쳤더군요! 근육질 검사의 아들이 이토록 뛰어난 조련사의 재능을 가졌을 줄이야, 정말 놀랍습니다.","조사를 아주 꼼꼼하게 마쳤더군요! 강완의 검사의 아들이 이토록 뛰어난 조련사의 재능을 가졌을 줄이야, 정말 놀랍습니다.",일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,FasterLevel_sin,description,Makes Auto-Level Up trigger 1 second faster.,オートレベルアップの発動間隔が1秒短くなる。,자동 레벨 업의 발동 간격이 1초 짧아집니다.,자동 레벨업의 발동 간격이 1초 짧아집니다.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,youC9C,description,Her name is Yeona.,その人の名前は、イオナです。,그분의 이름은 여나예요.,그분의 이름은 이오나예요.,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,read_fire_spellbook,name,Read Fire Spellbook,火の魔導書,화염 마도서 읽기,불의 마도서 읽기,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,read_water_spellbook,name,Read Water Spellbook,水の魔導書,수류 마도서 읽기,물의 마도서 읽기,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,read_earth_spellbook,name,Read Earth Spellbook,土の魔導書,대지의 마도서 읽기,땅의 마도서 읽기,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A1EventG3F,name,Talk with Slime Lover,スライム愛好家と話す,슬라임 마니아와 대화하기,슬라임 애호가와 대화하기,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A2EventD1,name,Forest hut,森の小屋,숲의 오두막,숲속 오두막,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,suppressTheHideoutA,name,Destroy the hideout,アジトを制圧する,은신처 소탕하기,은신처 제압하기,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A5EventC1,name,Talk with Earth Spirit 1/3,土の精霊と話す 1/3,대지의 정령과 대화하기 1/3,땅의 정령과 대화하기 1/3,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A5EventC2,name,Talk with Earth Spirit 2/3,土の精霊と話す 2/3,대지의 정령과 대화하기 2/3,땅의 정령과 대화하기 2/3,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A5EventC3,name,Talk with Earth Spirit 3/3,土の精霊と話す 3/3,대지의 정령과 대화하기 3/3,땅의 정령과 대화하기 3/3,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A5EventC4,name,Talk with Earth Spirit 1/2,土の精霊と話す 1/2,대지의 정령과 대화하기 1/2,땅의 정령과 대화하기 1/2,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A5EventC5,name,Talk with Earth Spirit 2/2,土の精霊と話す 2/2,대지의 정령과 대화하기 2/2,땅의 정령과 대화하기 2/2,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A6EventC1,name,Ancient Stele 1/3,古代の石碑 1/3,고대 석비 1/3,고대 비석 1/3,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A6EventC2,name,Ancient Stele 2/3,古代の石碑 2/3,고대 석비 2/3,고대 비석 2/3,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A6EventC3,name,Ancient Stele 3/3,古代の石碑 3/3,고대 석비 3/3,고대 비석 3/3,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A6EventJ1,name,Ancient Stele 1/3,古代の石碑 1/3,고대 석비 1/3,고대 비석 1/3,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A6EventJ2,name,Ancient Stele 2/3,古代の石碑 2/3,고대 석비 2/3,고대 비석 2/3,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A6EventJ3,name,Ancient Stele 3/3,古代の石碑 3/3,고대 석비 3/3,고대 비석 3/3,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A8EventQ2,name,Talk with Water Wizard 2/4,水魔法使いと話す 2/4,물의 마법사와 대화하기 2/4,물 마법사와 대화하기 2/4,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A8EventQ3,name,Talk with Water Wizard 3/4,水魔法使いと話す 3/4,물의 마법사와 대화하기 3/4,물 마법사와 대화하기 3/4,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A8EventQ4,name,Talk with Water Wizard 4/4,水魔法使いと話す 4/4,물의 마법사와 대화하기 4/4,물 마법사와 대화하기 4/4,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,advancedFireSpellbook,name,Advanced Fire Spellbook,火の上級魔導書,화염 상급 마도서,불의 상급 마도서,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,advancedWaterSpellbook,name,Advanced Water Spellbook,水の上級魔導書,수냉 상급 마도서,물의 상급 마도서,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,advancedWindSpellbook,name,Advanced Wind Spellbook,風の上級魔導書,질풍 상급 마도서,바람의 상급 마도서,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,advancedEarthSpellbook,name,Advanced Earth Spellbook,土の上級魔導書,대지 상급 마도서,땅의 상급 마도서,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,chronicleB,name,A Moment of Peace,ひとときのやすらぎ,잠시 동안의 평화,잠시의 평온,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A7EventM1,name,Epilogue 1/3,後日談,에필로그 1/3,후일담 1/3,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A7EventM2,name,Epilogue 2/3,後日談,에필로그 2/3,후일담 2/3,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A7EventM3,name,Epilogue 3/3,後日談,에필로그 3/3,후일담 3/3,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,tournament3win1,name,Talk with Yrsa 1/4,イルザと話す,일사(이)와 대화하기 1/4,일사와 대화하기 1/4,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,tournament9win4,name,Talk with Grimhild 4/4,グリムヒルトと話す,그림힐드와 대화하기 4/4,그림힐트와 대화하기 4/4,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,autoLevelUpSlot1_ar,name,Auto level up slot,オートレベルアップスロット,자동 레벨 업 슬롯,자동 레벨업 슬롯,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,autoDevote_ar,name,Auto devote,オートやる気使用,의지 자동 투자,의지 자동 사용,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,researchChance1_ar,name,Research Chance,リサーチドロップ率+,연구 확률+,연구 드롭률+,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,autoSummonAmount_ar,name,Auto Summon+,オートサモン 効率+,자동 소환+,자동 소환 효율+,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,autoLevelUpAmount_ar,name,Auto Level up+,オートレベルアップ 効率+,자동 레벨업+,자동 레벨업 효율+,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,habitMul1_sin,name,Habit+,習慣 効率+,습관+,습관 효율+,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,suppressTheHideoutB,name,Take over the Hideout,アジトを制圧する,아지트 제압하기,은신처 제압하기,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,basementRoom,name,Basement Room,地下室,지하 방,지하실,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,crimsonNecklaceFenia,name,Crimson Necklace,深紅のネックレス,심홍의 목걸이,진홍빛 목걸이,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,autoSummonAmount2_ar,name,Auto Summon+,オートサモン 効率+,자동 소환+,자동 소환 효율+,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,autoLevelUpAmount2_ar,name,Auto Level up+,オートレベルアップ 効率+,자동 레벨업+,자동 레벨업 효율+,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,habitMul2_sin,name,Habit+,習慣 効率+,습관+,습관 효율+,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C4A5EventF1,name,Talk with Greater Earth Spirit 1/4,土の大精霊と話す 1/4,대지의 대정령과 대화하기 1/4,땅의 대정령과 대화하기 1/4,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C4A5EventF2,name,Talk with Greater Earth Spirit 2/4,土の大精霊と話す 2/4,대지의 대정령과 대화하기 2/4,땅의 대정령과 대화하기 2/4,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C4A5EventF3,name,Talk with Greater Earth Spirit 3/4,土の大精霊と話す 3/4,대지의 대정령과 대화하기 3/4,땅의 대정령과 대화하기 3/4,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C4A5EventF4,name,Talk with Greater Earth Spirit 4/4,土の大精霊と話す 4/4,대지의 대정령과 대화하기 4/4,땅의 대정령과 대화하기 4/4,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C4A5EventF5,name,Earth Spirit Power,土の精霊の力,대지의 정령의 힘,땅의 정령의 힘,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A9EventU6,name,Talk with Gilling,ギリングと話す,기링과 대화하기,길링과 대화하기,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A9EventM6,name,Gilling appeared,ギリングが姿を現した,기링의 등장,길링의 등장,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A9EventP2,name,Talk with Little Child,幼い子供と話す,어린 아이와 대화하기,어린아이와 대화하기,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A9EventS1,name,Talk with Gilling 1/3,ギリングと話す 1/3,기링과 대화하기 1/3,길링과 대화하기 1/3,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A9EventS2,name,Talk with Gilling 2/3,ギリングと話す 2/3,기링과 대화하기 2/3,길링과 대화하기 2/3,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A9EventS3,name,Talk with Gilling 3/3,ギリングと話す 3/3,기링과 대화하기 3/3,길링과 대화하기 3/3,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,habitMul3_sin,name,Habit+,習慣 効率+,습관+,습관 효율+,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,unlockGuardianDungeon2,name,Awaken next guardian,次の守護者を解放する,다음 수호자 각성,다음 수호자 해방하기,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5NornEventALT1,name,Epilogue 1/7,後日談,에필로그 1/7,후일담 1/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5NornEventALT2,name,Epilogue 2/7,後日談,에필로그 2/7,후일담 2/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5NornEventALT3,name,Epilogue 3/7,後日談,에필로그 3/7,후일담 3/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5NornEventALT4,name,Epilogue 4/7,後日談,에필로그 4/7,후일담 4/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5NornEventALT5,name,Epilogue 5/7,後日談,에필로그 5/7,후일담 5/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5NornEventALT6,name,Epilogue 6/7,後日談,에필로그 6/7,후일담 6/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5NornEventALT7,name,Epilogue 7/7,後日談,에필로그 7/7,후일담 7/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5NornEventBLT1,name,Epilogue 1/7,後日談,에필로그 1/7,후일담 1/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5NornEventBLT2,name,Epilogue 2/7,後日談,에필로그 2/7,후일담 2/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5NornEventBLT3,name,Epilogue 3/7,後日談,에필로그 3/7,후일담 3/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5NornEventBLT4,name,Epilogue 4/7,後日談,에필로그 4/7,후일담 4/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5NornEventBLT5,name,Epilogue 5/7,後日談,에필로그 5/7,후일담 5/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5NornEventBLT6,name,Epilogue 6/7,後日談,에필로그 6/7,후일담 6/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5NornEventBLT7,name,Epilogue 7/7,後日談,에필로그 7/7,후일담 7/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5IariEventALT1,name,Epilogue 1/7,後日談,에필로그 1/7,후일담 1/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5IariEventALT2,name,Epilogue 2/7,後日談,에필로그 2/7,후일담 2/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5IariEventALT3,name,Epilogue 3/7,後日談,에필로그 3/7,후일담 3/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5IariEventALT4,name,Epilogue 4/7,後日談,에필로그 4/7,후일담 4/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5IariEventALT5,name,Epilogue 5/7,後日談,에필로그 5/7,후일담 5/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5IariEventALT6,name,Epilogue 6/7,後日談,에필로그 6/7,후일담 6/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5IariEventALT7,name,Epilogue 7/7,後日談,에필로그 7/7,후일담 7/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5FeniaEventALT1,name,Epilogue 1/7,後日談,에필로그 1/7,후일담 1/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5FeniaEventALT2,name,Epilogue 2/7,後日談,에필로그 2/7,후일담 2/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5FeniaEventALT3,name,Epilogue 3/7,後日談,에필로그 3/7,후일담 3/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5FeniaEventALT4,name,Epilogue 4/7,後日談,에필로그 4/7,후일담 4/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5FeniaEventALT5,name,Epilogue 5/7,後日談,에필로그 5/7,후일담 5/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5FeniaEventALT6,name,Epilogue 6/7,後日談,에필로그 6/7,후일담 6/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5FeniaEventALT7,name,Epilogue 7/7,後日談,에필로그 7/7,후일담 7/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5FeniaEventBLT1,name,Epilogue 1/7,後日談,에필로그 1/7,후일담 1/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5FeniaEventBLT2,name,Epilogue 2/7,後日談,에필로그 2/7,후일담 2/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5FeniaEventBLT3,name,Epilogue 3/7,後日談,에필로그 3/7,후일담 3/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5FeniaEventBLT4,name,Epilogue 4/7,後日談,에필로그 4/7,후일담 4/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5FeniaEventBLT5,name,Epilogue 5/7,後日談,에필로그 5/7,후일담 5/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5FeniaEventBLT6,name,Epilogue 6/7,後日談,에필로그 6/7,후일담 6/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,C5FeniaEventBLT7,name,Epilogue 7/7,後日談,에필로그 7/7,후일담 7/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,unlockGuardianDungeon3,name,Unlock next guardian,次の守護者を解放する,다음 수호자 해제,다음 수호자 해방하기,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,habitMul4_sin,name,Habit+,習慣 効率+,습관+,습관 효율+,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A11EventPKill1,name,Honor his Last Wish,遺言を聞く,그의 마지막 소원을 존중한다,유언 듣기,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,habitMul5_sin,name,Habit+,習慣 効率+,습관+,습관 효율+,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,unlockGuardianDungeon4,name,Unlock next guardian,次の守護者を解放する,다음 수호자 해제,다음 수호자 해방하기,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,swordsmithForge,name,Swordsmith's Forge,剣の鍛冶屋,검장이의 대장간,검 대장간,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,spearsmithForge,name,Spearsmith's Forge,槍の鍛冶屋,창장이의 대장간,창 대장간,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,armorsmithForge,name,Armorsmith's Forge,防具鍛冶屋,갑옷장이의 대장간,방어구 대장간,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,fireArmorRecipe,name,Fire Armor Recipe,ファイアーアーマーのレシピ,화염 갑옷 제조법,파이어 아머 제조법,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,waterArmorRecipe,name,Water Armor Recipe,ウォーターアーマーのレシピ,수류 갑옷 제조법,워터 아머 제조법,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,windArmorRecipe,name,Wind Armor Recipe,ウインドアーマーのレシピ,질풍 갑옷 제조법,윈드 아머 제조법,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,earthArmorRecipe,name,Earth Armor Recipe,アースアーマーのレシピ,대지 갑옷 제조법,어스 아머 제조법,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,unlockGuardianDungeon5,name,Unlock next guardian,次の守護者を解放する,다음 수호자 해제,다음 수호자 해방하기,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,habitMul6_sin,name,Habit+,習慣 効率+,습관+,습관 효율+,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Pick_T1,name,Choose Magical Theory School,魔法理論派を選ぶ,마법이론파 선택,마법 이론파 선택,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Pick_P1,name,Choose Practical Magic School,実用魔法派を選ぶ,실용마법파 선택,실용 마법파 선택,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Pick_C1,name,Choose Classic Magic School,古典魔法派を選ぶ,고전마법파 선택,고전 마법파 선택,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13Pick_G2,name,Muscular Guy,ムキムキの男,근육질 남성,근육질 남자,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13BookFireEarth,name,Fire/Earth Compound Magic Book - 1,火・土属性複合魔法の書 - 1,화·토 속성 복합 마법서 - 1,불·땅 속성 복합 마법서 - 1,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13BookEarthWater,name,Earth/Water Compound Magic Book - 1,土・水属性複合魔法の書 - 1,토/수 속성 복합 마법서 - 1,땅·물 속성 복합 마법서 - 1,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13BookWaterWind,name,Water/Wind Compound Magic Book - 1,水・風属性複合魔法の書 - 1,수/풍 속성 복합 마법서 - 1,물·바람 속성 복합 마법서 - 1,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13BookWindFire,name,Wind/Fire Compound Magic Book - 1,風・火属性複合魔法の書 - 1,풍/화 속성 복합 마법서 - 1,바람·불 속성 복합 마법서 - 1,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13BookFireWater,name,Fire/Water Compound Magic Book - 1,火・水属性複合魔法の書 - 1,화/수 속성 복합 마법서 - 1,불·물 속성 복합 마법서 - 1,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13BookWindEarth,name,Wind/Earth Compound Magic Book - 1,風・土属性複合魔法の書 - 1,풍/토 속성 복합 마법서 - 1,바람·땅 속성 복합 마법서 - 1,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13_ancientStele,name,Ancient Stele 1/5,古代の石碑 1/5,고대 석비 1/5,고대 비석 1/5,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13_ancientStele,name,Ancient Stele 2/5,古代の石碑 2/5,고대 석비 2/5,고대 비석 2/5,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13_ancientStele,name,Ancient Stele 3/5,古代の石碑 3/5,고대 석비 3/5,고대 비석 3/5,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13_ancientSteleIce2,name,Rune,古代文字,룬,고대 문자,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A13_ancientSteleThunder2,name,Rune,古代文字,룬,고대 문자,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A14MrGourmetAfterRecipe,name,Mr. Gourmand 1/4,ミスターグルメと話す 1/4,미식가 1/4,미식가와 대화하기 1/4,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A14MrGourmetAfterRecipe,name,Mr. Gourmand 2/4,ミスターグルメと話す 2/4,미식가 2/4,미식가와 대화하기 2/4,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A14MrGourmetAfterRecipe,name,Mr. Gourmand 3/4,ミスターグルメと話す 3/4,미스터 구르메 3/4,미식가와 대화하기 3/4,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A14MrGourmetAfterRecipe,name,Mr. Gourmand 4/4,ミスターグルメと話す 4/4,미스터 구르메 4/4,미식가와 대화하기 4/4,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,talkNornC7C,name,Talk with Norn 1/2,ノルンと話す 1/3,노른과 대화하기 1/2,노른과 대화하기 1/3,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,talkNornC7C,name,Talk with Norn 2/2,ノルンと話す 2/3,노른과 대화하기 2/2,노른과 대화하기 2/3,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,saveNornC7A,name,Give Norn a Potion,ポーションを使う,노른에게 포션 주기,포션 사용,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,saveNornC7D,name,Give Norn the Elixir,エリクサーを使う,노에게 엘릭서 주기,엘릭서 사용,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,talkY,name,Talk with Yeona 1/7,イオナと話す 1/7,연아와 대화하기 1/7,이오나와 대화하기 1/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,talkY,name,Talk with Yeona 2/7,イオナと話す 2/7,연아와 대화하기 2/7,이오나와 대화하기 2/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,talkY,name,Talk with Yeona 3/7,イオナと話す 3/7,연아와 대화하기 3/7,이오나와 대화하기 3/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,talkY,name,Talk with Yeona 4/7,イオナと話す 4/7,여나와 대화하기 4/7,이오나와 대화하기 4/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,talkY,name,Talk with Yeona 5/7,イオナと話す 5/7,여나와 대화하기 5/7,이오나와 대화하기 5/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,talkY,name,Talk with Yeona 6/7,イオナと話す 6/7,여나와 대화하기 6/7,이오나와 대화하기 6/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,talkY,name,Talk with Yeona 7/7,イオナと話す 7/7,여나와 대화하기 7/7,이오나와 대화하기 7/7,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,talkYB,name,Yeona 1/3,イオナ 1/3,여나 1/3,이오나 1/3,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,talkYB,name,Yeona 2/3,イオナ 2/3,여나 2/3,이오나 2/3,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,talkYB,name,Yeona 3/3,イオナ 3/3,여나 3/3,이오나 3/3,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A15talkEarthWizard,name,Talk with Earth Wizard 1/3,土魔法使いと話す 1/3,대지 마법사와 대화하기 1/3,땅 마법사와 대화하기 1/3,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A15talkEarthWizard,name,Talk with Earth Wizard 2/3,土魔法使いと話す 2/3,대지 마법사와 대화하기 2/3,땅 마법사와 대화하기 2/3,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A15talkEarthWizard,name,Talk with Earth Wizard 3/3,土魔法使いと話す 3/3,대지 마법사와 대화하기 3/3,땅 마법사와 대화하기 3/3,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,A15_autoSummon_AW,name,Auto-Summon+,オートサモン 効率+,자동 소환 효율 +,자동 소환 효율+,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,ancientSteele,name,Ancient Stele,古代の石碑,고대 석비,고대 비석,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,unlockGuardianDungeon6,name,Unlock next guardian,次の守護者を解放する,다음 수호자 해제,다음 수호자 해방하기,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,habitMul7_sin,name,Habit+,習慣 効率+,습관+,습관 효율+,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,FasterLevel_sin,name,Faster Auto-Level Up,オートレベルアップ高速化,자동 레벨 업 가속,자동 레벨업 가속,일본어 원문·도움말 용어 직접 대조
+[Translation]Upgrade_Action_Name,youC9C,name,Tell him Yeona's name,イオナの名を告げる,여나의 이름 알려 주기,이오나의 이름 알려 주기,일본어 원문·도움말 용어 직접 대조
+[Translation]Wrath_Sentence,CostLabel,name,Cost,コスト,소모값,비용,일본어 원문·도움말 용어 직접 대조
+[Translation]Wrath_Stat,QuestSpeedMultiplier,name,Quest speed multiplier,クエストスピード,퀘스트 속도 배율,퀘스트 속도,일본어 원문·도움말 용어 직접 대조
+yc_version_list,2.7.14,name,"- [ Add ] Lock function for Equipment instead of a Pin function
+- [ Add ] Sort function for Equipment
+- [ Add ] Pin function for the mobile UI
+- [ Add ] A dropdown to set Envy's next strategy on the Ritual screen
+- [ Modify ] Cloud Save can now remember user information
+- [ Modify ] Adjusted the button order in the Other tab
+- [ Modify ] Changed the Quest confirmation screen to use an OK button
+- [ Fix ] A bug where the manual filter text was displayed at the start of the game
+- [ Fix ] A bug where the Quest's complete effect was displayed as 0%","- [ Add ] 装備にピン機能の代わりとなるロック機能を追加
+- [ Add ] 装備にソート機能を追加
+- [ Add ] モバイル版UIにピン機能を追加
+- [ Add ] 儀式画面に嫉妬の次の戦略を設定するドロップダウンを追加
+- [ Modify ] クラウドセーブがユーザー情報を記憶できるように修正
+- [ Modify ] その他タブのボタンの並びの修正
+- [ Modify ] クエストの確認画面をOKボタンに修正
+- [ Fix ] ゲーム開始時にマニュアルフィルターの文言が表示されるバグの修正
+- [ Fix ] クエストのコンプリートエフェクトが0%と表示されるバグの修正","- [ 추가 ] 장비에 핀 기능 대신 잠금 기능 추가
+- [ 추가 ] 장비 정렬 기능 추가
+- [ 추가 ] 모바일 UI에 핀 기능 추가
+- [ 추가 ] 의식 화면에 질투의 다음 전략을 설정하는 드롭다운 추가
+- [ 수정 ] 클라우드 저장에서 사용자 정보를 기억하도록 수정
+- [ 수정 ] 기타 탭의 버튼 순서 조정
+- [ 수정 ] 퀘스트 확인 화면을 확인 버튼으로 변경
+- [ 수정 ] 게임 시작 시 수동 필터 문구가 표시되던 문제 수정
+- [ 수정 ] 퀘스트 완료 효과가 0%로 표시되던 문제 수정","- [ 추가 ] 장비에 고정 기능 대신 잠금 기능 추가
+- [ 추가 ] 장비 정렬 기능 추가
+- [ 추가 ] 모바일 UI에 고정 기능 추가
+- [ 추가 ] 의식 화면에 질투의 다음 전략을 설정하는 드롭다운 추가
+- [ 수정 ] 클라우드 저장에서 사용자 정보를 기억하도록 수정
+- [ 수정 ] 기타 탭의 버튼 순서 조정
+- [ 수정 ] 퀘스트 확인 화면을 확인 버튼으로 변경
+- [ 수정 ] 게임 시작 시 수동 필터 문구가 표시되던 문제 수정
+- [ 수정 ] 퀘스트 완료 효과가 0%로 표시되던 문제 수정",일본어 원문·도움말 용어 직접 대조
+yc_version_list,2.7.7,name,"- [ Add ] Wrath EXP+ (Consumable Item)
+- [ Add ] Pin feature to Wrath
+- [ Add ] Information of supporters (Heavens Cloud)
+- [ Modify ] Changed the price of Wrath Point+
+- [ Modify ] Updated so that Wrath Point+ and Wrath EXP+ can appear from chests
+- [ Modify ] Fixed so that only numeric input is allowed when entering numbers
+- [ Fix ] Bug where pins were synchronized between the reserve allies screen and the level-up screen","- [ Add ] 憤怒EXP+ (消費アイテム)
+- [ Add ] 憤怒にピン機能を追加
+- [ Add ] 支援者の方の情報を追加 (Heavens Cloud)
+- [ Modify ] 憤怒ポイント+の値段を変更
+- [ Modify ] チェストから憤怒ポイント+、憤怒EXP+が出現するように変更
+- [ Modify ] 数字を入力する際、数字しか入力できないように修正
+- [ Fix ] 味方の控えとレベルアップの画面でピンが同期してしまうバグの修正","- [ 추가 ] 분노 EXP+ (소모품)
+- [ 추가 ] 분노에 고정(핀) 기능 추가
+- [ 추가 ] 후원자 정보 추가 (Heavens Cloud)
+- [ 수정 ] 분노 포인트+ 가격 변경
+- [ 수정 ] 상자에서 분노 포인트+ 및 분노 EXP+가 등장하도록 변경
+- [ 수정 ] 숫자 입력 시 숫자만 입력할 수 있도록 수정
+- [ 수정 ] 대기 중인 동료 화면과 레벨업 화면 사이에서 고정(핀) 상태가 동기화되는 버그 수정","- [ 추가 ] 분노 EXP+ (소모품)
+- [ 추가 ] 분노에 고정 기능 추가
+- [ 추가 ] 후원자 정보 추가 (Heavens Cloud)
+- [ 수정 ] 분노 포인트+ 가격 변경
+- [ 수정 ] 상자에서 분노 포인트+ 및 분노 EXP+가 등장하도록 변경
+- [ 수정 ] 숫자 입력 시 숫자만 입력할 수 있도록 수정
+- [ 수정 ] 대기 중인 동료 화면과 레벨업 화면 사이에서 고정 상태가 동기화되는 버그 수정",일본어 원문·도움말 용어 직접 대조
+yc_version_list,2.7.3,name,"- [ Add ] Title filter
+- [ Add ] Pin feature for Title
+- [ Modify ] Modified to allow navigation from the party's Wrath screen to the Routine's Wrath screen
+- [ Modify ] Added an option to the Wrath keyword filter
+- [ Modify ] Equipment filters now update while typing
+- [ Modify ] Routine order
+- [ Fix ] Bug with Guardian's Bane
+- [ Fix ] Incorrect attribute displayed when an ally is defeated
+- [ Fix ] Rank-up achievements not unlocking
+- [ Fix ] Dungeon resets when Wrath levels up
+- [ Fix ] Adjusted restrictions in some dungeons
+- [ Fix ] Dungeon order","- [ Add ] 称号にフィルターを追加
+- [ Add ] 称号にピン機能を追加
+- [ Modify ] パーティの憤怒画面からルーティンの憤怒画面に移動できるように修正
+- [ Modify ] 憤怒のキーワードフィルターにオプションを追加
+- [ Modify ] 装備フィルターが入力中にも反映されるように修正
+- [ Modify ] ルーティンの順番の修正
+- [ Fix ] ガーディアンの足枷のバグの修正
+- [ Fix ] 味方が倒された際に誤った属性が表示されるバグの修正
+- [ Fix ] ランクアップのアチーブメントが解禁されないバグの修正
+- [ Fix ] 憤怒のレベルアップ時にダンジョンがリセットされるバグの修正
+- [ Fix ] 一部ダンジョンの制限を修正
+- [ Fix ] ダンジョンの順番を修正
+- [ Fix ] 表記ゆれの修正","- [ 추가 ] 칭호 필터
+- [ 추가 ] 칭호 고정(핀) 기능
+- [ 수정 ] 파티의 분노 화면에서 일과의 분노 화면으로 이동할 수 있도록 수정
+- [ 수정 ] 분노 키워드 필터에 옵션 추가
+- [ 수정 ] 장비 필터가 입력 중에도 실시간으로 업데이트되도록 수정
+- [ 수정 ] 일과 순서
+- [ 수정 ] 수호자의 족쇄 관련 버그 수정
+- [ 수정 ] 아군이 쓰러졌을 때 잘못된 속성이 표시되던 버그 수정
+- [ 수정 ] 랭크업 업적이 해제되지 않던 버그 수정
+- [ 수정 ] 분노 레벨업 시 던전이 초기화되던 버그 수정
+- [ 수정 ] 일부 던전의 제한 사항 조정
+- [ 수정 ] 던전 순서","- [ 추가 ] 칭호 필터
+- [ 추가 ] 칭호 고정 기능
+- [ 수정 ] 파티의 분노 화면에서 일과의 분노 화면으로 이동할 수 있도록 수정
+- [ 수정 ] 분노 키워드 필터에 옵션 추가
+- [ 수정 ] 장비 필터가 입력 중에도 실시간으로 업데이트되도록 수정
+- [ 수정 ] 일과 순서
+- [ 수정 ] 수호자의 족쇄 관련 버그 수정
+- [ 수정 ] 아군이 쓰러졌을 때 잘못된 속성이 표시되던 버그 수정
+- [ 수정 ] 랭크업 업적이 해제되지 않던 버그 수정
+- [ 수정 ] 분노 레벨업 시 던전이 초기화되던 버그 수정
+- [ 수정 ] 일부 던전의 제한 사항 조정
+- [ 수정 ] 던전 순서",일본어 원문·도움말 용어 직접 대조
+yc_version_list,2.5.0,name,"- [ Add ] New Chronicle.
+- [ Add ] Attack Speed on Statistics.
+- [ Add ] Information of supporters (Mojito, Dametri)
+- [ Modify ] Remake of Story Flow.
+- [ Modify ] Text for high equipment levels.
+- [ Modify ] Chronicle names now displayed conditionally in the Chronicle page.
+- [ Modify ] Chronicle guide selection conditions no longer reset.
+- [ Modify ] The name of the 2nd Guardian.
+- [ Fix ] Bug where AoE did not affect Norn training.
+- [ Fix ] Bug where Offline Bonus were applied during reincarnation.
+- [ Fix ] Display ally effects that add effects to resources.","- [ Add ] 新しいクロニクル
+- [ Add ] インターバルを統計情報に追加
+- [ Add ] 支援者の方の情報を追加 (Mojito, Dametri)
+- [ Modify ] 物語派生図をリメイク
+- [ Modify ] 装備のレベルが高い時のテキストを修正
+- [ Modify ] クロニクルタブでクロニクルの名前を条件付きで表示するように変更
+- [ Modify ] クロニクルガイド選択の条件がリセットされないように変更
+- [ Modify ] 守護者の名称変更
+- [ Fix ] 全体攻撃がノルンのトレーニングに影響を与えないバグの修正
+- [ Fix ] 転生時にオフラインボーナスがかかるバグの修正
+- [ Fix ] リソースに効果を追加する味方の効果の表示","- [ 추가 ] 신규 연대기 추가
+- [ 추가 ] 통계에 공격 속도 추가
+- [ 추가 ] 후원자 정보 추가 (Mojito, Dametri)
+- [ 수정 ] 스토리 흐름 리메이크
+- [ 수정 ] 높은 장비 레벨에 대한 텍스트 수정
+- [ 수정 ] 이제 연대기 페이지에서 연대기 이름이 조건부로 표시됨
+- [ 수정 ] 연대기 가이드 선택 조건이 초기화되지 않도록 변경
+- [ 수정 ] 제2 수호자의 이름 변경
+- [ 수정 ] 광역 공격이 노른 훈련에 영향을 주지 않던 버그 수정
+- [ 수정 ] 환생 시 오프라인 보상이 적용되던 버그 수정
+- [ 수정 ] 자원에 효과를 추가하는 아군 효과 표시 수정","- [ 추가 ] 신규 연대기 추가
+- [ 추가 ] 통계에 공격 속도 추가
+- [ 추가 ] 후원자 정보 추가 (Mojito, Dametri)
+- [ 수정 ] 스토리 흐름 리메이크
+- [ 수정 ] 높은 장비 레벨에 대한 텍스트 수정
+- [ 수정 ] 이제 연대기 페이지에서 연대기 이름이 조건부로 표시됨
+- [ 수정 ] 연대기 가이드 선택 조건이 초기화되지 않도록 변경
+- [ 수정 ] 제2 수호자의 이름 변경
+- [ 수정 ] 광역 공격이 노른 훈련에 영향을 주지 않던 버그 수정
+- [ 수정 ] 환생 시 오프라인 보너스가 적용되던 버그 수정
+- [ 수정 ] 자원에 효과를 추가하는 아군 효과 표시 수정",일본어 원문·도움말 용어 직접 대조
+yc_version_list,2.4.0,name,"- [ Add ] New Area
+- [ Modify ] Brief offline bonus when reincarnating.
+- [ Fix ] The bug where unreleased cooks can be used by pressing the A button in Gluttony.
+- [ Fix ] Bug where the orb template is deselected when loading.
+- [ Fix ] The bug that Sloth stops when the orb template is added to Sloth.","- [ Add ] 新エリア
+- [ Modify ] 転生時にごく短時間のオフラインボーナスが発生する現象を修正
+- [ Fix ] 暴食で、Aボタンで未開放のCookを使用できるバグを修正
+- [ Fix ] ロード時にオーブテンプレートが非選択状態となるバグの修正
+- [ Fix ] オーブテンプレートを怠惰に入れると怠惰が停止するバグの修正","- [ 추가 ] 신규 지역 추가
+- [ 수정 ] 환생 시 아주 짧은 오프라인 보상 지급
+- [ 수정 ] 폭식에서 A 버튼을 눌러 미구현 요리를 사용할 수 있던 버그 수정
+- [ 수정 ] 로드 시 보주 템플릿 선택이 해제되던 버그 수정
+- [ 수정 ] 나태에 보주 템플릿을 추가하면 나태가 멈추던 버그 수정","- [ 추가 ] 신규 지역 추가
+- [ 수정 ] 환생 시 아주 짧은 오프라인 보너스 지급
+- [ 수정 ] 폭식에서 A 버튼을 눌러 미구현 요리를 사용할 수 있던 버그 수정
+- [ 수정 ] 로드 시 보주 템플릿 선택이 해제되던 버그 수정
+- [ 수정 ] 나태에 보주 템플릿을 추가하면 나태가 멈추던 버그 수정",일본어 원문·도움말 용어 직접 대조
+yc_version_list,2.3.7,name,"- [ Add ] Information of supporters (Fridrod)
+- [ Add ] Descriptions of some Dungeons
+- [ Fix ] Offline Bonus","- [ Add ] 支援者の方の情報を追加 (Fridrod)
+- [ Modify ] 表記ゆれなどの修正 (最初のエリアは町ではなく村に統一)
+- [ Fix ] オフラインボーナスバグ","- [ 추가 ] 후원자 정보 추가 (Fridrod)
+- [ 추가 ] 일부 던전 설명 추가
+- [ 수정 ] 오프라인 보상 수정","- [ 추가 ] 후원자 정보 추가 (Fridrod)
+- [ 추가 ] 일부 던전 설명 추가
+- [ 수정 ] 오프라인 보너스 수정",일본어 원문·도움말 용어 직접 대조
+yc_version_list,2.3.4,name,"- [ Add ] Information of supporters (NerdyNagol)
+- [ Fix ] Bug that Offline Bonus does not work.","- [ Add ] 支援者の方の情報を追加 (NerdyNagol)
+- [ Fix ] オフラインボーナスが機能しないバグの修正","- [ 추가 ] 후원자 정보 추가 (NerdyNagol)
+- [ 수정 ] 오프라인 보상이 작동하지 않던 버그 수정","- [ 추가 ] 후원자 정보 추가 (NerdyNagol)
+- [ 수정 ] 오프라인 보너스가 작동하지 않던 버그 수정",일본어 원문·도움말 용어 직접 대조
+yc_version_list,2.2.11,name,"- [ Add ] Pin function to the list of ingredients in Alchemy.
+- [ Modify ] Help Section
+- [ Fix ] Item Request (Shop)","- [ Add ] 錬金術の材料一覧にピン機能
+- [ Fix ] Item Request (ショップ)","- [ 추가 ] 연금술 재료 목록에 고정(핀) 기능 추가
+- [ 수정 ] 도움말 섹션 수정
+- [ 수정 ] 아이템 요청 (상점)","- [ 추가 ] 연금술 재료 목록에 고정 기능 추가
+- [ 수정 ] 도움말 섹션 수정
+- [ 수정 ] 아이템 요청 (상점)",일본어 원문·도움말 용어 직접 대조
+yc_version_list,2.2.10,name,"- [ Fix ] Minor fixes to Chronicle 5 guide.
+- [ Fix ] Bug where Offline Bonus prevents the game from starting.
+- [ Fix ] Bug that upgrade action can be executed multiple times on Sloth.","- [ Fix ] クロニクル5のガイドの軽微な修正
+- [ Fix ] オフラインボーナスが原因でゲームが起動できないバグの修正
+- [ Fix ] アップグレードアクションを怠惰上で複数回実行できるバグの修正","- [ 수정 ] 연대기 5 가이드의 사소한 오류 수정
+- [ 수정 ] 오프라인 보상으로 인해 게임이 실행되지 않는 버그 수정
+- [ 수정 ] 나태에서 업그레이드 액션이 여러 번 실행되는 버그 수정","- [ 수정 ] 연대기 5 가이드의 사소한 오류 수정
+- [ 수정 ] 오프라인 보너스로 인해 게임이 실행되지 않는 버그 수정
+- [ 수정 ] 나태에서 업그레이드 액션이 여러 번 실행되는 버그 수정",일본어 원문·도움말 용어 직접 대조
+yc_version_list,2.2.7,name,"- [ Fix ] The bug that the progress becomes impossible by acquiring the elemental master in the ED2 and ED3 guide.
+- [ Fix ] Sloth setting of the action to talk with Mr. Gourmet.
+- [ Fix ] ""Mysterious Man"" action does not appear in ""Holy City"".
+- [ Modify ] Implementation of internal Cloud Save.","- [ Fix ] ED2と3のガイドでエレメンタルマスター取得により進行不能になるバグ
+- [ Fix ] ""ミスターグルメと話す""アクションの怠惰の設定
+- [ Fix ] ""聖都""で""謎の男と話す""アクションが出現しないバグ
+- [ Modify ] 内部的にクラウドセーブの実装を修正","- [ 수정 ] ED2 및 ED3 가이드에서 정령술사를 획득하면 진행이 불가능해지는 버그 수정
+- [ 수정 ] 미식가와의 대화 액션에 대한 나태 설정 수정
+- [ 수정 ] ""성도시""에서 ""수상한 남자"" 액션이 나타나지 않는 버그 수정
+- [ 수정 ] 내부 클라우드 저장 기능 구현","- [ 수정 ] ED2 및 ED3 가이드에서 정령술의 대가를 획득하면 진행이 불가능해지는 버그 수정
+- [ 수정 ] 미식가와의 대화 액션에 대한 나태 설정 수정
+- [ 수정 ] ""성도시""에서 ""수상한 남자"" 액션이 나타나지 않는 버그 수정
+- [ 수정 ] 내부 클라우드 저장 기능 구현",일본어 원문·도움말 용어 직접 대조
+yc_version_list,2.2.5,name,"- [ Modify ] Save pin functions.
+- [ Fix ] Chronicle Guide.
+(If you are still getting stuck during the guide, please let us know.)","- [ Modify ] ピンの機能を保存
+- [ Fix ] クロニクルガイド
+(もしもまだガイド中に詰んでしまうようなことがあれば、教えていただけると幸いです。)","- [ 수정 ] 저장 핀 기능 수정
+- [ 수정 ] 연대기 가이드 수정
+(여전히 가이드 진행 중 막히는 부분이 있다면 제보해 주시기 바랍니다.)","- [ 수정 ] 저장 고정 기능 수정
+- [ 수정 ] 연대기 가이드 수정
+(여전히 가이드 진행 중 막히는 부분이 있다면 제보해 주시기 바랍니다.)",일본어 원문·도움말 용어 직접 대조
+yc_version_list,2.2.0,name,"- [ Add ] New Area
+- [ Add ] New Element
+- [ Add ] Chinese version
+- [ Add ] Auto-summoning/level-up added to offline bonuses
+- [ Add ] Automatic save data backup
+- [ Modify ] Change the specification of interval multiplier for loop action.
+(Even when interval is multiplied, the amount of resources increased/decreased by progress effect/cost will remain constant.)","- [ Add ] 新エリア
+- [ Add ] 新要素
+- [ Add ] 中国語版
+- [ Add ] オートサモン/レベルアップをオフラインボーナスに追加
+- [ Add ] セーブデータ自動バックアップ
+- [ Modify ] ループアクションのインターバル倍率の仕様変更
+(インターバルに倍率がかかった場合でも、プログレスエフェクト/コストにより増減するリソース量が一定になります。)","- [ 추가 ] 신규 지역 추가
+- [ 추가 ] 신규 요소 추가
+- [ 추가 ] 중국어 버전 추가
+- [ 추가 ] 오프라인 보상에 자동 소환/레벨업 추가
+- [ 추가 ] 세이브 데이터 자동 백업 추가
+- [ 수정 ] 반복 행동의 간격 배율 사양 변경
+(간격에 배율이 적용되더라도 진행 효과/비용에 의해 증가/감소하는 자원량은 일정하게 유지됩니다.)","- [ 추가 ] 신규 지역 추가
+- [ 추가 ] 신규 요소 추가
+- [ 추가 ] 중국어 버전 추가
+- [ 추가 ] 오프라인 보너스에 자동 소환/레벨업 추가
+- [ 추가 ] 세이브 데이터 자동 백업 추가
+- [ 수정 ] 반복 행동의 간격 배율 사양 변경
+(간격에 배율이 적용되더라도 진행 효과/비용에 의해 증가/감소하는 자원량은 일정하게 유지됩니다.)",일본어 원문·도움말 용어 직접 대조
+yc_version_list,2.1.8,name,"- [ Fix ] Quest Refresh bug.
+- [ Fix ] Gluttony bug that consumes locked contents.
+- [ Fix ] Bug that Evil City is unlocked in a wrong timing.
+- [ Fix ] Bug that the star of quest changes after restart.
+- [ Fix ] Bug that consumable items work during offline bonus.
+- [ Fix ] Reduce memory leak.
+- [ Fix ] Bug that Sacred Ritual can be performed before unlocked.
+- [ Fix ] Tooltip of the ads of Bronze Chest.
+- [ Fix ] Size of folder name.
+- [ Fix ] Double quotation of Whole Log.","- [ Fix ] クエストの更新バグ
+- [ Fix ] 暴食が未開放のアイテムも消費してしまうバグ
+- [ Fix ] 悪者の都市が誤った条件で解放されてしまうバグ
+- [ Fix ] クエストの星の数が再起動で変化してしまうバグ
+- [ Fix ] 消費アイテムがオフラインボーナスの間に機能してしまうバグ
+- [ Fix ] メモリリークを軽減
+- [ Fix ] 聖なる儀式が解放前に実行されるバグを修正
+- [ Fix ] 銅の宝箱の動画広告の説明文を修正
+- [ Fix ] フォルダー名のサイズを修正
+- [ Fix ] 全体ログのダブルクォーテーションマークを修正
+- [ Fix ] 統計情報の見出し","- [ 수정 ] 퀘스트 새로고침 버그 수정
+- [ 수정 ] 잠긴 콘텐츠를 소모하는 폭식 버그 수정
+- [ 수정 ] 사악한 도시가 잘못된 타이밍에 해금되는 버그 수정
+- [ 수정 ] 재시작 후 퀘스트의 별이 바뀌는 버그 수정
+- [ 수정 ] 오프라인 보상 중 소모품이 작동하는 버그 수정
+- [ 수정 ] 메모리 누수 현상 완화
+- [ 수정 ] 해금 전에 신성한 의식을 수행할 수 있는 버그 수정
+- [ 수정 ] 구리 상자 광고 툴팁 수정
+- [ 수정 ] 폴더 이름 크기 수정
+- [ 수정 ] 전체 로그의 큰따옴표 수정","- [ 수정 ] 퀘스트 새로고침 버그 수정
+- [ 수정 ] 잠긴 콘텐츠를 소모하는 폭식 버그 수정
+- [ 수정 ] 사악한 도시가 잘못된 타이밍에 해금되는 버그 수정
+- [ 수정 ] 재시작 후 퀘스트의 별이 바뀌는 버그 수정
+- [ 수정 ] 오프라인 보너스 중 소모품이 작동하는 버그 수정
+- [ 수정 ] 메모리 누수 현상 완화
+- [ 수정 ] 해금 전에 신성한 의식을 수행할 수 있는 버그 수정
+- [ 수정 ] 구리 상자 광고 툴팁 수정
+- [ 수정 ] 폴더 이름 크기 수정
+- [ 수정 ] 전체 로그의 큰따옴표 수정",일본어 원문·도움말 용어 직접 대조
+yc_version_list,1.9.0.3,name,"- [ Fix ] Rice of Gluttony
+- [ Fix ] Core stats display
+- [ Fix ] Bug with Improved auto devote","- [ Fix ] 米の傲慢の修正
+- [ Fix ] 基礎ステータスの表示の修正
+- [ Fix ] オートやる気使用強化のバグの修正","- [ 수정 ] 폭식의 쌀 관련 수정
+- [ 수정 ] 핵심 능력치 표시 수정
+- [ 수정 ] 자동 헌신 기능 개선 관련 버그 수정","- [ 수정 ] 폭식의 쌀 관련 수정
+- [ 수정 ] 핵심 능력치 표시 수정
+- [ 수정 ] 의지 자동 사용 기능 개선 관련 버그 수정",일본어 원문·도움말 용어 직접 대조
+yc_version_list,1.7.2,name,"- [ Add ] Stats page in Statistics.
+- [ Add ] Improved auto devote
+- [ Add ] Option to start Sloth automatically
+- [ Add ] Option to add free allies in Quest
+- [ Add ] Option to change the number of Use all instant action
+- [ Add ] Option to enable Pin
+- [ Modify ] The limit of Routine level.
+- [ Modify ] The condition of being stuck in Sloth
+- [ Modify ] Scrolling speed in some section
+- [ Balance ] Add weapon attribute to You
+- [ Balance ] Add wind attribute to a character
+- [ Balance ] Add new Loop action effect in Sorcerer routine
+- [ Balance ] Scale inspiration drop with inspiration gain factor
+- [ Fix ] Routine stats multiplier
+- [ Fix ] Time factor in Dark ritual
+- [ Fix ] Calculation of Additive will
+- [ Translation ] Modified Upgrade action description mainly
+- [ Translation ] Rename Delay between Dungeon to Dungeon reset speed","- [ Add ] 統計情報にステータスの詳細を追加
+- [ Add ] オートやる気使用強化
+- [ Add ] 自動的に怠惰を開始するオプション
+- [ Add ] クエストにおいて特定の仲間を追加するオプション
+- [ Add ] インスタントアクションを全て使用する機能の上限を変更するオプション
+- [ Add ] ピン機能を有効にするオプション
+- [ Modify ] ルーティンのレベル上限を変更
+- [ Modify ] 怠惰におけるスタックの条件の変更
+- [ Modify ] いくつかのコンテンツのスクロールスピードの変更
+- [ Balance ] Youに武器属性を追加
+- [ Balance ] あるキャラクターに風属性を追加
+- [ Balance ] 魔法使いルーティンに新エリアのループアクションの効果を追加
+- [ Balance ] ひらめきのドロップ量にひらめき獲得量の倍率を反映
+- [ Fix ] ルーティンによるステータスへの倍率の計算方法を修正
+- [ Fix ] 闇の儀式におけるTime倍率の修正
+- [ Fix ] 意志の追加上限の計算方法の修正","- [ 추가 ] 통계에 스탯 페이지 추가
+- [ 추가 ] 자동 헌신 기능 개선
+- [ 추가 ] 나태 자동 시작 옵션 추가
+- [ 추가 ] 퀘스트에 무료 아군 추가 옵션 추가
+- [ 추가 ] 모든 즉시 행동 사용 횟수 변경 옵션 추가
+- [ 추가 ] 고정 활성화 옵션 추가
+- [ 수정 ] 일과 레벨 한도 변경
+- [ 수정 ] 나태에서 막히는 조건 변경
+- [ 수정 ] 일부 섹션의 스크롤 속도 변경
+- [ 조정 ] 플레이어에게 무기 속성 추가
+- [ 조정 ] 특정 캐릭터에게 바람 속성 추가
+- [ 조정 ] 마법사 일과에 새로운 반복 행동 효과 추가
+- [ 조정 ] 영감 획득 계수에 따라 영감 드롭량 스케일링
+- [ 수정 ] 일과 스탯 배율 수정
+- [ 수정 ] 어둠의 의식 시간 배율 수정
+- [ 수정 ] 추가 의지 계산식 수정
+- [ 번역 ] 업그레이드 액션 설명 위주로 번역 수정
+- [ 번역 ] 던전 간 대기 시간을 던전 리셋 속도로 이름 변경","- [ 추가 ] 통계에 스탯 페이지 추가
+- [ 추가 ] 의지 자동 사용 기능 개선
+- [ 추가 ] 나태 자동 시작 옵션 추가
+- [ 추가 ] 퀘스트에 무료 아군 추가 옵션 추가
+- [ 추가 ] 모든 즉시 행동 사용 횟수 변경 옵션 추가
+- [ 추가 ] 고정 활성화 옵션 추가
+- [ 수정 ] 일과 레벨 한도 변경
+- [ 수정 ] 나태에서 막히는 조건 변경
+- [ 수정 ] 일부 섹션의 스크롤 속도 변경
+- [ 조정 ] 플레이어에게 무기 속성 추가
+- [ 조정 ] 특정 캐릭터에게 바람 속성 추가
+- [ 조정 ] 마법사 일과에 새로운 반복 행동 효과 추가
+- [ 조정 ] 영감 획득 계수에 따라 영감 드롭량 스케일링
+- [ 수정 ] 일과 스탯 배율 수정
+- [ 수정 ] 어둠의 의식 시간 배율 수정
+- [ 수정 ] 추가 의지 계산식 수정
+- [ 번역 ] 업그레이드 액션 설명 위주로 번역 수정
+- [ 번역 ] 던전 간 대기 시간을 던전 리셋 속도로 이름 변경",일본어 원문·도움말 용어 직접 대조
+yc_version_list,1.4.2,name,"I regret to announce that the calculation method of reincarnation will be modified in ver1.5.0;(
+
+- Fixed some bugs and typo.
+- Added substring filter of passive skill.
+- Modified the dungeon offline bonus condition.
+- Added the function to change the template name.
+- Added some statistics.
+- Made routine to stop if the effects is capped.
+- Added \""Add all\"" in squad.
+- Made the resource name bold when it's full.
+- Added confirmation screen before dark ritual.","ver1.5.0にて、転生時の経験値の計算式を修正します。
+
+- バグと文章の修正
+- パッシブスキルに文字列検索を追加
+- ダンジョンのオフラインボーナスの解禁条件を変更
+- テンプレートの名前を変更する機能の追加
+- 統計量の追加
+- ルーティンを、効果が最大に達していたら止まるように修正
+- スクアッドに全て追加する機能を追加
+- リソースがいっぱいだったら太文字にするように修正
+- ダークリチュアルに確認画面を追加","ver1.5.0부터 환생 계산 방식이 수정될 예정임을 알려드립니다;(
+
+- 일부 버그 및 오탈자가 수정되었습니다.
+- 패시브 스킬 문자열 검색 기능이 추가되었습니다.
+- 던전 오프라인 보상 조건이 수정되었습니다.
+- 템플릿 이름을 변경하는 기능이 추가되었습니다.
+- 통계 항목이 추가되었습니다.
+- 효과가 최대치에 도달하면 일과가 중단되도록 수정되었습니다.
+- 소대에 ""모두 추가"" 기능이 추가되었습니다.
+- 자원이 가득 찼을 때 자원 이름이 굵게 표시되도록 수정되었습니다.
+- 어둠의 의식 전 확인 화면이 추가되었습니다.","ver1.5.0부터 환생 계산 방식이 수정될 예정임을 알려드립니다;(
+
+- 일부 버그 및 오탈자가 수정되었습니다.
+- 패시브 스킬 문자열 검색 기능이 추가되었습니다.
+- 던전 오프라인 보너스 조건이 수정되었습니다.
+- 템플릿 이름을 변경하는 기능이 추가되었습니다.
+- 통계 항목이 추가되었습니다.
+- 효과가 최대치에 도달하면 일과가 중단되도록 수정되었습니다.
+- 소대에 ""모두 추가"" 기능이 추가되었습니다.
+- 자원이 가득 찼을 때 자원 이름이 굵게 표시되도록 수정되었습니다.
+- 어둠의 의식 전 확인 화면이 추가되었습니다.",일본어 원문·도움말 용어 직접 대조
+yc_version_list,1.2.0,name,"- Added Chronicle.
+- Added Additional Effect.
+- Modified game balance.
+- Modified bugs.
+- See discord for detail.","- 新しいクロニクルの追加
+- 付加効果の追加
+- ゲームバランスの修正
+- バグの修正
+- 詳しくはDiscordをご覧ください。","- 연대기가 추가되었습니다.
+- 부가 효과가 추가되었습니다.
+- 게임 밸런스가 조정되었습니다.
+- 버그가 수정되었습니다.
+- 자세한 내용은 디스코드를 참고하세요.","- 연대기가 추가되었습니다.
+- 추가 효과가 추가되었습니다.
+- 게임 밸런스가 조정되었습니다.
+- 버그가 수정되었습니다.
+- 자세한 내용은 디스코드를 참고하세요.",일본어 원문·도움말 용어 직접 대조
+yc_version_list,1.0.1,name,"- Modifeid bugs and game balance.
+- Add shortcut in instant action and maxed filter in level up tab.","- バグとゲームバランスの修正
+- インスタントアクションにショートカットの追加、レベルアップウィンドゥにマックスフィルターを追加","- 버그 및 게임 밸런스가 수정되었습니다.
+- 즉시 액션에 단축키가 추가되었고, 레벨업 탭에 최대치 필터가 추가되었습니다.","- 버그 및 게임 밸런스가 수정되었습니다.
+- 즉시 행동에 단축키가 추가되었고, 레벨업 탭에 최대치 필터가 추가되었습니다.",일본어 원문·도움말 용어 직접 대조

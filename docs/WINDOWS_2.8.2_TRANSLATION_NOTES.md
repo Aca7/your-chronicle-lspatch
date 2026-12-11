@@ -1,5 +1,11 @@
 # Windows 2.8.2 번역 및 간단 검토
 
+## 2026-12-11 일본어 기준 재검토
+
+**모든 번역 원문은 일본어이며 한국어 번역의 기준도 일본어입니다.** 영어·중국어는 보조 자료입니다. [일본어 원문 및 도움말 용어 기준](JAPANESE_TRANSLATION_STANDARD.md)을 최우선으로 적용합니다.
+
+내장 번역표 74개 14,171개 필드의 용어와 일본어 명칭 충돌을 검색·대조하고 279필드를 수정했습니다. 수업·교관·마도서·마석·마력·복합 속성, 추가 효과·도움말, 같은 일본어를 다르게 옮긴 장소·시스템 명칭을 포함합니다. 정적 스킬 예시 4곳도 실제 스킬명 `파이어볼`에 맞췄습니다. 세부 변경 전후는 `japanese_help_term_repairs.csv`, 용어는 `japanese_help_glossary.csv`에 기록합니다. 아래의 기존 가벼운 검토 기록은 이전 작업 이력입니다.
+
 ## 반영 범위
 
 - 기존 기준서 `work/translation/translation_context_bible.md`와 `fantasy_glossary.final.csv`, Windows r3 용어집·매칭 기준을 사용했습니다.

@@ -1,0 +1,21 @@
+﻿table,id,field,en,ja,ko_before,ko
+[Translation]Dungeon_EnemyName,elderTreant,description,It manipulates Treants to obstruct the movement of its opponents as well as spray overripe fruit juice to confuse them.,トレントを操り相手の動きを妨害し、熟成した果汁をばらまき混乱させる。,"트렌트들을 조종해 적의 이동을 방해하고, 잘 익은 과일즙을 뿌려 혼란에 빠뜨린다.","트렌트를 조종해 적의 움직임을 방해하고, 숙성된 과즙을 뿌려 혼란에 빠뜨린다."
+[Translation]Dungeon_EnemyName,elderTreantB,description,It manipulates Treants of liquid to obstruct the movement of its opponents as well as spray aged juice to confuse them.,トレントを操り相手の動きを妨害し、熟成した果汁をばらまき混乱させる。,"액체로 된 트렌트를 조종해 적의 이동을 방해하고, 숙성된 수액을 뿌려 혼란스럽게 만듭니다.","트렌트를 조종해 적의 움직임을 방해하고, 숙성된 과즙을 뿌려 혼란에 빠뜨린다."
+[Translation]Instant_Action_Name,auto_levelup_amount_add_aw,description,"Increase the amount of seeds that Auto Level Up uses each time. 
+NOTE: It doesn't increase the number of Auto Level Up slots.","オートレベルアップにより一度にレベルアップできる量を増やす。
+注意：スロット数は増えません","자동 레벨업 시 한 번에 사용하는 씨앗의 양을 증가시킵니다.
+참고: 자동 레벨업 슬롯 수는 증가하지 않습니다.","자동 레벨업 시 한 번에 올릴 수 있는 양을 늘립니다.
+참고: 자동 레벨업 슬롯 수는 증가하지 않습니다."
+[Translation]Upgrade_Action_Name,autoLevelUpAmount_ar,description,"Increase the amount of seeds that auto level up uses each time. 
+NOTE: It doesn't increase the number of auto level up slots.","オートレベルアップにより一度にレベルアップできる量を増やす。
+注意：スロット数は増えません","자동 레벨업 시 매번 소모되는 씨앗의 양을 증가시킵니다.
+참고: 자동 레벨업 슬롯 수는 증가하지 않습니다.","자동 레벨업 시 한 번에 올릴 수 있는 양을 늘립니다.
+참고: 자동 레벨업 슬롯 수는 증가하지 않습니다."
+[Translation]Upgrade_Action_Name,autoLevelUpAmount2_ar,description,"Increase the amount that auto levels up each time. 
+NOTE: It doesn't increase the number of auto level up slots.","オートレベルアップにより一度にレベルアップできる量を増やす。
+注意：スロット数は増えません","자동 레벨업 시 한 번에 오르는 양을 증가시킵니다.
+참고: 자동 레벨업 슬롯 수는 증가하지 않습니다.","자동 레벨업 시 한 번에 올릴 수 있는 양을 늘립니다.
+참고: 자동 레벨업 슬롯 수는 증가하지 않습니다."
+[Translation]Upgrade_Action_Name,A13AfterCompetition_Three4,description,"There were parts that just didn't work right, and that's when he showed up. He said that he's from a group that calls themselves ""Liberators"".",どうしてもうまく動かない部分があってな、そこにちょうどアイツが現れたんだ。自分のことを「解放者」とは名乗っていたが。,"도무지 제대로 작동하지 않는 부분이 있었는데, 마침 그때 그 녀석이 나타났지. 자신을 '해방자'라고 부르는 집단 소속이라고 하더군.","도저히 제대로 작동하지 않는 부분이 있었는데, 마침 그때 그 녀석이 나타났지. 스스로를 ‘해방자’라고 부르더군."
+[Translation]Upgrade_Action_Name,A13AfterCompetition_GA4,description,"There were parts that just didn't work right, and that's when he showed up. He called himself a ""Liberator"".",どうしてもうまく動かない部分があってな、そこにちょうどアイツが現れたんだ。自分のことを「解放者」とは名乗っていたが。,"도저히 제대로 작동하지 않는 부분이 있었는데, 마침 그때 녀석이 나타났어. 스스로를 ""해방자""라고 부르더군.","도저히 제대로 작동하지 않는 부분이 있었는데, 마침 그때 그 녀석이 나타났지. 스스로를 ‘해방자’라고 부르더군."
+[Translation]Upgrade_Action_Name,A13AfterCompetition_GB4,description,"There were parts that just didn't work right, and that's when he showed up. He called himself ""Liberators"".",どうしてもうまく動かない部分があってな、そこにちょうどアイツが現れたんだ。自分のことを「解放者」とは名乗っていたが。,"도저히 제대로 안 움직이는 부분이 있었는데, 마침 그때 그 녀석이 나타났지. 스스로를 '해방자'라고 부르더라고.","도저히 제대로 작동하지 않는 부분이 있었는데, 마침 그때 그 녀석이 나타났지. 스스로를 ‘해방자’라고 부르더군."

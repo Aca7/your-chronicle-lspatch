@@ -1,0 +1,941 @@
+﻿table,id,field,en,ja,ko_before,ko
+YC_AnnounceSection,version2_1_0,Explanation,"Thank you for playing Your Chronicle, we are Samurai Games!
+
+<b>It's taken longer than we anticipated, but we are very happy to announce that we have updated the offline bonus!</b>
+
+This change is intended to improve the playability of the mobile version of the game and to improve the balance between online and offline play. In the original offline bonus, you would manually choose which Loop Action and Dungeon to work offline. However, in the new Offline Bonus, the most recently selected Loop Action and Dungeon will automatically the ones that generate offline resources, etc.
+
+<b>As part of this change, the ""Sloth"" feature has been overhauled:</b>
+
+1. The old offline bonuses for ""loop"" and ""dungeon"" have been removed.
+
+2. The new offline bonus loop is automatically unlocked, so ""Upgrade doppleganger"" has been removed. ""Summon doppleganger"" will continue to function as before.
+
+3. The offline bonus now reflects your sloth settings to more faithfully reproduce your online progress. This should work for most actions, with some exceptions for things such as event dungeons.
+
+4. Part of reproducing progress more faithfully means the new offline bonus for dungeons will grant experience to equipment.
+
+5. Sloth is no longer linked to shortcut slots. Instead, it uses independent sloth queues for Dungeon, Loop, and Other. The hotkey ""Q"" can be used to add actions to these queues.
+
+6. A new overlay feature has been added to make simple adjustments to sloth. You can open and close it with the hotkey ""O"".
+
+
+<b>Solved problems with skill timing:</b>
+
+In the process of introducing offline bonuses to dungeons, we have eliminated the issues that arise when allies and enemies use their skills at the same time.
+
+This fixed the problem of skills doing zero damage, but also affected the technique with Brain Domination that has been used for so long.
+
+After careful consideration, we decided to replicate the technique. From now on, after defeating the boss, it will summon allies to the back instead of the front. When the boss dies, all of the summoned allies will also die. Any skill should work for this, as long as the interval is slower than summon.
+
+
+<b>Elimination of dungeon interval skipping due to sloth:</b>
+
+Previously, sloth was implemented as feature to automate shortcut clicks.
+
+As a result, operations that could be performed manually by the player could be automated and dungeon intervals could be skipped.
+
+The remade sloth is implemented as a feature to automatically process content.
+
+As a result, queue separation and offline bonuses are now possible, but dungeon intervals are not ignored.
+
+Due to this change, the base dungeon interval with sloth has been reduced from 3 seconds to 1 second.
+
+
+<b>Offline Bonus:</b>
+
+""Offline Enemy Number"" in previous versions has been changed to reflect the remake of the offline bonus.
+
+The value gained from Offline Bonus will decay over time.
+
+The base value of Offline Bonus is reduced to 50% for the first day offline, 40% for the second day, 30% for the third day, 20% the fourth day, and 10% for 5 days or longer.
+
+Additive modification will make it take longer for the value to diminish to the minimum value. For example, ""+1"" means it will take +1 hour longer.
+
+Multiplicative modification increases the maximum value obtained from offline bonus (50% by default).
+
+Further details can be found in the help section.
+
+
+<b>Shortcut Slots:</b>
+
+Shortcut slots are no longer used for Sloth or sloth templates. Instead, they will now function as actual shortcuts!
+
+Because the limited number of shortcut slots was one of the reasons for purchasing a sloth template slot in previous versions, we are resetting sloth template slots to their initial state and refunding rubies. If you wish to repurchase them, you can.
+
+In a future update, we plan to allow shortcuts to perform sacred and dark rituals with shortcuts. We also plan to implement a shortcut template.
+
+
+<b>Restrictions on Quest Multiplier for Rubies:</b>
+
+When quest reward multipliers are increased, rubies rewarded are also multiplied. With high multipliers, it was possible to obtain a large number of rubies.
+
+Your Chronicle was designed so that, by playing the game longer, you can obtain rubies without having to pay for them. One of the ways to get rubies is by doing quests, but we did not anticipate that the multiplier for quests would affect the amount of rubies you could get. If the balance of rubies earned is disrupted, it could affect the operation of the game itself.
+
+We are very sorry, but we will limit the quest multiplier for ruby rewards.
+
+Specifically, the game will continue to function as before until the multiplier reaches 5x, after which it will be capped at 5x.
+
+In addition, the ""Quest Reward Bonus"" in Shop will be returned to its original state, and you will receive ruby tickets for the full amount. (You can repurchase it if you choose)
+
+We apologize for any inconvenience caused by our lack of foresight. We hope you will understand.
+
+
+<B>Although the update was much later than we had anticipated, we are happy to have successfully released v2.1.0!</B>
+
+We would like to thank everyone who played the test version, made suggestions and bug reports, kept the Discord community going, and all Your Chronicle players!
+
+We will continue to do our best to make Your Chronicle interesting, and we look forward to working with you!","Your Chronicleをプレイしていただきありがとうございます。Samurai Gamesです。
+
+予想していたよりも時間がかかってしまいましたが、新オフラインボーナスを作成しました！
+これは以前より指摘のあった、オンライン放置とオフライン放置のパワーバランスに加えて、モバイル版におけるプレイ感を向上させることを目的としています。
+以前のオフラインボーナスでは、ループアクションとダンジョンは別画面でオフラインで機能するものを一つ選ぶ仕様でした。
+しかし新オフラインボーナスでは、最後に選択したループアクションとダンジョンが、オフラインの間に獲得したであろうリソースなどを再現する仕組みとなっています。
+それに伴い怠惰もリメイクされています。
+
+
+[ 仕様に変更のあった機能 ]
+・ループアクション
+以前のループアクションのオフラインボーナスは廃止となり、より忠実にオフラインの間の進捗を再現する新オフラインボーナスに統合されました。
+・ダンジョン
+以前のダンジョンのオフラインボーナスは廃止となり、より忠実にオフラインの間の進捗を再現する新オフラインボーナスに統合されました。
+一部のイベントダンジョンを除き、ほとんどのダンジョンにオフラインボーナスが適応されます。
+・怠惰
+怠惰はリメイクされ、ショートカットスロットと連動しない形となり、また新オフラインボーナスが反映されるようになりました。
+ダンジョン、ループアクション、それ以外のコンテンツはキューと呼ばれる異なる設定に登録することができ、それぞれ独立して動作させることができます。
+""Q""キーで怠惰キューにコンテンツを登録することができます。
+怠惰オーバーレイという、どんな画面からでも怠惰の設定を変更できる機能が追加されました。画面上の”怠惰”ボタンを押すか、”O""キーを押すことで開閉することができます。
+v2.0までのバージョンの怠惰スロット、怠惰テンプレートの内容との互換性はありません。
+・ドッペルゲンガー
+ループアクションのオフラインボーナスが最初から解放されることにより、ドッペルゲンガー強化は廃止となります。
+ドッペルゲンガー召喚はこれまで通り機能します。
+・装備
+新オフラインボーナスではダンジョンでの進捗をそのまま再現するため、装備への経験値も入ります。
+
+
+[ 同士討ちの解消 ]
+ダンジョンにオフラインボーナスを導入する過程で、味方と敵が同時にスキルを使用する状況が無くなりました。
+これによりいくつかの不具合が修正されたのですが、ブレインドミネーションを使用したテクニックもそのうちの一つだと考えられます。
+検討を重ねた結果、この度はこのテクニックを存続させることにいたしました。
+これからは、当該のボスを一度倒した後は、ボスはモンスターを自分の後ろに召喚するのではなく、前に召喚するようになります。
+ボスを失った敵は味方は全滅するという仕様上、召喚の以前のテクニックは存続いたします。
+
+
+[ 怠惰によるダンジョンのインターバルスキップの廃止について ]
+以前の怠惰は「クリックを自動化する機能」として実装されていました。
+その結果プレイヤーが手動で行える操作については自動化することができ、ダンジョンのインターバルをスキップできていました。
+リメイクされた怠惰は「コンテンツを繋げ、自動化する機能」として実装されています。
+その結果キューの分離やオフラインボーナスが可能になりましたが、ダンジョンのインターバルは反映されています。
+この仕様の変更により、「怠惰起動中はダンジョンのベースのインターバルを3秒から1秒にする」という調整がされています。
+この1秒という数字はベースの数字のため、ダンジョンリセットのスピードへの倍率も反映されます。
+
+
+[ オフラインボーナスへの倍率について ]
+以前のバージョンの""オフラインボーナスの敵の数""への倍率はオフラインボーナスのリメイクに伴い変更されました。
+オフラインボーナスの敵の数(加算) => オフラインボーナスへの加算倍率
+オフラインボーナスの敵の数(乗算) => オフラインボーナスへの乗算倍率
+
+オフラインボーナスで得られる報酬は、時間が経つにつれその上昇量が減衰します。
+1日目に50%、2日目に40%、3日目に30%、4日目に20%、5日目以降は10%かかります。
+
+加算倍率は、オフラインボーナスが減衰するのにかかる時間を延ばします。加算倍率+1は1時間延ばすことを意味します。
+もしも加算倍率が+24あった場合減衰するのが24時間遅くなるため、
+1日と6時間以内は50%, 2日と12時間以内は40%, 3日と18時間以内は30％、5日以内は20％、6日目以降は10%となります。
+乗算倍率はオフラインボーナスの最大倍率を増やします(一日目50%の50%という部分です)
+詳細はヘルプセクションに記載されています。
+
+[ ショートカットについて ]
+ショートカットは怠惰に使用されない形となり、本来の意味のショートカットの機能となりました。
+その結果怠惰テンプレートでショートカットの内容を保存しない状況となっているため、今後のアップデートでショートカットテンプレートを実装する予定です。
+以前のバージョンにおいては怠惰テンプレートスロットを購入する理由の一つがショートカットのテンプレート機能であったことを踏まえて、以前怠惰テンプレートを購入されているプレイヤーの方には、ルビーチケットを送らせていただいております。
+また、アップデートで聖なる儀式や闇の儀式などをショートカットに登録する機能を追加する予定です。
+
+
+[ クエストのルビーへの倍率の制限について ]
+クエストの倍率を上げると、報酬で出現するルビーにも倍率がかかるため、非常に高い倍率を利用した場合は多くのルビーを入手することが可能でした。
+Your Chronicleはゲームを長くプレイすることで、課金することなくルビーを入手できるというデザインがされています。
+クエストからルビーが得られるというのもその一種なのですが、クエストへの倍率がルビー獲得量へ影響するという事態を想定できておりませんでした。
+ルビー獲得量のバランスが崩れてしまうとゲーム運営そのものへの影響が懸念されます。
+大変申し訳ないのですが、クエストのルビーへの倍率のみ制限させていただきます。
+具体的には、倍率5倍までは以前通り機能し、それ以降は5倍が反映されるというものになります。
+また、ショップの""クエスト報酬アップ""は未購入状態へ戻し、その分のルビーチケットをお送りいたします。
+私の見通しの甘さにより、ご不便をおかけして申し訳ございません。ご理解いただけると幸いです。
+
+
+予想していたよりもアップデートが大幅に遅れてしまいましたが、無事にv2.1.0をリリースできたことを嬉しく思います。
+テスト版をプレイしてくれた方、提案やバグ報告をしてくれた方、Discordコミュニティを盛り上げてくれた方、そして全てのYour Chronicleプレイヤーの方に感謝いたします！
+今後もYour Chronicleをおもしろくできるよう、全力を尽くしてまいりますので、どうぞよろしくお願いいたします！","Your Chronicle을 플레이해 주셔서 감사합니다. 저희는 사무라이 게임즈입니다!
+
+<b>예상보다 시간이 더 걸렸지만, 오프라인 보너스 시스템을 업데이트하게 되었다는 기쁜 소식을 전해드립니다!</b>
+
+이번 변경은 게임의 모바일 버전 플레이 가시성을 높이고 온라인과 오프라인 플레이 간의 균형을 개선하기 위한 것입니다. 기존 오프라인 보너스에서는 오프라인 상태에서 진행할 반복 행동과 던전을 수동으로 선택해야 했습니다. 하지만 새로운 오프라인 보너스에서는 가장 최근에 선택한 반복 행동과 던전이 자동으로 오프라인 리소스 등을 생성하는 역할을 하게 됩니다.
+
+<b>이 변경 사항의 일환으로 '나태' 기능이 개편되었습니다:</b>
+
+1. '루프'와 '던전'의 기존 오프라인 보너스가 제거되었습니다.
+
+2. 새로운 오프라인 보너스 루프가 자동으로 해제되므로 '도플갱어 업그레이드'가 제거되었습니다. '도플갱어 소환'은 이전과 같이 계속 작동합니다.
+
+3. 이제 오프라인 보너스에 나태 설정이 반영되어 온라인 진행도를 더욱 충실하게 재현합니다. 이벤트 던전 등 일부 예외를 제외한 대부분의 행동에 적용됩니다.
+
+4. 진행도를 더 충실하게 재현한다는 것의 일환으로, 새로운 던전 오프라인 보너스는 장비에 경험치를 부여합니다.
+
+5. 나태가 더 이상 단축키 슬롯과 연동되지 않습니다. 대신 던전, 루프, 기타를 위한 독립적인 나태 대기열을 사용합니다. 'Q' 단축키를 사용하여 이 대기열에 행동을 추가할 수 있습니다.
+
+6. 나태를 간단하게 조정할 수 있는 새로운 오버레이 기능이 추가되었습니다. 'O' 단축키로 열고 닫을 수 있습니다.
+
+
+<b>스킬 타이밍 문제 해결:</b>
+
+던전에 오프라인 보너스를 도입하는 과정에서 아들과 적이 동시에 스킬을 사용할 때 발생하는 문제를 해결했습니다.
+
+이로 인해 스킬이 0의 데미지를 주던 문제가 해결되었지만, 오랫동안 사용되어 온 정신 지배 기술에도 영향을 미쳤습니다.
+
+신중한 검토 끝에 해당 기술을 재현하기로 결정했습니다. 이제부터 보스를 처치한 후, 보스는 앞쪽이 아닌 뒤쪽에 아들을 소환하게 됩니다. 보스가 죽으면 소환된 모든 아들도 함께 사망합니다. 소환 주기보다 간격이 느리기만 하다면 어떤 스킬이든 작동할 것입니다.
+
+
+<b>나태로 인한 던전 간격 건너뛰기 제거:</b>
+
+기존에 나태는 단축키 클릭을 자동화하는 기능으로 구현되었습니다.
+
+그 결과 플레이어가 수동으로 수행할 수 있는 작업이 자동화되어 던전 간격을 건너뛸 수 있었습니다.
+
+새롭게 제작된 나태는 콘텐츠를 자동으로 처리하는 기능으로 구현되었습니다.
+
+그 결과 대기열 분리와 오프라인 보너스가 가능해졌지만, 던전 간격은 무시되지 않습니다.
+
+이 변경으로 인해 나태 사용 시 기본 던전 간격이 3초에서 1초로 단축되었습니다.
+
+
+<b>오프라인 보너스:</b>
+
+오프라인 보너스 개편을 반영하여 이전 버전의 '오프라인 적 수'가 변경되었습니다.
+
+오프라인 보너스에서 얻는 값은 시간이 지남에 따라 감소합니다.
+
+오프라인 보너스의 기본값은 첫째 날 오프라인 시 50%, 둘째 날 40%, 셋째 날 30%, 넷째 날 20%, 5일 이상은 10%로 감소합니다.
+
+가산 수정자를 사용하면 값이 최소값으로 줄어드는 데 걸리는 시간이 늘어납니다. 예를 들어 '+1'은 +1시간이 더 걸린다는 의미입니다.
+
+곱셈 수정자는 오프라인 보너스에서 얻는 최대값(기본 50%)을 증가시킵니다.
+
+자세한 내용은 도움말 섹션에서 확인할 수 있습니다.
+
+
+<b>단축키 슬롯:</b>
+
+단축키 슬롯이 더 이상 나태나 나태 템플릿에 사용되지 않습니다. 대신 이제 실제 단축키로 작동합니다!
+
+이전 버전에서는 제한된 단축키 슬롯 수가 나태 템플릿 슬롯을 구매하는 이유 중 하나였기 때문에, 나태 템플릿 슬롯을 초기 상태로 재설정하고 루비를 환불해 드립니다. 원하시는 경우 다시 구매하실 수 있습니다.
+
+향후 업데이트에서는 단축키를 통해 신성한 의식과 어둠의 의식을 수행할 수 있도록 지원할 계획입니다. 또한 단축키 템플릿도 구현할 계획입니다.
+
+
+<b>루비의 퀘스트 배율 제한:</b>
+
+퀘스트 보상 배율이 증가하면 보상으로 주어지는 루비도 함께 곱해집니다. 높은 배율을 사용하면 다량의 루비를 획득할 수 있었습니다.
+
+Your Chronicle은 게임을 더 오래 플레이함으로써 과금 없이도 루비를 얻을 수 있도록 설계되었습니다. 루비를 얻는 방법 중 하나는 퀘스트를 수행하는 것이지만, 퀘스트 배율이 획득 가능한 루비 양에 영향을 미칠 것으로는 예상하지 못했습니다. 획득하는 루비의 균형이 무너지면 게임 운영 자체에 영향을 미칠 수 있습니다.
+
+대단히 죄송하지만, 루비 보상에 대한 퀘스트 배율을 제한하고자 합니다.
+
+구체적으로는 배율이 5배에 도달할 때까지는 이전과 같이 작동하며, 그 이후에는 5배로 상한이 적용됩니다.
+
+또한 상점의 '퀘스트 보상 보너스'가 원래 상태로 되돌아치며, 전체 금액에 해당하는 루비 티켓을 받게 됩니다. (원하시는 경우 다시 구매하실 수 있습니다)
+
+저희의 선견지명 부족으로 인해 불편을 끼쳐드려 진심으로 사과드립니다. 너른 양해 부탁드립니다.
+
+
+<B>예상보다 훨씬 늦은 업데이트였지만, 성공적으로 v2.1.0을 출시하게 되어 기쁩니다!</B>
+
+테스트 버전을 플레이해주시고, 제안과 버그 제보를 보내주시며, 디스코드 커뮤니티를 지켜주신 모든 Your Chronicle 플레이어 여러분께 감사드립니다!
+
+앞으로도 Your Chronicle을 흥미진진하게 만들기 위해 최선을 다할 것이며, 여러분과 함께해 나아가기를 기대합니다!","Your Chronicle을 플레이해 주셔서 감사합니다. 저희는 사무라이 게임즈입니다!
+
+<b>예상보다 시간이 더 걸렸지만, 오프라인 보너스 시스템을 업데이트하게 되었다는 기쁜 소식을 전해드립니다!</b>
+
+이번 변경은 게임의 모바일 버전 플레이 가시성을 높이고 온라인과 오프라인 플레이 간의 균형을 개선하기 위한 것입니다. 기존 오프라인 보너스에서는 오프라인 상태에서 진행할 반복 행동과 던전을 수동으로 선택해야 했습니다. 하지만 새로운 오프라인 보너스에서는 가장 최근에 선택한 반복 행동과 던전이 자동으로 오프라인 자원 등을 생성하는 역할을 하게 됩니다.
+
+<b>이 변경 사항의 일환으로 '나태' 기능이 개편되었습니다:</b>
+
+1. '루프'와 '던전'의 기존 오프라인 보너스가 제거되었습니다.
+
+2. 새로운 오프라인 보너스 루프가 자동으로 해제되므로 '도플갱어 업그레이드'가 제거되었습니다. '도플갱어 소환'은 이전과 같이 계속 작동합니다.
+
+3. 이제 오프라인 보너스에 나태 설정이 반영되어 온라인 진행도를 더욱 충실하게 재현합니다. 이벤트 던전 등 일부 예외를 제외한 대부분의 행동에 적용됩니다.
+
+4. 진행도를 더 충실하게 재현한다는 것의 일환으로, 새로운 던전 오프라인 보너스는 장비에 경험치를 부여합니다.
+
+5. 나태가 더 이상 단축키 슬롯과 연동되지 않습니다. 대신 던전, 루프, 기타를 위한 독립적인 나태 대기열을 사용합니다. 'Q' 단축키를 사용하여 이 대기열에 행동을 추가할 수 있습니다.
+
+6. 나태를 간단하게 조정할 수 있는 새로운 오버레이 기능이 추가되었습니다. 'O' 단축키로 열고 닫을 수 있습니다.
+
+
+<b>스킬 타이밍 문제 해결:</b>
+
+던전에 오프라인 보너스를 도입하는 과정에서 아들과 적이 동시에 스킬을 사용할 때 발생하는 문제를 해결했습니다.
+
+이로 인해 스킬이 0의 데미지를 주던 문제가 해결되었지만, 오랫동안 사용되어 온 정신 지배 기술에도 영향을 미쳤습니다.
+
+신중한 검토 끝에 해당 기술을 재현하기로 결정했습니다. 이제부터 보스를 처치한 후, 보스는 앞쪽이 아닌 뒤쪽에 아들을 소환하게 됩니다. 보스가 죽으면 소환된 모든 아들도 함께 사망합니다. 소환 주기보다 간격이 느리기만 하다면 어떤 스킬이든 작동할 것입니다.
+
+
+<b>나태로 인한 던전 간격 건너뛰기 제거:</b>
+
+기존에 나태는 단축키 클릭을 자동화하는 기능으로 구현되었습니다.
+
+그 결과 플레이어가 수동으로 수행할 수 있는 작업이 자동화되어 던전 간격을 건너뛸 수 있었습니다.
+
+새롭게 제작된 나태는 콘텐츠를 자동으로 처리하는 기능으로 구현되었습니다.
+
+그 결과 대기열 분리와 오프라인 보너스가 가능해졌지만, 던전 간격은 무시되지 않습니다.
+
+이 변경으로 인해 나태 사용 시 기본 던전 간격이 3초에서 1초로 단축되었습니다.
+
+
+<b>오프라인 보너스:</b>
+
+오프라인 보너스 개편을 반영하여 이전 버전의 '오프라인 적 수'가 변경되었습니다.
+
+오프라인 보너스에서 얻는 값은 시간이 지남에 따라 감소합니다.
+
+오프라인 보너스의 기본값은 첫째 날 오프라인 시 50%, 둘째 날 40%, 셋째 날 30%, 넷째 날 20%, 5일 이상은 10%로 감소합니다.
+
+가산 수정자를 사용하면 값이 최소값으로 줄어드는 데 걸리는 시간이 늘어납니다. 예를 들어 '+1'은 +1시간이 더 걸린다는 의미입니다.
+
+곱셈 수정자는 오프라인 보너스에서 얻는 최대값(기본 50%)을 증가시킵니다.
+
+자세한 내용은 도움말 섹션에서 확인할 수 있습니다.
+
+
+<b>단축키 슬롯:</b>
+
+단축키 슬롯이 더 이상 나태나 나태 템플릿에 사용되지 않습니다. 대신 이제 실제 단축키로 작동합니다!
+
+이전 버전에서는 제한된 단축키 슬롯 수가 나태 템플릿 슬롯을 구매하는 이유 중 하나였기 때문에, 나태 템플릿 슬롯을 초기 상태로 재설정하고 루비를 환불해 드립니다. 원하시는 경우 다시 구매하실 수 있습니다.
+
+향후 업데이트에서는 단축키를 통해 신성한 의식과 어둠의 의식을 수행할 수 있도록 지원할 계획입니다. 또한 단축키 템플릿도 구현할 계획입니다.
+
+
+<b>루비의 퀘스트 배율 제한:</b>
+
+퀘스트 보상 배율이 증가하면 보상으로 주어지는 루비도 함께 곱해집니다. 높은 배율을 사용하면 다량의 루비를 획득할 수 있었습니다.
+
+Your Chronicle은 게임을 더 오래 플레이함으로써 과금 없이도 루비를 얻을 수 있도록 설계되었습니다. 루비를 얻는 방법 중 하나는 퀘스트를 수행하는 것이지만, 퀘스트 배율이 획득 가능한 루비 양에 영향을 미칠 것으로는 예상하지 못했습니다. 획득하는 루비의 균형이 무너지면 게임 운영 자체에 영향을 미칠 수 있습니다.
+
+대단히 죄송하지만, 루비 보상에 대한 퀘스트 배율을 제한하고자 합니다.
+
+구체적으로는 배율이 5배에 도달할 때까지는 이전과 같이 작동하며, 그 이후에는 5배로 상한이 적용됩니다.
+
+또한 상점의 '퀘스트 보상 보너스'가 원래 상태로 되돌아치며, 전체 금액에 해당하는 루비 티켓을 받게 됩니다. (원하시는 경우 다시 구매하실 수 있습니다)
+
+저희의 선견지명 부족으로 인해 불편을 끼쳐드려 진심으로 사과드립니다. 너른 양해 부탁드립니다.
+
+
+<B>예상보다 훨씬 늦은 업데이트였지만, 성공적으로 v2.1.0을 출시하게 되어 기쁩니다!</B>
+
+테스트 버전을 플레이해주시고, 제안과 버그 제보를 보내주시며, 디스코드 커뮤니티를 지켜주신 모든 Your Chronicle 플레이어 여러분께 감사드립니다!
+
+앞으로도 Your Chronicle을 흥미진진하게 만들기 위해 최선을 다할 것이며, 여러분과 함께해 나아가기를 기대합니다!"
+YC_HelpSection,main_party,Explanation,"Form your party!
+
+            Choose up to 10 allies to form a party, the first 5 will actively participate in battle with their Stats, Skills and Passive Abilities. The last 5 will only contribute with their passive abilities. Strive to mix and match your available allies for optimal performance in different situations. Your Party’s total luck gives a bonus to Research Drop Amount. Party Templates can save your desired party to make this process more convenient
+
+            You can learn new Skills and assign them to an ally, but only if they have the required number of Stars and all the corresponding Attributes, you can see the number of Stars and the Attributes of an ally by hovering over them. ""You"" and other human characters can use all Skills. Most skills, that are not default, cost some resource when used, you can check a Skill’s cost by hovering over it.
+
+            If no Skill has been assigned, the Default Skill will be used. Allies each have their own Default Skill. The Default Skill will also be used whenever you don't have the cost required of the Assigned Skill. You can make an ally always use their Default Skill by checking the [Disable Set Skill] option in [Options].
+
+            Titles are gained from doing various activities and give a variety of powerful passive bonuses. You can only have one title active at a time.
+
+            Some allies have Passive Skills that increase a resource’s cap. Removing them from your party won't reduce your current resources, only their max.
+","パーティーを編成します。
+最大5人の味方が戦闘に参加でき、それ以上の味方を参加させた場合はパッシブスキルのみが発動します。
+「スキル」を所持している場合、各味方にスキルをセットすることができます。
+そのキャラのレア度以下で、キャラの持つ「属性」と一致しているスキルをセットすることが可能です。
+「You」とNpcキャラは全てのスキルを扱えます。スキルがセットされていない場合は、キャラ固有のデフォルトスキルを発動します。
+また、スキルの発動にはコストが必要なものが多いです。セットしてあるスキルのコストが払えない場合、コストの必要ないデフォルトスキルを発動します。
+味方のパッシブスキルでリソースの上限を上昇させる効果がありますが、その味方をパーティーから外しても現在の所持リソースは切り捨てられません。
+
+PC版では「S」キーを押すことでパーティ編集のモードを変更できます。","파티를 편성하세요!
+
+            최대 10명의 동료를 선택하여 파티를 구성할 수 있으며, 처음 5명은 능력치, 스킬, 패시브 어빌리티를 가지고 전투에 적극적으로 참여합니다. 나머지 5명은 패시브 어빌리티로만 기여합니다. 다양한 상황에서 최적의 성능을 낼 수 있도록 보유한 동료들을 조합해 보세요. 파티의 총 행운은 연구 자료 드롭량에 보너스를 줍니다. 파티 템플릿을 사용하면 원하는 파티를 저장하여 이 과정을 더욱 편리하게 만들 수 있습니다.
+
+            새로운 스킬을 배워 동료에게 할당할 수 있지만, 해당 동료가 필요한 수의 별과 모든 상응하는 속성을 가지고 있는 경우에만 가능합니다. 동료 위에 마우스를 올리면 별의 수와 속성을 확인할 수 있습니다. ""나"" 및 기타 인간 캐릭터는 모든 스킬을 사용할 수 있습니다. 기본 스킬이 아닌 대부분의 스킬은 사용할 때 자원이 소모되며, 스킬 위에 마우스를 올려 소모 비용을 확인할 수 있습니다.
+
+            할당된 스킬이 없는 경우 기본 스킬이 사용됩니다. 동료들은 각각 자신만의 기본 스킬을 가지고 있습니다. 또한 할당된 스킬에 필요한 비용이 부족할 때마다 기본 스킬이 사용됩니다. [옵션]에서 [설정 스킬 비활성화] 옵션을 체크하면 동료가 항상 기본 스킬을 사용하도록 만들 수 있습니다.
+
+            칭호는 다양한 활동을 통해 획득하며 강력한 패시브 보너스를 제공합니다. 한 번에 하나의 칭호만 활성화할 수 있습니다.
+
+            일부 동료는 자원 상한을 증가시키는 패시브 스킬을 가지고 있습니다. 파티에서 이들을 제외하더라도 현재 보유한 자원은 줄어들지 않으며, 최대치만 줄어듭니다.
+","파티를 편성하세요!
+
+            최대 10명의 동료를 선택하여 파티를 구성할 수 있으며, 처음 5명은 능력치, 스킬, 패시브 스킬을 가지고 전투에 적극적으로 참여합니다. 나머지 5명은 패시브 스킬로만 기여합니다. 다양한 상황에서 최적의 성능을 낼 수 있도록 보유한 동료들을 조합해 보세요. 파티의 총 행운은 연구 드롭량에 보너스를 줍니다. 파티 템플릿을 사용하면 원하는 파티를 저장하여 이 과정을 더욱 편리하게 만들 수 있습니다.
+
+            새로운 스킬을 배워 동료에게 할당할 수 있지만, 해당 동료가 필요한 수의 별과 모든 상응하는 속성을 가지고 있는 경우에만 가능합니다. 동료 위에 마우스를 올리면 별의 수와 속성을 확인할 수 있습니다. ""나"" 및 기타 인간 캐릭터는 모든 스킬을 사용할 수 있습니다. 기본 스킬이 아닌 대부분의 스킬은 사용할 때 자원이 소모되며, 스킬 위에 마우스를 올려 소모 비용을 확인할 수 있습니다.
+
+            할당된 스킬이 없는 경우 기본 스킬이 사용됩니다. 동료들은 각각 자신만의 기본 스킬을 가지고 있습니다. 또한 할당된 스킬에 필요한 비용이 부족할 때마다 기본 스킬이 사용됩니다. [옵션]에서 [설정 스킬 비활성화] 옵션을 체크하면 동료가 항상 기본 스킬을 사용하도록 만들 수 있습니다.
+
+            칭호는 다양한 활동을 통해 획득하며 강력한 패시브 보너스를 제공합니다. 한 번에 하나의 칭호만 활성화할 수 있습니다.
+
+            일부 동료는 자원 상한을 증가시키는 패시브 스킬을 가지고 있습니다. 파티에서 이들을 제외하더라도 현재 보유한 자원은 줄어들지 않으며, 최대치만 줄어듭니다.
+"
+YC_HelpSection,routine,Explanation,"Allocate Habits Points to train yourself.
+
+           You can assign Habit Points to different Routines to gain effects every time the bar is filled completely. The time it takes to fill the bars depends on the Routine and on your Habit Efficiency. Habit Efficiency is the strength of each of your Habit Points, if you have a higher efficiency or assign more habit points the bar will fill faster. 
+
+           At maximum fill speed, the bar will remain full and say it is ""Capped"", this means you’re getting the effect 30 times per second. This is the maximum possible fill speed for any Routine, so assigning more Points or having more Efficiency will make no difference after this point. 
+
+Your Habit Points will work for you when offline. 
+
+Read subcategories for details on more complex routines. 
+
+[ Hot keys for PC ] 
+To quickly assign or remove habit points, hover over a routine and: 
+Press [A] to allocate all unassigned habit points. 
+Press [R] to remove all habit points on the visible page. 
+Press [Z] to remove all habit points assigned to the routine. 
+Press [S] to allocate one habit point. 
+Press [X] to remove one habit point.","「習慣」を割り振って各種ゲージを貯めましょう。
+割り振る習慣が多いほど、貯まるスピードが上がります。
+ゲージが最大になるとレベルが上がり、エフェクトを得ることができます。コストや効果、インターバルの計算式は各種内容によって異なります。
+習慣はランクが1上がるごとに1増えますので、ランクと習慣の数は一致します。
+一部のルーティンは習慣を必要としないものもあります。
+
+【PC版でのホットキー】
+各種ルーティンにカーソルを合わせ、
+「A」キーを押すと、残りの習慣を全てそこに割り振ります。
+「S」キーを押すと、習慣をそこに1割り振ります。
+「Z」キーを押すと、そこに割り振られた習慣を全て外します。
+「X」キーを押すと、そこに割り振られた習慣を1外します。
+
+「R」キーを押すと、そのページ内のルーティンから習慣を全て外します。","습득 포인트를 할당하여 자신을 단련하세요.
+
+           습득 포인트를 다양한 일과에 할당하면 바가 완전히 채워질 때마다 효과를 얻을 수 있습니다. 바를 채우는 데 걸리는 시간은 일과과 습득 효율에 따라 다릅니다. 습득 효율은 각 습득 포인트의 위력으로, 효율이 높거나 더 많은 습득 포인트를 할당할수록 바가 더 빨리 채워집니다.
+
+           최대 채우기 속도에 도달하면 바가 가득 찬 상태를 유지하며 ""상한 도달"" 상태가 표시됩니다. 이는 초당 30회 효과를 얻고 있음을 의미합니다. 이것이 모든 일과에서 도달할 수 있는 최대 충전 속도이므로, 이 시점 이후에는 포인트를 더 할당하거나 효율을 높여도 아무런 차이가 없습니다.
+
+습득 포인트는 오프라인 상태에서도 작동합니다.
+
+더 복잡한 일과에 대한 자세한 내용은 하위 카테고리를 읽어보세요.
+
+[ PC 단축키 ] 
+습득 포인트를 빠르게 할당하거나 제거하려면 일과 위에 마우스를 올리고: 
+[A]를 누르면 할당되지 않은 모든 습득 포인트가 할당됩니다. 
+[R]을 누르면 현재 보이는 페이지의 모든 습득 포인트가 제거됩니다. 
+[Z]를 누르면 해당 일과에 할당된 모든 습득 포인트가 제거됩니다. 
+[S]를 누르면 습득 포인트 1개가 할당됩니다. 
+[X]를 누르면 습득 포인트 1개가 제거됩니다.","습관을 할당하여 자신을 단련하세요.
+
+           습관을 다양한 일과에 할당하면 바가 완전히 채워질 때마다 효과를 얻을 수 있습니다. 바를 채우는 데 걸리는 시간은 일과와 습관 효율에 따라 다릅니다. 습관 효율은 각 습관의 위력으로, 효율이 높거나 더 많은 습관을 할당할수록 바가 더 빨리 채워집니다.
+
+           최대 채우기 속도에 도달하면 바가 가득 찬 상태를 유지하며 ""상한 도달"" 상태가 표시됩니다. 이는 초당 30회 효과를 얻고 있음을 의미합니다. 이것이 모든 일과에서 도달할 수 있는 최대 충전 속도이므로, 이 시점 이후에는 포인트를 더 할당하거나 효율을 높여도 아무런 차이가 없습니다.
+
+습관은 오프라인 상태에서도 작동합니다.
+
+더 복잡한 일과에 대한 자세한 내용은 하위 카테고리를 읽어보세요.
+
+[ PC 단축키 ]
+습관을 빠르게 할당하거나 제거하려면 일과 위에 마우스를 올리고:
+[A]를 누르면 할당되지 않은 모든 습관이 할당됩니다.
+[R]을 누르면 현재 보이는 페이지의 모든 습관이 제거됩니다.
+[Z]를 누르면 해당 일과에 할당된 모든 습관이 제거됩니다.
+[S]를 누르면 습관 1개가 할당됩니다.
+[X]를 누르면 습관 1개가 제거됩니다."
+YC_HelpSection,class_routine,Explanation,"Assign Habit Points to earn ""Class Points"" and to level up class routines.
+
+           Every Class Routine gives you 1 class point upon completion, as you accumulate points you’ll get Class Talent, not to be confused with [Talent] from Dark Ritual. Class Talent is based on the total number of class points. It is a multiplier to Dark Ritual.
+
+           Class Points are lost when you perform a Dark Ritual, but 10% of the base Class Talent value is retained [see class talent tooltip]. Lost “Class Points” are converted into ""Proficiency"".
+
+           Proficiency increases the speed of each Class Routine independently. The maximum Proficiency increase is +10% per Dark Ritual (at 10,000 levels) and maximum Proficiency is +100%.
+
+           As Class Routines level up, the effect gained will eventually diminish. It will take longer for this to happen as you increase your Rank.
+","ルーティンを実行すると「クラスポイント」を獲得できます。 
+クラスポイントの総量から「クラスタレント」を計算し、闇の儀式に倍率を掛けます。
+闇の儀式を実行するとクラスポイントはリセットされますが、習得した才能は最大10％まで持ち越すことができます。
+闇の儀式を行うと、各種ルーティンのレベルが失われますが、増加したレベルの一部を「熟練度」として引き継ぐことができます。
+熟練度は100％まで上げることができ、熟練度が高いほど、そのルーティンの速度が倍増します。
+クラスルーティンで得られる効果の上昇はあるレベルから減衰を始めます。そのレベルは現在のランクと等しいです。","습득 포인트를 할당하여 ""클래스 포인트""를 획득하고 클래스 일과의 레벨을 올리세요.
+
+           모든 클래스 일과는 완료 시 클래스 포인트 1개를 부여하며, 포인트를 축적하면 어둠의 의식의 [재능]과는 다른 클래스 재능을 획득하게 됩니다. 클래스 재능은 클래스 포인트의 총합을 기반으로 하며, 어둠의 의식에 대한 배율로 작용합니다.
+
+           어둠의 의식을 수행하면 클래스 포인트는 사라지지만, 기본 클래스 재능 값의 10%는 유지됩니다 [클래스 재능 툴팁 참조]. 잃어버린 ""클래스 포인트""는 ""숙련도""로 변환됩니다.
+
+           숙련도는 각 클래스 일과의 속도를 개별적으로 증가시킵니다. 최대 숙련도 증가량은 어둠의 의식당 +10%(10,000레벨 시)이며, 최대 숙련도는 +100%입니다.
+
+           클래스 일과의 레벨이 올라갈수록 얻는 효과는 점차 감소하게 됩니다. 랭크를 높이면 이 현상이 나타나는 데 걸리는 시간이 길어집니다.
+","습관을 할당하여 ""클래스 포인트""를 획득하고 클래스 일과의 레벨을 올리세요.
+
+           모든 클래스 일과는 완료 시 클래스 포인트 1개를 부여하며, 포인트를 축적하면 어둠의 의식의 [재능]과는 다른 클래스 재능을 획득하게 됩니다. 클래스 재능은 클래스 포인트의 총합을 기반으로 하며, 어둠의 의식에 대한 배율로 작용합니다.
+
+           어둠의 의식을 수행하면 클래스 포인트는 사라지지만, 기본 클래스 재능 값의 10%는 유지됩니다 [클래스 재능 툴팁 참조]. 잃어버린 ""클래스 포인트""는 ""숙련도""로 변환됩니다.
+
+           숙련도는 각 클래스 일과의 속도를 개별적으로 증가시킵니다. 최대 숙련도 증가량은 어둠의 의식당 +10%(10,000레벨 시)이며, 최대 숙련도는 +100%입니다.
+
+           클래스 일과의 레벨이 올라갈수록 얻는 효과는 점차 감소하게 됩니다. 랭크를 높이면 이 현상이 나타나는 데 걸리는 시간이 길어집니다.
+"
+YC_HelpSection,envy_formula,Explanation,"[ Sin drop chance multiplier ]
+
+
+(Exp factor) * (Time factor)
+
+
+[ Exp factor ]
+
+Log[(total exp / 10000000), 2]
+
+
+[ Time factor ]
+10 * (second_from_last_reincarnation) / 864000) (second_from_last_reincarnation < 864000)
+10 + Log(second_from_last_reincarnation / 864000, 3) (second_from_last_reincarnation >= 864000)
+
+[ Envy level up cost ]
+Complaints = 1, 1.1, 1.2, 1.3 ....
+(2nd or later routines requires 10 complaints at first)
+
+[ Envy level multiplier for speed ]
+210%, 441%, 926.1%, 1944.81% ....
+
+[ Strategy speed multiplier ]
+(Speed multiplier) = 
+1 + (second_from_last_dark_ritual / 3600) (second_from_last_dark_ritual <= 36000)
+10 + (((second_from_last_dark_ritual - 32400) / 3600)^0.4) (second_from_last_dark_ritual > 36000)
+","[Sinドロップチャンスの倍率]
+(Sinドロップチャンスの倍率) = (経験値倍率) * (時間倍率)
+(経験値倍率) = Log((合計経験値 / 10000000), 2)
+(時間倍率) = 
+10 * (転生後の秒数) / 864000) (転生後の秒数 < 864000)
+10 + Log(転生後の秒数 / 864000, 3) (転生後の秒数 >= 864000)
+
+[嫉妬レベル上昇のためのコスト]
+(不満) = 1, 1.1, 1.2, 1.3 ....
+(二つ目以降のルーティンは、最初に10の不満を必要とします。)
+
+[嫉妬レベルのスピードへの倍率]
+210%, 441%, 926.1%, 1944.81% ....
+
+[戦略のスピードへの倍率]
+(スピードへの倍率) = 
+1 + (闇の儀式後の秒数 / 3600) (闇の儀式後の秒数 <= 36000)
+10 + (((闇の儀式後の秒数 - 32400) / 3600)^0.4) (闇の儀式後の秒数 > 36000)","[ 원죄 드롭 확률 배율 ]
+
+
+(경험치 계수) * (시간 계수)
+
+
+[ 경험치 계수 ]
+
+Log[(총 경험치 / 10000000), 2]
+
+
+[ 시간 계수 ]
+10 * (마지막 환생 이후 경과 시간(초)) / 864000) (마지막 환생 이후 경과 시간(초) < 864000)
+10 + Log(마지막 환생 이후 경과 시간(초) / 864000, 3) (마지막 환생 이후 경과 시간(초) >= 864000)
+
+[ 질투 레벨 업 비용 ]
+불만 = 1, 1.1, 1.2, 1.3 ....
+(2회차 이후 일과는 처음에 불만 10이 필요합니다)
+
+[ 속도에 대한 질투 레벨 배율 ]
+210%, 441%, 926.1%, 1944.81% ....
+
+[ 전략 속도 배율 ]
+(속도 배율) = 
+1 + (마지막 어둠의 의식 이후 경과 시간(초) / 3600) (마지막 어둠의 의식 이후 경과 시간(초) <= 36000)
+10 + (((마지막 어둠의 의식 이후 경과 시간(초) - 32400) / 3600)^0.4) (마지막 어둠의 의식 이후 경과 시간(초) > 36000)","[ 원죄 드롭 확률 배율 ]
+
+
+(경험치 계수) * (시간 계수)
+
+
+[ 경험치 계수 ]
+
+Log[(총 경험치 / 10000000), 2]
+
+
+[ 시간 계수 ]
+10 * (마지막 환생 이후 경과 시간(초)) / 864000) (마지막 환생 이후 경과 시간(초) < 864000)
+10 + Log(마지막 환생 이후 경과 시간(초) / 864000, 3) (마지막 환생 이후 경과 시간(초) >= 864000)
+
+[ 질투 레벨업 비용 ]
+불만 = 1, 1.1, 1.2, 1.3 ....
+(2회차 이후 일과는 처음에 불만 10이 필요합니다)
+
+[ 속도에 대한 질투 레벨 배율 ]
+210%, 441%, 926.1%, 1944.81% ....
+
+[ 전략 속도 배율 ]
+(속도 배율) = 
+1 + (마지막 어둠의 의식 이후 경과 시간(초) / 3600) (마지막 어둠의 의식 이후 경과 시간(초) <= 36000)
+10 + (((마지막 어둠의 의식 이후 경과 시간(초) - 32400) / 3600)^0.4) (마지막 어둠의 의식 이후 경과 시간(초) > 36000)"
+[Translation]Alchemy_Sentence,transmutationUnavailableNoTime,name,Under cooldown,クールダウン中です。,쿨다운 중입니다.,재사용 대기시간 중입니다.
+[Translation]Announcement_All,fatherA,name,"You can increase stats with ""seeds"". Use them in the ""Level Up"" section of the ""Party"" tab.","""種""はステータスを上げるのに使う。""パーティ""タブにある""レベルアップ""で使うことができる。","""씨앗""으로 능력치를 높일 수 있습니다. ""파티"" 탭의 ""레벨 업"" 메뉴에서 사용하세요.","""씨앗""으로 능력치를 높일 수 있습니다. ""파티"" 탭의 ""레벨업"" 메뉴에서 사용하세요."
+[Translation]Chronicle_Name,chronicleB,name,A Moment of Peace,ひとときのやすらぎ,잠시 동안의 평화,잠시의 평온
+[Translation]Dungeon_BattleLog,FatherA_sen,name,"You can increase stats with ""seeds"". Use them in the ""Level Up"" section of the ""Party"" tab.","""種""はステータスを上げるのに使う。""パーティ""タブにある""レベルアップ""で使うことができる。","""씨앗""으로 능력치를 높일 수 있습니다. ""파티"" 탭의 ""레벨 업"" 메뉴에서 사용하세요.","""씨앗""으로 능력치를 높일 수 있습니다. ""파티"" 탭의 ""레벨업"" 메뉴에서 사용하세요."
+[Translation]Dungeon_BattleLog,FatherA_dunB,name,"They can be used in the ""Level Up"" section of the ""Party"" tab.","""パーティ""タブにある""レベルアップ""で使うことができる。","""파티"" 탭의 ""레벨 업"" 항목에서 사용할 수 있습니다.","""파티"" 탭의 ""레벨업"" 항목에서 사용할 수 있습니다."
+[Translation]Dungeon_DungeonName,A13Dungeon1,description,Ancient ruins filled with strange artifacts. Magical researchers constantly analyze it.,古の遺跡には奇妙なアーティファクトが眠っている。魔法研究者たちは絶えず解析に勤しんでいる。,기묘한 유물들로 가득한 고대 유적입니다. 마법 연구자들이 끊임없이 분석을 이어가고 있습니다.,기묘한 아티팩트들로 가득한 고대 유적입니다. 마법 연구자들이 끊임없이 분석을 이어가고 있습니다.
+[Translation]Dungeon_DungeonName,monstersFlock,name,Monster Flock,魔物の群れ,마물 떼,마물 무리
+[Translation]Dungeon_EnemySkillName,AboutLevelUp,name,About Level Up,レベルアップについて,레벨 업에 대하여,레벨업에 대하여
+[Translation]Dungeon_EnemySkillName,pinning,name,Pinning,ピン,핀,고정
+[Translation]Effect_Single,offline_factor_m,name,Multiplicative factor for Offline Bonus,オフラインボーナスへの乗算倍率,오프라인 보너스 곱연산 계수,오프라인 보너스 곱연산 배율
+[Translation]Effect_Single,offline_factor_a,name,Additive factor for Offline Bonus,オフラインボーナスへの加算倍率,오프라인 보너스 합연산 계수,오프라인 보너스 가산 배율
+[Translation]Effect_Single,seeds_drop_amount,name,Seeds drop amount,種のドロップ量,씨앗 획득량,씨앗 드롭량
+[Translation]Effect_Single,formation_cooldown,name,Formation cooldown,陣形のクールダウン,진형 쿨다운,진형 재사용 대기시간
+[Translation]Element_Name,levelUp_party,name,Level Up,レベルアップ,레벨 업,레벨업
+[Translation]Equipment_Name,wandOfMagicP,description,A wand with strong resistance to magical attacks.,魔法攻撃への強力な耐性を持った杖。,마법 공격에 대한 강력한 저항력을 지닌 지팡이.,마법 공격에 대한 강력한 내성을 지닌 지팡이.
+[Translation]History_Name,momentOfPeace,name,Moment of Peace,ひとときのやすらぎ,평화의 순간,잠시의 평온
+[Translation]Option_OptionName,enable_pin,description,Check this to enable pinning and unpinning of various content with right click.,チェックすることで、ピン機能を有効化します。右クリックで要素の固定・解除ができます。,체크하면 우클릭으로 다양한 콘텐츠를 고정하거나 고정 해제할 수 있는 핀 기능이 활성화됩니다.,체크하면 우클릭으로 다양한 콘텐츠를 고정하거나 고정 해제할 수 있는 고정 기능이 활성화됩니다.
+[Translation]Option_OptionName,enable_pin,name,Enable Pins,ピンを有効化,핀 기능 활성화,고정 기능 활성화
+[Translation]Other_Name,Description_label,name,[ Description ],[ 概要 ],[ 상세 정보 ],[ 개요 ]
+[Translation]Other_Name,level_up_cost_label,name,<< level up cost >>,<< レベルアップコスト >>,<< 레벨 업 비용 >>,<< 레벨업 비용 >>
+[Translation]Other_Name,regen,name,regen,自動回復,재생,자동 회복
+[Translation]Other_Name,activated_autoDevote,name,Auto devote (will),オートやる気使用,자동 헌신(의지),의지 자동 사용
+[Translation]Other_Name,description_label,name,[ description ],[ 概要 ],[ 설명 ],[ 개요 ]
+[Translation]Other_Name,Auto_Devote,name,Auto Devote,オートやる気使用,자동 의지 공헌,의지 자동 사용
+[Translation]Quest_CompleteEffect,equipment_gold_mul,name,Crystal converter efficiency (temporary),クリスタルコンバーター効率,크리스탈 변환 효율 (임시),크리스탈 변환기 효율 (임시)
+[Translation]Quest_CompleteEffect,equipment_gold_mul_permanent,name,Crystal converter efficiency (permanent),クリスタルコンバーター効率 (永続),크리스탈 변환 효율 (영구),크리스탈 변환기 효율 (영구)
+[Translation]Quest_CompleteEffectTitle,seed_drop_mul,name,T. Seeds drop amount,種のドロップ量,임시 씨앗 드롭량,씨앗 드롭량 (임시)
+[Translation]Quest_CompleteEffectTitle,research_drop_mul,name,T. Research drop amount,リサーチのドロップ量,임시 연구 드롭량,연구 드롭량 (임시)
+[Translation]Quest_CompleteEffectTitle,equipment_gold_mul,name,T. Crystal converter efficiency,クリスタルコンバーター効率,임시 크리스탈 변환 효율,크리스탈 변환기 효율 (임시)
+[Translation]Quest_CompleteEffectTitle,exp_drop_mul,name,T. Exp drop amount,経験値ドロップ量,임시 경험치 드롭량,경험치 드롭량 (임시)
+[Translation]Quest_CompleteEffectTitle,sacred_ritual,name,T. Sacred Ritual,聖なる儀式,임시 신성한 의식,신성한 의식 (임시)
+[Translation]Quest_CompleteEffectTitle,dark_ritual,name,T. Dark Ritual,闇の儀式,임시 어둠의 의식,어둠의 의식 (임시)
+[Translation]Quest_CompleteEffectTitle,dungeon_reward_mul,name,T. Dungeon reward,ダンジョンの報酬,임시 던전 보상,던전 보상 (임시)
+[Translation]Quest_CompleteEffectTitle,instant_effect_mul,name,T. Instant action effect,インスタントアクションの効果,임시 즉시 행동 효과,즉시 행동 효과 (임시)
+[Translation]Quest_CompleteEffectTitle,loop_effct_mul,name,T. Loop action effect,ループアクションの効果,임시 반복 행동 효과,반복 행동 효과 (임시)
+[Translation]Quest_CompleteEffectTitle,formation_interval_mul,name,T. Formation duration,陣形の持続時間,임시 진형 지속 시간,진형 지속 시간 (임시)
+[Translation]Quest_CompleteEffectTitle,formation_cooltime_mul,name,T. Formation cooldown,陣形のクールダウン,임시 진형 재사용 대기시간,진형 재사용 대기시간 (임시)
+[Translation]Resource_Name,pieceOfOopart,description,"Not even artifacts are exempt from the flow of time, But perhaps they can be rejoined.",アーティファクトでさえ、時の流れから逃れることはできない。しかし、おそらく再び一つになることができるだろう。,"그 어떤 유물도 시간의 흐름을 거스를 순 없지만, 어쩌면 다시 하나로 모을 수 있을지도 모릅니다.","그 어떤 아티팩트도 시간의 흐름을 거스를 순 없지만, 어쩌면 다시 하나로 모을 수 있을지도 모릅니다."
+[Translation]Ruby_Item_Name,autoSummonSlot,description,"Auto Summon Slot +1
+Periodically invest research in a selected party member. Ease the burden of leveling up when grinding a dungeon for leveling up a summon. (can be upgraded in Astral World)","オートサモンスロット +1
+オートサモンスロットがあると、パーティメンバーを選択して、一定時間ごとに自動でリサーチを投入することができます。
+アストラル界で1度に投入できる数を強化できます。","자동 소환 슬롯 +1
+선택한 파티 멤버에게 주기적으로 연구를 투입합니다. 소환수 레벨업을 위해 던전을 돌 때 레벨 업의 부담을 덜어줍니다. (아스트랄 세계에서 업그레이드 가능)","자동 소환 슬롯 +1
+선택한 파티 멤버에게 주기적으로 연구를 투입합니다. 소환수 레벨업을 위해 던전을 돌 때 레벨업의 부담을 덜어줍니다. (아스트랄 세계에서 업그레이드 가능)"
+[Translation]Ruby_Item_Name,improvedAutoDevote,description,"This enables Auto Devote on multiple ""Will"" routines. Will is used equally for each checked Will routine.",複数のやる気ルーティンをチェックできるようになります。「オートやる気使用」はチェックされているルーティンに等しくやる気を割り振ります。,"여러 ""의지"" 일과에 자동 공헌을 활성화할 수 있습니다. 체크된 의지 일과들에 의지가 균등하게 분배됩니다.","여러 ""의지"" 일과에 의지 자동 사용을 활성화할 수 있습니다. 체크된 의지 일과들에 의지가 균등하게 분배됩니다."
+[Translation]Ruby_Item_Name,improvedAutoDevote,name,Improved auto devote,オートやる気使用強化,자동 의지 공헌 강화,의지 자동 사용 강화
+[Translation]Sentence_All,PhysicalCostAlly,name,<< physical cost >>,<< フィジカルレベルアップコスト >>,<< 물리 레벨 업 비용 >>,<< 물리 레벨업 비용 >>
+[Translation]Sentence_All,PhysicalCostAllyNotCompleted,name,<< physical level up cost(+{0}) >>,<< フィジカルレベルアップコスト(+{0}) >>,<< 물리 레벨 업 비용(+{0}) >>,<< 물리 레벨업 비용(+{0}) >>
+[Translation]Sentence_All,MagicalCostAlly,name,<< magical cost >>,<< マジカルレベルアップコスト >>,<< 마법 레벨 업 비용 >>,<< 마법 레벨업 비용 >>
+[Translation]Sentence_All,MagicalCostAllyNotCompleted,name,<< magical level up cost(+{0}) >>,<< マジカルレベルアップコスト(+{0}) >>,<< 마법 레벨 업 비용(+{0}) >>,<< 마법 레벨업 비용(+{0}) >>
+[Translation]Sentence_All,SpecialCostAlly,name,<< special cost >>,<< スペシャルレベルアップコスト >>,<< 특수 레벨 업 비용 >>,<< 특수 레벨업 비용 >>
+[Translation]Sentence_All,SpecialCostAllyNotCompleted,name,<< special level up cost(+{0}) >>,<< スペシャルレベルアップコスト(+{0}) >>,<< 특수 레벨 업 비용(+{0}) >>,<< 특수 레벨업 비용(+{0}) >>
+[Translation]Sentence_All,XXX_drop_chance,name,{0} drop chance,{0}のドロップ率,{0} 드롭 확률,{0} 드롭률
+[Translation]Sentence_All,LevelUpCost_Label,name,<< level up cost (+{0}) >>,<< レベルアップコスト (+{0}) >>,<< 레벨 업 비용 (+{0}) >>,<< 레벨업 비용 (+{0}) >>
+[Translation]Sentence_All,OnQueueSlotNumberChanged,name,The number of the queue slots will be updated after you edit the cells in Sloth.,キュースロットの数は、次の怠惰の設定変更後に更新されます。,대기열 슬롯 수는 나태에서 칸을 편집한 후에 업데이트됩니다.,대기열 슬롯 수는 나태에서 슬롯을 편집한 후에 업데이트됩니다.
+[Translation]Statistics_Label,resource_regen,name,Regen,自動回復,재생,자동 회복
+[Translation]Upgrade_Action_Name,A1EventG2F,description,"The slime lover didn't come. He'll be studying as usual, so I'll take some tea to him.",スライム愛好家は来なかった。研究しているだろうし、差し入れでも持っていこう。,슬라임 마니아가 오지 않았다. 연구하느라 바쁠 테니 차나 좀 가져다주자.,슬라임 애호가가 오지 않았다. 연구하느라 바쁠 테니 차나 좀 가져다주자.
+[Translation]Upgrade_Action_Name,drinkHolyWater,description,Drink holy water in order to develop resistance to poison fog.,聖水を飲んで毒の霧への耐性をつける。,성수를 마셔 독 안개에 대한 저항력을 기른다.,성수를 마셔 독 안개에 대한 내성을 기른다.
+[Translation]Upgrade_Action_Name,autoLevelUpSlot1_ar,description,"Allows you to increase the seed levels of one more creature automatically.
+Auto level up processes every 10 seconds.","「レベルアップ」を自動で行うスロットを得る。（スロット数+1）
+※これによるオートレベルアップは10秒毎に1回実行される。","크리처 한 마리의 씨앗 레벨을 자동으로 올려주는 슬롯을 획득합니다.
+자동 레벨 업은 10초마다 진행됩니다.","크리처 한 마리의 씨앗 레벨을 자동으로 올려주는 슬롯을 획득합니다.
+자동 레벨업은 10초마다 진행됩니다."
+[Translation]Upgrade_Action_Name,offline_research_add1_ar,description,"Increase the stats of ""Additive factor for Offline Bonus"".  See the Offline Bonus page in the Help section for more information.",オフラインボーナス加算倍率を増やす。詳しくはヘルプセクションのオフラインボーナスのページをご覧ください。,"""오프라인 보너스 가산 계수""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요.","""오프라인 보너스 가산 배율""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요."
+[Translation]Upgrade_Action_Name,offline_research_add1_sin,description,"Increase the stats of ""Additive factor for Offline Bonus"".  See the Offline Bonus page in the Help section for more information.",オフラインボーナス加算倍率を増やす。詳しくはヘルプセクションのオフラインボーナスのページをご覧ください。,"""오프라인 보너스 가산 계수""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요.","""오프라인 보너스 가산 배율""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요."
+[Translation]Upgrade_Action_Name,offline_research_add2_sin,description,"Increase the stats of ""Additive factor for Offline Bonus"".  See the Offline Bonus page in the Help section for more information.",オフラインボーナス加算倍率を増やす。詳しくはヘルプセクションのオフラインボーナスのページをご覧ください。,"""오프라인 보너스 가산 계수""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요.","""오프라인 보너스 가산 배율""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요."
+[Translation]Upgrade_Action_Name,offline_research_add2_ar,description,"Increase the stats of ""Additive factor for Offline Bonus"".  See the Offline Bonus page in the Help section for more information.",オフラインボーナス加算倍率を増やす。詳しくはヘルプセクションのオフラインボーナスのページをご覧ください。,"""오프라인 보너스 가산 계수""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요.","""오프라인 보너스 가산 배율""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요."
+[Translation]Upgrade_Action_Name,offline_research_add3_sin,description,"Increase the stats of ""Additive factor for Offline Bonus"".  See the Offline Bonus page in the Help section for more information.",オフラインボーナス加算倍率を増やす。詳しくはヘルプセクションのオフラインボーナスのページをご覧ください。,"""오프라인 보너스 가산 계수""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요.","""오프라인 보너스 가산 배율""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요."
+[Translation]Upgrade_Action_Name,offline_research_add4_sin,description,"Increase the stats of ""Additive factor for Offline Bonus"".  See the Offline Bonus page in the Help section for more information.",オフラインボーナス加算倍率を増やす。詳しくはヘルプセクションのオフラインボーナスのページをご覧ください。,"""오프라인 보너스 가산 계수""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요.","""오프라인 보너스 가산 배율""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요."
+[Translation]Upgrade_Action_Name,offline_research_add5_sin,description,"Increase the stats of ""Additive factor for Offline Bonus"".  See the Offline Bonus page in the Help section for more information.",オフラインボーナス加算倍率を増やす。詳しくはヘルプセクションのオフラインボーナスのページをご覧ください。,"""오프라인 보너스 가산 계수""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요.","""오프라인 보너스 가산 배율""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요."
+[Translation]Upgrade_Action_Name,offline_research_add3_ar,description,"Increase the stats of ""Additive factor for Offline Bonus"".  See the Offline Bonus page in the Help section for more information.",オフラインボーナス加算倍率を増やす。詳しくはヘルプセクションのオフラインボーナスのページをご覧ください。,"""오프라인 보너스 가산 계수""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요.","""오프라인 보너스 가산 배율""의 수치를 증가시킵니다. 자세한 내용은 오프라인 보너스의 도움말 페이지를 참고하세요."
+[Translation]Upgrade_Action_Name,A13Chore_P1,description,In this forum we intend to develop a wand with strong resistance to magical attacks.,今回のフォーラムでは、私たちは魔法攻撃への強力な耐性を持った杖を開発するつもりです。,이번 포럼에서 우리는 마법 공격에 대한 강력한 저항력을 지닌 지팡이를 개발할 예정입니다.,이번 포럼에서 우리는 마법 공격에 대한 강력한 내성을 지닌 지팡이를 개발할 예정입니다.
+[Translation]Upgrade_Action_Name,A13Chore_P1,description,"After all, a strong resistance against demons with increased magical attack power will be necessary.",やはり魔法攻撃力が高まった魔物に対しては、強力な耐性が必要でしょうから。,아무래도 마법 공격력이 더욱 강화된 마물들을 상대하려면 강력한 저항력이 필수적일 테니까요.,아무래도 마법 공격력이 더욱 강화된 마물들을 상대하려면 강력한 내성이 필수적일 테니까요.
+[Translation]Upgrade_Action_Name,A13Competition_Common2,description,"The theme of this year's forum is ""Improving the Defense Capability of Magic City. Presentations will be made by representatives from each school. The wands created by each school will be evaluated by the artifact ""Sacred Scales""!",今回のテーマは「魔法都市の防衛力向上」です。発表は各派閥の代表者により行われます。また、各派閥に作成していただいた杖は、アーティファクト「聖なる秤」により、その真価が評価されます！,이번 주제는 「마법도시의 방위력 향상」입니다. 발표는 각 파벌의 대표자분들께서 진행해 주십니다. 또한 각 파벌에서 제작해 주신 지팡이는 아티팩트인 「성스러운 저울」을 통해 그 진가가 평가됩니다!,이번 주제는 「마법도시의 방위력 향상」입니다. 발표는 각 파벌의 대표자분들께서 진행해 주십니다. 또한 각 파벌에서 제작해 주신 지팡이는 아티팩트인 「신성한 저울」을 통해 그 진가가 평가됩니다!
+[Translation]Upgrade_Action_Name,A13Competition_T2,description,"This time we have created the ""Anti-Magic Wand,"" a wand with strong resistance to magical attacks.",今回私たちが作成したのは、魔法攻撃への強力な耐性を持った杖、「アンチマジック・ワンド」です。,"이번에 저희가 제작한 것은 마법 공격에 강력한 저항력을 지닌 지팡이, 「안티매직 완드」입니다.","이번에 저희가 제작한 것은 마법 공격에 강력한 내성을 지닌 지팡이, 「안티매직 완드」입니다."
+[Translation]Upgrade_Action_Name,A13Competition_T3,description,"Thank you very much, Mr. Franz of the Practical Magic School! Now please place the Anti-Magic Wand on the sacred scales.",実用魔法派フランツ様、ありがとうございました！ではアンチマジック・ワンドを聖なる秤の上に置いてください。,"실용 마법파의 프란츠 님, 감사합니다! 그럼 안티매직 완드를 성스러운 저울 위에 올려주세요.","실용 마법파의 프란츠 님, 감사합니다! 그럼 안티매직 완드를 신성한 저울 위에 올려주세요."
+[Translation]Upgrade_Action_Name,A13Competition_T5,description,"Rank ""B."" Although it does not directly affect the improvement of our defenses, it seems that the Sacred Scales gave it a high rating!",「Bランク」です！防衛力の向上に直接は影響しませんが、聖なる秤は高い評価をしたようです！,"「B랭크」입니다! 방위력 향상에 직접적인 영향은 없지만, 성스러운 저울은 높게 평가해 준 모양입니다!","「B랭크」입니다! 방위력 향상에 직접적인 영향은 없지만, 신성한 저울은 높게 평가해 준 모양입니다!"
+[Translation]Upgrade_Action_Name,A13Competition_T7,description,"It is said that there are still some things we don't know about the Sacred Scale, but there is such a thing as an ""S"" rank?",聖なる秤についてはまだ分からないこともあるとされていますが、Sランクなんて存在するんですね。,"성스러운 저울에 대해서는 아직 밝혀지지 않은 부분도 많다고 하는데, S랭크라는 것도 실제로 존재하군요.","신성한 저울에 대해서는 아직 밝혀지지 않은 부분도 많다고 하는데, S랭크라는 것도 실제로 존재하군요."
+[Translation]Upgrade_Action_Name,A13Competition_T9,description,"Well, well... It's too big to be measured on a sacred scale, but... What you are saying sounds decent. How about this?",これはこれは... 大きすぎて聖なる秤では測れないですが... 言っていることはまともに聞こえます。これはいかがしましょうか？,이거 참… 너무 거대해서 성스러운 저울로는 측정할 수도 없지만… 하시는 말씀은 제법 그럴듯하게 들리네요. 이거 어떻게 해야 할까요?,이거 참… 너무 거대해서 신성한 저울로는 측정할 수도 없지만… 하시는 말씀은 제법 그럴듯하게 들리네요. 이거 어떻게 해야 할까요?
+[Translation]Upgrade_Action_Name,A13Competition_P3,description,"Thank you, Wisegrove from the magical theory school! Now place your elemental wand on the sacred scales.",魔法理論派ワイズグローブ様、ありがとうございました！ではエレメンタルワンドを聖なる秤の上に置いてください。,"마법 이론파의 와이즈그로브 님, 감사합니다! 그럼 엘리멘탈 완드를 성스러운 저울 위에 올려놓아 주십시오.","마법 이론파의 와이즈그로브 님, 감사합니다! 그럼 엘리멘탈 완드를 신성한 저울 위에 올려놓아 주십시오."
+[Translation]Upgrade_Action_Name,A13Competition_P3,description,"The result... Rank ""B"". The Sacred Scales rated the Elemental Wand as B rank! I look forward to a future where even I can freely manipulate attribute magic!",結果は... 「Bランク」です！聖なる秤はエレメンタルワンドをBランクと評価しました！私でも属性魔法を自由に操れるような未来を楽しみにしています！,"결과는... ""B랭크""입니다! 성스러운 저울은 엘리멘탈 완드를 B랭크으로 평가했습니다! 저 같은 사람도 속성 마법을 자유롭게 부릴 수 있는 미래를 기대해 봅니다!","결과는... ""B랭크""입니다! 신성한 저울은 엘리멘탈 완드를 B랭크으로 평가했습니다! 저 같은 사람도 속성 마법을 자유롭게 부릴 수 있는 미래를 기대해 봅니다!"
+[Translation]Upgrade_Action_Name,A13Competition_P5,description,"Rank ""B."" Although it does not directly affect the improvement of our defenses, it seems that the Sacred Scales gave it a high rating!",「Bランク」です！防衛力の向上に直接は影響しませんが、聖なる秤は高い評価をしたようです！,"""B랭크""입니다! 방위력 향상에 직접적인 영향은 주지 않지만, 성스러운 저울이 높게 평가해 준 모양입니다!","""B랭크""입니다! 방위력 향상에 직접적인 영향은 주지 않지만, 신성한 저울이 높게 평가해 준 모양입니다!"
+[Translation]Upgrade_Action_Name,A13Competition_P6,description,"This time we have created the ""Anti-Magic Wand,"" a wand with strong resistance to magical attacks.",今回私たちが作成したのは、魔法攻撃への強力な耐性を持った杖、「アンチマジック・ワンド」です。,"이번에 저희가 제작한 것은 마법 공격에 강력한 저항력을 지닌 지팡이, ""안티매직 완드""입니다.","이번에 저희가 제작한 것은 마법 공격에 강력한 내성을 지닌 지팡이, ""안티매직 완드""입니다."
+[Translation]Upgrade_Action_Name,A13Competition_P7,description,"Thank you, Mr. Franz from the practical magic school! What judgment will the sacred scales give?",実用魔法派フランツ様、ありがとうございました！聖なる秤はどのような判定を下すのでしょうか！,"실용 마법파의 프란츠 님, 감사합니다! 성스러운 저울은 과연 어떤 판정을 내릴까요!","실용 마법파의 프란츠 님, 감사합니다! 신성한 저울은 과연 어떤 판정을 내릴까요!"
+[Translation]Upgrade_Action_Name,A13Competition_P7,description,"It is said that there are still some things we don't know about the Sacred Scale, but there is such a thing as an ""S"" rank?",聖なる秤についてはまだ分からないこともあるとされていますが、Sランクなんて存在するんですね。,"성스러운 저울에 대해서는 아직 밝혀지지 않은 점도 많다고 하지만, S랭크라는 게 정말 존재했군요.","신성한 저울에 대해서는 아직 밝혀지지 않은 점도 많다고 하지만, S랭크라는 게 정말 존재했군요."
+[Translation]Upgrade_Action_Name,A13Competition_C3,description,"Thank you very much, magical theorist Wisegrove! Now please place the Elemental Wand on the Sacred Scale.",魔法理論派ワイズグローブ様、ありがとうございました！ではエレメンタルワンドを聖なる秤の上に置いてください。,"마법 이론가 와이즈그로브님, 정말 감사합니다! 그럼 엘리멘탈 완드를 성스러운 저울 위에 올려주세요.","마법 이론파 와이즈그로브님, 정말 감사합니다! 그럼 엘리멘탈 완드를 신성한 저울 위에 올려주세요."
+[Translation]Upgrade_Action_Name,A13Competition_C3,description,"The result is... ""B"" rank! The Sacred Scale rated the Elemental Wand as ""B"" rank! I look forward to a future where even I can freely manipulate attribute magic!",結果は... 「Bランク」です！聖なる秤はエレメンタルワンドをBランクと評価しました！私でも属性魔法を自由に操れるような未来を楽しみにしています！,결과는... 'B랭크'입니다! 성스러운 저울이 엘리멘탈 완드를 B랭크으로 평가했습니다! 저 같은 사람도 속성 마법을 자유롭게 다룰 수 있는 미래가 기대되네요!,결과는... 'B랭크'입니다! 신성한 저울이 엘리멘탈 완드를 B랭크으로 평가했습니다! 저 같은 사람도 속성 마법을 자유롭게 다룰 수 있는 미래가 기대되네요!
+[Translation]Upgrade_Action_Name,A13Competition_C4,description,"This time we have created the ""Anti-Magic Wand,"" a wand with strong resistance to magical attacks.",今回私たちが作成したのは、魔法攻撃への強力な耐性を持った杖、「アンチマジック・ワンド」です。,"이번에 저희가 제작한 것은 마법 공격에 대한 강력한 저항력을 지닌 지팡이, '안티매직 완드'입니다.","이번에 저희가 제작한 것은 마법 공격에 대한 강력한 내성을 지닌 지팡이, '안티매직 완드'입니다."
+[Translation]Upgrade_Action_Name,A13Competition_C4,description,"It can dramatically increase the user's magical defense. We researched monsters to create this wand. We have also tested it ourselves many times, and it is now ready to use.",使用者の魔法防御を飛躍的に高めることができます。作成にあたり魔物のリサーチを行いました。また、私たち自身で実証実験も何度も行っており、いますぐに使用可能なほど完成度が高いものとなっています。,"사용자의 마법 방어력을 비약적으로 높여줄 수 있습니다. 제작을 위해 마물 조사를 진행했죠. 또한 저희 스스로 실증 실험도 수없이 거쳤기에, 당장이라도 사용할 수 있을 정도로 완성도가 높습니다.","사용자의 마법 방어력을 비약적으로 높여줄 수 있습니다. 제작을 위해 마물 연구를 진행했죠. 또한 저희 스스로 실증 실험도 수없이 거쳤기에, 당장이라도 사용할 수 있을 정도로 완성도가 높습니다."
+[Translation]Upgrade_Action_Name,A13Competition_C5,description,"Thank you very much, Mr. Franz of the Practical Magic School! Now please place the anti-magic wand on the sacred scales.",実用魔法派フランツ様、ありがとうございました！ではアンチマジック・ワンドを聖なる秤の上に置いてください。,"실용 마법파의 프란츠 님, 감사합니다! 그럼 안티매직 완드를 성스러운 저울 위에 올려주세요.","실용 마법파의 프란츠 님, 감사합니다! 그럼 안티매직 완드를 신성한 저울 위에 올려주세요."
+[Translation]Upgrade_Action_Name,A13Competition_C7,description,"It is said that there are still some things we don't know about the Sacred Scale, but there is such a thing as an ""S"" rank?",聖なる秤についてはまだ分からないこともあるとされていますが、Sランクなんて存在するんですね。,"성스러운 저울에 대해서는 아직 밝혀지지 않은 점도 많다고 하지만, S랭크라는 것도 존재하군요.","신성한 저울에 대해서는 아직 밝혀지지 않은 점도 많다고 하지만, S랭크라는 것도 존재하군요."
+[Translation]Upgrade_Action_Name,A13Competition_C9,description,"Well, well... It's too big to be measured on a sacred scale, but... What you are saying sounds decent. How about this?",これはこれは... 大きすぎて聖なる秤では測れないですが... 言っていることはまともに聞こえます。これはいかがしましょうか？,저기요... 너무 커서 성스러운 저울로도 잴 수 없지만... 하시는 말씀은 그럴듯하네요. 이건 어떻게 해야 할까요?,저기요... 너무 커서 신성한 저울로도 잴 수 없지만... 하시는 말씀은 그럴듯하네요. 이건 어떻게 해야 할까요?
+[Translation]Upgrade_Action_Name,A13Competition_C15,description,"It is the ""Harvest Wand"" of the Classical Magic School! All schools had great results, but this is the first time in history that it has been ranked S. It is a perfection that lives up to its rank, making it the number one!",古典魔法派の「豊穣の杖」です！どの派閥も素晴らしい成果だったのですが、史上初のＳランクであることと、そのランクに恥じぬ完成度で見事一番となりました！,"바로 고전마법학파의 '풍요의 지팡이'입니다! 모든 학파가 훌륭한 성과를 거두었지만, 역사상 최초의 S랭크이라는 점과 그에 걸맞은 완성도로 당당히 1위를 차지했습니다!","바로 고전 마법파의 '풍요의 지팡이'입니다! 모든 학파가 훌륭한 성과를 거두었지만, 역사상 최초의 S랭크이라는 점과 그에 걸맞은 완성도로 당당히 1위를 차지했습니다!"
+[Translation]Upgrade_Action_Name,A13AfterCompetition_Three4,description,"I was convinced that if I used the artificial parts he brought, I would suddenly be able to complete the project!",そいつの持ってきた人造アーティファクトを使えば、急に完成までこぎつけると確信したね！,그 녀석이 가져온 인조 부품을 쓰면 단숨에 완성시킬 수 있을 거라고 확신했다고!,그 녀석이 가져온 인공 아티팩트를 쓰면 단숨에 완성시킬 수 있을 거라고 확신했다고!
+[Translation]Upgrade_Action_Name,A13Competition_GA3,description,"Thank you very much, Wisegrove, Magical Theory School! Now please place the Elemental Wand on the Sacred Scale.",魔法理論派ワイズグローブ様、ありがとうございました！ではエレメンタルワンドを聖なる秤の上に置いてください。,"마법 이론파의 와이즈그로브 님, 감사합니다! 그럼 엘리멘탈 완드를 성스러운 저울 위에 올려주세요.","마법 이론파의 와이즈그로브 님, 감사합니다! 그럼 엘리멘탈 완드를 신성한 저울 위에 올려주세요."
+[Translation]Upgrade_Action_Name,A13Competition_GA3,description,"The result is... ""B"" rank! The Sacred Scale rated the Elemental Wand as B rank! I look forward to a future where even I can freely manipulate attribute magic!",結果は... 「Bランク」です！聖なる秤はエレメンタルワンドをBランクと評価しました！私でも属性魔法を自由に操れるような未来を楽しみにしています！,결과는... 「B랭크」입니다! 성스러운 저울은 엘리멘탈 완드를 B랭크로 평가했습니다! 저라도 속성 마법을 자유롭게 다룰 수 있는 미래를 기대해 봅니다!,결과는... 「B랭크」입니다! 신성한 저울은 엘리멘탈 완드를 B랭크로 평가했습니다! 저라도 속성 마법을 자유롭게 다룰 수 있는 미래를 기대해 봅니다!
+[Translation]Upgrade_Action_Name,A13Competition_GA4,description,"This time we have created the ""Anti-Magic Wand,"" a wand with strong resistance to magical attacks.",今回私たちが作成したのは、魔法攻撃への強力な耐性を持った杖、「アンチマジック・ワンド」です。,"이번에 저희가 제작한 것은 마법 공격에 대한 강력한 저항력을 지닌 지팡이, 「안티매직 완드」입니다.","이번에 저희가 제작한 것은 마법 공격에 대한 강력한 내성을 지닌 지팡이, 「안티매직 완드」입니다."
+[Translation]Upgrade_Action_Name,A13Competition_GA4,description,"It can dramatically increase the user's magical defense. We researched monsters to create this wand. We have also tested it ourselves many times, and it is now ready to use.",使用者の魔法防御を飛躍的に高めることができます。作成にあたり魔物のリサーチを行いました。また、私たち自身で実証実験も何度も行っており、いますぐに使用可能なほど完成度が高いものとなっています。,"사용자의 마법 방어력을 비약적으로 높여줄 수 있습니다. 제작을 위해 마물들을 조사했죠. 또한 저희 스스로 실증 실험도 수없이 거쳤기에, 당장이라도 사용 가능한 완성도를 자랑합니다.","사용자의 마법 방어력을 비약적으로 높여줄 수 있습니다. 제작을 위해 마물을 연구했죠. 또한 저희 스스로 실증 실험도 수없이 거쳤기에, 당장이라도 사용 가능한 완성도를 자랑합니다."
+[Translation]Upgrade_Action_Name,A13Competition_GA5,description,"Thank you very much, Mr. Franz of the Practical Magic School! Now please place the anti-magic wand on the sacred scales.",実用魔法派フランツ様、ありがとうございました！ではアンチマジック・ワンドを聖なる秤の上に置いてください。,"실용 마법파의 프란츠 님, 감사합니다! 그럼 안티매직 완드를 성스러운 저울 위에 올려주세요.","실용 마법파의 프란츠 님, 감사합니다! 그럼 안티매직 완드를 신성한 저울 위에 올려주세요."
+[Translation]Upgrade_Action_Name,A13Competition_GA7,description,"Rank ""B."" Although it does not directly affect the improvement of our defenses, it seems that the Sacred Scales gave us a high rating!",「Bランク」です！防衛力の向上に直接は影響しませんが、聖なる秤は高い評価をしたようです！,"「B랭크」입니다! 방위력 향상에 직접적인 영향은 주지 않지만, 성스러운 저울이 높게 평가해 준 모양입니다!","「B랭크」입니다! 방위력 향상에 직접적인 영향은 주지 않지만, 신성한 저울이 높게 평가해 준 모양입니다!"
+[Translation]Upgrade_Action_Name,A13Competition_GA9,description,"Well, well... It's too big to be measured on a sacred scale, but... What you are saying sounds decent. How about this?",これはこれは... 大きすぎて聖なる秤では測れないですが... 言っていることはまともに聞こえます。これはいかがしましょうか？,"저기, 저기... 너무 커서 성스러운 저울로는 측정할 수 없지만... 하시는 말씀은 그럴듯하네요. 이걸 어떻게 해야 할까요?","저기, 저기... 너무 커서 신성한 저울로는 측정할 수 없지만... 하시는 말씀은 그럴듯하네요. 이걸 어떻게 해야 할까요?"
+[Translation]Upgrade_Action_Name,A13Competition_GB3,description,"Thank you very much, Wisegrove of Magical Theory School! Now please place the Elemental Wand on the Sacred Scale.",魔法理論派ワイズグローブ様、ありがとうございました！ではエレメンタルワンドを聖なる秤の上に置いてください。,"마법 이론파의 와이즈그로브 님, 감사합니다! 그럼 엘리멘탈 완드를 성스러운 저울 위에 올려주세요.","마법 이론파의 와이즈그로브 님, 감사합니다! 그럼 엘리멘탈 완드를 신성한 저울 위에 올려주세요."
+[Translation]Upgrade_Action_Name,A13Competition_GB4,description,"It can dramatically increase the user's magical defense. We researched monsters to create this wand. We have also tested it ourselves many times, and it is now ready to use.",使用者の魔法防御を飛躍的に高めることができます。作成にあたり魔物のリサーチを行いました。また、私たち自身で実証実験も何度も行っており、いますぐに使用可能なほど完成度が高いものとなっています。,"사용자의 마법 방어력을 비약적으로 높일 수 있습니다. 제작에 앞서 마물들을 조사했죠. 또한 저희 스스로 실증 실험도 수없이 거쳤으며, 당장이라도 사용 가능한 완성도를 자랑합니다.","사용자의 마법 방어력을 비약적으로 높일 수 있습니다. 제작에 앞서 마물을 연구했죠. 또한 저희 스스로 실증 실험도 수없이 거쳤으며, 당장이라도 사용 가능한 완성도를 자랑합니다."
+[Translation]Upgrade_Action_Name,A13Competition_GB5,description,"Thank you very much, Mr. Franz of the Practical Magic School! Now please place the anti-magic wand on the sacred scales.",実用魔法派フランツ様、ありがとうございました！ではアンチマジック・ワンドを聖なる秤の上に置いてください。,"실용 마법파의 프란츠 님, 감사합니다! 그럼 안티매직 완드를 성스러운 저울 위에 올려주세요.","실용 마법파의 프란츠 님, 감사합니다! 그럼 안티매직 완드를 신성한 저울 위에 올려주세요."
+[Translation]Upgrade_Action_Name,A13Competition_GB7,description,"Another ""A"" rank! It is clear from the perfection of the wand that the sacred scales have not been broken!",またもや「Aランク」です！聖なる秤が壊れてしまったわけではないことは、杖の完成度を見れば明らかです！,또다시 「A랭크」입니다! 성스러운 저울이 고장 난 게 아니라는 건 지팡이의 완성도를 보면 명백합니다!,또다시 「A랭크」입니다! 신성한 저울이 고장 난 게 아니라는 건 지팡이의 완성도를 보면 명백합니다!
+[Translation]Upgrade_Action_Name,A13_FiliArcanaForum2,description,Franz from the practical magic school used to be in the Knights!,実用魔法派のフランツは、元は騎士団にいたんだってさ！,실용마법학파의 프란츠는 원래 기사단에 있었다지 뭐야!,실용 마법파의 프란츠는 원래 기사단에 있었다지 뭐야!
+[Translation]Upgrade_Action_Name,A13_FiliArcanaForum2,description,And then there's Eluisia from the classical magic school? I heard that lady has lived a long time and hasn't changed her appearance in years!,あとは、古典魔法派のエルイシアかな？あの人、ずっと長生きしてて何年も姿が変わってないらしいわ！,그리고 고전마법학파의 엘루이시아였나? 그 사람은 엄청 오래 살았는데 몇 년째 모습이 그대로라더라고!,그리고 고전 마법파의 엘루이시아였나? 그 사람은 엄청 오래 살았는데 몇 년째 모습이 그대로라더라고!
+[Translation]Upgrade_Action_Name,A13_AlderGolemResearch,description,"What does liberating something have to do with giving me a artificial artifact...? I see! To liberate the potential of my talent and skill, huh?",何かを解放することと、俺に人造アーティファクトを渡すことに何の関係が...。なるほど！俺の才能と技術の可能性を解放させるためか！,무언가를 해방하는 것과 내게 인조 아티팩트를 건네주는 게 대체 무슨 상관이지...? 그렇군! 내 재능과 기술의 가능성을 해방시키기 위해서인가!,무언가를 해방하는 것과 내게 인공 아티팩트를 건네주는 게 대체 무슨 상관이지...? 그렇군! 내 재능과 기술의 가능성을 해방시키기 위해서인가!
+[Translation]Upgrade_Action_Name,A13_EluisiaArtificialArtifact,description,"Indeed, I would surely be content if I could entirely focus my efforts on Artificial Artifacts instead.",人造アーティファクトを心行くまで研究できれば、きっとワタシも満足できるわね。,"그래, 인조 아티팩트에만 온전히 노력을 집중할 수 있다면 정말이지 만족스러울 텐데.","그래, 인공 아티팩트에만 온전히 노력을 집중할 수 있다면 정말이지 만족스러울 텐데."
+[Translation]Upgrade_Action_Name,A13_EluisiaArtificialArtifact,description,"The more Artificial Artifacts obtained, the closer I get to understanding. The more satisfied I become.",人造アーティファクトを手に入れれば入れるほど、私は真実に近づく。そうすればするほど、ワタシは満たされていくの。,"인조 아티팩트를 많이 얻을수록 진실에 더 가까워지고, 내 마음은 더욱 충만해져.","인공 아티팩트를 많이 얻을수록 진실에 더 가까워지고, 내 마음은 더욱 충만해져."
+[Translation]Upgrade_Action_Name,A13_EluisiaArtificialArtifact,description,"And perhaps I might share what I discover about Artificial Artifacts, if anything is to be discovered at all.",人造アーティファクトについて何か分かったら、連絡するわね。,"그리고 어쩌면… 인조 아티팩트에 대해 알아낸 것들이 있다면, 무언가 발견되는 대로 너와 공유할지도 모르지.","그리고 어쩌면… 인공 아티팩트에 대해 알아낸 것들이 있다면, 무언가 발견되는 대로 너와 공유할지도 모르지."
+[Translation]Upgrade_Action_Name,A14MadameAfterCookingA,description,You’ve brought something very nostalgic. Did Mr. Gourmet suggest this?,ずいぶんと懐かしいものを出してきたわね。ミスターグルメの入れ知恵かしら？,참으로 그리운 것을 들고 왔네요. 미스터 구르메가 시키기라도 하던가요?,참으로 그리운 것을 들고 왔네요. 미식가가 시키기라도 하던가요?
+[Translation]Upgrade_Action_Name,A14MadameAfterCookingB,description,You’ve brought something very nostalgic. Did Mr. Gourmet suggest this?,ずいぶんと懐かしいものを出してきたわね。ミスターグルメの入れ知恵かしら？,참으로 그리운 것을 들고 왔네요. 미스터 구르메가 시키기라도 하던가요?,참으로 그리운 것을 들고 왔네요. 미식가가 시키기라도 하던가요?
+[Translation]Upgrade_Action_Name,FasterLevel_sin,description,Makes Auto-Level Up trigger 1 second faster.,オートレベルアップの発動間隔が1秒短くなる。,자동 레벨 업의 발동 간격이 1초 짧아집니다.,자동 레벨업의 발동 간격이 1초 짧아집니다.
+[Translation]Upgrade_Action_Name,A1EventG3F,name,Talk with Slime Lover,スライム愛好家と話す,슬라임 마니아와 대화하기,슬라임 애호가와 대화하기
+[Translation]Upgrade_Action_Name,suppressTheHideoutA,name,Destroy the hideout,アジトを制圧する,은신처 소탕하기,은신처 제압하기
+[Translation]Upgrade_Action_Name,A6EventC1,name,Ancient Stele 1/3,古代の石碑 1/3,고대 석비 1/3,고대 비석 1/3
+[Translation]Upgrade_Action_Name,A6EventC2,name,Ancient Stele 2/3,古代の石碑 2/3,고대 석비 2/3,고대 비석 2/3
+[Translation]Upgrade_Action_Name,A6EventC3,name,Ancient Stele 3/3,古代の石碑 3/3,고대 석비 3/3,고대 비석 3/3
+[Translation]Upgrade_Action_Name,A6EventJ1,name,Ancient Stele 1/3,古代の石碑 1/3,고대 석비 1/3,고대 비석 1/3
+[Translation]Upgrade_Action_Name,A6EventJ2,name,Ancient Stele 2/3,古代の石碑 2/3,고대 석비 2/3,고대 비석 2/3
+[Translation]Upgrade_Action_Name,A6EventJ3,name,Ancient Stele 3/3,古代の石碑 3/3,고대 석비 3/3,고대 비석 3/3
+[Translation]Upgrade_Action_Name,chronicleB,name,A Moment of Peace,ひとときのやすらぎ,잠시 동안의 평화,잠시의 평온
+[Translation]Upgrade_Action_Name,A7EventM1,name,Epilogue 1/3,後日談,에필로그 1/3,후일담 1/3
+[Translation]Upgrade_Action_Name,A7EventM2,name,Epilogue 2/3,後日談,에필로그 2/3,후일담 2/3
+[Translation]Upgrade_Action_Name,A7EventM3,name,Epilogue 3/3,後日談,에필로그 3/3,후일담 3/3
+[Translation]Upgrade_Action_Name,autoDevote_ar,name,Auto devote,オートやる気使用,의지 자동 투자,의지 자동 사용
+[Translation]Upgrade_Action_Name,researchChance1_ar,name,Research Chance,リサーチドロップ率+,연구 확률+,연구 드롭률+
+[Translation]Upgrade_Action_Name,suppressTheHideoutB,name,Take over the Hideout,アジトを制圧する,아지트 제압하기,은신처 제압하기
+[Translation]Upgrade_Action_Name,A9EventP2,name,Talk with Little Child,幼い子供と話す,어린 아이와 대화하기,어린아이와 대화하기
+[Translation]Upgrade_Action_Name,C5NornEventALT1,name,Epilogue 1/7,後日談,에필로그 1/7,후일담 1/7
+[Translation]Upgrade_Action_Name,C5NornEventALT2,name,Epilogue 2/7,後日談,에필로그 2/7,후일담 2/7
+[Translation]Upgrade_Action_Name,C5NornEventALT3,name,Epilogue 3/7,後日談,에필로그 3/7,후일담 3/7
+[Translation]Upgrade_Action_Name,C5NornEventALT4,name,Epilogue 4/7,後日談,에필로그 4/7,후일담 4/7
+[Translation]Upgrade_Action_Name,C5NornEventALT5,name,Epilogue 5/7,後日談,에필로그 5/7,후일담 5/7
+[Translation]Upgrade_Action_Name,C5NornEventALT6,name,Epilogue 6/7,後日談,에필로그 6/7,후일담 6/7
+[Translation]Upgrade_Action_Name,C5NornEventALT7,name,Epilogue 7/7,後日談,에필로그 7/7,후일담 7/7
+[Translation]Upgrade_Action_Name,C5NornEventBLT1,name,Epilogue 1/7,後日談,에필로그 1/7,후일담 1/7
+[Translation]Upgrade_Action_Name,C5NornEventBLT2,name,Epilogue 2/7,後日談,에필로그 2/7,후일담 2/7
+[Translation]Upgrade_Action_Name,C5NornEventBLT3,name,Epilogue 3/7,後日談,에필로그 3/7,후일담 3/7
+[Translation]Upgrade_Action_Name,C5NornEventBLT4,name,Epilogue 4/7,後日談,에필로그 4/7,후일담 4/7
+[Translation]Upgrade_Action_Name,C5NornEventBLT5,name,Epilogue 5/7,後日談,에필로그 5/7,후일담 5/7
+[Translation]Upgrade_Action_Name,C5NornEventBLT6,name,Epilogue 6/7,後日談,에필로그 6/7,후일담 6/7
+[Translation]Upgrade_Action_Name,C5NornEventBLT7,name,Epilogue 7/7,後日談,에필로그 7/7,후일담 7/7
+[Translation]Upgrade_Action_Name,C5IariEventALT1,name,Epilogue 1/7,後日談,에필로그 1/7,후일담 1/7
+[Translation]Upgrade_Action_Name,C5IariEventALT2,name,Epilogue 2/7,後日談,에필로그 2/7,후일담 2/7
+[Translation]Upgrade_Action_Name,C5IariEventALT3,name,Epilogue 3/7,後日談,에필로그 3/7,후일담 3/7
+[Translation]Upgrade_Action_Name,C5IariEventALT4,name,Epilogue 4/7,後日談,에필로그 4/7,후일담 4/7
+[Translation]Upgrade_Action_Name,C5IariEventALT5,name,Epilogue 5/7,後日談,에필로그 5/7,후일담 5/7
+[Translation]Upgrade_Action_Name,C5IariEventALT6,name,Epilogue 6/7,後日談,에필로그 6/7,후일담 6/7
+[Translation]Upgrade_Action_Name,C5IariEventALT7,name,Epilogue 7/7,後日談,에필로그 7/7,후일담 7/7
+[Translation]Upgrade_Action_Name,C5FeniaEventALT1,name,Epilogue 1/7,後日談,에필로그 1/7,후일담 1/7
+[Translation]Upgrade_Action_Name,C5FeniaEventALT2,name,Epilogue 2/7,後日談,에필로그 2/7,후일담 2/7
+[Translation]Upgrade_Action_Name,C5FeniaEventALT3,name,Epilogue 3/7,後日談,에필로그 3/7,후일담 3/7
+[Translation]Upgrade_Action_Name,C5FeniaEventALT4,name,Epilogue 4/7,後日談,에필로그 4/7,후일담 4/7
+[Translation]Upgrade_Action_Name,C5FeniaEventALT5,name,Epilogue 5/7,後日談,에필로그 5/7,후일담 5/7
+[Translation]Upgrade_Action_Name,C5FeniaEventALT6,name,Epilogue 6/7,後日談,에필로그 6/7,후일담 6/7
+[Translation]Upgrade_Action_Name,C5FeniaEventALT7,name,Epilogue 7/7,後日談,에필로그 7/7,후일담 7/7
+[Translation]Upgrade_Action_Name,C5FeniaEventBLT1,name,Epilogue 1/7,後日談,에필로그 1/7,후일담 1/7
+[Translation]Upgrade_Action_Name,C5FeniaEventBLT2,name,Epilogue 2/7,後日談,에필로그 2/7,후일담 2/7
+[Translation]Upgrade_Action_Name,C5FeniaEventBLT3,name,Epilogue 3/7,後日談,에필로그 3/7,후일담 3/7
+[Translation]Upgrade_Action_Name,C5FeniaEventBLT4,name,Epilogue 4/7,後日談,에필로그 4/7,후일담 4/7
+[Translation]Upgrade_Action_Name,C5FeniaEventBLT5,name,Epilogue 5/7,後日談,에필로그 5/7,후일담 5/7
+[Translation]Upgrade_Action_Name,C5FeniaEventBLT6,name,Epilogue 6/7,後日談,에필로그 6/7,후일담 6/7
+[Translation]Upgrade_Action_Name,C5FeniaEventBLT7,name,Epilogue 7/7,後日談,에필로그 7/7,후일담 7/7
+[Translation]Upgrade_Action_Name,A11EventPKill1,name,Honor his Last Wish,遺言を聞く,그의 마지막 소원을 존중한다,유언 듣기
+[Translation]Upgrade_Action_Name,A13_ancientStele,name,Ancient Stele 1/5,古代の石碑 1/5,고대 석비 1/5,고대 비석 1/5
+[Translation]Upgrade_Action_Name,A13_ancientStele,name,Ancient Stele 2/5,古代の石碑 2/5,고대 석비 2/5,고대 비석 2/5
+[Translation]Upgrade_Action_Name,A13_ancientStele,name,Ancient Stele 3/5,古代の石碑 3/5,고대 석비 3/5,고대 비석 3/5
+[Translation]Upgrade_Action_Name,saveNornC7A,name,Give Norn a Potion,ポーションを使う,노른에게 포션 주기,포션 사용
+[Translation]Upgrade_Action_Name,saveNornC7D,name,Give Norn the Elixir,エリクサーを使う,노에게 엘릭서 주기,엘릭서 사용
+[Translation]Upgrade_Action_Name,ancientSteele,name,Ancient Stele,古代の石碑,고대 석비,고대 비석
+[Translation]Upgrade_Action_Name,FasterLevel_sin,name,Faster Auto-Level Up,オートレベルアップ高速化,자동 레벨 업 가속,자동 레벨업 가속
+[Translation]Wrath_Stat,QuestSpeedMultiplier,name,Quest speed multiplier,クエストスピード,퀘스트 속도 배율,퀘스트 속도
+yc_version_list,2.7.14,name,"- [ Add ] Lock function for Equipment instead of a Pin function
+- [ Add ] Sort function for Equipment
+- [ Add ] Pin function for the mobile UI
+- [ Add ] A dropdown to set Envy's next strategy on the Ritual screen
+- [ Modify ] Cloud Save can now remember user information
+- [ Modify ] Adjusted the button order in the Other tab
+- [ Modify ] Changed the Quest confirmation screen to use an OK button
+- [ Fix ] A bug where the manual filter text was displayed at the start of the game
+- [ Fix ] A bug where the Quest's complete effect was displayed as 0%","- [ Add ] 装備にピン機能の代わりとなるロック機能を追加
+- [ Add ] 装備にソート機能を追加
+- [ Add ] モバイル版UIにピン機能を追加
+- [ Add ] 儀式画面に嫉妬の次の戦略を設定するドロップダウンを追加
+- [ Modify ] クラウドセーブがユーザー情報を記憶できるように修正
+- [ Modify ] その他タブのボタンの並びの修正
+- [ Modify ] クエストの確認画面をOKボタンに修正
+- [ Fix ] ゲーム開始時にマニュアルフィルターの文言が表示されるバグの修正
+- [ Fix ] クエストのコンプリートエフェクトが0%と表示されるバグの修正","- [ 추가 ] 장비에 핀 기능 대신 잠금 기능 추가
+- [ 추가 ] 장비 정렬 기능 추가
+- [ 추가 ] 모바일 UI에 핀 기능 추가
+- [ 추가 ] 의식 화면에 질투의 다음 전략을 설정하는 드롭다운 추가
+- [ 수정 ] 클라우드 저장에서 사용자 정보를 기억하도록 수정
+- [ 수정 ] 기타 탭의 버튼 순서 조정
+- [ 수정 ] 퀘스트 확인 화면을 확인 버튼으로 변경
+- [ 수정 ] 게임 시작 시 수동 필터 문구가 표시되던 문제 수정
+- [ 수정 ] 퀘스트 완료 효과가 0%로 표시되던 문제 수정","- [ 추가 ] 장비에 고정 기능 대신 잠금 기능 추가
+- [ 추가 ] 장비 정렬 기능 추가
+- [ 추가 ] 모바일 UI에 고정 기능 추가
+- [ 추가 ] 의식 화면에 질투의 다음 전략을 설정하는 드롭다운 추가
+- [ 수정 ] 클라우드 저장에서 사용자 정보를 기억하도록 수정
+- [ 수정 ] 기타 탭의 버튼 순서 조정
+- [ 수정 ] 퀘스트 확인 화면을 확인 버튼으로 변경
+- [ 수정 ] 게임 시작 시 수동 필터 문구가 표시되던 문제 수정
+- [ 수정 ] 퀘스트 완료 효과가 0%로 표시되던 문제 수정"
+yc_version_list,2.7.7,name,"- [ Add ] Wrath EXP+ (Consumable Item)
+- [ Add ] Pin feature to Wrath
+- [ Add ] Information of supporters (Heavens Cloud)
+- [ Modify ] Changed the price of Wrath Point+
+- [ Modify ] Updated so that Wrath Point+ and Wrath EXP+ can appear from chests
+- [ Modify ] Fixed so that only numeric input is allowed when entering numbers
+- [ Fix ] Bug where pins were synchronized between the reserve allies screen and the level-up screen","- [ Add ] 憤怒EXP+ (消費アイテム)
+- [ Add ] 憤怒にピン機能を追加
+- [ Add ] 支援者の方の情報を追加 (Heavens Cloud)
+- [ Modify ] 憤怒ポイント+の値段を変更
+- [ Modify ] チェストから憤怒ポイント+、憤怒EXP+が出現するように変更
+- [ Modify ] 数字を入力する際、数字しか入力できないように修正
+- [ Fix ] 味方の控えとレベルアップの画面でピンが同期してしまうバグの修正","- [ 추가 ] 분노 EXP+ (소모품)
+- [ 추가 ] 분노에 고정(핀) 기능 추가
+- [ 추가 ] 후원자 정보 추가 (Heavens Cloud)
+- [ 수정 ] 분노 포인트+ 가격 변경
+- [ 수정 ] 상자에서 분노 포인트+ 및 분노 EXP+가 등장하도록 변경
+- [ 수정 ] 숫자 입력 시 숫자만 입력할 수 있도록 수정
+- [ 수정 ] 대기 중인 동료 화면과 레벨업 화면 사이에서 고정(핀) 상태가 동기화되는 버그 수정","- [ 추가 ] 분노 EXP+ (소모품)
+- [ 추가 ] 분노에 고정 기능 추가
+- [ 추가 ] 후원자 정보 추가 (Heavens Cloud)
+- [ 수정 ] 분노 포인트+ 가격 변경
+- [ 수정 ] 상자에서 분노 포인트+ 및 분노 EXP+가 등장하도록 변경
+- [ 수정 ] 숫자 입력 시 숫자만 입력할 수 있도록 수정
+- [ 수정 ] 대기 중인 동료 화면과 레벨업 화면 사이에서 고정 상태가 동기화되는 버그 수정"
+yc_version_list,2.7.3,name,"- [ Add ] Title filter
+- [ Add ] Pin feature for Title
+- [ Modify ] Modified to allow navigation from the party's Wrath screen to the Routine's Wrath screen
+- [ Modify ] Added an option to the Wrath keyword filter
+- [ Modify ] Equipment filters now update while typing
+- [ Modify ] Routine order
+- [ Fix ] Bug with Guardian's Bane
+- [ Fix ] Incorrect attribute displayed when an ally is defeated
+- [ Fix ] Rank-up achievements not unlocking
+- [ Fix ] Dungeon resets when Wrath levels up
+- [ Fix ] Adjusted restrictions in some dungeons
+- [ Fix ] Dungeon order","- [ Add ] 称号にフィルターを追加
+- [ Add ] 称号にピン機能を追加
+- [ Modify ] パーティの憤怒画面からルーティンの憤怒画面に移動できるように修正
+- [ Modify ] 憤怒のキーワードフィルターにオプションを追加
+- [ Modify ] 装備フィルターが入力中にも反映されるように修正
+- [ Modify ] ルーティンの順番の修正
+- [ Fix ] ガーディアンの足枷のバグの修正
+- [ Fix ] 味方が倒された際に誤った属性が表示されるバグの修正
+- [ Fix ] ランクアップのアチーブメントが解禁されないバグの修正
+- [ Fix ] 憤怒のレベルアップ時にダンジョンがリセットされるバグの修正
+- [ Fix ] 一部ダンジョンの制限を修正
+- [ Fix ] ダンジョンの順番を修正
+- [ Fix ] 表記ゆれの修正","- [ 추가 ] 칭호 필터
+- [ 추가 ] 칭호 고정(핀) 기능
+- [ 수정 ] 파티의 분노 화면에서 일과의 분노 화면으로 이동할 수 있도록 수정
+- [ 수정 ] 분노 키워드 필터에 옵션 추가
+- [ 수정 ] 장비 필터가 입력 중에도 실시간으로 업데이트되도록 수정
+- [ 수정 ] 일과 순서
+- [ 수정 ] 수호자의 족쇄 관련 버그 수정
+- [ 수정 ] 아군이 쓰러졌을 때 잘못된 속성이 표시되던 버그 수정
+- [ 수정 ] 랭크업 업적이 해제되지 않던 버그 수정
+- [ 수정 ] 분노 레벨업 시 던전이 초기화되던 버그 수정
+- [ 수정 ] 일부 던전의 제한 사항 조정
+- [ 수정 ] 던전 순서","- [ 추가 ] 칭호 필터
+- [ 추가 ] 칭호 고정 기능
+- [ 수정 ] 파티의 분노 화면에서 일과의 분노 화면으로 이동할 수 있도록 수정
+- [ 수정 ] 분노 키워드 필터에 옵션 추가
+- [ 수정 ] 장비 필터가 입력 중에도 실시간으로 업데이트되도록 수정
+- [ 수정 ] 일과 순서
+- [ 수정 ] 수호자의 족쇄 관련 버그 수정
+- [ 수정 ] 아군이 쓰러졌을 때 잘못된 속성이 표시되던 버그 수정
+- [ 수정 ] 랭크업 업적이 해제되지 않던 버그 수정
+- [ 수정 ] 분노 레벨업 시 던전이 초기화되던 버그 수정
+- [ 수정 ] 일부 던전의 제한 사항 조정
+- [ 수정 ] 던전 순서"
+yc_version_list,2.2.11,name,"- [ Add ] Pin function to the list of ingredients in Alchemy.
+- [ Modify ] Help Section
+- [ Fix ] Item Request (Shop)","- [ Add ] 錬金術の材料一覧にピン機能
+- [ Fix ] Item Request (ショップ)","- [ 추가 ] 연금술 재료 목록에 고정(핀) 기능 추가
+- [ 수정 ] 도움말 섹션 수정
+- [ 수정 ] 아이템 요청 (상점)","- [ 추가 ] 연금술 재료 목록에 고정 기능 추가
+- [ 수정 ] 도움말 섹션 수정
+- [ 수정 ] 아이템 요청 (상점)"
+yc_version_list,2.2.5,name,"- [ Modify ] Save pin functions.
+- [ Fix ] Chronicle Guide.
+(If you are still getting stuck during the guide, please let us know.)","- [ Modify ] ピンの機能を保存
+- [ Fix ] クロニクルガイド
+(もしもまだガイド中に詰んでしまうようなことがあれば、教えていただけると幸いです。)","- [ 수정 ] 저장 핀 기능 수정
+- [ 수정 ] 연대기 가이드 수정
+(여전히 가이드 진행 중 막히는 부분이 있다면 제보해 주시기 바랍니다.)","- [ 수정 ] 저장 고정 기능 수정
+- [ 수정 ] 연대기 가이드 수정
+(여전히 가이드 진행 중 막히는 부분이 있다면 제보해 주시기 바랍니다.)"
+yc_version_list,1.9.0.3,name,"- [ Fix ] Rice of Gluttony
+- [ Fix ] Core stats display
+- [ Fix ] Bug with Improved auto devote","- [ Fix ] 米の傲慢の修正
+- [ Fix ] 基礎ステータスの表示の修正
+- [ Fix ] オートやる気使用強化のバグの修正","- [ 수정 ] 폭식의 쌀 관련 수정
+- [ 수정 ] 핵심 능력치 표시 수정
+- [ 수정 ] 자동 헌신 기능 개선 관련 버그 수정","- [ 수정 ] 폭식의 쌀 관련 수정
+- [ 수정 ] 핵심 능력치 표시 수정
+- [ 수정 ] 의지 자동 사용 기능 개선 관련 버그 수정"
+yc_version_list,1.7.2,name,"- [ Add ] Stats page in Statistics.
+- [ Add ] Improved auto devote
+- [ Add ] Option to start Sloth automatically
+- [ Add ] Option to add free allies in Quest
+- [ Add ] Option to change the number of Use all instant action
+- [ Add ] Option to enable Pin
+- [ Modify ] The limit of Routine level.
+- [ Modify ] The condition of being stuck in Sloth
+- [ Modify ] Scrolling speed in some section
+- [ Balance ] Add weapon attribute to You
+- [ Balance ] Add wind attribute to a character
+- [ Balance ] Add new Loop action effect in Sorcerer routine
+- [ Balance ] Scale inspiration drop with inspiration gain factor
+- [ Fix ] Routine stats multiplier
+- [ Fix ] Time factor in Dark ritual
+- [ Fix ] Calculation of Additive will
+- [ Translation ] Modified Upgrade action description mainly
+- [ Translation ] Rename Delay between Dungeon to Dungeon reset speed","- [ Add ] 統計情報にステータスの詳細を追加
+- [ Add ] オートやる気使用強化
+- [ Add ] 自動的に怠惰を開始するオプション
+- [ Add ] クエストにおいて特定の仲間を追加するオプション
+- [ Add ] インスタントアクションを全て使用する機能の上限を変更するオプション
+- [ Add ] ピン機能を有効にするオプション
+- [ Modify ] ルーティンのレベル上限を変更
+- [ Modify ] 怠惰におけるスタックの条件の変更
+- [ Modify ] いくつかのコンテンツのスクロールスピードの変更
+- [ Balance ] Youに武器属性を追加
+- [ Balance ] あるキャラクターに風属性を追加
+- [ Balance ] 魔法使いルーティンに新エリアのループアクションの効果を追加
+- [ Balance ] ひらめきのドロップ量にひらめき獲得量の倍率を反映
+- [ Fix ] ルーティンによるステータスへの倍率の計算方法を修正
+- [ Fix ] 闇の儀式におけるTime倍率の修正
+- [ Fix ] 意志の追加上限の計算方法の修正","- [ 추가 ] 통계에 스탯 페이지 추가
+- [ 추가 ] 자동 헌신 기능 개선
+- [ 추가 ] 나태 자동 시작 옵션 추가
+- [ 추가 ] 퀘스트에 무료 아군 추가 옵션 추가
+- [ 추가 ] 모든 즉시 행동 사용 횟수 변경 옵션 추가
+- [ 추가 ] 고정 활성화 옵션 추가
+- [ 수정 ] 일과 레벨 한도 변경
+- [ 수정 ] 나태에서 막히는 조건 변경
+- [ 수정 ] 일부 섹션의 스크롤 속도 변경
+- [ 조정 ] 플레이어에게 무기 속성 추가
+- [ 조정 ] 특정 캐릭터에게 바람 속성 추가
+- [ 조정 ] 마법사 일과에 새로운 반복 행동 효과 추가
+- [ 조정 ] 영감 획득 계수에 따라 영감 드롭량 스케일링
+- [ 수정 ] 일과 스탯 배율 수정
+- [ 수정 ] 어둠의 의식 시간 배율 수정
+- [ 수정 ] 추가 의지 계산식 수정
+- [ 번역 ] 업그레이드 액션 설명 위주로 번역 수정
+- [ 번역 ] 던전 간 대기 시간을 던전 리셋 속도로 이름 변경","- [ 추가 ] 통계에 스탯 페이지 추가
+- [ 추가 ] 의지 자동 사용 기능 개선
+- [ 추가 ] 나태 자동 시작 옵션 추가
+- [ 추가 ] 퀘스트에 무료 아군 추가 옵션 추가
+- [ 추가 ] 모든 즉시 행동 사용 횟수 변경 옵션 추가
+- [ 추가 ] 고정 활성화 옵션 추가
+- [ 수정 ] 일과 레벨 한도 변경
+- [ 수정 ] 나태에서 막히는 조건 변경
+- [ 수정 ] 일부 섹션의 스크롤 속도 변경
+- [ 조정 ] 플레이어에게 무기 속성 추가
+- [ 조정 ] 특정 캐릭터에게 바람 속성 추가
+- [ 조정 ] 마법사 일과에 새로운 반복 행동 효과 추가
+- [ 조정 ] 영감 획득 계수에 따라 영감 드롭량 스케일링
+- [ 수정 ] 일과 스탯 배율 수정
+- [ 수정 ] 어둠의 의식 시간 배율 수정
+- [ 수정 ] 추가 의지 계산식 수정
+- [ 번역 ] 업그레이드 액션 설명 위주로 번역 수정
+- [ 번역 ] 던전 간 대기 시간을 던전 리셋 속도로 이름 변경"
