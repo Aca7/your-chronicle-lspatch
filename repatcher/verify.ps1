@@ -6,7 +6,7 @@ $original=Join-Path $game 'YourChronicle_Data'
 $test=Join-Path $PSScriptRoot ('test-verify-'+[Guid]::NewGuid().ToString('N'))
 $fixture=Join-Path $test 'game'
 $data=Join-Path $fixture 'YourChronicle_Data'
-$names=@('resources.assets','sharedassets0.assets','sharedassets1.assets','level0','level1')
+$names=@('resources.assets','sharedassets0.assets','sharedassets1.assets','level0','level1','globalgamemanagers.assets')
 $hashes=@{}
 foreach($name in $names){$hashes[$name]=(Get-FileHash -LiteralPath (Join-Path $original $name)).Hash}
 New-Item -ItemType Directory -Path $data -Force | Out-Null

@@ -13,6 +13,7 @@ if(-not(Test-Path -LiteralPath $icon)){throw 'Run extract_game_icon.ps1 first'}
 $resourceFiles=@{
     'data.gz'=(Join-Path $PSScriptRoot 'data.gz')
     'ui-sources.gz'=(Join-Path $PSScriptRoot 'ui-sources.gz')
+    'font-pointers.csv'=(Join-Path $PSScriptRoot 'font-pointers.csv')
     'updates.csv'=(Join-Path $PSScriptRoot '../work/translation/windows_2.8.2_additions.csv')
     'ja-repairs.csv'=(Join-Path $PSScriptRoot '../work/translation/japanese_help_term_repairs.csv')
     'places.csv'=(Join-Path $PSScriptRoot '../work/translation/place_names.windows_2.8.2.csv')

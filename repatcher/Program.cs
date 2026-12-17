@@ -13,8 +13,8 @@ using System.Windows.Forms;
 using Microsoft.Win32;
 
 [assembly:AssemblyTitle("Your Chronicle 한국어패치기")]
-[assembly:AssemblyVersion("0.2.4.0")]
-[assembly:AssemblyFileVersion("0.2.4.0")]
+[assembly:AssemblyVersion("0.2.5.0")]
+[assembly:AssemblyFileVersion("0.2.5.0")]
 
 namespace ChronicleRepatcher {
 internal static class Program {

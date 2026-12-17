@@ -86,7 +86,7 @@ internal sealed partial class Engine {
         plain=new UTF8Encoding(false,true).GetString(b).TrimStart('\ufeff');return key;
     }
     private static string Encode(string plain,byte[] key){if(key==null)return plain;byte[] b=Encoding.UTF8.GetBytes(plain);for(int i=0;i<b.Length;i++)b[i]^=key[i%key.Length];return Convert.ToBase64String(b);}
-    private static string UnityString(byte[] raw,int at,out int end){
+    internal static string UnityString(byte[] raw,int at,out int end){
         if(at<0||at+4>raw.Length)throw new InvalidDataException("TextAsset 문자열 헤더 오류");
         int length=BitConverter.ToInt32(raw,at);if(length<0||length>raw.Length-at-4)throw new InvalidDataException("TextAsset 문자열 크기 오류");
         end=checked((at+4+length+3)&~3);if(end>raw.Length)throw new InvalidDataException("TextAsset 문자열 정렬 오류");
@@ -151,7 +151,7 @@ internal sealed partial class Engine {
                catch(DecoderFallbackException){overall.Skip("번역표 인코딩 변경: "+info.PathId);}
             }
     }
-    private static byte[] Raw(AssetsFile f,AssetFileInfo info){f.Reader.Position=info.GetAbsoluteByteOffset(f);return f.Reader.ReadBytes(checked((int)info.ByteSize));}
+    internal static byte[] Raw(AssetsFile f,AssetFileInfo info){f.Reader.Position=info.GetAbsoluteByteOffset(f);return f.Reader.ReadBytes(checked((int)info.ByteSize));}
     private static void VerifyWrittenResource(string input,string output,Dictionary<long,byte[]> changes){
         AssetsManager m=new AssetsManager();
         try {

@@ -7,7 +7,7 @@ from unity_io import close_environment
 root=Path(__file__).resolve().parent
 game=Path(sys.argv[1]);exe=root/'dist/한국어패치기.exe'
 test=root/('test-minor-'+uuid.uuid4().hex);source=test/'input';source.mkdir(parents=True)
-names=('resources.assets','sharedassets0.assets','sharedassets1.assets','level0','level1')
+names=('resources.assets','sharedassets0.assets','sharedassets1.assets','level0','level1','globalgamemanagers.assets')
 for name in names:shutil.copyfile(game/name,source/name)
 def end(raw,at):return (at+4+struct.unpack_from('<I',raw,at)[0]+3)&~3
 def s(value):

@@ -95,10 +95,20 @@ for asset in be:
         else:raise AssertionError((asset,path,'unrelated object changed'))
     assert next(iter(be[asset].files.values())).unity_version==next(iter(ae[asset].files.values())).unity_version
 assert after['yc_version_list'].rows[1][:2]==before['yc_version_list'].rows[1][:2]
+applicable_updates=0;changed_update_sources=0
 for update in updates:
     table=after[update['table']];h=table.rows[0];g=language_groups(h)[0][update['field']]
     rows=[r for r in table.rows[1:] if row_value(r,h,identity_header(h))==update['id'] and row_value(r,h,g.get('en'))==update['en'] and row_value(r,h,g.get('ja'))==update['ja']]
+    if not rows:
+        changed_update_sources+=1
+        # New Japanese source must remain intact instead of receiving this stale entry.
+        current=[r for r in table.rows[1:] if row_value(r,h,identity_header(h))==update['id']]
+        for r in current:
+            if row_value(r,h,g.get('ja'))!=update['ja']:
+                assert row_value(r,h,g['zh'])!=normalized(update['ko']),(update['id'],'stale translation on changed source')
+        continue
     assert len(rows)==1 and row_value(rows[0],h,g['zh'])==normalized(update['ko']),(update['id'],'2.8.2 translation')
+    applicable_updates+=1
 assert badges==37,badges
 
 # Verify every reviewed source cell, including source-empty descriptions backed
@@ -121,4 +131,4 @@ for key,total in [('drinkFatherC',10),('talkLorem',17)]:
     for r in rows:
         for f in ('name','description'):assert re.search('[가-힣]',row_value(r,h,g[f]['zh'])),(key,f)
 for env in list(be.values())+list(ae.values())+list(me.values()):close_environment(env)
-print(f'PASS: {len(after)} tables, {count} allowed cell changes; all {len(updates)} 2.8.2 translations; {reviewed_count} Japanese-reviewed fields; {badges} New badges with unchanged colors/styles; {place_labels} static terminology labels normalized; latest version preserved; father 10/10 and Lorem 17/17')
+print(f'PASS: {len(after)} tables, {count} allowed cell changes; {applicable_updates} applicable 2.8.2 translations, {changed_update_sources} changed sources excluded; {reviewed_count} Japanese-reviewed fields; {badges} New badges with unchanged colors/styles; {place_labels} static terminology labels normalized; latest version preserved; father 10/10 and Lorem 17/17')

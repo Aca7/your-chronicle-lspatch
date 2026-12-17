@@ -1,3 +1,20 @@
+# 한국어패치기 v0.2.5 — 상·하위 버전 호환 개선
+
+[패치기 ZIP 다운로드](https://github.com/Aca7/your-chronicle-lspatch/releases/download/korean-patcher-v0.2.5/YourChronicle-KoreanPatcher-v0.2.5.zip)
+
+게임과 Steam 업데이트가 끝난 뒤 게임을 완전히 종료하고, ZIP의 **한국어패치기.exe → 게임 폴더 확인 → 한국어패치 적용** 순서로 실행해 주세요. 기존 패처는 새 EXE로 교체하시면 됩니다. Windows 10/11 x64 기본 .NET Framework 4.x용이며 별도 런타임 설치는 필요하지 않습니다.
+
+- 2.8.4 업데이트 후 `폰트 스크립트 참조가 변경됐습니다`로 중단되던 문제를 수정했습니다.
+- 과거 스크립트 ID 비교를 현재 MonoScript 클래스·어셈블리·직렬화 정보 확인으로 교체했습니다.
+- 폰트·아틀라스·머티리얼·셰이더 ID가 바뀌면 현재 객체에 맞춰 내장 폰트의 참조를 다시 연결합니다.
+- UI 구조 해시를 특정 버전 목록에 고정하지 않고, 현재 문자열만 수정하며 추가 필드를 보존합니다. 컴포넌트 이름과 이벤트 때문에 문자열 위치가 이동한 경우도 처리합니다.
+- 실제 2.8.4와 모의 2.8.3/2.8.5 변경 자산에서 번역·UI·폰트 적용 및 재적용 무변경을 확인했습니다. 모의 버전은 해당 Steam 빌드의 실제 원본이 아닙니다.
+- 이전 버전과 최신 버전 모두 버전 번호로 차단하지 않습니다. 필수 폰트의 실제 직렬화 형식 변경이나 다른 스크립트 클래스는 출력 전 차단합니다.
+
+[검증 기록](../docs/RELEASE_0.2.5_VALIDATION.md)
+
+---
+
 # 한국어패치기 v0.2.4 — 일본어 원문 기준 번역 정리
 
 [패치기 ZIP 다운로드](https://github.com/Aca7/your-chronicle-lspatch/releases/download/korean-patcher-v0.2.4/YourChronicle-KoreanPatcher-v0.2.4.zip)

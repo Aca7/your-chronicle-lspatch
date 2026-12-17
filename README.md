@@ -1,5 +1,14 @@
 # Your Chronicle 한글 패치 프로젝트
 
+## Windows 한국어패치기 v0.2.5
+
+상·하위 버전 호환을 위해 과거 스크립트 ID와 UI 구조 해시 고정을 제거하고, 현재 참조를 읽어 폰트·UI를 적용합니다. 실제 2.8.4와 모의 하위/상위 자산 검증 범위는 [v0.2.5 검증 기록](docs/RELEASE_0.2.5_VALIDATION.md)에 정리했습니다.
+
+- [v0.2.5 다운로드](https://github.com/Aca7/your-chronicle-lspatch/releases/tag/korean-patcher-v0.2.5)
+- [사용법·빌드 방법](repatcher/README.md) · [변경 사항](repatcher/RELEASE_NOTES.md)
+
+아래 v0.2.4는 이전 배포판의 번역 정리 내역입니다.
+
 ## Aca7 Windows 한국어패치기 v0.2.4
 
 - [한국어패치기 다운로드](https://github.com/Aca7/your-chronicle-lspatch/releases/tag/korean-patcher-v0.2.4)
