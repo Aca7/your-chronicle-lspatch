@@ -1,5 +1,14 @@
 # Your Chronicle 한글 패치 프로젝트
 
+## Windows 한국어패치기 v0.2.6
+
+아이템 이름 53종을 사용자 확정 표기로 통일하고, 게임 2.8.3·2.8.4 패치 이력과 누락된 도움말을 번역했습니다. 번역표 165필드와 고정 UI 4곳을 수정했습니다.
+
+- [v0.2.6 다운로드](https://github.com/Aca7/your-chronicle-lspatch/releases/tag/korean-patcher-v0.2.6)
+- [사용법](repatcher/README.md) · [변경·검증 기록](docs/TRANSLATION_UPDATE_2026-12-18.md) · [아이템 변경 전후](work/translation/item_name_decisions_2026-12-18/변경이력_검토대장.md)
+
+아래는 이전 v0.2.5 호환 개선판의 기록입니다.
+
 ## Windows 한국어패치기 v0.2.5
 
 상·하위 버전 호환을 위해 과거 스크립트 ID와 UI 구조 해시 고정을 제거하고, 현재 참조를 읽어 폰트·UI를 적용합니다. 실제 2.8.4와 모의 하위/상위 자산 검증 범위는 [v0.2.5 검증 기록](docs/RELEASE_0.2.5_VALIDATION.md)에 정리했습니다.

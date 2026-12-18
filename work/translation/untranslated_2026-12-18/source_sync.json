@@ -1,0 +1,39 @@
+{
+  "workbook_fields_changed": 160,
+  "workbook_sha256_before": "efc01837d26d4cadc1a39296c9e2076c7af7a5d45b18ceb09bc179eeeef4029d",
+  "workbook_sha256_after": "09795aa53bcdb040971a39a1be822df4103b165af32630e60b8eedab5fb92fb4",
+  "glossary_item_names": 53,
+  "repairs_without_matching_older_workbook": [
+    {
+      "table": "YC_AnnounceSection",
+      "id": "welcome",
+      "field": "Explanation",
+      "ja": "<b>\"小さな村で、これまでずっと父親と暮らしていた。\nこれから何かが変わるのだろうか？\nまずは父親に話を聞いてみよう。\"</b>\n\n\n「やる気を出す」ことで「運命」を得られます。\nその際消費した「アクション」は「休憩」することで回復できます。\n\nゲーム内でヒントを見ることができます。\n詳しい説明はヘルプセクションにあります。\n(メインメニューの横の[?]マークをクリック)\n\n<u><i><link=\"https://discord.gg/FVmvGSFjDG\">Official Discord</link></i></u>\n<u><i><link=\"https://anotherchronicle.fandom.com/wiki/Another_Chronicle_Wiki\">Community driven Wiki</link></i></u>\n<u><i><link=\"https://steamcommunity.com/profiles/76561198083514395/myworkshopfiles/?section=guides&appid=1546320\">Very good steam guide by the player pear / IV</link></i></u>\n\nこのゲームには3種類のセーブ方法があります。\n1) クラウドセーブ\nゲームを閉じる直前と、5分間に1度自動的にセーブされます。そして、ゲームを終了した後にサーバーに送信されます。「その他」タブから手動でセーブを行うこともできます。\n2) セーブ\n5分間に1度自動的にセーブされます。「オプション」タブで自動保存の機能をオフにできます。「その他」タブから手動でセーブを行うこともできます。\n3) ファイルにセーブ\n「その他」タブからセーブデータをテキストファイルに出力できます。セーブを行うと20時間に1回アイテム「ブロンズチェスト」を入手できます。\n\n通常、クラウドセーブが最新のものとなります。クラウドセーブとファイルにセーブを併用することを推奨します。"
+    },
+    {
+      "table": "[Translation]Option_OptionName",
+      "id": "stopKillAllAtSinCap",
+      "field": "description",
+      "ja": "チェックすると、Sinが無駄にならないように、ドロップで上限を超えてしまう相手はキルオールで倒しません。\nキルオールを「全て使う」で実行したときは、Sinが上限になるまで倒します。\n闇の儀式と転生前のキルオールは、常に全て倒します。"
+    },
+    {
+      "table": "[Translation]Upgrade_Action_Name",
+      "id": "nornsRoom",
+      "field": "description",
+      "ja": "少女の部屋の様子を見に行く。"
+    },
+    {
+      "table": "yc_version_list",
+      "id": "2.8.4",
+      "field": "name",
+      "ja": "- [ Modify ] キルオールの\"全て使う\"はSinが上限になるまで実行するように変更\n- [ Fix ] 短い離席でクエストの進行が失われる不具合の修正\n- [ Fix ] オフライン中にクエスト速度が反映されない不具合の修正\n- [ Fix ] 5分のクエストで鍵やマナ破片の報酬が0個になる不具合の修正\n- [ Fix ] Shift+L (低CPUモード) でループアクションが止まる不具合の修正\n- [ Fix ] 一部アップグレードアクションの条件の修正\n- [ Fix ] サーバー時刻の取得に失敗しやすくなる不具合の修正"
+    },
+    {
+      "table": "yc_version_list",
+      "id": "2.8.3",
+      "field": "name",
+      "ja": "- [ Fix ] 起動時にクラッシュする問題の修正"
+    }
+  ],
+  "note": "현재 버전에만 존재하거나 일본어가 변경된 행은 current_ko_review.csv로 패치기에 내장합니다. 과거 원장의 일본어 원문을 변경하거나 옛 버전 행에 새 버전 문구를 덮어쓰지 않습니다."
+}

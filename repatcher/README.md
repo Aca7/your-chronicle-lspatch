@@ -1,13 +1,15 @@
 # Your Chronicle 한국어패치기
 
-현재 배포판은 **v0.2.5 상·하위 버전 호환 개선판**입니다.
+현재 배포판은 **v0.2.6 아이템 명칭 통일·미번역 보완판**입니다. [패치기 다운로드](https://github.com/Aca7/your-chronicle-lspatch/releases/tag/korean-patcher-v0.2.6) · [변경·검증 기록](../docs/TRANSLATION_UPDATE_2026-12-18.md)
+
+사용자 확정 아이템 이름 53종과 2.8.3·2.8.4 패치 이력·누락 설명을 반영했습니다. 현재 설치본에서 번역표 165필드·고정 UI 4곳의 변경과 재적용 무변경을 검증했습니다. 이전 v0.2.5의 상·하위 버전 호환 기능도 포함합니다.
 
 v0.2.5는 버전 번호와 과거 스크립트 ID를 고정하지 않습니다. 현재 클라이언트의 MonoScript 클래스·어셈블리·직렬화 정보를 확인하고, 폰트·머티리얼·아틀라스·셰이더의 현재 ID에 맞춰 참조를 다시 연결합니다. UI는 구조 해시가 달라져도 현재 이름·이벤트 필드를 읽어 문자열만 수정하며, 새 필드와 현재 참조는 보존합니다.
 
 실제 Windows 2.8.4와 **2.8.3/2.8.5를 모의한 변경 자산**에서 검증했습니다. 두 모의 자산은 해당 Steam 버전의 실제 원본이 아닙니다. 자세한 범위는 [v0.2.5 검증 기록](../docs/RELEASE_0.2.5_VALIDATION.md)을 참고해 주세요.
 
 1. 게임과 Steam 업데이트가 끝난 뒤 게임을 완전히 종료합니다.
-2. [v0.2.5 ZIP](https://github.com/Aca7/your-chronicle-lspatch/releases/download/korean-patcher-v0.2.5/YourChronicle-KoreanPatcher-v0.2.5.zip)을 풀고 `한국어패치기.exe`를 실행합니다.
+2. [v0.2.5 ZIP](https://github.com/Aca7/your-chronicle-lspatch/releases/download/korean-patcher-v0.2.6/YourChronicle-KoreanPatcher-v0.2.6.zip)을 풀고 `한국어패치기.exe`를 실행합니다.
 3. 게임 폴더를 확인하고 **한국어패치 적용**을 누릅니다. 필요한 경우 관리자 권한을 허용합니다.
 4. 완료 후 게임을 직접 실행합니다.
 
@@ -41,6 +43,8 @@ Windows 10/11 x64 기본 .NET Framework 4.x를 사용하는 단일 EXE입니다.
 7. `repatcher/dist/한국어패치기.exe` 하나를 배포합니다.
 
 일반 빌드는 현재 추가 번역·장소명·일본어 검토 CSV를 모두 내장합니다. 아이콘만 갱신할 때는 `-PreserveEmbeddedResourcesFrom <기존 EXE>`로 이전 내장 데이터를 유지할 수 있습니다. v0.2.4 통합판은 이 옵션 없이 빌드합니다.
+
+v0.2.6은 `work/translation/current_ko_review.csv`의 현행 일본어·영어 원문 매칭 번역과 `work/translation/untranslated_2026-12-18/static_repairs_review.csv`의 검토된 고정 UI 변경도 내장합니다. 일반 빌드를 해야 이 변경이 반영됩니다. 아이템 선택 및 실제 변경 전·후는 `item_name_decisions_2026-12-18` 대장과 `current_ko_review.csv`를 보존해 추적합니다.
 
 ## 검증
 

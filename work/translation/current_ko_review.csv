@@ -1,0 +1,628 @@
+﻿table,id,field,en,ja,ko_before,ko,reason,groups,row
+YC_AnnounceSection,welcome,Explanation,"<b>""You have lived your whole life in this small village with your father.
+Will anything ever change?
+Let's start off by talking to your father.""</b>
+
+Use the ""Get Motivated!"" Instant Action to gain ""Destiny"" a single time.
+Use the ""Rest"" Loop Action to recover ""Action"" points continuously.
+
+There are several options to learn more details:
+1) Hover the mouse over various areas and read the tooltips that appear.
+2) Click the [?] button next to ""Main Menu"" in the top left of the screen to open the full Help section.
+3) Use one of these external resources:
+
+a) <u><i><link=""https://discord.gg/FVmvGSFjDG"">Official Discord</link></i></u>
+b) <u><i><link=""https://anotherchronicle.fandom.com/wiki/Another_Chronicle_Wiki"">Community driven Wiki</link></i></u>
+c) <u><i><link=""https://steamcommunity.com/profiles/76561198083514395/myworkshopfiles/?section=guides&appid=1546320"">A detailed guide for new players by the player IV(Pear)</link></i></u>
+
+This game features 3 types of the save functions:
+
+1) Cloud Save (Steam only)
+The game will automatically save your data once every 5 minutes and just before the game is closed. It will be submitted to the server once you exit the game. You can save manually in the ""Other"" tab.
+2) Save
+The game automatically saves your data locally once every minute. You can also manually save on the ""Other"" tab. There is an option to turn off the auto-save function in ""Option"" tab.
+3) Export Save
+Your save file is exported as a .txt file. You can find this option on ""Other"" tab. When you use Export Save, you will get a free ""bronze chest"" (Limited to once every 20 hours) With exported saves, you can keep multiple versions of your save file.
+
+Normally, Cloud save will be the most recent save. It is recommend that you use all the save options available to you to ensure that you don't lose your data.","<b>""小さな村で、これまでずっと父親と暮らしていた。
+これから何かが変わるのだろうか？
+まずは父親に話を聞いてみよう。""</b>
+
+
+「やる気を出す」ことで「運命」を得られます。
+その際消費した「アクション」は「休憩」することで回復できます。
+
+ゲーム内でヒントを見ることができます。
+詳しい説明はヘルプセクションにあります。
+(メインメニューの横の[?]マークをクリック)
+
+<u><i><link=""https://discord.gg/FVmvGSFjDG"">Official Discord</link></i></u>
+<u><i><link=""https://anotherchronicle.fandom.com/wiki/Another_Chronicle_Wiki"">Community driven Wiki</link></i></u>
+<u><i><link=""https://steamcommunity.com/profiles/76561198083514395/myworkshopfiles/?section=guides&appid=1546320"">Very good steam guide by the player pear / IV</link></i></u>
+
+このゲームには3種類のセーブ方法があります。
+1) クラウドセーブ
+ゲームを閉じる直前と、5分間に1度自動的にセーブされます。そして、ゲームを終了した後にサーバーに送信されます。「その他」タブから手動でセーブを行うこともできます。
+2) セーブ
+5分間に1度自動的にセーブされます。「オプション」タブで自動保存の機能をオフにできます。「その他」タブから手動でセーブを行うこともできます。
+3) ファイルにセーブ
+「その他」タブからセーブデータをテキストファイルに出力できます。セーブを行うと20時間に1回アイテム「ブロンズチェスト」を入手できます。
+
+通常、クラウドセーブが最新のものとなります。クラウドセーブとファイルにセーブを併用することを推奨します。","<b>""당신은 평생을 아버지와 함께 이 작은 마을에서 살아왔습니다.
+언젠가 변화가 찾아올까요?
+먼저 아버지와 대화를 나눠봅시다.""</b>
+
+'의욕 내기!' 즉시 행동을 사용하여 '운명'을 단 한 번 획득하세요.
+'휴식' 반복 행동을 사용하여 '행동' 포인트를 지속적으로 회복하세요.
+
+자세한 내용을 알아보는 방법은 다음과 같습니다:
+1) 다양한 영역에 마우스를 올려 나타나는 툴팁을 읽어보세요.
+2) 화면 좌측 상단의 '메인 메뉴' 옆에 있는 [?] 버튼을 클릭하여 전체 도움말 섹션을 여세요.
+3) 다음 외부 리소스 중 하나를 활용하세요:
+
+a) <u><i><link=""https://discord.gg/FVmvGSFjDG"">공식 디스코드</link></i></u>
+b) <u><i><link=""https://anotherchronicle.fandom.com/wiki/Another_Chronicle_Wiki"">커뮤니티 위키</link></i></u>
+c) <u><i><link=""https://steamcommunity.com/profiles/76561198083514395/myworkshopfiles/?section=guides&appid=1546320"">플레이어 IV(Pear)가 작성한 상세한 뉴비 가이드</link></i></u>
+
+이 게임은 3가지 종류의 저장 기능을 지원합니다:
+
+1) 클라우드 저장 (스팀 전용)
+게임이 5분마다 그리고 종료 직전에 데이터를 자동으로 저장합니다. 게임을 종료하면 서버에 데이터가 전송됩니다. '기타' 탭에서 수동으로 저장할 수도 있습니다.
+2) 저장
+게임이 1분마다 로컬에 데이터를 자동으로 저장합니다. '기타' 탭에서 수동으로 저장할 수도 있습니다. '옵션' 탭에서 자동 저장 기능을 끌 수 있는 옵션이 있습니다.
+3) 저장 내보내기
+저장 파일이 .txt 파일로 내보내기 됩니다. 이 옵션은 '기타' 탭에서 확인할 수 있습니다. 저장 내보내기를 사용하면 무료 '청동 상자'를 획득할 수 있습니다 (20시간마다 1회 제한). 내보낸 저장을 통해 여러 버전의 저장 파일을 보관할 수 있습니다.
+
+일반적으로 클라우드 저장이 가장 최근의 저장 파일입니다. 데이터 손실을 방지하기 위해 가능한 모든 저장 옵션을 활용하는 것을 권장합니다.","<b>""당신은 평생을 아버지와 함께 이 작은 마을에서 살아왔습니다.
+언젠가 변화가 찾아올까요?
+먼저 아버지와 대화를 나눠봅시다.""</b>
+
+'의욕 내기!' 즉시 행동을 사용하여 '운명'을 단 한 번 획득하세요.
+'휴식' 반복 행동을 사용하여 '행동' 포인트를 지속적으로 회복하세요.
+
+자세한 내용을 알아보는 방법은 다음과 같습니다:
+1) 다양한 영역에 마우스를 올려 나타나는 툴팁을 읽어보세요.
+2) 화면 좌측 상단의 '메인 메뉴' 옆에 있는 [?] 버튼을 클릭하여 전체 도움말 섹션을 여세요.
+3) 다음 외부 리소스 중 하나를 활용하세요:
+
+a) <u><i><link=""https://discord.gg/FVmvGSFjDG"">공식 디스코드</link></i></u>
+b) <u><i><link=""https://anotherchronicle.fandom.com/wiki/Another_Chronicle_Wiki"">커뮤니티 위키</link></i></u>
+c) <u><i><link=""https://steamcommunity.com/profiles/76561198083514395/myworkshopfiles/?section=guides&appid=1546320"">플레이어 IV(Pear)가 작성한 상세한 뉴비 가이드</link></i></u>
+
+이 게임은 3가지 종류의 저장 기능을 지원합니다:
+
+1) 클라우드 저장 (스팀 전용)
+게임이 5분마다 그리고 종료 직전에 데이터를 자동으로 저장합니다. 게임을 종료하면 서버에 데이터가 전송됩니다. '기타' 탭에서 수동으로 저장할 수도 있습니다.
+2) 저장
+게임이 1분마다 로컬에 데이터를 자동으로 저장합니다. '기타' 탭에서 수동으로 저장할 수도 있습니다. '옵션' 탭에서 자동 저장 기능을 끌 수 있는 옵션이 있습니다.
+3) 저장 내보내기
+저장 파일이 .txt 파일로 내보내기 됩니다. 이 옵션은 '기타' 탭에서 확인할 수 있습니다. 저장 내보내기를 사용하면 무료 '동 상자'를 획득할 수 있습니다 (20시간마다 1회 제한). 내보낸 저장을 통해 여러 버전의 저장 파일을 보관할 수 있습니다.
+
+일반적으로 클라우드 저장이 가장 최근의 저장 파일입니다. 데이터 손실을 방지하기 위해 가능한 모든 저장 옵션을 활용하는 것을 권장합니다.",사용자 확정 아이템 명칭 통일,ITEM-32,2
+YC_HelpSection,levelup_party,Explanation,"Get Stronger!
+
+            When you defeat an enemy, it can drop research. Research can be used to Summon an ally. After summoning, you can use more research (and sometimes other resources) to increase the ally's level. 
+
+            When an ally's level maxes out and more research is added, its Luck goes up. The sum of the Luck of all allies in your party increases the amount of research dropped. Every time you max an ally’s Luck the [Ally Completion] Dark Ritual multiplier raises by one.
+
+            Summoned allies can be enhanced with Physical, Magical, and Special Seeds.
+These enhancements are limited by the current level of the ally and some allies take more Seeds for each enhancement.
+
+You can change the quantity of summons or levels used with /10 and x10.
+
+[ Hot keys for PC ]
+Hover over an ally and:
+Press [S] to level up the selected attribute for the ally.
+Press [A] to level up all attributes for the ally.
+","【召喚】
+敵からドロップしたリサーチを消費することで、そのキャラを味方として召喚することができます。
+さらに多くのリサーチを集め、召喚を繰り返すことでその味方のレベルが上がります。
+レベルが成長限界に達すると、Luckが上がり始めます。
+Luckが高い味方を戦闘に参加させると、より多くのリサーチを得ることが可能になります。
+【レベルアップ】
+召喚された味方は「筋力の種」、「魔力の種」、「能力の種」で強化できます。
+そのキャラのレベルがそのまま強化できるレベルの上限になります。
+「/10」、「x10」ボタンで一度に召喚する数・一度にレベルアップする数を変更することができます。
+
+【PC版でのホットキー】
+味方キャラの強化したい部分にカーソルを合わせた状態で「S」キーを押すと、その要素を現在可能な上限まで自動で強化できます。
+味方キャラにカーソルを合わせた状態で「A」キーを押すと、その味方キャラの全ての要素を現在可能な上限まで自動で強化できます。","더 강해지세요!
+
+            적을 처치하면 연구 자료를 드롭할 수 있습니다. 연구 자료는 동료를 소환하는 데 사용할 수 있습니다. 소환 후, 추가 연구 자료(때로는 다른 자원도 포함)를 사용하여 동료의 레벨을 높일 수 있습니다.
+
+            동료의 레벨이 최대에 도달한 상태에서 연구 자료가 추가되면 행운이 상승합니다. 파티에 있는 모든 동료의 행운 합산은 드롭되는 연구 자료의 양을 증가시킵니다. 동료의 행운을 최대로 채울 때마다 [동료 완료] 어둠의 의식 배율이 1씩 증가합니다.
+
+            소환된 동료는 물리, 마법, 특수 씨앗으로 강화할 수 있습니다.
+이러한 강화는 동료의 현재 레벨에 의해 제한되며, 일부 동료는 강화할 때 더 많은 씨앗이 필요합니다.
+
+/10 및 x10을 사용하여 소환 수량이나 사용되는 레벨을 변경할 수 있습니다.
+
+[ PC 단축키 ]
+동료 위에 마우스를 올리고:
+[S]를 누르면 해당 동료의 선택한 속성이 레벨업됩니다.
+[A]를 누르면 해당 동료의 모든 속성이 레벨업됩니다.
+","더 강해지세요!
+
+            적을 처치하면 연구 자료를 드롭할 수 있습니다. 연구 자료는 동료를 소환하는 데 사용할 수 있습니다. 소환 후, 추가 연구 자료(때로는 다른 자원도 포함)를 사용하여 동료의 레벨을 높일 수 있습니다.
+
+            동료의 레벨이 최대에 도달한 상태에서 연구 자료가 추가되면 행운이 상승합니다. 파티에 있는 모든 동료의 행운 합산은 드롭되는 연구 자료의 양을 증가시킵니다. 동료의 행운을 최대로 채울 때마다 [동료 완료] 어둠의 의식 배율이 1씩 증가합니다.
+
+            소환된 동료는 물리, 마법, 능력의 씨앗으로 강화할 수 있습니다.
+이러한 강화는 동료의 현재 레벨에 의해 제한되며, 일부 동료는 강화할 때 더 많은 씨앗이 필요합니다.
+
+/10 및 x10을 사용하여 소환 수량이나 사용되는 레벨을 변경할 수 있습니다.
+
+[ PC 단축키 ]
+동료 위에 마우스를 올리고:
+[S]를 누르면 해당 동료의 선택한 속성이 레벨업됩니다.
+[A]를 누르면 해당 동료의 모든 속성이 레벨업됩니다.
+",사용자 확정 아이템 명칭 통일,ITEM-38|ITEM-39|ITEM-40,11
+YC_HelpSection,equipment,Explanation,"Forge your own equipment!
+
+            You can equip a piece of Equipment on every ally in your party. An Equipment’s passive skills boosts all allies in your party and can grant additional effects to the ally it’s equiped on.
+
+            To be able to use equipment you need to forge it first, Forging equipment requires various items. Press the [Add] button to put the items in for Forging. Check the automation toggle to [Add] once every 10 seconds. Press [Forge] to make the equipment after all of the items have been added. After forging equipment, you can equip allies from the party menu. 
+
+            Equipment has an exp level and a bonus level. All equipment on party members (active or passive party slots) will gain 1 exp for each defeated enemy. Equipment exp level will increase when the required amount of experience points are accumulated. Equipment with an active automation toggle will gain 1 exp every 10 seconds. (Even if not equipped to a party member)
+
+            You can raise the bonus level with mana crystals by pressing the ""Level up"" button. Mana shards and crystals are obtained from the crystal converter when you perform the Dark Ritual or Reincarnate. Read subcategory for more information on the crystal converter. Raising the bonus level can unlock new additional effects and new passive skills.
+
+            Additional effects at +20 and +50 bonus levels are randomly assigned, you can see the possible effects you can roll in the equipment’s description on [random additional effects (###)]. After bonus level +50, press the [Reroll] button to use mana crystals to reroll your random additional effects.
+
+            Passive skill effects decay after Lv 100. Passive skill levels are the sum of exp level and bonus level.
+","装備の作成と強化を行います。
+装備は、装備した味方キャラに付加効果とパッシブスキルを与えます。
+装備の作成には「鍛造コスト」が必要です。
+「投入」ボタンを押して、鍛造コストを投入していきます。
+鍛造コストを必要量まで満たした後、「鍛造」を押すことで装備を作成できます。
+そしてパーティーメニューから、味方キャラに作った装備を装備することができます。
+「装備自動化」：各装備の右のチェックボックスにチェックを入れると、自動的に鍛造コストを投入します。（10秒に1回）
+
+装備には経験値レベルとボーナスレベルがあります。
+戦闘で経験値レベルを上げることができます。
+装備している味方が戦闘に参加している場合、敵を倒すたびに装備に経験値が蓄積されていきます。
+経験値が必要量蓄積されると、経験値レベルが上がります。
+「装備自動化」：また、各装備の右のチェックボックスにチェックを入れていて、その装備がすでに作成されていた場合、戦闘に参加せずとも経験値を自動的に取得します。（10秒に1回）
+
+ボーナスレベルは闇の儀式によって上げることができます。
+レベルアップボタンを押すと、コストを消費してボーナスレベルが上がります。
+闇の儀式を通じて、レベルアップコストに使用する専用リソースを入手できます。
+ボーナスレベルを上げると、新しい付加効果と、新しいパッシブスキルのロックが解除されます。
+各種装備には付加効果の候補があり、複数の候補からランダムに1つの付加効果を得ることができます。
+
+ボーナスレベルが最大に達すると、「再抽選」のロックが解除されます。
+「再抽選」ボタンを押すとコストを消費し、ランダムな追加効果がすべて消去され、ランダムに新しい付加効果が得られます。
+
+パッシブスキル効果はLv100以降減衰します。
+パッシブスキルは、経験値レベルとボーナスレベルの合計で計算されます。","나만의 장비를 제작하세요!
+
+            파티의 모든 아군에게 장비를 하나씩 장착할 수 있습니다. 장비의 패시브 스킬은 파티의 모든 아군을 강화하고 장착한 아군에게 추가 효과를 부여할 수 있습니다.
+
+            장비를 사용하려면 먼저 단조해야 하며, 장비 단조에는 다양한 아이템이 필요합니다. [추가] 버튼을 눌러 단조에 필요한 아이템을 넣으세요. 자동화 토글을 체크하면 10초마다 한 번씩 자동으로 [추가]됩니다. 모든 아이템이 추가된 후 [단조]를 눌러 장비를 만드세요. 장비를 단조한 후에는 파티 메뉴에서 아군에게 장착할 수 있습니다.
+
+            장비에는 경험치 레벨과 보너스 레벨이 있습니다. 파티원(활성 및 패시브 파티 슬롯 포함)이 장착한 모든 장비는 적을 처치할 때마다 1의 경험치를 얻습니다. 필요한 양의 경험치가 쌓이면 장비 경험치 레벨이 상승합니다. 자동화 토글이 켜진 장비는 10초마다 1의 경험치를 얻습니다. (파티원에게 장착되지 않은 경우에도 마찬가지입니다)
+
+            ""레벨업"" 버튼을 눌러 마나 크리스탈로 보너스 레벨을 올릴 수 있습니다. 마나 파편과 크리스탈은 어둠의 의식이나 환생을 수행할 때 크리스탈 변환기에서 얻을 수 있습니다. 크리스탈 변환기에 대한 자세한 내용은 하위 카테고리를 읽어보세요. 보너스 레벨을 올리면 새로운 추가 효과와 새로운 패시브 스킬이 해제될 수 있습니다.
+
+            보너스 레벨 +20 및 +50에서의 추가 효과는 무작위로 할당되며, [무작위 추가 효과 (###)]에서 장비 설명에 획득 가능한 효과가 표시됩니다. 보너스 레벨 +50 이후에는 [재조율] 버튼을 눌러 마나 크리스탈을 사용하여 무작위 추가 효과를 다시 무작위화할 수 있습니다.
+
+            패시브 스킬 효과는 100레벨 이후 감소합니다. 패시브 스킬 레벨은 경험치 레벨과 보너스 레벨의 합입니다.
+","나만의 장비를 제작하세요!
+
+            파티의 모든 아군에게 장비를 하나씩 장착할 수 있습니다. 장비의 패시브 스킬은 파티의 모든 아군을 강화하고 장착한 아군에게 추가 효과를 부여할 수 있습니다.
+
+            장비를 사용하려면 먼저 단조해야 하며, 장비 단조에는 다양한 아이템이 필요합니다. [추가] 버튼을 눌러 단조에 필요한 아이템을 넣으세요. 자동화 토글을 체크하면 10초마다 한 번씩 자동으로 [추가]됩니다. 모든 아이템이 추가된 후 [단조]를 눌러 장비를 만드세요. 장비를 단조한 후에는 파티 메뉴에서 아군에게 장착할 수 있습니다.
+
+            장비에는 경험치 레벨과 보너스 레벨이 있습니다. 파티원(활성 및 패시브 파티 슬롯 포함)이 장착한 모든 장비는 적을 처치할 때마다 1의 경험치를 얻습니다. 필요한 양의 경험치가 쌓이면 장비 경험치 레벨이 상승합니다. 자동화 토글이 켜진 장비는 10초마다 1의 경험치를 얻습니다. (파티원에게 장착되지 않은 경우에도 마찬가지입니다)
+
+            ""레벨업"" 버튼을 눌러 마나 결정으로 보너스 레벨을 올릴 수 있습니다. 마나 파편과 마나 결정은 어둠의 의식이나 환생을 수행할 때 크리스탈 변환기에서 얻을 수 있습니다. 크리스탈 변환기에 대한 자세한 내용은 하위 카테고리를 읽어보세요. 보너스 레벨을 올리면 새로운 추가 효과와 새로운 패시브 스킬이 해제될 수 있습니다.
+
+            보너스 레벨 +20 및 +50에서의 추가 효과는 무작위로 할당되며, [무작위 추가 효과 (###)]에서 장비 설명에 획득 가능한 효과가 표시됩니다. 보너스 레벨 +50 이후에는 [재조율] 버튼을 눌러 마나 결정을 사용하여 무작위 추가 효과를 다시 무작위화할 수 있습니다.
+
+            패시브 스킬 효과는 100레벨 이후 감소합니다. 패시브 스킬 레벨은 경험치 레벨과 보너스 레벨의 합입니다.
+",사용자 확정 아이템 명칭 통일,ITEM-42,20
+YC_HelpSection,crystal_convertor,Explanation,"            Use the power of the Dark Ritual or Reincarnation to convert gold into Mana Shards and Mana Crystals. 100 Mana Shards can create one Mana Crystal with the [Crystallization] Instant Action. Mana Crystals can be used to raise the Bonus Level of Equipment.
+
+            Press ""Put in"" to put all of your gold into the convertor. Check the toggle next to ""Put in"" to automatically ""Put in"" once every 10 seconds. An unlimited amount of gold can be ""Put in"" to the Crystal Converter. The gold will be converted when you perform the Dark Ritual (or Reincarnate). 
+
+            Depending on the amount of gold you put in you’ll get some amount of “Bonus”. The “Bonus” you accumulated will be consumed at the moment of conversion and will be turned randomly into Mana Shards (90% chance) or Mana Crystals (10% chance)
+
+[ Conversion Rate ]
+100,000 gold = 1 mana shard
+10 mana shards at DR Conversion = 1 bonus
+
+[Bonus]
+90% = 1 mana shard
+10% = 1 mana crystal
+","闇の儀式の力を使って、Goldを特別な結晶に変換しましょう。
+ここでは、装備のボーナスレベルを上げるための専用リソースを入手できます。
+Goldは無制限に貯めることができ、「闇の儀式」を行うと、貯まったゴールドが専用リソースに変換されます。
+
+「投入」を押して、持っているすべてのGoldをコンバーターに入れます。
+投入ボタンの横のチェックボックスにチェックを入れると、10秒に1回、自動的に投入します。
+
+【変換効率】
+マナ破片=ゴールド/ 100,000
+ボーナスチャンス=ゴールド/ 1,000,000
+【ボーナス】
+マナ破片 1 ... 90％
+マナ結晶 1 ... 10％","            어둠의 의식 또는 환생의 힘을 사용하여 골드를 마나 파편과 마나 크리스탈로 변환하세요. [결정화] 즉시 행동을 통해 100개의 마나 파편으로 마나 크리스탈 1개를 만들 수 있습니다. 마나 크리스탈은 장비의 보너스 레벨을 올리는 데 사용할 수 있습니다.
+
+            ""넣기""를 눌러 모든 골드를 변환기에 넣으세요. ""넣기"" 옆의 토글을 체크하면 10초마다 자동으로 ""넣기""가 수행됩니다. 크리스탈 변환기에는 제한 없이 골드를 ""넣을"" 수 있습니다. 어둠의 의식을 수행할 때(또는 환생 시) 골드가 변환됩니다.
+
+            넣은 골드의 양에 따라 일정량의 ""보너스""를 받게 됩니다. 누적된 ""보너스""는 변환 순간에 소모되며 무작위로 마나 파편(90% 확률) 또는 마나 크리스탈(10% 확률)로 변환됩니다.
+
+[ 변환율 ]
+100,000 골드 = 마나 파편 1개
+DR 변환 시 마나 파편 10개 = 보너스 1개
+
+[보너스]
+90% = 마나 파편 1개
+10% = 마나 크리스탈 1개
+","            어둠의 의식 또는 환생의 힘을 사용하여 골드를 마나 파편과 마나 결정으로 변환하세요. [결정화] 즉시 행동을 통해 100개의 마나 파편으로 마나 결정 1개를 만들 수 있습니다. 마나 결정은 장비의 보너스 레벨을 올리는 데 사용할 수 있습니다.
+
+            ""넣기""를 눌러 모든 골드를 변환기에 넣으세요. ""넣기"" 옆의 토글을 체크하면 10초마다 자동으로 ""넣기""가 수행됩니다. 크리스탈 변환기에는 제한 없이 골드를 ""넣을"" 수 있습니다. 어둠의 의식을 수행할 때(또는 환생 시) 골드가 변환됩니다.
+
+            넣은 골드의 양에 따라 일정량의 ""보너스""를 받게 됩니다. 누적된 ""보너스""는 변환 순간에 소모되며 무작위로 마나 파편(90% 확률) 또는 마나 결정(10% 확률)로 변환됩니다.
+
+[ 변환율 ]
+100,000 골드 = 마나 파편 1개
+DR 변환 시 마나 파편 10개 = 보너스 1개
+
+[보너스]
+90% = 마나 파편 1개
+10% = 마나 결정 1개
+",사용자 확정 아이템 명칭 통일,ITEM-42,21
+YC_HelpSection,offline_bonus_formula,Explanation,"[ Base Factor ]
+
+0.95 or 0.95 - {(1/0.45)^[-(Multiplicative Factor)^0.3]} which ever is the smallest
+","オフラインボーナスで得られる報酬は、時間が経つにつれその上昇量が減衰します。
+1日目に50%、2日目に40%、3日目に30%、4日目に20%、5日目以降は10%かかります。
+例) 10日間オフラインになった場合、倍率なしで
+1日目... 50%
+2日目... 40%
+3日目... 30%
+4日目... 20%
+5日目以降... 10%
+= [24h * 0.5] + [24h * 0.4] + [24h * 0.3] + [24h * 0.2] + [24h * 0.1 * 6]
+= 24h * [0.5 + 0.4 + 0.3 + 0.2 + 0.6]
+= 24h * 2
+= 48h / 240h = 20%
+これは10日間で2日分、つまり20%分のオフラインボーナスが機能することを示しています。この数字は加算倍率、乗算倍率により上昇させることが可能です。
+
+加算倍率は、オフラインボーナスが減衰するのにかかる時間を延ばします。加算倍率+1は1時間延ばすことを意味します。
+もしも加算倍率が+24あった場合減衰するのが24時間遅くなるため、
+1日と6時間以内は50%, 2日と12時間以内は40%, 3日と18時間以内は30％、5日以内は20％、6日目以降は10%となります。
+乗算倍率はオフラインボーナスの最大倍率を増やします(一日目50%の50%という部分です)
+オフラインボーナスの最大倍率は以下の式で表されます。
+(最大倍率) = 0.95 - (1/0.45)^{-(乗算倍率)^0.3}
+よって最大倍率は50%から95%のいずれかとなります。
+なお、乗算倍率は最小倍率へは影響しません。
+例)乗算倍率200%(+100%)の場合
+(最大倍率) = 0.95 - (1/0.45)^{-[2]^0.3}
+= 0.95 - (1/0.45)^(-1.231144413)
+= 0.95 - 0.3741575592
+= 0.576
+よっておよそ57.6%となり、オフラインボーナス1日目の倍率が50%ではなく57.6%となります。
+1日目... 57.6%
+2日目... 45.7%
+3日目... 33.8%
+4日目... 21.9%
+5日目以降... 10%
+結果的にオフラインボーナスは10日間で21.9%機能します。","[ 기본 계수 ]
+
+0.95 또는 0.95 - {(1/0.45)^[-(Multiplicative Factor)^0.3]} 중 더 작은 값
+","오프라인 보너스로 얻는 보상의 증가량은 시간이 지날수록 감소합니다.
+1일차에는 50%, 2일차에는 40%, 3일차에는 30%, 4일차에는 20%, 5일차부터는 10%가 적용됩니다.
+예) 10일 동안 오프라인 상태였을 때, 배율을 적용하지 않으면 다음과 같습니다.
+1일차... 50%
+2일차... 40%
+3일차... 30%
+4일차... 20%
+5일차 이후... 10%
+= [24h * 0.5] + [24h * 0.4] + [24h * 0.3] + [24h * 0.2] + [24h * 0.1 * 6]
+= 24h * [0.5 + 0.4 + 0.3 + 0.2 + 0.6]
+= 24h * 2
+= 48h / 240h = 20%
+즉, 10일 동안 2일분인 20%의 오프라인 보너스가 적용됩니다. 이 수치는 가산 배율과 곱연산 배율로 높일 수 있습니다.
+
+가산 배율은 오프라인 보너스가 감소하기까지 걸리는 시간을 늘립니다. 가산 배율 +1은 그 시간을 1시간 늘린다는 뜻입니다.
+가산 배율이 +24라면 보너스가 감소하는 시점이 24시간 늦어집니다.
+따라서 1일 6시간까지는 50%, 2일 12시간까지는 40%, 3일 18시간까지는 30%, 5일까지는 20%, 6일차부터는 10%가 적용됩니다.
+곱연산 배율은 오프라인 보너스의 최대 배율을 높입니다. 여기서 최대 배율은 첫날에 적용되는 50%의 50% 부분을 뜻합니다.
+오프라인 보너스의 최대 배율은 다음 식으로 나타냅니다.
+(최대 배율) = 0.95 - (1/0.45)^{-(곱연산 배율)^0.3}
+따라서 최대 배율은 50%에서 95% 사이의 값이 됩니다.
+곱연산 배율은 최소 배율에는 영향을 주지 않습니다.
+예) 곱연산 배율이 200%(+100%)일 때
+(최대 배율) = 0.95 - (1/0.45)^{-[2]^0.3}
+= 0.95 - (1/0.45)^(-1.231144413)
+= 0.95 - 0.3741575592
+= 0.576
+따라서 약 57.6%가 되며, 오프라인 보너스 1일차 배율이 50% 대신 57.6%로 적용됩니다.
+1일차... 57.6%
+2일차... 45.7%
+3일차... 33.8%
+4일차... 21.9%
+5일차 이후... 10%
+결과적으로 10일 동안 21.9%의 오프라인 보너스가 적용됩니다.",미번역·누락 설명 번역,,50
+[Translation]Achievement_Sentence,BronzeChestNumber,name,Number of open Bronze chest : {0},ブロンズチェストを開けた回数 : {0},청동 상자 오픈 횟수 : {0},동 상자 오픈 횟수 : {0},사용자 확정 아이템 명칭 통일,ITEM-32,5
+[Translation]Achievement_Sentence,SilverChestNumber,name,Number of open Silver chest : {0},シルバーチェストを開けた回数 : {0},은빛 상자 오픈 횟수 : {0},은 상자 오픈 횟수 : {0},사용자 확정 아이템 명칭 통일,ITEM-48,6
+[Translation]Achievement_Sentence,GoldChestNumber,name,Number of open Gold chest : {0},ゴールドチェストを開けた回数 : {0},황금 상자 오픈 횟수 : {0},금 상자 오픈 횟수 : {0},사용자 확정 아이템 명칭 통일,ITEM-53,7
+[Translation]Dungeon_BattleLog,Purifying_sentence,name,The Purification Slime has purified your Muddy Mucus. It seems to like cleanliness.,あなたの濁った粘液を浄化している。綺麗好きなようだ。,정화 슬라임이 흐린 점액을 정화했습니다. 깔끔한 걸 꽤 좋아하는 모양입니다.,정화 슬라임이 탁한 점액을 정화했습니다. 깔끔한 걸 꽤 좋아하는 모양입니다.,사용자 확정 아이템 명칭 통일,ITEM-36,34
+[Translation]Dungeon_BattleLog,ScarletDragonsAttackWeakened_sen,name,The flames weakened and your Spirit Water evaporated.,炎の勢いは弱まり、あなたの精霊の水は蒸発した。,화염이 약해지고 당신의 정령수가 증발했습니다.,화염이 약해지고 당신의 정령의 물이 증발했습니다.,사용자 확정 아이템 명칭 통일,ITEM-35,43
+[Translation]Equipment_Name,superSmellySachet,name,Super Smelly Sachet,超・臭い袋,초고취 방출 향낭,지독한 악취 주머니,사용자 확정 아이템 명칭 통일,ITEM-02,16
+[Translation]Equipment_Name,area11equipment2,name,Shroud of Grudge,怨嗟の死衣,원사의 수의,원한의 수의,사용자 확정 아이템 명칭 통일,ITEM-27,22
+[Translation]Equipment_Name,area11equipment2,description,A garment that is soaked with an absurd amount of God's Grief. There is a horrifying atmosphere around it.,「神の嘆き」をふんだんに染み込ませた衣。おぞましい雰囲気だ。,'신의 한탄'이 듬뿍 스며들어 있는 옷. 으스스한 분위기를 풍긴다.,'신의 비탄'이 듬뿍 스며들어 있는 옷. 으스스한 분위기를 풍긴다.,사용자 확정 아이템 명칭 통일,ITEM-44,22
+[Translation]Instant_Action_Name,sellSmellySachet,name,Sell Smelly Sachet,臭い袋を売る,꼬릿한 향주머니 팔기,악취 주머니 팔기,사용자 확정 아이템 명칭 통일,ITEM-01,11
+[Translation]Instant_Action_Name,crushTheStatueOfMuscle,name,Crush Statue of Muscle,筋肉の男神像を砕く,근육의 석상 부수기,근육 남신상 부수기,사용자 확정 아이템 명칭 통일,ITEM-29,23
+[Translation]Instant_Action_Name,makeHoneyApple,name,Make Honey Apple,りんごのはちみつ漬けをつくる,꿀사과 만들기,사과 꿀절임 만들기,사용자 확정 아이템 명칭 통일,ITEM-10,38
+[Translation]Instant_Action_Name,makeDessertCarnival,name,Make Dessert Carnival,デザートカーニバルをつくる,디저트 카니발 만들기,디저트 파티 만들기,사용자 확정 아이템 명칭 통일,ITEM-52,40
+[Translation]Instant_Action_Name,makeMushroomSaute,name,Make Mushroom Saute,きのこのバター炒めをつくる,버섯 볶음 만들기,버섯 버터볶음 만들기,사용자 확정 아이템 명칭 통일,ITEM-11,42
+[Translation]Instant_Action_Name,makeBaconEgg,name,Make Bacon 'n' Eggs,ベーコンエッグをつくる,베이컨 앤 에그 만들기,베이컨 에그 만들기,사용자 확정 아이템 명칭 통일,ITEM-12,45
+[Translation]Instant_Action_Name,donateTheWoodenStatue,name,Donate Wooden Statue,木像を寄贈する,목각상 기부,나무 조각상 기부,사용자 확정 아이템 명칭 통일,ITEM-28,63
+[Translation]Instant_Action_Name,herb,name,Herb Max+,ハーブ 最大値+,약초 최대치+,허브 최대치+,사용자 확정 아이템 명칭 통일,ITEM-05,66
+[Translation]Instant_Action_Name,mandragora,name,Mandragora Max+,マンドラゴラ 最大値+,맨드라고라 최대치+,만드라고라 최대치+,사용자 확정 아이템 명칭 통일,ITEM-03,67
+[Translation]Instant_Action_Name,stone,name,Stone Max+,石 最大値+,석재 최대치+,돌 최대치+,사용자 확정 아이템 명칭 통일,ITEM-33,74
+[Translation]Instant_Action_Name,pelt,name,Pelt Max+,獣の皮 最大値+,가죽 최대치+,짐승 가죽 최대치+,사용자 확정 아이템 명칭 통일,ITEM-07,79
+[Translation]Instant_Action_Name,honeyApple,name,Honey Apple Max+,りんごのはちみつ漬け 最大値+,꿀 사과 최대치+,사과 꿀절임 최대치+,사용자 확정 아이템 명칭 통일,ITEM-10,115
+[Translation]Instant_Action_Name,mushroomSaute,name,Mushroom Saute Max+,きのこのバター炒め 最大値+,버섯 볶음 최대치+,버섯 버터볶음 최대치+,사용자 확정 아이템 명칭 통일,ITEM-11,117
+[Translation]Instant_Action_Name,baconEgg,name,Bacon 'n' Eggs Max+,ベーコンエッグ 最大値+,베이컨 앤 에그 최대치+,베이컨 에그 최대치+,사용자 확정 아이템 명칭 통일,ITEM-12,120
+[Translation]Instant_Action_Name,dessertCarnival,name,Dessert Carnival Max+,デザートカーニバル 最大値+,디저트 카니발 최대치+,디저트 파티 최대치+,사용자 확정 아이템 명칭 통일,ITEM-52,122
+[Translation]Instant_Action_Name,driedFruit,name,Dried Fruit Max+,ドライフルーツ 最大値+,건과일 최대치+,말린 과일 최대치+,사용자 확정 아이템 명칭 통일,ITEM-13,128
+[Translation]Instant_Action_Name,sellPoisonPotion,name,Smuggle Poison Potion,毒薬液を密売する,독약 밀매하기,독액 밀매하기,사용자 확정 아이템 명칭 통일,ITEM-15,152
+[Translation]Instant_Action_Name,sellElixir,name,Sell Elixir,エリクサーを売る,영약 판매,엘릭서 판매,사용자 확정 아이템 명칭 통일,ITEM-04,155
+[Translation]Instant_Action_Name,holyBone,name,Holy Bone Max+,聖骨 最大値+,성골 최대치+,성스러운 뼈 최대치+,사용자 확정 아이템 명칭 통일,ITEM-30,161
+[Translation]Instant_Action_Name,makeHoneyLemonMead,name,Make Honey Lemon Mead,ハニーレモンミードをつくる,허니 레몬 미드 만들기,레몬 벌꿀술 만들기,사용자 확정 아이템 명칭 통일,ITEM-18,192
+[Translation]Instant_Action_Name,max_honeyLemonMead,name,Honey Lemon Mead Max+,ハニーレモンミード 最大値+,허니 레몬 미드 최대 보유량+,레몬 벌꿀술 최대 보유량+,사용자 확정 아이템 명칭 통일,ITEM-18,198
+[Translation]Instant_Action_Name,max_heftyLoaf,name,Hefty Loaf Max+,重いパン 最大値+,묵직한 덩어리빵 최대 보유량+,묵직한 빵 최대 보유량+,사용자 확정 아이템 명칭 통일,ITEM-17,200
+[Translation]Instant_Action_Name,makeTwiceSmokedFish,name,Make Twice Smoked Fish,ダブルスモークフィッシュを作る,이중 훈제 생선 만들기,재벌 훈제 생선 만들기,사용자 확정 아이템 명칭 통일,ITEM-19,202
+[Translation]Instant_Action_Name,twiceSmokedFish,name,Twice Smoked Fish Max+,ダブルスモークフィッシュ最大値+,이중 훈제 생선 최대 보유량+,재벌 훈제 생선 최대 보유량+,사용자 확정 아이템 명칭 통일,ITEM-19,203
+[Translation]Instant_Action_Name,makeRockStew,name,Make Rock Stew,岩石シチューを作る,돌 스튜 만들기,암석 스튜 만들기,사용자 확정 아이템 명칭 통일,ITEM-20,210
+[Translation]Instant_Action_Name,makeRockCandy,name,Make Rock Candy,岩石キャンディーを作る,돌 캔디 만들기,암석 캔디 만들기,사용자 확정 아이템 명칭 통일,ITEM-21,211
+[Translation]Instant_Action_Name,Max_elasticHardLeather,name,Masterwork Leather Max+,匠の革 最大値+,명장의 가죽 최대 보유량+,장인의 가죽 최대 보유량+,사용자 확정 아이템 명칭 통일,ITEM-22,214
+[Translation]Instant_Action_Name,Max_rockStew,name,Rock Stew Max+,岩石シチュー 最大値+,돌 스튜 최대 보유량+,암석 스튜 최대 보유량+,사용자 확정 아이템 명칭 통일,ITEM-20,220
+[Translation]Loop_Action_Name,appraisalHerb,name,Appraise Herbs,ハーブ鑑定,약초 감정,허브 감정,사용자 확정 아이템 명칭 통일,ITEM-05,11
+[Translation]Loop_Action_Name,appraisalHerb,description,Some of these aren't weeds; they're herbs! Let's sort them out!,雑草なわけがない！絶対に、この中にハーブがあるはずだ！探し出せ！,이것들은 그냥 잡초가 아니라 약초입니다! 분류해 봅시다!,이것들은 그냥 잡초가 아니라 허브입니다! 분류해 봅시다!,사용자 확정 아이템 명칭 통일,ITEM-05,11
+[Translation]Loop_Action_Name,carveWoodenStatue,name,Carve Wooden Statues,木の像を彫る,목공예 조각,나무 조각상 깎기,사용자 확정 아이템 명칭 통일,ITEM-28,15
+[Translation]Loop_Action_Name,appraisalMandragora,name,Appraise Mandragora,マンドラゴラ鑑定,맨드레이크 감정,만드라고라 감정,사용자 확정 아이템 명칭 통일,ITEM-03,25
+[Translation]Loop_Action_Name,createStatueOfMuscle,name,Create Statue of Muscles,筋肉の男神像を作る,근육의 남신상 만들기,근육 남신상 만들기,사용자 확정 아이템 명칭 통일,ITEM-29,28
+[Translation]Loop_Action_Name,makingFairyDrop,name,Craft Fairy Drops,妖精の雫の調合,요정의 물방울 조제,요정의 이슬 조제,사용자 확정 아이템 명칭 통일,ITEM-06,38
+[Translation]Loop_Action_Name,appraisalRoyalHerb,name,Appraise Royal Herbs,ロイヤルハーブ鑑定,로얄 허브 감정,로열 허브 감정,사용자 확정 아이템 명칭 통일,ITEM-51,42
+[Translation]Loop_Action_Name,makeBookOfWisdom,name,Make Book of Wisdom,叡智の書をつくる,예지의 서 제작,지혜의 서 제작,사용자 확정 아이템 명칭 통일,ITEM-14,44
+[Translation]Loop_Action_Name,craftPoisonPotion,name,Craft Poison Potions,毒薬液の調合,독약 조제,독액 조제,사용자 확정 아이템 명칭 통일,ITEM-15,46
+[Translation]Loop_Action_Name,createSteelStatue,name,Create Steel Statue,鋼鉄の像を作る,강철 석상 제작,강철 조각상 제작,사용자 확정 아이템 명칭 통일,ITEM-45,57
+[Translation]Loop_Action_Name,makeHeftyLoaf,name,Make Hefty Loaf,重いパンをつくる,두툼한 빵 만들기,묵직한 빵 만들기,사용자 확정 아이템 명칭 통일,ITEM-17,60
+[Translation]Option_OptionName,stopKillAllAtSinCap,description,"Check this to keep Sin from being wasted: Kill All stops before a kill whose Sin drop would go over the maximum.
+""Use All"" on Kill All keeps killing until Sin reaches the maximum.
+Kill All before Dark Ritual and Reincarnation always kills all guardians.","チェックすると、Sinが無駄にならないように、ドロップで上限を超えてしまう相手はキルオールで倒しません。
+キルオールを「全て使う」で実行したときは、Sinが上限になるまで倒します。
+闇の儀式と転生前のキルオールは、常に全て倒します。","チェックすると、Sinが無駄にならないように、ドロップで上限を超えてしまう相手はキルオールで倒しません。
+キルオールを「全て使う」で実行したときは、Sinが上限になるまで倒します。
+闇の儀式と転生前のキルオールは、常に全て倒します。","선택하면 원죄가 낭비되지 않도록, 처치 시 드롭되는 원죄가 최대치를 초과하게 되는 상대는 일괄 처치로 쓰러뜨리지 않습니다.
+일괄 처치를 ""모두 사용""으로 실행하면 원죄가 최대치에 도달할 때까지 처치합니다.
+어둠의 의식과 환생 직전의 일괄 처치는 항상 모든 상대를 처치합니다.",미번역·누락 설명 번역,,48
+[Translation]Other_Name,Bronze_chest,name,Bronze chest,ブロンズチェスト,청동 상자,동 상자,사용자 확정 아이템 명칭 통일,ITEM-32,113
+[Translation]Other_Name,Silver_chest,name,Silver chest,シルバーチェスト,은색 상자,은 상자,사용자 확정 아이템 명칭 통일,ITEM-48,114
+[Translation]Other_Name,Gold_chest,name,Gold chest,ゴールドチェスト,황금 상자,금 상자,사용자 확정 아이템 명칭 통일,ITEM-53,115
+[Translation]Other_Name,Equipment_gold,name,Equipment gold efficiency,装備：マナ結晶生成効率,장비 골드 효율,장비: 마나 결정 생성 효율,사용자 확정 아이템 명칭 통일,ITEM-42,172
+[Translation]Permanent_Resource_Name,goldChest,name,Gold chest,ゴールドチェスト,황금 상자,금 상자,사용자 확정 아이템 명칭 통일,ITEM-53,11
+[Translation]Permanent_Resource_Name,silverChest,name,Silver chest,シルバーチェスト,은색 상자,은 상자,사용자 확정 아이템 명칭 통일,ITEM-48,12
+[Translation]Permanent_Resource_Name,bronzeChest,name,Bronze chest,ブロンズチェスト,청동 상자,동 상자,사용자 확정 아이템 명칭 통일,ITEM-32,13
+[Translation]Permanent_Resource_Name,autoRecoverSquad,name,Auto Recoverer,オートリカバラー,자동 회복기,자동 회복제,사용자 확정 아이템 명칭 통일,ITEM-34,14
+[Translation]Quest_ProgressEffect,herb,name,Get herb,ハーブを入手する,약초 획득,허브 획득,사용자 확정 아이템 명칭 통일,ITEM-05,5
+[Translation]Quest_ProgressEffect,pelt,name,Get pelt,獣の皮を入手する,가죽 획득,짐승 가죽 획득,사용자 확정 아이템 명칭 통일,ITEM-07,11
+[Translation]Quest_ProgressEffect,dung,name,Get dung,ふんを入手する,배설물 획득,똥 획득,사용자 확정 아이템 명칭 통일,ITEM-49,14
+[Translation]Quest_ProgressEffect,mysteriousMeat,name,Get mysterious meat,謎肉を入手する,의문의 고기 획득,수상한 고기 획득,사용자 확정 아이템 명칭 통일,ITEM-08,25
+[Translation]Resource_Name,woodenStatue,name,Wooden Statue,木の像,목상,나무 조각상,사용자 확정 아이템 명칭 통일,ITEM-28,24
+[Translation]Resource_Name,goddessStatue,description,A wooden statue of the Goddess of Destiny. The flower wreath adds charm.,運命の女神をかたどった木像。花の冠がチャームポイント。,운명의 여신을 본뜬 목상입니다. 머리에 쓴 화관이 매력 포인트입니다.,운명의 여신을 본뜬 나무 조각상입니다. 머리에 쓴 화관이 매력 포인트입니다.,사용자 확정 아이템 명칭 통일,ITEM-28,25
+[Translation]Resource_Name,pelt,name,Pelt,獣の皮,야생 가죽,짐승 가죽,사용자 확정 아이템 명칭 통일,ITEM-07,49
+[Translation]Resource_Name,manure,description,Fertilizer made by empowering dung with earth magic to help plants grow healthier.,土の魔力を宿したふんでできた肥料。植物の健やかな成長を助ける。,땅의 마력이 깃든 똥으로 만든 비료. 식물이 건강하게 자라도록 돕는다.,땅의 마력이 깃든 똥으로 만든 거름. 식물이 건강하게 자라도록 돕는다.,사용자 확정 아이템 명칭 통일,ITEM-37,54
+[Translation]Resource_Name,smellySachet,name,Smelly Sachet,臭い袋,꼬릿한 향주머니,악취 주머니,사용자 확정 아이템 명칭 통일,ITEM-01,56
+[Translation]Resource_Name,magicFiber,name,Magic Fiber,魔力繊維,마력의 섬유,마력 섬유,사용자 확정 아이템 명칭 통일,ITEM-50,57
+[Translation]Resource_Name,dessertCarnival,name,Dessert Carnival,デザートカーニバル,디저트 카니발,디저트 파티,사용자 확정 아이템 명칭 통일,ITEM-52,95
+[Translation]Resource_Name,artificialOopart,name,Artificial Artifact,人造アーティファクト,인공 오파츠,인공 아티팩트,사용자 확정 아이템 명칭 통일,ITEM-16,165
+[Translation]Resource_Name,steelStatue,name,Steel Statue,鋼鉄の像,강철 석상,강철 조각상,사용자 확정 아이템 명칭 통일,ITEM-45,166
+[Translation]Resource_Name,heftyLoaf,name,Hefty Loaf,重いパン,묵직한 빵 덩어리,묵직한 빵,사용자 확정 아이템 명칭 통일,ITEM-17,174
+[Translation]Resource_Name,honeyLemonMead,name,Honey Lemon Mead,ハニーレモンミード,허니 레몬 미드,레몬 벌꿀술,사용자 확정 아이템 명칭 통일,ITEM-18,175
+[Translation]Resource_Name,twiceSmokedFish,name,Twice Smoked Fish,ダブルスモークフィッシュ,두 번 훈연한 생선,재벌 훈제 생선,사용자 확정 아이템 명칭 통일,ITEM-19,177
+[Translation]Resource_Name,damagedEngagementRing,name,Damaged Engagement Ring,傷ついた婚約指輪,상처 입은 약혼반지,손상된 약혼반지,사용자 확정 아이템 명칭 통일,ITEM-46,178
+[Translation]Resource_Name,stoneB,name,Stone?,石?,돌멩이?,돌?,사용자 확정 아이템 명칭 통일,ITEM-31,183
+[Translation]Resource_Name,orichalcum,name,Orichalcum Ore,オリハルコン鉱石,오리하르콘 원석,오리하르콘 광석,사용자 확정 아이템 명칭 통일,ITEM-23,189
+[Translation]Resource_Name,adamantium,name,Adamantite Ore,アダマンタイト鉱石,아다만타이트 원석,아다만타이트 광석,사용자 확정 아이템 명칭 통일,ITEM-24,190
+[Translation]Rewarded_Video_Name,bronzeChest,name,Bronze chest,ブロンズチェスト,청동 상자,동 상자,사용자 확정 아이템 명칭 통일,ITEM-32,8
+[Translation]Rewarded_Video_Name,bronzeChest,description,"Get one bronze chest by watching the video ad! 
+Ads can be watched once every 20 hours.","動画広告を視聴することで、銅の宝箱を1つ入手できます。
+広告は20時間に1度視聴できます。","동영상 광고를 시청하고 청동 상자 1개를 획득하세요! 
+광고는 20시간마다 1회 시청할 수 있습니다.","동영상 광고를 시청하고 동 상자 1개를 획득하세요! 
+광고는 20시간마다 1회 시청할 수 있습니다.",사용자 확정 아이템 명칭 통일,ITEM-32,8
+[Translation]Routine_Name,eatMeatFestival,description,"Beef, pork, chicken, and even mysterious meat all together? What a feast!",牛肉、豚肉、鶏肉、さらに謎肉を全部盛り？これが祭りだ！,"소고기, 돼지고기, 닭고기에 의문의 고기까지 전부 모았다고? 이게 바로 축제지!","소고기, 돼지고기, 닭고기에 수상한 고기까지 전부 모았다고? 이게 바로 축제지!",사용자 확정 아이템 명칭 통일,ITEM-08,103
+[Translation]Routine_Name,eatDessertCarnival,name,Dessert Carnival,デザートカーニバル,디저트 카니발,디저트 파티,사용자 확정 아이템 명칭 통일,ITEM-52,114
+[Translation]Routine_Name,eatHeftyLoaf,name,Hefty Loaf,重いパン,묵직한 빵 덩어리,묵직한 빵,사용자 확정 아이템 명칭 통일,ITEM-17,148
+[Translation]Routine_Name,eatHoneyLemonMead,name,Honey Lemon Mead,ハニーレモンミード,허니 레몬 미드,레몬 벌꿀술,사용자 확정 아이템 명칭 통일,ITEM-18,149
+[Translation]Routine_Name,eatTwiceSmokedFish,name,Twice Smoked Fish,ダブルスモークフィッシュ,두 번 훈연한 생선,재벌 훈제 생선,사용자 확정 아이템 명칭 통일,ITEM-19,151
+[Translation]Ruby_Item_Name,legacy_shortcutSlot,description,"Shortcut slot +1
+Add one more action shortcut. Save your time!","ショートカットスロット +1
+ショートカットは、アクションやダンジョンなどをショートカットに保存して、好きな時に実行できる機能です。
+保存済みのショートカットはPC版では数字キーを押すことで実行できるほか、画面上の数字の書いたボタンを押すことでも実行できます。","단축키 슬롯 +1
+행동 단축키를 하나 더 추가합니다. 시간을 절약하세요!","단축키 슬롯 +1
+행동이나 던전 등을 단축키에 등록해 원하는 때에 실행할 수 있습니다.
+PC판에서는 등록한 단축키의 숫자 키를 누르거나 화면에 있는 숫자 버튼을 눌러 실행할 수 있습니다.",미번역·누락 설명 번역,,7
+[Translation]Ruby_Item_Name,shortcutSlot,description,"Shortcut slot +1
+Add one more action shortcut. Save your time!","ショートカットスロット +1
+ショートカットは、アクションやダンジョンなどをショートカットに保存して、好きな時に実行できる機能です。
+保存済みのショートカットはPC版では数字キーを押すことで実行できるほか、画面上の数字の書いたボタンを押すことでも実行できます。","단축키 슬롯 +1
+행동 단축키를 하나 더 추가합니다. 시간을 절약하세요!","단축키 슬롯 +1
+행동이나 던전 등을 단축키에 등록해 원하는 때에 실행할 수 있습니다.
+PC판에서는 등록한 단축키의 숫자 키를 누르거나 화면에 있는 숫자 버튼을 눌러 실행할 수 있습니다.",미번역·누락 설명 번역,,8
+[Translation]Ruby_Item_Name,autoRecover_squad,name,Auto Recoverer,オートリカバラー,자동 회복기,자동 회복제,사용자 확정 아이템 명칭 통일,ITEM-34,14
+[Translation]Sentence_All,LocalSavePopup_SaveAvailable,name,"Save data to the text file.
+You can get a bronze chest once every 20 hours. (Available)","テキストファイルにデータを保存します。
+20時間に1度""ブロンズチェスト""を入手できます。(実行可能)","텍스트 파일에 데이터를 저장합니다.
+20시간마다 브론즈 상자를 1개 받을 수 있습니다. (가능)","텍스트 파일에 데이터를 저장합니다.
+20시간마다 동 상자를 1개 받을 수 있습니다. (가능)",사용자 확정 아이템 명칭 통일,ITEM-32,171
+[Translation]Sentence_All,LocalSavePopup_SaveInavailable,name,"Save data to the text file.
+You can get a bronze chest once every 20 hours. ({0})","テキストファイルにデータを保存します。
+20時間に1度""ブロンズチェスト""を入手できます。({0})","텍스트 파일에 데이터를 저장합니다.
+20시간마다 브론즈 상자를 1개 받을 수 있습니다. ({0})","텍스트 파일에 데이터를 저장합니다.
+20시간마다 동 상자를 1개 받을 수 있습니다. ({0})",사용자 확정 아이템 명칭 통일,ITEM-32,172
+[Translation]Tooltip_Name,crystal_convertor,description,"            Use the power of the Dark Ritual or Reincarnation to convert gold into Mana Shards and Mana Crystals. 100 Mana Shards can create one Mana Crystal with the [Crystallization] Instant Action. Mana Crystals can be used to raise the Bonus Level of Equipment.
+
+            Press ""Put in"" to put all of your gold into the convertor. Check the toggle next to ""Put in"" to automatically ""Put in"" once every 10 seconds. An unlimited amount of gold can be ""Put in"" to the Crystal Converter. The gold will be converted when you perform the Dark Ritual (or Reincarnate). 
+
+            Depending on the amount of gold you put in you’ll get some amount of “Bonus”. The “Bonus” you accumulated will be consumed at the moment of conversion and will be turned randomly into Mana Shards (90% chance) or Mana Crystals (10% chance)
+
+[ Conversion Rate ]
+100,000 gold = 1 mana shard
+10 mana shards at DR Conversion = 1 bonus
+
+[Bonus]
+90% = 1 mana shard
+10% = 1 mana crystal
+","闇の儀式の力を使って、Goldを特別な結晶に変換しましょう。
+ここでは、装備のボーナスレベルを上げるための専用リソースを入手できます。
+Goldは無制限に貯めることができ、「闇の儀式」を行うと、貯まったゴールドが専用リソースに変換されます。
+
+「投入」を押して、持っているすべてのGoldをコンバーターに入れます。
+投入ボタンの横のチェックボックスにチェックを入れると、10秒に1回、自動的に投入します。
+
+【変換効率】
+マナ破片 = ゴールド / 100,000
+ボーナスチャンス = ゴールド / 1,000,000
+【ボーナス】
+マナ破片 1... 90％
+マナ結晶 1... 10％","            어둠의 의식 또는 환생의 힘을 사용하여 골드를 마나 파편과 마나 수정으로 변환합니다. [결정화] 즉시 행동을 통해 마나 파편 100개로 마나 수정 1개를 제작할 수 있습니다. 마나 수정은 장비의 보너스 레벨을 올리는 데 사용됩니다.
+
+            ""투입""을 누르면 보유한 모든 골드가 변환기에 들어갑니다. ""투입"" 옆의 체크박스를 선택하면 10초마다 자동으로 골드가 투입됩니다. 수정 변환기에는 골드를 무제한으로 투입할 수 있습니다. 골드는 어둠의 의식(또는 환생)을 진행할 때 변환됩니다.
+
+            투입한 골드 양에 따라 일정량의 ""보너스""를 획득합니다. 누적된 ""보너스""는 변환 시점에 소모되며, 일정 확률에 따라 마나 파편(90% 확률) 또는 마나 수정(10% 확률)으로 전환됩니다.
+
+[ 변환 비율 ]
+100,000 골드 = 마나 파편 1개
+의식 변환 시 마나 파편 10개 = 보너스 1개
+
+[보너스]
+90% = 마나 파편 1개
+10% = 마나 수정 1개
+","            어둠의 의식 또는 환생의 힘을 사용하여 골드를 마나 파편과 마나 결정으로 변환합니다. [결정화] 즉시 행동을 통해 마나 파편 100개로 마나 결정 1개를 제작할 수 있습니다. 마나 결정은 장비의 보너스 레벨을 올리는 데 사용됩니다.
+
+            ""투입""을 누르면 보유한 모든 골드가 변환기에 들어갑니다. ""투입"" 옆의 체크박스를 선택하면 10초마다 자동으로 골드가 투입됩니다. 수정 변환기에는 골드를 무제한으로 투입할 수 있습니다. 골드는 어둠의 의식(또는 환생)을 진행할 때 변환됩니다.
+
+            투입한 골드 양에 따라 일정량의 ""보너스""를 획득합니다. 누적된 ""보너스""는 변환 시점에 소모되며, 일정 확률에 따라 마나 파편(90% 확률) 또는 마나 결정(10% 확률)으로 전환됩니다.
+
+[ 변환 비율 ]
+100,000 골드 = 마나 파편 1개
+의식 변환 시 마나 파편 10개 = 보너스 1개
+
+[보너스]
+90% = 마나 파편 1개
+10% = 마나 결정 1개
+",사용자 확정 아이템 명칭 통일,ITEM-42,4
+[Translation]Upgrade_Action_Name,A2EventD3,description,"Little traveler, are you aiming for the city beyond this forest? You're so brave! I'll pray for your safe journey. Join me and pray to this Wooden Statue.",小さき旅人よ。この森の先の都市を目指しているのだな？それは勇敢なことだ。旅の無事を祈りたい。この御神体に祈っていきなさい。,"어린 여행자여, 이 숲 너머의 도시를 향해 가는 겐가? 정말 용감하군! 여행의 무사를 빌어주지. 나와 함께 이 목각상을 향해 기도드리세.","어린 여행자여, 이 숲 너머의 도시를 향해 가는 겐가? 정말 용감하군! 여행의 무사를 빌어주지. 나와 함께 이 나무 조각상을 향해 기도드리세.",사용자 확정 아이템 명칭 통일,ITEM-28,135
+[Translation]Upgrade_Action_Name,A2EventD4,description,"Surely the Goddess of Destiny will bless your journey. If you have room, why don't you carry a Wooden Statue with you?",運命の神々は、そなたの旅を祝福してくださるじゃろう。余裕があれば、そなたも御神体を持ち歩いてはどうかな？,"운명의 여신께서 분명 그대의 여정을 축복해 주실 거야. 여유가 된다면, 목각상 하나쯤 지니고 다니는 게 어때?","운명의 여신께서 분명 그대의 여정을 축복해 주실 거야. 여유가 된다면, 나무 조각상 하나쯤 지니고 다니는 게 어때?",사용자 확정 아이템 명칭 통일,ITEM-28,136
+[Translation]Upgrade_Action_Name,A2EventD5,description,"It's not so difficult; just make a wood carving of a god from ordinary wood. Even if it's not perfect, your prayers will be received.",なに、そう難しいことじゃない。普通の木からでも木彫りの神像はつくれるし、その完成度が低くても祈りは届くぞ。,그렇게 어려운 건 아니야. 흔한 나무로 신의 목각상을 만들면 되거든. 완성도가 조금 떨어져도 기도는 충분히 닿을 테니까.,그렇게 어려운 건 아니야. 흔한 나무로 신의 나무 조각상을 만들면 되거든. 완성도가 조금 떨어져도 기도는 충분히 닿을 테니까.,사용자 확정 아이템 명칭 통일,ITEM-28,137
+[Translation]Upgrade_Action_Name,nornsRoom,description,Go check on Norn's room.,少女の部屋の様子を見に行く。,少女の部屋の様子を見に行く。,소녀의 방을 살펴보러 갑니다.,미번역·누락 설명 번역,,292
+[Translation]Upgrade_Action_Name,bossEventD1,name,Talk with Herb Addict 1/4,ハーブ中毒者と話す 1/4,약초 중독자와 대화하기 1/4,허브 중독자와 대화하기 1/4,사용자 확정 아이템 명칭 통일,ITEM-05,367
+[Translation]Upgrade_Action_Name,bossEventD1,description,I'm growing some perfectly legal Herbs here. Are you interested?,ここでは合法ハーブを育てているんだ。興味あるか？,여기 아주 건전하고 합법적인 약초를 재배하고 있어. 관심 있나?,여기 아주 건전하고 합법적인 허브를 재배하고 있어. 관심 있나?,사용자 확정 아이템 명칭 통일,ITEM-05,367
+[Translation]Upgrade_Action_Name,bossEventD2,name,Talk with Herb Addict 2/4,ハーブ中毒者と話す 2/4,약초 중독자와 대화하기 2/4,허브 중독자와 대화하기 2/4,사용자 확정 아이템 명칭 통일,ITEM-05,368
+[Translation]Upgrade_Action_Name,bossEventD2,description,"Herbs are so nice! ...that scent! Hehe, I can't get enough of it. ...it's so refreshing!",ハーブは良いよなぁ！この香り...！へへっ、たまらねぇぜ。清々しい気持ちになれる...！,"약초는 정말 최고야! 이 향기 좀 봐…! 헤헤, 정말 못 참겠단 말이야. 머리가 맑아지는 기분이야…!","허브는 정말 최고야! 이 향기 좀 봐…! 헤헤, 정말 못 참겠단 말이야. 머리가 맑아지는 기분이야…!",사용자 확정 아이템 명칭 통일,ITEM-05,368
+[Translation]Upgrade_Action_Name,bossEventD3,name,Talk with Herb Addict 3/4,ハーブ中毒者と話す 3/4,약초 중독자와 대화하기 3/4,허브 중독자와 대화하기 3/4,사용자 확정 아이템 명칭 통일,ITEM-05,369
+[Translation]Upgrade_Action_Name,bossEventD3,description,Where did you get these Herbs? Did you sort through the Weeds? You're so persistent! I love it! But I'll teach you how to grow your own herbs.,このハーブはどこで手に入れたんだ？雑草からかき分けたのか？根気強いねぇ！気に入った！とっておきのハーブ育成法を教えてやるよ。,이 약초들은 어디서 난 거야? 잡초 더해서 골라낸 건가? 엄청 끈질기네! 마음에 드는걸! 네가 직접 약초를 기르는 법을 알려주지.,이 허브들은 어디서 난 거야? 잡초 더해서 골라낸 건가? 엄청 끈질기네! 마음에 드는걸! 네가 직접 허브를 기르는 법을 알려주지.,사용자 확정 아이템 명칭 통일,ITEM-05,369
+[Translation]Upgrade_Action_Name,bossEventD4,name,Talk with Herb Addict 4/4,ハーブ中毒者と話す 4/4,약초 중독자와 대화하기 4/4,허브 중독자와 대화하기 4/4,사용자 확정 아이템 명칭 통일,ITEM-05,370
+[Translation]Upgrade_Action_Name,bossEventD4,description,"Can you use earth magic? Good, good. The best herbs are grown with earth magic.",土の魔力は持ってるか？よしよし。良いハーブってのは土の魔力を豊富に含んで育つんだ。,"땅의 마력을 다룰 줄 아나? 좋아, 아주 좋아. 최고급 약초는 땅의 마력을 듬뿍 머금고 자라나거든.","땅의 마력을 다룰 줄 아나? 좋아, 아주 좋아. 최고급 허브는 땅의 마력을 듬뿍 머금고 자라나거든.",사용자 확정 아이템 명칭 통일,ITEM-05,370
+[Translation]Upgrade_Action_Name,bossEventE1,name,Talk with Herb Addict 1/4,ハーブ中毒者と話す 1/4,약초 중독자와 대화하기 1/4,허브 중독자와 대화하기 1/4,사용자 확정 아이템 명칭 통일,ITEM-05,371
+[Translation]Upgrade_Action_Name,bossEventE1,description,"Have you heard of this? It seems that somewhere in the world, there is a type of Weed called Mandragora.",お前は知っているか？マンドラゴラっていう草が世の中には存在してるらしい。,혹시 이거 들어봤어? 세상 어딘가에 맨드라고라라는 일종의 잡초가 존재한다는 모양이야.,혹시 이거 들어봤어? 세상 어딘가에 만드라고라라는 일종의 잡초가 존재한다는 모양이야.,사용자 확정 아이템 명칭 통일,ITEM-03,371
+[Translation]Upgrade_Action_Name,bossEventE2,name,Talk with Herb Addict 2/4,ハーブ中毒者と話す 2/4,약초 중독자와 대화하기 2/4,허브 중독자와 대화하기 2/4,사용자 확정 아이템 명칭 통일,ITEM-05,372
+[Translation]Upgrade_Action_Name,bossEventE2,description,"It has an extremely poisonous root, but if you prepare it correctly, it can be used to make an Elixir.",根に強い毒を持っているが、上手いこと調合すればエリクサーの材料になるらしい。,"뿌리에 엄청난 맹독을 품고 있지만, 제대로 조제하면 만병통치약의 재료로도 쓸 수 있다더군.","뿌리에 엄청난 맹독을 품고 있지만, 제대로 조제하면 엘릭서의 재료로도 쓸 수 있다더군.",사용자 확정 아이템 명칭 통일,ITEM-04,372
+[Translation]Upgrade_Action_Name,bossEventE3,name,Talk with Herb Addict 3/4,ハーブ中毒者と話す 3/4,약초 중독자와 대화하기 3/4,허브 중독자와 대화하기 3/4,사용자 확정 아이템 명칭 통일,ITEM-05,373
+[Translation]Upgrade_Action_Name,bossEventE3,description,"Although, the Elixir made from Mandragora is only mentioned in legends, so I wonder if it can really be made.",ただでさえ伝説レベルのエリクサーなのに、材料がマンドラゴラだなんて、本当に現実の物なのかねぇ。,"그 만병통치약 자체가 전설 속에서나 나오는 물건인데, 하물며 재료가 맨드라고라라니… 정말 실제로 만들 수나 있는 걸까.","그 엘릭서 자체가 전설 속에서나 나오는 물건인데, 하물며 재료가 만드라고라라니… 정말 실제로 만들 수나 있는 걸까.",사용자 확정 아이템 명칭 통일,ITEM-03|ITEM-04,373
+[Translation]Upgrade_Action_Name,bossEventE4,name,Talk with Herb Addict 4/4,ハーブ中毒者と話す 4/4,약초 중독자와 대화하기 4/4,허브 중독자와 대화하기 4/4,사용자 확정 아이템 명칭 통일,ITEM-05,374
+[Translation]Upgrade_Action_Name,bossEventE4,description,"But if Mandragora is a type of Weed, I'd like to smell it at least once. Hehehe, I bet it would make me feel even better than Herbs do.",でも草なら香りを嗅いでみたいな。へへへ。きっとハーブよりいい気分になれるぜ。,"하지만 맨드라고라 역시 일종의 풀이라면, 나도 평생에 한 번쯤은 그 향을 맡아보고 싶어. 헤헤헤, 약초보다 훨씬 더 환상적인 기분을 느낄 수 있겠지.","하지만 만드라고라 역시 일종의 풀이라면, 나도 평생에 한 번쯤은 그 향을 맡아보고 싶어. 헤헤헤, 허브보다 훨씬 더 환상적인 기분을 느낄 수 있겠지.",사용자 확정 아이템 명칭 통일,ITEM-03|ITEM-05,374
+[Translation]Upgrade_Action_Name,meatFestivalRecipe,name,Meat Festival Recipe,焼肉フェスティバルのレシピ,고기 페스티벌 레시피,고기 파티 레시피,사용자 확정 아이템 명칭 통일,ITEM-09,501
+[Translation]Upgrade_Action_Name,honeyAppleRecipe,name,Honey Apple Recipe,りんごのはちみつ漬けのレシピ,꿀에 절인 사과 레시피,사과 꿀절임 레시피,사용자 확정 아이템 명칭 통일,ITEM-10,504
+[Translation]Upgrade_Action_Name,dessertCarnivalRecipe,name,Dessert Carnival Recipe,デザートカーニバルのレシピ,디저트 카니발 레시피,디저트 파티 레시피,사용자 확정 아이템 명칭 통일,ITEM-52,506
+[Translation]Upgrade_Action_Name,mushroomSauteRecipe,name,Mushroom Saute Recipe,きのこのバター炒めのレシピ,버섯 버터구이 레시피,버섯 버터볶음 레시피,사용자 확정 아이템 명칭 통일,ITEM-11,508
+[Translation]Upgrade_Action_Name,A4EventH5,description,"You want to make a mold with your Wooden Statue? No, my comrade! You must sculpt a Stone Statue!",この木像で型を取り、石像を彫ってみてはどうかな。いや、同志よ！君は石像を彫るべきだ！,"이 목상으로 틀을 삼아 석상을 조각해 보는 건 어떤가. 아니, 동지여! 자네는 석상을 조각해야만 해!","이 나무 조각상으로 틀을 삼아 석상을 조각해 보는 건 어떤가. 아니, 동지여! 자네는 석상을 조각해야만 해!",사용자 확정 아이템 명칭 통일,ITEM-28,612
+[Translation]Upgrade_Action_Name,A8EventF1,description,"Sorry. Prickly pears and dried fruits are currently out of stock. But one of our specialties, desert saute, is available, so please try it!",ごめんね。サボテンとドライフルーツはいま品切れしてるんだ。でも名物のうちの一つ、砂漠炒めはあるから食べて行ってね！,미안해. 백년초랑 말린 과일은 지금 품절이야. 하지만 우리 가게 명물인 사막 볶음은 있으니까 꼭 먹어봐!,미안해. 선인장이랑 말린 과일은 지금 품절이야. 하지만 우리 가게 명물인 사막 볶음은 있으니까 꼭 먹어봐!,사용자 확정 아이템 명칭 통일,ITEM-41,827
+[Translation]Upgrade_Action_Name,A8EventJ1,description,"I came to the desert for the prickly pears, but they were all sold out! This trip was pointless! Ghaaa!",折角砂漠に観光に来たのに、サボテンが売り切れだって！それ目当てで来たのに！ガーン！,백년초를 보러 사막에 왔는데 매진이라니! 그걸 보려고 온 건데! 으악!,선인장을 보러 사막에 왔는데 매진이라니! 그걸 보려고 온 건데! 으악!,사용자 확정 아이템 명칭 통일,ITEM-41,840
+[Translation]Upgrade_Action_Name,A8EventJ2,description,"Oh, can you give me a prickly pear? Thank you! I have no regrets now!",おや、サボテンくれるんですか？ありがとうございます！これで悔いはないぞ！,"오호, 저에게 백년초를 주시는 건가요? 감사합니다! 이제 여한이 없어요!","오호, 저에게 선인장을 주시는 건가요? 감사합니다! 이제 여한이 없어요!",사용자 확정 아이템 명칭 통일,ITEM-41,841
+[Translation]Upgrade_Action_Name,A8EventJ3,description,"Before you go, please tell me, you can't eat this as is, right? Do you know how to de-thorn a prickly pear?",待ってください、まさかこのまま食べるわけないですよね？サボテンの調理方法知ってたりしませんか？,"가시기 전에 이것 좀 알려주세요, 설마 이대로 먹는 건 아니겠죠? 백년초의 가시를 손질하는 법을 아시나요?","가시기 전에 이것 좀 알려주세요, 설마 이대로 먹는 건 아니겠죠? 선인장의 가시를 손질하는 법을 아시나요?",사용자 확정 아이템 명칭 통일,ITEM-41,842
+[Translation]Upgrade_Action_Name,A8EventJ4,description,"Delicious! Is this the taste of the prickly pear? Thank you very much! This time, I have no regrets! Really!",おいしい！これがサボテンの味か！本当にありがとうございます！今度こそ、悔いはないぞ！本当に！,맛있어! 이게 바로 백년초의 맛이군요! 정말 감사합니다! 이번에야말로 정말 여한이 없어요! 정말로요!,맛있어! 이게 바로 선인장의 맛이군요! 정말 감사합니다! 이번에야말로 정말 여한이 없어요! 정말로요!,사용자 확정 아이템 명칭 통일,ITEM-41,843
+[Translation]Upgrade_Action_Name,talkDemonKing11,name,Talk with ___ _____ ____,____と話す,___ ____ ____,____와 대화하기,미번역·누락 설명 번역,,1297
+[Translation]Upgrade_Action_Name,woodenSwordRecipe,name,Wooden Sword Recipe,木の剣のレシピ,나뭇검 레시피,목검 레시피,사용자 확정 아이템 명칭 통일,ITEM-25,1378
+[Translation]Upgrade_Action_Name,magiciansRobeRecipe,name,Magician's Robe Recipe,魔導士のローブのレシピ,마법사의 로브 레시피,마도사의 로브 레시피,사용자 확정 아이템 명칭 통일,ITEM-26,1387
+[Translation]Upgrade_Action_Name,goToTheSouthArea,description,"For some reason...you can feel the enthusiasm just by approaching! Yes, this is the area that is the origin of the Statue of Muscle. Warriors practice hard here, and today we can also hear cheerful calls.",なぜか寄るだけで熱気が伝わってくる...！そう、ここは筋肉の男神像の起源となる区画。戦士や武闘家が修行に励み、今日も元気なかけ声が聞こえてくる。,"왠지 모르게... 가까이 가는 것만으로도 열기가 느껴진다! 그렇다, 이곳은 근육의 남신상의 기원이 되는 구역이다. 전사와 무도가들이 열심히 수련하고 있으며, 오늘도 활기찬 기합 소리가 들려온다.","왠지 모르게... 가까이 가는 것만으로도 열기가 느껴진다! 그렇다, 이곳은 근육 남신상의 기원이 되는 구역이다. 전사와 무도가들이 열심히 수련하고 있으며, 오늘도 활기찬 기합 소리가 들려온다.",사용자 확정 아이템 명칭 통일,ITEM-29,1737
+[Translation]Upgrade_Action_Name,A10EventH6,description,"Mm! It is an ancient text! It's a difficult genre to decipher, but it's amazing! Are you studying? Yes, knowledge is great. Learning is precious. Please do your best.",え！古代文字ですか！解読困難なジャンルなのにすごいですね！お勉強中ですか？ええ、知識は偉大。学習は尊いものです。頑張ってください。,"오! 고대 문헌이군요! 해독하기 어려운 분야인데 대단하십니다! 공부 중이신가요? 네, 지식은 위대하고 배움은 소중한 법이죠. 힘내십시오.","오! 고대 문자군요! 해독하기 어려운 분야인데 대단하십니다! 공부 중이신가요? 네, 지식은 위대하고 배움은 소중한 법이죠. 힘내십시오.",사용자 확정 아이템 명칭 통일,ITEM-43,1783
+[Translation]Upgrade_Action_Name,A10EventO4,description,"Do you know? In fact, it seems that there is a royal herb that contains sacredness among many herbs.",知ってるか？実は、数あるハーブの中でもひときわ神聖さを宿したロイヤルハーブがあるらしいんだ。,알고 있나? 사실 수많은 약초 중에서도 유독 신성함을 품은 로열 허브라는 게 존재한다고 하더군.,알고 있나? 사실 수많은 허브 중에서도 유독 신성함을 품은 로열 허브라는 게 존재한다고 하더군.,사용자 확정 아이템 명칭 통일,ITEM-05,1882
+[Translation]Upgrade_Action_Name,A10EventV1,description,Do you know about the book of wisdom?,叡智の書について知っていますか？,예지의 서에 대해 알고 계시나요?,지혜의 서에 대해 알고 계시나요?,사용자 확정 아이템 명칭 통일,ITEM-14,1957
+[Translation]Upgrade_Action_Name,A10EventV2,description,"For us, the people who follow the God of Wisdom, the Book of Wisdom is a desirable item.",我々、叡智の神を信奉する民にとって叡智の書は憧れの品なんです。,지혜의 신을 섬기는 저희에게 예지의 서는 동경의 대상입니다.,지혜의 신을 섬기는 저희에게 지혜의 서는 동경의 대상입니다.,사용자 확정 아이템 명칭 통일,ITEM-14,1958
+[Translation]Upgrade_Action_Name,A10EventV3,description,"Since we have vowed to seek knowledge throughout our lives, it is natural to seek a Book of Wisdom, which is said to be the crowning jewel of knowledge.",我々は一生涯において知識の探求を誓っていますから、叡智の結晶とも言える叡智の書を求めるのは当然です。,"평생 지식을 탐구하기로 맹세한 우리로서는, 지식의 결정체라고 불리는 예지의 서를 갈망하는 것이 당연합니다.","평생 지식을 탐구하기로 맹세한 우리로서는, 지식의 결정체라고 불리는 지혜의 서를 갈망하는 것이 당연합니다.",사용자 확정 아이템 명칭 통일,ITEM-14,1959
+[Translation]Upgrade_Action_Name,A10EventV4,description,"However, it seems that you need to understand ancient spells when trying to read the book of wisdom. I want to do my best to get it while I am alive.",しかし叡智の書を読み解こうとすると古代文字を理解する必要があるようです。なんとかして生きているうちにお目にかかりたいものです。,하지만 예지의 서를 읽으려면 고대 주문을 이해해야 하는 것 같습니다. 살아있는 동안 꼭 손에 넣고 싶네요.,하지만 지혜의 서를 읽으려면 고대 문자를 이해해야 하는 것 같습니다. 살아있는 동안 꼭 손에 넣고 싶네요.,사용자 확정 아이템 명칭 통일,ITEM-14|ITEM-43,1960
+[Translation]Upgrade_Action_Name,A10EventW3,description,"So...wait a minute, I remember now...yes! A Book of Wisdom! I want to get a Book of Wisdom!",それで、...ちょっと待ってください、思い出しますね。...そう、叡智の書です！叡智の書を手に入れたいのですわ！,"그러니까... 잠깐만요, 기억이 났어요... 맞아요! 예지의 서요! 예지의 서를 얻고 싶어요!","그러니까... 잠깐만요, 기억이 났어요... 맞아요! 지혜의 서요! 지혜의 서를 얻고 싶어요!",사용자 확정 아이템 명칭 통일,ITEM-14,1963
+[Translation]Upgrade_Action_Name,A11EventCommonE1,description,"I was about to get fired from my part-time job at a bar, so Mr. Mayor really saved my life! I'll keep doing my best! ...I think I'll add some Mandragora as a secret ingredient today.",酒場のバイトをクビにされてしまうところだったので助かりました。市長様は私にとって命の恩人です！今日もお料理頑張ります！今日は隠し味にマンドラゴラとか入れちゃおうかしら。,하마터면 술집 알바에서 잘릴 뻔했는데 정말 살았어! 시장님은 내 은인이야! 오늘도 요리 열심히 해야지! …오늘은 비법 재료로 맨드레이크라도 좀 넣어볼까.,하마터면 술집 알바에서 잘릴 뻔했는데 정말 살았어! 시장님은 내 은인이야! 오늘도 요리 열심히 해야지! …오늘은 비법 재료로 만드라고라라도 좀 넣어볼까.,사용자 확정 아이템 명칭 통일,ITEM-03,2054
+[Translation]Upgrade_Action_Name,A11EventN15,description,"Now, in order to create Nectar, we need God's Griefs and Goddess' Blessings. First of all, prepare God's Griefs from Poison Potions.",さて、「ネクタル」をつくるために必要なのは「神の嘆き」と「女神の祝福」だ。まずは毒薬液から「神の嘆き」を調合するんだ。,"자, 넥타르를 만들기 위해서는 신의 비탄과 여신의 축복이 필요하다. 우선 독약액으로 신의 비탄을 준비해 다오.","자, 넥타르를 만들기 위해서는 신의 비탄과 여신의 축복이 필요하다. 우선 독액으로 신의 비탄을 준비해 다오.",사용자 확정 아이템 명칭 통일,ITEM-15,2116
+[Translation]Upgrade_Action_Name,A13_FranzSteelStatue,description,I have sensed great potential in the Steel Statues I have observed. The heat they commonly emit may point to some magic potential.,観察した限り、鋼鉄の像から大きな可能性を感じました。鋼鉄の像の感じさせる僅かな温かみは、魔法の可能性を示しているのかもしれません。,제가 관찰해 온 강철 동상들 속에서 엄청난 잠재력을 느꼈습니다. 그들이 흔히 내뿜는 열기는 엄청난 마법적 잠재력을 시사하는 것일지도 모릅니다.,제가 관찰해 온 강철 조각상들 속에서 엄청난 잠재력을 느꼈습니다. 그들이 흔히 내뿜는 열기는 엄청난 마법적 잠재력을 시사하는 것일지도 모릅니다.,사용자 확정 아이템 명칭 통일,ITEM-45,3405
+[Translation]Upgrade_Action_Name,A13_FranzSteelStatue,description,"Obsession? Did I say that? No, surely you're putting words in my mouth. If there's anything I'm obsessed with it's the practical use of magic! Not simple Steel Statues!",執着？まさか、私がそんなことを言うはずがない... 私が執着しているとすれば、鋼鉄の像ではなく実用魔法のみです！,"집착이라고요? 제가 그런 말을 했던가요? 아니, 제 말을 오해하고 계신 게 분명합니다. 제가 집착하는 것이 있다면 그것은 오직 마법의 실용적인 활용뿐입니다! 단순한 강철 동상 따위가 아니라고요!","집착이라고요? 제가 그런 말을 했던가요? 아니, 제 말을 오해하고 계신 게 분명합니다. 제가 집착하는 것이 있다면 그것은 오직 마법의 실용적인 활용뿐입니다! 단순한 강철 조각상 따위가 아니라고요!",사용자 확정 아이템 명칭 통일,ITEM-45,3409
+[Translation]Upgrade_Action_Name,A13_FranzSteelStatue,description,Steel Statues.... simple as they are strong and elegant... I would very much desire to collect as many as possible... to boldly look upon them...,鋼鉄の像は、シンプルでありながら強く、しなやかだ。できる限り多く集めたい...人目を憚らず眺めたい...。,강철 동상이라니…. 단순하면서도 강인하고 우아하단 말이지… 가능한 한 많이 수집해서… 대담하게 바라보고 싶군요…,강철 조각상이라니…. 단순하면서도 강인하고 우아하단 말이지… 가능한 한 많이 수집해서… 대담하게 바라보고 싶군요…,사용자 확정 아이템 명칭 통일,ITEM-45,3410
+[Translation]Upgrade_Action_Name,A13_FranzSteelStatue,description,"For research purposes, of course! Now I feel as if you are just poking fun at me for your own entertainment. I am a noble scholar, first and foremost! Not some Steel Statue pervert!",もちろん、研究のためですが！さっきから私の反応を見て喜んでいるように感じますが、気のせいでしょうか？私はこれでも研究者であり、断じてマニアなどではありません。,물론 연구 목적으로 말입니다! 이제 보니 당신은 그저 저를 놀리려고 이러는군요. 저는 무엇보다도 고결한 학자입니다! 강철 동상 변태 같은 게 아니란 말입니다!,물론 연구 목적으로 말입니다! 이제 보니 당신은 그저 저를 놀리려고 이러는군요. 저는 무엇보다도 고결한 학자입니다! 강철 조각상 변태 같은 게 아니란 말입니다!,사용자 확정 아이템 명칭 통일,ITEM-45,3411
+[Translation]Upgrade_Action_Name,A13_FranzSteelStatue,description,"I thank you for your diligent collection of Steel Statues on my behalf. If you could just leave them there and refrain from mentioning my... interest... to the other school heads. Or anyone else at all, really.",私のために鋼鉄の像を集めてくれてありがとうございます。このことについて、他の誰にも、特に他の派閥の代表者には言わないでおいてくれると、非常に助かります。,"저를 대신해 부지런히 강철 동상을 모아주셔서 감사합니다. 부디 그것들을 그 자리에 두고, 제… 그 흥미에 대해선 다른 학과장들에게 언급하지 말아 주십시오. 아니, 정말 누구에게도 말입니다.","저를 대신해 부지런히 강철 조각상을 모아주셔서 감사합니다. 부디 그것들을 그 자리에 두고, 제… 그 흥미에 대해선 다른 학과장들에게 언급하지 말아 주십시오. 아니, 정말 누구에게도 말입니다.",사용자 확정 아이템 명칭 통일,ITEM-45,3412
+[Translation]Upgrade_Action_Name,A14GuildStart2,description,"For souvenirs, please bring the famous "" Hefty Loaf."" ...Just kidding. Be careful and take care!",おみやげは名物の「重いパン」でお願いします。……冗談ですよ。どうか気を付けて行ってきてください。,"기념품으로는 명물인 ""묵직한 덩어리 빵""을 부탁드려요. ……농담이에요. 조심해서 잘 다녀오세요!","기념품으로는 명물인 ""묵직한 빵""을 부탁드려요. ……농담이에요. 조심해서 잘 다녀오세요!",사용자 확정 아이템 명칭 통일,ITEM-17,3431
+[Translation]Upgrade_Action_Name,A14GourmetRecipeA,name,Get the recipe for Honey Lemon Mead,ハニーレモンミードのレシピをもらう,꿀 레몬 미드 레시피 획득,레몬 벌꿀술 레시피 획득,사용자 확정 아이템 명칭 통일,ITEM-18,3494
+[Translation]Upgrade_Action_Name,A14OverfedMan_Town,description,"And of course, the ""Hefty Loaf."" When I first ate it, I was amazed. It’s packed with such intense flavor.",あとはやっぱり、「重いパン」だねぇ。初めて食べたときは驚いたよ。美味しさがぎゅうぎゅうに詰まっている、というのかな。,"그리고 당연히 ""묵직한 덩어리빵""도 있지. 처음 먹었을 때는 정말 깜짝 놀랐어. 맛이 아주 알차게 꽉 차 있다고 해야 할까.","그리고 당연히 ""묵직한 빵""도 있지. 처음 먹었을 때는 정말 깜짝 놀랐어. 맛이 아주 알차게 꽉 차 있다고 해야 할까.",사용자 확정 아이템 명칭 통일,ITEM-17,3549
+[Translation]Upgrade_Action_Name,A14FoodDirector,description,"Have you heard of the town’s famous “Hefty Loaf”? That’s what he makes, but recently, he seems to be in a slump.",町の名物、「重いパン」は聞いたことはあるかい？それを作っているのが彼なんだが、何やら最近スランプのようでね。,"마을 명물인 ""묵직한 덩어리빵""에 대해 들어본 적 있나? 그걸 만드는 사람인데, 요즘 왠지 슬럼프에 빠진 것 같더라고.","마을 명물인 ""묵직한 빵""에 대해 들어본 적 있나? 그걸 만드는 사람인데, 요즘 왠지 슬럼프에 빠진 것 같더라고.",사용자 확정 아이템 명칭 통일,ITEM-17,3573
+[Translation]Upgrade_Action_Name,A14Baker,description,"The Gourmet Festival? I can’t participate like this. Everyone’s expecting “Hefty Loaf,” after all.",ただ、これではグルメフェスタに参加することはできません。皆が期待しているのは「重いパン」でしょうから。,미식 페스티벌이라니요? 이런 상태로는 참가할 수 없어요. 다들 '묵직한 덩어리 빵'을 기대하고 있을 테니까요.,미식 페스티벌이라니요? 이런 상태로는 참가할 수 없어요. 다들 '묵직한 빵'을 기대하고 있을 테니까요.,사용자 확정 아이템 명칭 통일,ITEM-17,3606
+[Translation]Upgrade_Action_Name,A14Baker,description,"As you guessed, I can no longer make “Hefty Loaf.” That was the only thing I was good at...",お察しの通り、私は「重いパン」を作れなくなってしまいました。それだけが取り柄だったのに……。,"짐작하셨겠지만, 전 더 이상 '묵직한 덩어리 빵'을 만들 수 없어요. 내세울 재주라곤 그것뿐이었는데…….","짐작하셨겠지만, 전 더 이상 '묵직한 빵'을 만들 수 없어요. 내세울 재주라곤 그것뿐이었는데…….",사용자 확정 아이템 명칭 통일,ITEM-17,3607
+[Translation]Upgrade_Action_Name,A14Baker,description,The cause is clear—I can’t imbue magic into the bread anymore. That’s how I made the “Hefty Loaf.”,原因自体ははっきりしていて、「重いパン」は魔力を込めて作るのですが、その魔力が練れなくなってしまったのです。,원인은 명확해요. 더 이상 빵에 마력을 불어넣을 수 없거든요. 그게 바로 '묵직한 덩어리 빵'을 만들던 방식이었어요.,원인은 명확해요. 더 이상 빵에 마력을 불어넣을 수 없거든요. 그게 바로 '묵직한 빵'을 만들던 방식이었어요.,사용자 확정 아이템 명칭 통일,ITEM-17,3608
+[Translation]Upgrade_Action_Name,A14FoodDirector_Baker,description,"That would be a huge loss for this town. I don’t know all the details, but I’ve heard “Hefty Loaf” involves magic.",それはこの町にとって非常に損失だ。俺には詳しくはわからないが、「重いパン」は魔法が関係しているらしいな。,그렇게 된다면 이 마을로서도 엄청난 손실이야. 자세히는 모르겠지만 '묵직한 덩어리 빵'에는 마력이 관련되어 있다고 하더군.,그렇게 된다면 이 마을로서도 엄청난 손실이야. 자세히는 모르겠지만 '묵직한 빵'에는 마력이 관련되어 있다고 하더군.,사용자 확정 아이템 명칭 통일,ITEM-17,3617
+[Translation]Upgrade_Action_Name,A14EvilWitch2,description,"But if you want to talk, bring me some Mandragora. I’m running low on it.",だが話を聞きたいのなら代わりにマンドラゴラを集めてきておくれ。最近足らなくなってきたからね。,하지만 이야기를 듣고 싶다면 그에 앞서 맨드레이크 좀 모아다 주겠니? 요즘 재료가 부족해졌거든.,하지만 이야기를 듣고 싶다면 그에 앞서 만드라고라 좀 모아다 주겠니? 요즘 재료가 부족해졌거든.,사용자 확정 아이템 명칭 통일,ITEM-03,3625
+[Translation]Upgrade_Action_Name,A14EvilWitch2,description,"For example, Mandragora is full of magic power.",例えば、このマンドラゴラは高い魔力を秘めている。,"예를 들어, 맨드레이크에는 마력이 가득 차 있지.","예를 들어, 만드라고라에는 마력이 가득 차 있지.",사용자 확정 아이템 명칭 통일,ITEM-03,3635
+[Translation]Upgrade_Action_Name,A14EvilWitch2,description,"Plants grow by absorbing magic from the earth. Mandragora, in particular, thrives in environments rich in magic.",植物というのは土の魔力を吸って成長しているからねぇ。特に魔力が濃い環境では、マンドラゴラのようなものが上手く育つというわけさね。,식물은 땅의 마력을 흡수하며 자라거든. 특히 맨드레이크는 마력이 풍부한 환경에서 아주 잘 자란단다.,식물은 땅의 마력을 흡수하며 자라거든. 특히 만드라고라는 마력이 풍부한 환경에서 아주 잘 자란단다.,사용자 확정 아이템 명칭 통일,ITEM-03,3636
+[Translation]Upgrade_Action_Name,A14BakerAfterWitch,description,"Excuse me, but could you help me make “Hefty Loaf”? I’ll teach you the recipe.",すみませんが、「重いパン」のレシピをお教えしますから、手伝っていただけますか？,"실례지만, ""묵직한 덩어리빵"" 만드는 걸 좀 도와주실 수 있나요? 레시피는 제가 알려드릴게요.","실례지만, ""묵직한 빵"" 만드는 걸 좀 도와주실 수 있나요? 레시피는 제가 알려드릴게요.",사용자 확정 아이템 명칭 통일,ITEM-17,3646
+[Translation]Upgrade_Action_Name,A14BakerAfterWitch,description,"I’m worried about making enough for the Gourmet Festival in time. I need to prepare a large batch. Fortunately, “Hefty Loaf” can be stored for a while, so it should be okay.",パン作りがグルメフェスタに間に合うか心配なのです。当日のために大量に仕込まないといけないですしね。「重いパン」はある程度作り置きができるものだから大丈夫です。,"미식 축제에 낼 양을 제때 만들 수 있을지 걱정이에요. 대량으로 준비해야 하거든요. 다행히 ""묵직한 덩어리빵""은 어느 정도 보관해 둘 수 있으니 괜찮을 거예요.","미식 축제에 낼 양을 제때 만들 수 있을지 걱정이에요. 대량으로 준비해야 하거든요. 다행히 ""묵직한 빵""은 어느 정도 보관해 둘 수 있으니 괜찮을 거예요.",사용자 확정 아이템 명칭 통일,ITEM-17,3647
+[Translation]Upgrade_Action_Name,A14_MakeHeftyLoaf,name,Supply Hefty Loaf,重いパンを納品する,묵직한 덩어리빵 납품하기,묵직한 빵 납품하기,사용자 확정 아이템 명칭 통일,ITEM-17,3648
+[Translation]Upgrade_Action_Name,talkInnkeeperB,name,Twice Smoked Fish Recipe,ダブルスモークフィッシュのレシピ,이중 훈제 생선 레시피,재벌 훈제 생선 레시피,사용자 확정 아이템 명칭 통일,ITEM-19,3755
+[Translation]Upgrade_Action_Name,giveCollectorJ,name,Offer the Elixir,エリクサーを差し出す,비약 바치기,엘릭서 바치기,사용자 확정 아이템 명칭 통일,ITEM-04,3817
+[Translation]Upgrade_Action_Name,talkCollectorE,description,"To be honest, I don't find this ""Elixir"" particularly interesting, but its raw value is not something I can discredit.","正直に言えば、この""エリクサー""自体にはあまり興味はない。だが、純粋な価値という点で見れば、軽視するわけにはいかないな。","솔직히 말해 이 ""비약"" 자체에는 큰 흥미가 없지만, 그 순수한 가치만큼은 무시할 수가 없단 말이지.","솔직히 말해 이 ""엘릭서"" 자체에는 큰 흥미가 없지만, 그 순수한 가치만큼은 무시할 수가 없단 말이지.",사용자 확정 아이템 명칭 통일,ITEM-04,3832
+[Translation]Upgrade_Action_Name,youC7D,description,"The demon castle has almost been totally destroyed, it's akin to the great chasm. The Demon King is gone, the cells that were holding Mother are gone. You can see a damaged engagement ring in the rubble.",魔王城はほぼ完全に破壊され、大地の裂け目のような様相を呈している。魔王は消え、母を閉じ込めていた部屋も消え去った。瓦礫の中に、傷ついた婚約指輪が見える。,"마왕성은 거대한 협곡처럼 거의 완전히 파괴되었습니다. 마왕도 사라졌고, 어머니를 가두었던 감옥도 사라졌습니다. 잿더미 속에서 망가진 약혼반지가 눈에 띕니다.","마왕성은 거대한 협곡처럼 거의 완전히 파괴되었습니다. 마왕도 사라졌고, 어머니를 가두었던 감옥도 사라졌습니다. 잿더미 속에서 손상된 약혼반지가 눈에 띕니다.",사용자 확정 아이템 명칭 통일,ITEM-46,3959
+[Translation]Upgrade_Action_Name,easyMark,description,You can trigger alternative Iari actions without having a Sealed Mark.,封印された刻印がなくても、イアリの別の行動を選ぶことができる。,봉인된 낙인이 없어도 이아리의 다른 행동을 발동할 수 있습니다.,봉인된 각인이 없어도 이아리의 다른 행동을 발동할 수 있습니다.,사용자 확정 아이템 명칭 통일,ITEM-47,4080
+[Translation]Upgrade_Action_Name,strangeFoodB,name,Rock Candy recipe,岩石キャンディーのレシピ,바위 캔디 레시피,암석 캔디 레시피,사용자 확정 아이템 명칭 통일,ITEM-21,4138
+yc_version_list,2.8.4,name,"- [ Modify ] ""Use All"" on Kill All now runs until Sin reaches the maximum
+- [ Fix ] Quest progress lost when leaving the app briefly
+- [ Fix ] Quest speed not applied while offline
+- [ Fix ] 5-minute quests could reward 0 keys or Mana Shards
+- [ Fix ] Shift+L (Low CPU Mode) also stopped the loop action
+- [ Fix ] Conditions of some upgrade actions
+- [ Fix ] Some texts
+- [ Fix ] Server time fetch was more likely to fail","- [ Modify ] キルオールの""全て使う""はSinが上限になるまで実行するように変更
+- [ Fix ] 短い離席でクエストの進行が失われる不具合の修正
+- [ Fix ] オフライン中にクエスト速度が反映されない不具合の修正
+- [ Fix ] 5分のクエストで鍵やマナ破片の報酬が0個になる不具合の修正
+- [ Fix ] Shift+L (低CPUモード) でループアクションが止まる不具合の修正
+- [ Fix ] 一部アップグレードアクションの条件の修正
+- [ Fix ] サーバー時刻の取得に失敗しやすくなる不具合の修正","- [ Modify ] キルオールの""全て使う""はSinが上限になるまで実行するように変更
+- [ Fix ] 短い離席でクエストの進行が失われる不具合の修正
+- [ Fix ] オフライン中にクエスト速度が反映されない不具合の修正
+- [ Fix ] 5分のクエストで鍵やマナ破片の報酬が0個になる不具合の修正
+- [ Fix ] Shift+L (低CPUモード) でループアクションが止まる不具合の修正
+- [ Fix ] 一部アップグレードアクションの条件の修正
+- [ Fix ] サーバー時刻の取得に失敗しやすくなる不具合の修正","- [ 수정 ] 일괄 처치의 ""모두 사용""을 실행하면 원죄가 최대치에 도달할 때까지 처치하도록 변경
+- [ 수정 ] 잠시 앱을 떠났을 때 퀘스트 진행도가 사라지는 문제 수정
+- [ 수정 ] 오프라인 상태에서 퀘스트 속도가 적용되지 않는 문제 수정
+- [ 수정 ] 5분 퀘스트에서 열쇠나 마나 파편 보상이 0개가 되는 문제 수정
+- [ 수정 ] Shift+L(저CPU 모드)을 사용하면 반복 행동도 멈추는 문제 수정
+- [ 수정 ] 일부 업그레이드 행동의 조건 수정
+- [ 수정 ] 서버 시각을 가져오는 데 자주 실패하는 문제 수정",미번역·누락 설명 번역,,2
+yc_version_list,2.8.3,name,- [ Fix ] A crash on startup,- [ Fix ] 起動時にクラッシュする問題の修正,- [ Fix ] 起動時にクラッシュする問題の修正,- [ 수정 ] 게임을 시작할 때 비정상 종료되는 문제 수정,미번역·누락 설명 번역,,3
+yc_version_list,2.1.9,name,"- [ Fix ] Bug of ""Talk with Father""
+- [ Fix ] Bug of Physical Attack
+- [ Fix ] Bug of Resource Effect
+- [ Fix ] Bug of the text of Auto Recoverer","- [ Fix ] ""父と話す""のバグ
+- [ Fix ] 物理攻撃のバグ
+- [ Fix ] リソースの効果のバグ
+- [ Fix ] オートリカバラーのバグ","- [ 수정 ] ""아버지와 대화하기"" 버그 수정
+- [ 수정 ] 물리 공격 관련 버그 수정
+- [ 수정 ] 자원 효과 관련 버그 수정
+- [ 수정 ] 자동 회복기 텍스트 버그 수정","- [ 수정 ] ""아버지와 대화하기"" 버그 수정
+- [ 수정 ] 물리 공격 관련 버그 수정
+- [ 수정 ] 자원 효과 관련 버그 수정
+- [ 수정 ] 자동 회복제 텍스트 버그 수정",사용자 확정 아이템 명칭 통일,ITEM-34,74

@@ -138,6 +138,7 @@ internal sealed partial class Engine {
                         if(ko!=null)result.Matched++;
                         else {ko=Hangul(old)?old:(ja.Length>0?ja:en);result.Original++;}
                         if(ko.Any(c=>c>='가'&&c<='힣'&&!data.Hangul.Contains(c))){ko=ja.Length>0?ja:en;result.Skip("내장 폰트 범위 밖 문구 원문 유지: "+name);}
+                        if(ko.Replace("\r\n","\n")==old.Replace("\r\n","\n"))ko=old;
                         if(old!=ko){while(row.Count<=g.Zh)row.Add("");row[g.Zh]=ko;allowed.Add(i+":"+g.Zh);result.Changed++;}
                         if(name=="backers"&&(g.Name=="UpgradeName"||g.Name=="UpgradeDescription")&&g.En>=0){while(row.Count<=g.En)row.Add("");if(row[g.En]!=ko){row[g.En]=ko;allowed.Add(i+":"+g.En);}}
                     }

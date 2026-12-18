@@ -1,0 +1,33 @@
+﻿asset,object,before,after,path_id
+resources.assets,[Text (TMP)]Unlock,Unlock,해금,488
+resources.assets,[Text (TMP)]Name,Unlock,해금,492
+sharedassets1.assets,[Text (TMP)]HardmodeExplanation,"[ 조건 ]
+연대기 A 클리어
+
+[ 제한 ]
+능력치 x1/1000
+
+[ 보상 ]
+청동 상자","[ 조건 ]
+연대기 A 클리어
+
+[ 제한 ]
+능력치 x1/1000
+
+[ 보상 ]
+동 상자",17077
+level1,[Text (TMP)]HardmodeExplanation,"[ 조건 ]
+연대기 A 클리어
+
+[ 제한 ]
+능력치 x1/1000
+
+[ 보상 ]
+청동 상자","[ 조건 ]
+연대기 A 클리어
+
+[ 제한 ]
+능력치 x1/1000
+
+[ 보상 ]
+동 상자",9948

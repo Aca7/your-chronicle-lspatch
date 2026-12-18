@@ -1,0 +1,16 @@
+{
+  "applied": true,
+  "date": "2026-12-18",
+  "translation_fields": 165,
+  "static_fields": 4,
+  "installed_sha256": {
+    "resources.assets": "d3a6826ec11921b198562c364589e882f25243706ad5a0ea860ca726cd0fd0c0",
+    "sharedassets0.assets": "7ef9fcd12c2269c8178ceb794f6167fff8ac4eb3929694a117116a769089729e",
+    "sharedassets1.assets": "94a30ee15c2a0dc9d4775eeead7cda2304a04078da2d7363f1cbba26bed92f85",
+    "level0": "f74dd92a9163040b5ab5aad1c6049d0fcddeeef5b15100c65818e4742bd86fef",
+    "level1": "146526998db13edc6c336e8c73338c6e7d1c7518c137f21d3d3f23b79ca0f7fc"
+  },
+  "patcher_sha256": "726623d07c526b349568de49fa050e9766aa9bbf3d1d36bbb654c75ab1dd2c1a",
+  "reapply_changed_files": 0,
+  "patcher_version": "0.2.6"
+}

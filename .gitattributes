@@ -1,0 +1,5 @@
+# These files contain exact-source matching strings or frozen byte hashes.
+# Preserve embedded newlines when checking out on Windows.
+work/translation/current_ko_review.csv -text
+work/translation/untranslated_2026-12-18/static_repairs_review.csv -text
+work/translation/item_name_decisions_2026-12-18/baseline_* -text

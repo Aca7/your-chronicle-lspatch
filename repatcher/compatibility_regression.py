@@ -52,10 +52,18 @@ def run(source, label, expected=0, repeated=False):
     if expected:
         assert not output.exists(), 'Rejected input created output'
     else:
-        assert ('UI 복원 0개 / 폰트 객체 0개' if repeated else 'UI 복원 1808개 / 폰트 객체 3개') in message, message
+        if repeated:
+            assert 'UI 복원 0개 / 폰트 객체 0개' in message, message
+        else:
+            assert int(re.search(r'UI 복원 (\d+)개', message)[1]) > 0, message
         assert '건너뜀 0개' in message, message
         if repeated:
             assert '교체할 파일 0개' in message, message
+        # Stage emits changed files only. Supply unchanged fixture files for
+        # the independent object comparison, without changing the report.
+        for name in names:
+            if not (output / name).exists():
+                shutil.copyfile(source / name, output / name)
     print(label + ': ' + message.splitlines()[2])
     return output
 
@@ -64,6 +72,13 @@ def fixture(label):
     folder.mkdir(parents=True)
     for name in names:
         shutil.copyfile(game / name, folder / name)
+    # Always exercise an actual, known translation even when the user's
+    # installed client has already been patched. This is an isolated fixture.
+    env = UnityPy.load(str(folder / 'sharedassets0.assets'))
+    obj = next(o for o in env.objects if o.path_id == 569)
+    raw = obj.get_raw_data()
+    obj.set_raw_data(raw[:88] + string('OK') + raw[string_end(raw, 88):])
+    save(env, folder / 'sharedassets0.assets')
     return folder
 
 # Independently use current IL2CPP type trees to relocate ALL affected PPtrs.
@@ -230,7 +245,12 @@ for version, future in [('2.8.3', False), ('2.8.5', True)]:
             changed_ui += 1
         close_environment(a)
         close_environment(b)
-    assert changed_ui == 1808, changed_ui
+    report = (test / ('result-' + version + '.txt')).read_text(encoding='utf-8-sig')
+    assert changed_ui == int(re.search(r'UI 복원 (\d+)개', report)[1]) and changed_ui > 0, changed_ui
+    verified = UnityPy.load(str(output / 'sharedassets0.assets'))
+    fixed = next(o for o in verified.objects if o.path_id == 569)
+    assert text_parts(fixed.get_raw_data())[1] == '확인'
+    close_environment(verified)
     # Unknown suffix fields survive, and the relocated font graph is valid.
     if future:
         a = UnityPy.load(str(source / 'sharedassets0.assets'))

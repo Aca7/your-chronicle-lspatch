@@ -1,0 +1,11 @@
+{
+  "tables": 74,
+  "fields": 15614,
+  "japanese_fields": 14090,
+  "source_sha256": {
+    "resources.assets": "900503c77de81345917aba8ab53ea90ece0ee34be99eecfadf45f9e319f46670",
+    "sharedassets0.assets": "4c10c5baf126a7877c426cc98c22ac7752761e686654855672655612009d50fc",
+    "sharedassets1.assets": "6062a0d7191765949912d3f0443d36b424385b2fc00f47ad28fa5073ec20e997"
+  },
+  "unchanged": true
+}

@@ -8,6 +8,23 @@ using System.Text;
 namespace ChronicleRepatcher {
 internal static class LanguageRules {
     private static readonly List<KeyValuePair<string,string>> Places=LoadPlaces();
+    private static readonly Dictionary<string,string> ReviewedUi=LoadReviewedUi();
+    private static Dictionary<string,string> LoadReviewedUi(){
+        var result=new Dictionary<string,string>();
+        using(Stream stream=Assembly.GetExecutingAssembly().GetManifestResourceStream("static-review.csv"))
+        using(var reader=new StreamReader(stream,Encoding.UTF8,true)){
+            var rows=Csv.Read(reader.ReadToEnd());
+            if(rows.Count==0||!rows[0].Take(4).SequenceEqual(new[]{"asset","object","before","after"}))throw new InvalidDataException("정적 문구 검토 형식 오류");
+            foreach(var row in rows.Skip(1)){
+                if(row.Count<4)throw new InvalidDataException("정적 문구 검토 열 누락");
+                result.Add(row[0]+"\0"+row[1]+"\0"+row[2],row[3]);
+            }
+        }
+        return result;
+    }
+    internal static string NormalizeReviewedUi(string asset,string gameObject,string text){
+        string value;return ReviewedUi.TryGetValue(asset+"\0"+gameObject+"\0"+text,out value)?value:text;
+    }
     private static List<KeyValuePair<string,string>> LoadPlaces(){
         var aliases=new Dictionary<string,string>();
         using(Stream stream=Assembly.GetExecutingAssembly().GetManifestResourceStream("places.csv"))

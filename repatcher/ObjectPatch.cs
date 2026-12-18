@@ -67,8 +67,38 @@ internal sealed class ScriptResolver {
     }
 }
 internal sealed partial class Engine {
+    private void PatchReviewedUi(AssetsFile file,string asset,ScriptResolver scripts,Dictionary<long,byte[]> changes,PatchResult result){
+        List<List<string>> rows;
+        using(Stream stream=Assembly.GetExecutingAssembly().GetManifestResourceStream("static-review.csv"))
+        using(var reader=new StreamReader(stream,Encoding.UTF8,true))rows=Csv.Read(reader.ReadToEnd());
+        if(rows.Count==0||!rows[0].Take(4).SequenceEqual(new[]{"asset","object","before","after"}))throw new InvalidDataException("정적 문구 검토 형식 오류");
+        var rules=new Dictionary<string,string>();
+        foreach(var row in rows.Skip(1)){
+            if(row.Count<4)throw new InvalidDataException("정적 문구 검토 열 누락");
+            if(row[0]!=asset)continue;
+            string key=row[1]+"\0"+row[2];
+            if(rules.ContainsKey(key))throw new InvalidDataException("중복 정적 문구 검토");
+            if(row[3].Any(c=>c>='가'&&c<='힣'&&!data.Hangul.Contains(c)))throw new InvalidDataException("정적 문구 한글 글리프 누락");
+            rules.Add(key,row[3]);
+        }
+        if(rules.Count==0)return;
+        foreach(var info in file.GetAssetsOfType(114)){
+            byte[] raw=changes.ContainsKey(info.PathId)?changes[info.PathId]:Raw(file,info);
+            if(!scripts.Matches(file,info,raw,"TextMeshProUGUI"))continue;
+            string go=GameObjectName(file,raw);
+            if(!rules.Keys.Any(k=>k.StartsWith(go+"\0",StringComparison.Ordinal)))continue;
+            int start,end;string current;
+            try{current=UiText(raw,out start,out end);}
+            catch(InvalidDataException){result.Skip("검토 UI 필드 구조 변경: "+asset+" #"+info.PathId);continue;}
+            catch(DecoderFallbackException){result.Skip("검토 UI 인코딩 변경: "+asset+" #"+info.PathId);continue;}
+            string replacement;
+            if(rules.TryGetValue(go+"\0"+current,out replacement)&&current!=replacement){
+                changes[info.PathId]=ReplaceScript(raw,start,end,replacement);result.UiChanged++;
+            }
+        }
+    }
     private static bool NewBadge(string asset,UiRule rule){return (asset=="level1"||asset=="sharedassets1.assets")&&rule.GameObject=="[Text (TMP)]new"&&rule.KoHash==Hash(Encoding.UTF8.GetBytes("신규"));}
-    private static string DesiredUiText(string asset,UiRule rule,string ko){return NewBadge(asset,rule)?"New":LanguageRules.NormalizeUi(ko);}
+    private static string DesiredUiText(string asset,UiRule rule,string ko){return LanguageRules.NormalizeReviewedUi(asset,rule.GameObject,NewBadge(asset,rule)?"New":LanguageRules.NormalizeUi(ko));}
     private static bool SameExternals(AssetsFile a,AssetsFile b){return a.Metadata.Externals.Select(x=>x.PathName+"\0"+x.Guid+"\0"+x.Type).SequenceEqual(b.Metadata.Externals.Select(x=>x.PathName+"\0"+x.Guid+"\0"+x.Type));}
     private static bool CompatibleType(AssetsFile a,AssetFileInfo x,AssetsFile b,AssetFileInfo y){
         if(x==null||y==null||x.GetTypeId(a)!=y.GetTypeId(b))return false;
@@ -162,6 +192,7 @@ internal sealed partial class Engine {
                 }
                 PatchUi(donor,target,profile.Name,ui,scripts,changes,result);
             }
+            PatchReviewedUi(target,Path.GetFileName(input),scripts,changes,result);
             PatchTables(target,changes,result);
             if(changes.Count>0){foreach(var change in changes)target.GetAssetInfo(change.Key).SetNewData(change.Value);using(var writer=new AssetsFileWriter(output))target.Write(writer,0);result.Staged.Add(Path.GetFileName(input));}
         }finally{manager.UnloadAll(true);}

@@ -1,0 +1,31 @@
+{
+  "verified": true,
+  "tables": 74,
+  "fields": 15614,
+  "translation_fields": 165,
+  "new_or_completed_translation_fields": 8,
+  "terminology_fields": 157,
+  "static_fields": 4,
+  "approved_item_names": 53,
+  "remaining_japanese": "이미 번역된 과거 패치 이력의 후원자 이름 3행만 해당합니다.",
+  "source_hashes": {
+    "resources.assets": "900503c77de81345917aba8ab53ea90ece0ee34be99eecfadf45f9e319f46670",
+    "sharedassets0.assets": "4c10c5baf126a7877c426cc98c22ac7752761e686654855672655612009d50fc",
+    "sharedassets1.assets": "6062a0d7191765949912d3f0443d36b424385b2fc00f47ad28fa5073ec20e997",
+    "level0": "f74dd92a9163040b5ab5aad1c6049d0fcddeeef5b15100c65818e4742bd86fef",
+    "level1": "274abb46e8e8c6d5d808cf24d20d88efd8d2e06418b7f44f20bd4ac01637335d"
+  },
+  "output_hashes": {
+    "resources.assets": "d3a6826ec11921b198562c364589e882f25243706ad5a0ea860ca726cd0fd0c0",
+    "sharedassets0.assets": "7ef9fcd12c2269c8178ceb794f6167fff8ac4eb3929694a117116a769089729e",
+    "sharedassets1.assets": "94a30ee15c2a0dc9d4775eeead7cda2304a04078da2d7363f1cbba26bed92f85",
+    "level1": "146526998db13edc6c336e8c73338c6e7d1c7518c137f21d3d3f23b79ca0f7fc"
+  },
+  "protections": [
+    "일본어·영어 원문 및 비번역 열 보존",
+    "원문 숫자·변수·태그 보존",
+    "비대상 객체 바이트 보존",
+    "UI 문자열 이외 스타일 바이트 보존",
+    "확정 아이템 이름 53종 일치"
+  ]
+}

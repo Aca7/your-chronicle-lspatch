@@ -1,0 +1,692 @@
+[
+  {
+    "table": "[Translation]Additional_Effect_Name",
+    "row": 14,
+    "id": "atk_base",
+    "field": "name",
+    "ja": "PAtk+",
+    "ko": "PAtk+",
+    "en": "PAtk+",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Additional_Effect_Name",
+    "row": 15,
+    "id": "def_base",
+    "field": "name",
+    "ja": "PDef+",
+    "ko": "PDef+",
+    "en": "PDef+",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Additional_Effect_Name",
+    "row": 16,
+    "id": "matk_base",
+    "field": "name",
+    "ja": "MAtk+",
+    "ko": "MAtk+",
+    "en": "MAtk+",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Additional_Effect_Name",
+    "row": 17,
+    "id": "mdef_base",
+    "field": "name",
+    "ja": "MDef+",
+    "ko": "MDef+",
+    "en": "MDef+",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Option_OptionName",
+    "row": 48,
+    "id": "stopKillAllAtSinCap",
+    "field": "description",
+    "ja": "チェックすると、Sinが無駄にならないように、ドロップで上限を超えてしまう相手はキルオールで倒しません。\nキルオールを「全て使う」で実行したときは、Sinが上限になるまで倒します。\n闇の儀式と転生前のキルオールは、常に全て倒します。",
+    "ko": "チェックすると、Sinが無駄にならないように、ドロップで上限を超えてしまう相手はキルオールで倒しません。\nキルオールを「全て使う」で実行したときは、Sinが上限になるまで倒します。\n闇の儀式と転生前のキルオールは、常に全て倒します。",
+    "en": "Check this to keep Sin from being wasted: Kill All stops before a kill whose Sin drop would go over the maximum.\n\"Use All\" on Kill All keeps killing until Sin reaches the maximum.\nKill All before Dark Ritual and Reincarnation always kills all guardians.",
+    "status": "번역 완료"
+  },
+  {
+    "table": "[Translation]Other_Name",
+    "row": 36,
+    "id": "hp_colon",
+    "field": "name",
+    "ja": "HP : ",
+    "ko": "HP: ",
+    "en": "HP : ",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Other_Name",
+    "row": 272,
+    "id": "ePoint_unused3",
+    "field": "name",
+    "ja": "を獲得できます。",
+    "ko": ".",
+    "en": ".",
+    "status": "앞 문장의 한국어 어순에 맞춘 문장 종결 부호"
+  },
+  {
+    "table": "[Translation]Sentence_All",
+    "row": 51,
+    "id": "A_brakets_B",
+    "field": "name",
+    "ja": "{0}({1})",
+    "ko": "{0}({1})",
+    "en": "{0}({1})",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Status_Name",
+    "row": 3,
+    "id": "maxHp",
+    "field": "name",
+    "ja": "最大Hp",
+    "ko": "HP",
+    "en": "Max Hp",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 292,
+    "id": "nornsRoom",
+    "field": "description",
+    "ja": "少女の部屋の様子を見に行く。",
+    "ko": "少女の部屋の様子を見に行く。",
+    "en": "Go check on Norn's room.",
+    "status": "번역 완료"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 1297,
+    "id": "talkDemonKing11",
+    "field": "name",
+    "ja": "____と話す",
+    "ko": "___ ____ ____",
+    "en": "Talk with ___ _____ ____",
+    "status": "번역 완료"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 2391,
+    "id": "A12TalkElder2",
+    "field": "description",
+    "ja": "...。",
+    "ko": "...",
+    "en": "...",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 2748,
+    "id": "A13HatBoy_E1",
+    "field": "description",
+    "ja": "...？",
+    "ko": "...?",
+    "en": "...?",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 3657,
+    "id": "A14MagicCookingBook_2",
+    "field": "description",
+    "ja": "・素材との共鳴\n魔力は必ずや素材本来の性質に寄り添うべし。例えば、イチゴには「甘美の魔法」が適するが、「力の魔法」は決して相性よろしくない。素材の声なき声に耳を傾けよ。",
+    "ko": "・재료와의 공명\n마력은 반드시 재료 본연의 성질과 조화를 이루어야 한다. 예를 들어 딸기에는 '달콤함의 마법'이 적합하지만, '힘의 마법'은 결코 어울리지 않는다. 재료의 소리 없는 목소리에 귀를 기울여라.",
+    "en": "・Resonance with Ingredients\nMagic must always align with the inherent qualities of the ingredient. For example, \"Sweet Magic\" is suitable for strawberries, but \"Power Magic\" is never a good match. Listen closely to the unspoken voice of the ingredients.",
+    "status": "이미 한국어 번역됨: 일본어식 목록 기호를 오탐한 후보"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 3658,
+    "id": "A14MagicCookingBook_2",
+    "field": "description",
+    "ja": "・魔力注入の限度\n食材にはそれぞれ「魔力耐性値」が存在し、それを超える魔力が注入された場合、魔力は暴走を始め、食材は本来の姿を失う恐れあり。",
+    "ko": "・마력 주입의 한계\n각 재료에는 '마력 저항값'이 존재하며, 이 한계를 넘어서는 마력이 주입되면 마력이 폭주하여 재료가 원형을 알아볼 수 없을 정도로 변형될 수 있다.",
+    "en": "・Limits of Magic Infusion\nEach ingredient has a \"Magic Resistance Value,\" and exceeding this limit can cause the magic to run wild, potentially altering the ingredient beyond recognition.",
+    "status": "이미 한국어 번역됨: 일본어식 목록 기호를 오탐한 후보"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 3661,
+    "id": "A14MagicCookingBook_3",
+    "field": "description",
+    "ja": "軽度\n・食材の異常な輝き\n・予期せぬ味の変化\n・一時的な浮遊現象",
+    "ko": "경도\n・재료의 비정상적인 발광\n・예상치 못한 맛의 변화\n・일시적인 부유 현상",
+    "en": "Light\n・Abnormal brilliance of ingredients\n・Unexpected changes in taste\n・Temporary floating phenomena",
+    "status": "이미 한국어 번역됨: 일본어식 목록 기호를 오탐한 후보"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 3662,
+    "id": "A14MagicCookingBook_3",
+    "field": "description",
+    "ja": "中度\n・食材の自己増殖\n・摂取者の体の一時的な変色\n・制御不能な食欲の発生",
+    "ko": "중도\n・재료의 자체 증식\n・섭취자의 신체 일시 변색\n・제어할 수 없는 식욕 발생",
+    "en": "Moderate\n・Self-replication of ingredients\n・Temporary discoloration of the consumer's body\n・Uncontrollable hunger",
+    "status": "이미 한국어 번역됨: 일본어식 목록 기호를 오탐한 후보"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 3663,
+    "id": "A14MagicCookingBook_3",
+    "field": "description",
+    "ja": "重度\n・摂取者の性格の急激な変化\n・望まぬ魔法効果の永続化",
+    "ko": "중증\n・섭취자의 성격 급변\n・원치 않는 마법 효과의 영구화",
+    "en": "Severe\n・Sudden changes in the consumer's personality\n・Persistent unwanted magical effects",
+    "status": "이미 한국어 번역됨: 일본어식 목록 기호를 오탐한 후보"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 3665,
+    "id": "A14MagicCookingBook_4",
+    "field": "description",
+    "ja": "・生命力の魔法\n素材の鮮度を保ち、栄養価を高める。野菜類に特に有効。",
+    "ko": "・생명의 마법\n재료의 신선도를 유지하고 영양가를 높여준다. 채소류에 특히 효과적이다.",
+    "en": "・Life Magic\nPreserves the freshness of ingredients and enhances nutritional value. Particularly effective for vegetables.",
+    "status": "이미 한국어 번역됨: 일본어식 목록 기호를 오탐한 후보"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 3666,
+    "id": "A14MagicCookingBook_4",
+    "field": "description",
+    "ja": "・芳醇の魔法\n素材の旨味を引き出し、香りを豊かにする。肉類、魚介類に適す。",
+    "ko": "・풍부의 마법\n재료의 감칠맛을 이끌어내고 향을 풍성하게 한다. 육류와 해산물에 적합하다.",
+    "en": "・Richness Magic\nBrings out the umami of ingredients and enriches their fragrance. Suitable for meat and seafood.",
+    "status": "이미 한국어 번역됨: 일본어식 목록 기호를 오탐한 후보"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 3667,
+    "id": "A14MagicCookingBook_4",
+    "field": "description",
+    "ja": "・調和の魔法\n複数の食材の相性を高める。スープや煮込み料理に推奨。",
+    "ko": "・조화의 마법\n여러 재료의 상성을 높여준다. 수프나 스튜 요리에 권장한다.",
+    "en": "・Harmony Magic\nEnhances the compatibility of multiple ingredients. Recommended for soups and stews.",
+    "status": "이미 한국어 번역됨: 일본어식 목록 기호를 오탐한 후보"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 3668,
+    "id": "A14MagicCookingBook_4",
+    "field": "description",
+    "ja": "・記憶の魔法\n食する者の心に温かき思い出を呼び起こす。デザートとの相性よし。",
+    "ko": "・기억의 마법\n섭취자의 마음에 따스한 추억을 불러일으킨다. 디저트와 잘 어울린다.",
+    "en": "・Memory Magic\nEvokes warm memories in the heart of the consumer. Pairs well with desserts.",
+    "status": "이미 한국어 번역됨: 일본어식 목록 기호를 오탐한 후보"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 3671,
+    "id": "A14MagicCookingBook_5",
+    "field": "description",
+    "ja": "・西方の町にて、一人の料理人が祝宴のためのケーキに過度の「歓喜の魔法」を込めたり。客人たちは狂喜乱舞し、三日三晩踊り明かし、疲労困憊して倒れたという。",
+    "ko": "・서쪽 마을의 한 요리사가 연회용 케이크에 과도한 '환희의 마법'을 불어넣었다. 손님들은 사흘 밤낮으로 광란의 춤을 추다가 결국 탈진하여 쓰러졌다고 한다.",
+    "en": "・In a town to the west, a chef infused excessive \"Joy Magic\" into a cake for a banquet. The guests danced joyfully for three days and nights, eventually collapsing from exhaustion.",
+    "status": "이미 한국어 번역됨: 일본어식 목록 기호를 오탐한 후보"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 3672,
+    "id": "A14MagicCookingBook_5",
+    "field": "description",
+    "ja": "・南方の村にて、「豊穣の魔法」を過度に込められし野菜は、制御不能なまでに成長を続け、ついには村全体を飲み込まんばかりの巨大な植物となりし。",
+    "ko": "・남쪽 마을에서 '풍요의 마법'을 과도하게 주입받은 채소들이 제어 불능 상태로 계속 자라나, 마침내 마을 전체를 집어삼킬 듯한 거대한 식물로 변해버렸다.",
+    "en": "・In a village to the south, vegetables infused with excessive \"Fertility Magic\" continued to grow uncontrollably, eventually becoming a massive plant that threatened to engulf the entire village.",
+    "status": "이미 한국어 번역됨: 일본어식 목록 기호를 오탐한 후보"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 3675,
+    "id": "A14MagicCookingBook_6",
+    "field": "description",
+    "ja": "・穏やかなる光輪の出現（激しき輝きは過度の魔力を示す）",
+    "ko": "・은은한 후광의 출현 (격렬한 빛은 과도한 마력을 의미함)",
+    "en": "・Appearance of a gentle halo (excessive brilliance indicates overuse of magic)",
+    "status": "이미 한국어 번역됨: 일본어식 목록 기호를 오탐한 후보"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 3676,
+    "id": "A14MagicCookingBook_6",
+    "field": "description",
+    "ja": "・心地よき温もり（熱すぎず、冷たすぎず）",
+    "ko": "・기분 좋은 온기 (너무 뜨겁지도 차갑지도 않음)",
+    "en": "・Pleasant warmth (not too hot, not too cold)",
+    "status": "이미 한국어 번역됨: 일본어식 목록 기호를 오탐한 후보"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 3677,
+    "id": "A14MagicCookingBook_6",
+    "field": "description",
+    "ja": "・自然な香りの増強（人工的な香りは警戒すべし）",
+    "ko": "・자연스러운 향의 증강 (인위적인 향은 경계해야 함)",
+    "en": "・Enhanced natural fragrance (artificial scents should be avoided)",
+    "status": "이미 한국어 번역됨: 일본어식 목록 기호를 오탐한 후보"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 3678,
+    "id": "A14MagicCookingBook_6",
+    "field": "description",
+    "ja": "・食する者の穏やかなる満足感（激しき感情の発露は危険信号なり）",
+    "ko": "・먹는 자의 평온한 만족감 (감정이 격앙되는 것은 위험 신호임)",
+    "en": "・A calm sense of satisfaction for the consumer (intense emotional outbursts are a dangerous sign)",
+    "status": "이미 한국어 번역됨: 일본어식 목록 기호를 오탐한 후보"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 3949,
+    "id": "youC7B",
+    "field": "description",
+    "ja": ".........",
+    "ko": ".........",
+    "en": ".........",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 3950,
+    "id": "youC7B",
+    "field": "description",
+    "ja": "......",
+    "ko": "......",
+    "en": "......",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4062,
+    "id": "unconsciousC8",
+    "field": "description",
+    "ja": "......",
+    "ko": "......",
+    "en": "......",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4081,
+    "id": "gluttonyC8_locked",
+    "field": "name",
+    "ja": "~-%_$*,/",
+    "ko": "~-%_$*,/",
+    "en": "~-%_$*,/",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4081,
+    "id": "gluttonyC8_locked",
+    "field": "description",
+    "ja": "#.|$(/$()_~|)!#+(.-$*(.+,)./)(/.)%|)#$(),|!$_$(++%*,",
+    "ko": "#.|$(/$()_~|)!#+(.-$*(.+,)./)(/.)%|)#$(),|!$_$(++%*,",
+    "en": "#.|$(/$()_~|)!#+(.-$*(.+,)./)(/.)%|)#$(),|!$_$(++%*,",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4082,
+    "id": "greedC8_locked",
+    "field": "name",
+    "ja": "_-(+!",
+    "ko": "_-(+!",
+    "en": "_-(+!",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4082,
+    "id": "greedC8_locked",
+    "field": "description",
+    "ja": "~/-_#,._.)&_$",
+    "ko": "~/-_#,._.)&_$",
+    "en": "~/-_#,._.)&_$",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4083,
+    "id": "slothC8_locked",
+    "field": "name",
+    "ja": "*~|+/",
+    "ko": "*~|+/",
+    "en": "*~|+/",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4084,
+    "id": "envyC8_locked",
+    "field": "name",
+    "ja": ")(%|",
+    "ko": ")(%|",
+    "en": ")(%|",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4084,
+    "id": "envyC8_locked",
+    "field": "description",
+    "ja": "*!#&/*,-~-&%/(!)*~|-#|.&&_,/.+/!.*)$.(",
+    "ko": "*!#&/*,-~-&%/(!)*~|-#|.&&_,/.+/!.*)$.(",
+    "en": "*!#&/*,-~-&%/(!)*~|-#|.&&_,/.+/!.*)$.(",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4085,
+    "id": "wrathC8_locked",
+    "field": "name",
+    "ja": "|+*./",
+    "ko": "|+*./",
+    "en": "|+*./",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4085,
+    "id": "wrathC8_locked",
+    "field": "description",
+    "ja": "#!_~*&)&_#-%|%,_.*!.+#*(#&,*%$./$($",
+    "ko": "#!_~*&)&_#-%|%,_.*!.+#*(#&,*%$./$($",
+    "en": "#!_~*&)&_#-%|%,_.*!.+#*(#&,*%$./$($",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4086,
+    "id": "prideC8_locked",
+    "field": "name",
+    "ja": ")/$*&",
+    "ko": ")/$*&",
+    "en": ")/$*&",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4086,
+    "id": "prideC8_locked",
+    "field": "description",
+    "ja": "*+#%*-_(*#!-$~#!~(()#~!-,.$~-),.-||",
+    "ko": "*+#%*-_(*#!-$~#!~(()#~!-,.$~-),.-||",
+    "en": "*+#%*-_(*#!-$~#!~(()#~!-,.$~-),.-||",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4087,
+    "id": "slothC8B_locked",
+    "field": "name",
+    "ja": "!-+(~",
+    "ko": "!-+(~",
+    "en": "!-+(~",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4087,
+    "id": "slothC8B_locked",
+    "field": "description",
+    "ja": "%,!!-,-.&!#(_(-((*$_,!#|&|/(*(++*!.!&.(|!.-",
+    "ko": "%,!!-,-.&!#(_(-((*$_,!#|&|/(*(++*!.!&.(|!.-",
+    "en": "%,!!-,-.&!#(_(-((*$_,!#|&|/(*(++*!.!&.(|!.-",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4088,
+    "id": "lustC8_locked",
+    "field": "name",
+    "ja": ",$!_",
+    "ko": ",$!_",
+    "en": ",$!_",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4088,
+    "id": "lustC8_locked",
+    "field": "description",
+    "ja": "_%-#(/$-&!(*,|(+_%+_!-).&~~,.,,|~%**#*,|+.#-$.(~.|$",
+    "ko": "_%-#(/$-&!(*,|(+_%+_!-).&~~,.,,|~%**#*,|+.#-$.(~.|$",
+    "en": "_%-#(/$-&!(*,|(+_%+_!-).&~~,.,,|~%**#*,|+.#-$.(~.|$",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4089,
+    "id": "envyC8B_locked",
+    "field": "name",
+    "ja": "~|.) 1/2",
+    "ko": "~|.) 1/2",
+    "en": "~|.) 1/2",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4089,
+    "id": "envyC8B_locked",
+    "field": "description",
+    "ja": "(((|)%_),+,),~#~#(&*_)(.~!#(!%*-!%./",
+    "ko": "(((|)%_),+,),~#~#(&*_)(.~!#(!%*-!%./",
+    "en": "(((|)%_),+,),~#~#(&*_)(.~!#(!%*-!%./",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4090,
+    "id": "envyC8B_locked",
+    "field": "name",
+    "ja": "&_!# 2/2",
+    "ko": "&_!# 2/2",
+    "en": "&_!# 2/2",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4090,
+    "id": "envyC8B_locked",
+    "field": "description",
+    "ja": ")_!#.&%$!$+(&-&&!$$)$+_&!$~#!(_,.!&|+)~%!_~+%)-)+)-&%)_&%#&&*|+/%..*++%_&,",
+    "ko": ")_!#.&%$!$+(&-&&!$$)$+_&!$~#!(_,.!&|+)~%!_~+%)-)+)-&%)_&%#&&*|+/%..*++%_&,",
+    "en": ")_!#.&%$!$+(&-&&!$$)$+_&!$~#!(_,.!&|+)~%!_~+%)-)+)-&%)_&%#&&*|+/%..*++%_&,",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4091,
+    "id": "greedC8B_locked",
+    "field": "name",
+    "ja": "_&)-#",
+    "ko": "_&)-#",
+    "en": "_&)-#",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4091,
+    "id": "greedC8B_locked",
+    "field": "description",
+    "ja": "!)-+*,%..#|!(%///****|#$.#/_%$+&$.#(*(~-%~*&#..#$&(#,!*$!%%||+(#_.*.~%_",
+    "ko": "!)-+*,%..#|!(%///****|#$.#/_%$+&$.#(*(~-%~*&#..#$&(#,!*$!%%||+(#_.*.~%_",
+    "en": "!)-+*,%..#|!(%///****|#$.#/_%$+&$.#(*(~-%~*&#..#$&(#,!*$!%%||+(#_.*.~%_",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4092,
+    "id": "envyC8C_locked",
+    "field": "name",
+    "ja": "$,*#",
+    "ko": "$,*#",
+    "en": "$,*#",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4092,
+    "id": "envyC8C_locked",
+    "field": "description",
+    "ja": "&/*.&~_*#,%-~,/,!+*.*~$,-.!|/&#+*~!_(+~&||,/!_,$#~.~!_!*_+$,%+!~(/~",
+    "ko": "&/*.&~_*#,%-~,/,!+*.*~$,-.!|/&#+*~!_(+~&||,/!_,$#~.~!_!*_+$,%+!~(/~",
+    "en": "&/*.&~_*#,%-~,/,!+*.*~$,-.!|/&#+*~!_(+~&||,/!_,$#~.~!_!*_+$,%+!~(/~",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4093,
+    "id": "gluttonyC8B_locked",
+    "field": "name",
+    "ja": "(%/#)~., 1/3",
+    "ko": "(%/#)~., 1/3",
+    "en": "(%/#)~., 1/3",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4093,
+    "id": "gluttonyC8B_locked",
+    "field": "description",
+    "ja": "#%!/#*$-||.#/(&&!-)$#~**)%#(*~.%%*!+&#%/$_#|&%$|%/$$|-,!*()((",
+    "ko": "#%!/#*$-||.#/(&&!-)$#~**)%#(*~.%%*!+&#%/$_#|&%$|%/$$|-,!*()((",
+    "en": "#%!/#*$-||.#/(&&!-)$#~**)%#(*~.%%*!+&#%/$_#|&%$|%/$$|-,!*()((",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4094,
+    "id": "gluttonyC8B_locked",
+    "field": "name",
+    "ja": ")(#!.%~* 2/3",
+    "ko": ")(#!.%~* 2/3",
+    "en": ")(#!.%~* 2/3",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4094,
+    "id": "gluttonyC8B_locked",
+    "field": "description",
+    "ja": "/~%!/+$+)$%)&/_%**~.%|||#~($_#+.##+|&!_&%-.!,",
+    "ko": "/~%!/+$+)$%)&/_%**~.%|||#~($_#+.##+|&!_&%-.!,",
+    "en": "/~%!/+$+)$%)&/_%**~.%|||#~($_#+.##+|&!_&%-.!,",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4095,
+    "id": "gluttonyC8B_locked",
+    "field": "name",
+    "ja": "-%.!_+|~ 3/3",
+    "ko": "-%.!_+|~ 3/3",
+    "en": "-%.!_+|~ 3/3",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4095,
+    "id": "gluttonyC8B_locked",
+    "field": "description",
+    "ja": "%,)$,_*)($+(/$$.).!+_&,$!",
+    "ko": "%,)$,_*)($+(/$$.).!+_&,$!",
+    "en": "%,)$,_*)($+(/$$.).!+_&,$!",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4096,
+    "id": "envyC8D_locked",
+    "field": "name",
+    "ja": "_.(! 1/2",
+    "ko": "_.(! 1/2",
+    "en": "_.(! 1/2",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4096,
+    "id": "envyC8D_locked",
+    "field": "description",
+    "ja": "|/)~,$._&,",
+    "ko": "|/)~,$._&,",
+    "en": "|/)~,$._&,",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4097,
+    "id": "envyC8D_locked",
+    "field": "name",
+    "ja": "&|-+ 2/2",
+    "ko": "&|-+ 2/2",
+    "en": "&|-+ 2/2",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "[Translation]Upgrade_Action_Name",
+    "row": 4097,
+    "id": "envyC8D_locked",
+    "field": "description",
+    "ja": "#&(.*_*+)+(|_&+%#%)%*$/~,,)~)#+.!$#&~#..~!&~//(~-|+%%!!%-&/(%*(),*%",
+    "ko": "#&(.*_*+)+(|_&+%#%)%*$/~,,)~)#+.!$#&~#..~!&~//(~-|+%%!!%-&/(%*(),*%",
+    "en": "#&(.*_*+)+(|_&+%#%)%*$/~,,)~)#+.!$#&~#..~!&~//(~-|+%%!!%-&/(%*(),*%",
+    "status": "능력치 약어·변수·말줄임표·의도적인 잠금 기호 보존"
+  },
+  {
+    "table": "yc_version_list",
+    "row": 2,
+    "id": "2.8.4",
+    "field": "name",
+    "ja": "- [ Modify ] キルオールの\"全て使う\"はSinが上限になるまで実行するように変更\n- [ Fix ] 短い離席でクエストの進行が失われる不具合の修正\n- [ Fix ] オフライン中にクエスト速度が反映されない不具合の修正\n- [ Fix ] 5分のクエストで鍵やマナ破片の報酬が0個になる不具合の修正\n- [ Fix ] Shift+L (低CPUモード) でループアクションが止まる不具合の修正\n- [ Fix ] 一部アップグレードアクションの条件の修正\n- [ Fix ] サーバー時刻の取得に失敗しやすくなる不具合の修正",
+    "ko": "- [ Modify ] キルオールの\"全て使う\"はSinが上限になるまで実行するように変更\n- [ Fix ] 短い離席でクエストの進行が失われる不具合の修正\n- [ Fix ] オフライン中にクエスト速度が反映されない不具合の修正\n- [ Fix ] 5分のクエストで鍵やマナ破片の報酬が0個になる不具合の修正\n- [ Fix ] Shift+L (低CPUモード) でループアクションが止まる不具合の修正\n- [ Fix ] 一部アップグレードアクションの条件の修正\n- [ Fix ] サーバー時刻の取得に失敗しやすくなる不具合の修正",
+    "en": "- [ Modify ] \"Use All\" on Kill All now runs until Sin reaches the maximum\n- [ Fix ] Quest progress lost when leaving the app briefly\n- [ Fix ] Quest speed not applied while offline\n- [ Fix ] 5-minute quests could reward 0 keys or Mana Shards\n- [ Fix ] Shift+L (Low CPU Mode) also stopped the loop action\n- [ Fix ] Conditions of some upgrade actions\n- [ Fix ] Some texts\n- [ Fix ] Server time fetch was more likely to fail",
+    "status": "번역 완료"
+  },
+  {
+    "table": "yc_version_list",
+    "row": 3,
+    "id": "2.8.3",
+    "field": "name",
+    "ja": "- [ Fix ] 起動時にクラッシュする問題の修正",
+    "ko": "- [ Fix ] 起動時にクラッシュする問題の修正",
+    "en": "- [ Fix ] A crash on startup",
+    "status": "번역 완료"
+  },
+  {
+    "table": "yc_version_list",
+    "row": 17,
+    "id": "2.7.6",
+    "field": "name",
+    "ja": "- [ Modify ] 憤怒の軽量化\n- [ Modify ] 一部テキストの修正\n- [ Fix ] 一部指数表記時の改行を修正\n- [ Add ] 支援者の方の情報を追加 (yuki., VikingRaiders500, なっふう, Loona)",
+    "ko": "- [ 수정 ] 분노 최적화\n- [ 수정 ] 일부 텍스트 수정\n- [ 수정 ] 일부 지수 표기 시 줄바꿈 현상 수정\n- [ 추가 ] 서포터 정보 추가 (yuki., VikingRaiders500, なっふう, Loona)",
+    "en": "- [ Modify ] Optimized Wrath\n- [ Modify ] Some texts\n- [ Fix ] Fixed line breaks in some cases involving scientific notation\n- [ Add ] Information of supporters (yuki., VikingRaiders500, なっふう, Loona)",
+    "status": "후원자 고유명 보존"
+  },
+  {
+    "table": "yc_version_list",
+    "row": 49,
+    "id": "2.3.2",
+    "field": "name",
+    "ja": "- [ Add ] 支援者の方の情報を追加 (アマモリ, 死なずのアイツ, Orion, Guinevere, DysphoricFerret, VTomoko)\n- [ Modify ] アップグレードアクションの名前が長い時に、ボタンのテキストを調節",
+    "ko": "- [ 추가 ] 후원자 정보 추가 (アマモリ, 死なずのアイツ, Orion, Guinevere, DysphoricFerret, VTomoko)\n- [ 수정 ] 업그레이드 액션 이름이 너무 길 때 버튼 텍스트 조절",
+    "en": "- [ Add ] Information of supporters (アマモリ, 死なずのアイツ, Orion, Guinevere, DysphoricFerret, VTomoko)\n- [ Modify ] Adjust button text when a name of Upgrade Action is too long.",
+    "status": "후원자 고유명 보존"
+  },
+  {
+    "table": "yc_version_list",
+    "row": 50,
+    "id": "2.3.1",
+    "field": "name",
+    "ja": "- [ Add ] 支援者の方の情報を追加 (Aureliaa, Verum, LittleRabbit84, Aethera, Tumbler Eater, Denver Scheffer, とと, Rexodeus)\n- [ Modify ] アップグレードアクションのポップアップを修正",
+    "ko": "- [ 추가 ] 후원자 정보 추가 (Aureliaa, Verum, LittleRabbit84, Aethera, Tumbler Eater, Denver Scheffer, とと, Rexodeus)\n- [ 수정 ] 업그레이드 액션 툴팁 수정",
+    "en": "- [ Add ] Information of supporters (Aureliaa, Verum, LittleRabbit84, Aethera, Tumbler Eater, Denver Scheffer, とと, Rexodeus)\n- [ Modify ] The tooltip for Upgrade Action.",
+    "status": "후원자 고유명 보존"
+  }
+]

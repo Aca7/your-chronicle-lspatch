@@ -1,3 +1,19 @@
+# 한국어패치기 v0.2.6 — 아이템 명칭 통일·미번역 보완
+
+2026-12-18에 현재 설치 게임에서 적용·검증했습니다.
+
+[패치기 ZIP 다운로드](https://github.com/Aca7/your-chronicle-lspatch/releases/download/korean-patcher-v0.2.6/YourChronicle-KoreanPatcher-v0.2.6.zip)
+
+- 사용자 확정 아이템 이름 53종을 관련 제작법·판매·최대치·퀘스트·설명·대사에서 통일했습니다.
+- 2.8.3·2.8.4 패치 이력, 원죄 상한 처치 옵션, 방 확인 문구, 가려진 이름과의 대화 행동을 번역했습니다.
+- 오프라인 보너스의 상세 설명·계산 예시와 단축키 슬롯 설명의 누락 내용을 보완했습니다.
+- 번역표 165필드와 고정 UI 4곳을 수정했으며, 설치 후 재적용 결과는 변경 0개입니다.
+- 원문 매칭으로 현재 버전의 검토 번역을 내장하고, 줄바꿈 차이만 있는 기존 번역은 보존합니다.
+
+[상세 변경·검증 기록](../docs/TRANSLATION_UPDATE_2026-12-18.md) · [아이템 변경 전·후](../work/translation/item_name_decisions_2026-12-18/변경이력_검토대장.md)
+
+---
+
 # 한국어패치기 v0.2.5 — 상·하위 버전 호환 개선
 
 [패치기 ZIP 다운로드](https://github.com/Aca7/your-chronicle-lspatch/releases/download/korean-patcher-v0.2.5/YourChronicle-KoreanPatcher-v0.2.5.zip)

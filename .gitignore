@@ -69,3 +69,12 @@ work/tools/pc_scene_labels_assets_tools/obj/
 # One-off diagnostics tied to this local Steam installation.
 /diagnose_father.py
 /verify_compat.py
+
+# Reproducible inspection dumps and superseded trial reports. The frozen
+# decision baseline and final verification/change records remain tracked.
+/work/translation/item_name_audit_2026-12-18/installed_entries.json
+/work/translation/untranslated_2026-12-18/translated_entries.json
+/work/translation/untranslated_2026-12-18/stage_actual_changes.json
+/work/translation/untranslated_2026-12-18/stage-test.txt
+/work/translation/untranslated_2026-12-18/stage-final.txt
+/work/translation/untranslated_2026-12-18/self-test.txt
