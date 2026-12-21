@@ -1,0 +1,8 @@
+{
+  "changed_fields": 155,
+  "sha256_before": "09795aa53bcdb040971a39a1be822df4103b165af32630e60b8eedab5fb92fb4",
+  "sha256_after": "1675be52898ebd8860406c2aa36d669409682ddc4fc37e5ba12fc62c4740fd58",
+  "only_korean_cells_changed": true,
+  "all_approved_sources_matched": true,
+  "explicit_legacy_source_variants": 1
+}

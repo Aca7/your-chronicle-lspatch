@@ -1,0 +1,23 @@
+{
+  "snapshot": "untranslated_2026-12-18/translated_entries.json",
+  "snapshot_sha256": "c9006462b7a85e7ce2cbcbaf283b10b54209d69dbc90d13358036d28d82824e7",
+  "description_rows_screened": 4434,
+  "automatic_candidates": 455,
+  "manually_proposed_repairs": 155,
+  "unique_source_rows": 155,
+  "previous_pending_groups": 10,
+  "resolved_pending_groups": 10,
+  "bishop_rows_reviewed": 36,
+  "bishop_repair_proposals": 28,
+  "bishop_formal_style_outside_quotes": true,
+  "bishop_direct_quotes_preserved": true,
+  "grouped_context_unique_rows": 304,
+  "markup_placeholder_numbers_preserved": true,
+  "source_workbook_or_game_modified": false,
+  "current_installation_reextracted": false,
+  "review_scope": "All 10 previously pending groups resolved; all 36 bishop dialogue rows reviewed. Broader game-wide dialogue audit is incomplete.",
+  "application_completed": true,
+  "application_fields": 155,
+  "application_source_reextracted": true,
+  "application_record": "application_result.json"
+}

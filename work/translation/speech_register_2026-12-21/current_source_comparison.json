@@ -1,0 +1,1106 @@
+{
+  "tables": 74,
+  "fields": 15614,
+  "proposal_count": 155,
+  "match_counts": {
+    "same-before": 155
+  },
+  "row_moves": 0,
+  "english_changes": 0,
+  "source_hashes": {
+    "resources.assets": "099d6ac2ebe8f0e9fd992d882fa2efe6de7c6b41f43800a3def5e0be1c5331ab",
+    "sharedassets0.assets": "920c44110f8c57b4c6a8c90945b617efde7af810150b43afe442312fb4f3480d",
+    "sharedassets1.assets": "94a30ee15c2a0dc9d4775eeead7cda2304a04078da2d7363f1cbba26bed92f85",
+    "level0": "f74dd92a9163040b5ab5aad1c6049d0fcddeeef5b15100c65818e4742bd86fef",
+    "level1": "146526998db13edc6c336e8c73338c6e7d1c7518c137f21d3d3f23b79ca0f7fc",
+    "globalgamemanagers.assets": "e1ca4f892bc5ca12cf450dab42e2b108a3a3ef15dd9b76d210bc58e4853d50ca"
+  },
+  "matches": [
+    {
+      "proposal_row": "121",
+      "current_row": 121,
+      "id": "A2EventB4",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "122",
+      "current_row": 122,
+      "id": "A2EventB5",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "212",
+      "current_row": 212,
+      "id": "talkTeacherA4",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "213",
+      "current_row": 213,
+      "id": "talkTeacherA5",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "214",
+      "current_row": 214,
+      "id": "talkTeacherA6",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "217",
+      "current_row": 217,
+      "id": "talkTeacherB3",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "219",
+      "current_row": 219,
+      "id": "talkTeacherB5",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "220",
+      "current_row": 220,
+      "id": "talkTeacherB6",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "375",
+      "current_row": 375,
+      "id": "bishopEventA1",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "377",
+      "current_row": 377,
+      "id": "bishopEventA3",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "378",
+      "current_row": 378,
+      "id": "bishopEventA4",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "379",
+      "current_row": 379,
+      "id": "bishopEventB1",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "380",
+      "current_row": 380,
+      "id": "bishopEventB2",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "381",
+      "current_row": 381,
+      "id": "bishopEventB3",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "382",
+      "current_row": 382,
+      "id": "bishopEventB4",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "383",
+      "current_row": 383,
+      "id": "bishopEventB5",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "384",
+      "current_row": 384,
+      "id": "bishopEventB6",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "386",
+      "current_row": 386,
+      "id": "bishopEventB8",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "387",
+      "current_row": 387,
+      "id": "bishopEventB9",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "388",
+      "current_row": 388,
+      "id": "bishopEventB10",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "389",
+      "current_row": 389,
+      "id": "bishopEventB11",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "390",
+      "current_row": 390,
+      "id": "bishopEventB12",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "391",
+      "current_row": 391,
+      "id": "bishopEventB13",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "392",
+      "current_row": 392,
+      "id": "bishopEventB14",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "394",
+      "current_row": 394,
+      "id": "bishopEventC2",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "396",
+      "current_row": 396,
+      "id": "bishopEventC4",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "397",
+      "current_row": 397,
+      "id": "bishopEventC5",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "399",
+      "current_row": 399,
+      "id": "bishopEventC7",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "400",
+      "current_row": 400,
+      "id": "bishopEventC8",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "401",
+      "current_row": 401,
+      "id": "bishopEventC9",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "402",
+      "current_row": 402,
+      "id": "bishopEventC10",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "406",
+      "current_row": 406,
+      "id": "bishopEventC14",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "407",
+      "current_row": 407,
+      "id": "bishopEventC15",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "408",
+      "current_row": 408,
+      "id": "bishopEventC16",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "409",
+      "current_row": 409,
+      "id": "bishopEventC17",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "410",
+      "current_row": 410,
+      "id": "bishopEventC18",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "820",
+      "current_row": 820,
+      "id": "A8EventD7",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "931",
+      "current_row": 931,
+      "id": "A7EventL10",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1007",
+      "current_row": 1007,
+      "id": "A7EventI5",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1010",
+      "current_row": 1010,
+      "id": "A7EventJ2",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1011",
+      "current_row": 1011,
+      "id": "A7EventJ3",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1012",
+      "current_row": 1012,
+      "id": "A7EventJ4",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1013",
+      "current_row": 1013,
+      "id": "A7EventJ5",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1014",
+      "current_row": 1014,
+      "id": "A7EventJ6",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1015",
+      "current_row": 1015,
+      "id": "A7EventJ7",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1016",
+      "current_row": 1016,
+      "id": "A7EventJ8",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1017",
+      "current_row": 1017,
+      "id": "A7EventJ9",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1018",
+      "current_row": 1018,
+      "id": "A7EventJ10",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1019",
+      "current_row": 1019,
+      "id": "A7EventJ11",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1020",
+      "current_row": 1020,
+      "id": "A7EventJ12",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1021",
+      "current_row": 1021,
+      "id": "A7EventJ13",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1022",
+      "current_row": 1022,
+      "id": "A7EventJ14",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1343",
+      "current_row": 1343,
+      "id": "C4A5EventC2",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1344",
+      "current_row": 1344,
+      "id": "C4A5EventC3",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1345",
+      "current_row": 1345,
+      "id": "C4A5EventC4",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1347",
+      "current_row": 1347,
+      "id": "C4A5EventD1",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1348",
+      "current_row": 1348,
+      "id": "C4A5EventD2",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1349",
+      "current_row": 1349,
+      "id": "C4A5EventD3",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1350",
+      "current_row": 1350,
+      "id": "C4A5EventD4",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1352",
+      "current_row": 1352,
+      "id": "C4A5EventE1",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1353",
+      "current_row": 1353,
+      "id": "C4A5EventE2",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1354",
+      "current_row": 1354,
+      "id": "C4A5EventE3",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1355",
+      "current_row": 1355,
+      "id": "C4A5EventE4",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1357",
+      "current_row": 1357,
+      "id": "C4A5EventF1",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1358",
+      "current_row": 1358,
+      "id": "C4A5EventF2",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1359",
+      "current_row": 1359,
+      "id": "C4A5EventF3",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1360",
+      "current_row": 1360,
+      "id": "C4A5EventF4",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1466",
+      "current_row": 1466,
+      "id": "A9EventJ3",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1467",
+      "current_row": 1467,
+      "id": "A9EventJ4",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1468",
+      "current_row": 1468,
+      "id": "A9EventJ5",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1469",
+      "current_row": 1469,
+      "id": "A9EventJ6",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1477",
+      "current_row": 1477,
+      "id": "A9EventL3",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1478",
+      "current_row": 1478,
+      "id": "A9EventL4",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1479",
+      "current_row": 1479,
+      "id": "A9EventL5",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1480",
+      "current_row": 1480,
+      "id": "A9EventL6",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1481",
+      "current_row": 1481,
+      "id": "A9EventU1",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1589",
+      "current_row": 1589,
+      "id": "C5NornEventA2",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1729",
+      "current_row": 1729,
+      "id": "talkReceptionistsG1",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1911",
+      "current_row": 1911,
+      "id": "A10EventR_DefeatBoss2",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1978",
+      "current_row": 1978,
+      "id": "A8EventU2",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1979",
+      "current_row": 1979,
+      "id": "A8EventU3",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1981",
+      "current_row": 1981,
+      "id": "kindWomanLuck1",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1982",
+      "current_row": 1982,
+      "id": "kindWomanLuck2",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1983",
+      "current_row": 1983,
+      "id": "kindWomanLuck3",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1984",
+      "current_row": 1984,
+      "id": "kindWomanLuck4",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "1985",
+      "current_row": 1985,
+      "id": "kindWomanLuck5",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "2331",
+      "current_row": 2331,
+      "id": "talkIariC",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "2619",
+      "current_row": 2619,
+      "id": "C6TalkEmblaB1",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "2620",
+      "current_row": 2620,
+      "id": "C6TalkEmblaB1",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "2621",
+      "current_row": 2621,
+      "id": "C6TalkEmblaB1",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "2622",
+      "current_row": 2622,
+      "id": "C6TalkEmblaB1",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "2623",
+      "current_row": 2623,
+      "id": "C6TalkEmblaB1",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "2674",
+      "current_row": 2674,
+      "id": "C6TalkSigurdB8",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "2675",
+      "current_row": 2675,
+      "id": "C6TalkSigurdB8",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "2676",
+      "current_row": 2676,
+      "id": "C6TalkSigurdB8",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "2677",
+      "current_row": 2677,
+      "id": "C6TalkSigurdB8",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "2678",
+      "current_row": 2678,
+      "id": "C6TalkSigurdB8",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "2679",
+      "current_row": 2679,
+      "id": "C6TalkSigurdB8",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "2783",
+      "current_row": 2783,
+      "id": "A13Quarrel_C2",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "2784",
+      "current_row": 2784,
+      "id": "A13Quarrel_C2",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "2785",
+      "current_row": 2785,
+      "id": "A13Quarrel_C2",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "2786",
+      "current_row": 2786,
+      "id": "A13Quarrel_C2",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "2932",
+      "current_row": 2932,
+      "id": "A13Chore_G_HelpC",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "2935",
+      "current_row": 2935,
+      "id": "A13Chore_G_HelpC_No2",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "2936",
+      "current_row": 2936,
+      "id": "A13Chore_G_HelpC_Yes2",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "2938",
+      "current_row": 2938,
+      "id": "A13Chore_G_HelpC_No4",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "2939",
+      "current_row": 2939,
+      "id": "A13Chore_G_HelpC_Yes3",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "3165",
+      "current_row": 3165,
+      "id": "A13AfterCompetition_GA3",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "3220",
+      "current_row": 3220,
+      "id": "A13AfterCompetition_GB3",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "3471",
+      "current_row": 3471,
+      "id": "A14MadameMansion",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "3472",
+      "current_row": 3472,
+      "id": "A14MadameMansion",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "3502",
+      "current_row": 3502,
+      "id": "A14MadameAfterCookingA",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "3503",
+      "current_row": 3503,
+      "id": "A14MadameAfterCookingA",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "3504",
+      "current_row": 3504,
+      "id": "A14MadameAfterCookingA",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "3505",
+      "current_row": 3505,
+      "id": "A14MadameAfterCookingA",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "3507",
+      "current_row": 3507,
+      "id": "A14MadameAfterCookingA",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "3508",
+      "current_row": 3508,
+      "id": "A14MadameAfterCookingA",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "3509",
+      "current_row": 3509,
+      "id": "A14MadameAfterCookingA",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "3510",
+      "current_row": 3510,
+      "id": "A14MadameAfterCookingA",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "3511",
+      "current_row": 3511,
+      "id": "A14MadameAfterCookingA",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "3512",
+      "current_row": 3512,
+      "id": "A14MadameAfterCookingA",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "3513",
+      "current_row": 3513,
+      "id": "A14MadameAfterCookingA",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "3514",
+      "current_row": 3514,
+      "id": "A14MadameAfterCookingA",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "3515",
+      "current_row": 3515,
+      "id": "A14MadameGetA",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "3516",
+      "current_row": 3516,
+      "id": "A14MadameGetA",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "3518",
+      "current_row": 3518,
+      "id": "A14MadameAfterCookingB",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "3519",
+      "current_row": 3519,
+      "id": "A14MadameAfterCookingB",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "3520",
+      "current_row": 3520,
+      "id": "A14MadameAfterCookingB",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "3521",
+      "current_row": 3521,
+      "id": "A14MadameAfterCookingB",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "3860",
+      "current_row": 3860,
+      "id": "researcherBookA",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "3906",
+      "current_row": 3906,
+      "id": "talkLorem",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "3911",
+      "current_row": 3911,
+      "id": "chooseC7A",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "3913",
+      "current_row": 3913,
+      "id": "chooseC7B",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "4013",
+      "current_row": 4013,
+      "id": "talkIariC8",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "4023",
+      "current_row": 4023,
+      "id": "spiritKingC8",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "4025",
+      "current_row": 4025,
+      "id": "talkSpiritKingC8",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "4026",
+      "current_row": 4026,
+      "id": "talkSpiritKingC8",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "4028",
+      "current_row": 4028,
+      "id": "talkSpiritKingC8",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "4029",
+      "current_row": 4029,
+      "id": "talkSpiritKingC8",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "4031",
+      "current_row": 4031,
+      "id": "talkSpiritKingC8B",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "4032",
+      "current_row": 4032,
+      "id": "talkSpiritKingC8B",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "4035",
+      "current_row": 4035,
+      "id": "talkY",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "4036",
+      "current_row": 4036,
+      "id": "talkY",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "4038",
+      "current_row": 4038,
+      "id": "talkY",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "4039",
+      "current_row": 4039,
+      "id": "talkY",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "4040",
+      "current_row": 4040,
+      "id": "talkY",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "4041",
+      "current_row": 4041,
+      "id": "talkY",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "4042",
+      "current_row": 4042,
+      "id": "talkY",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "4066",
+      "current_row": 4066,
+      "id": "envyC8",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "4071",
+      "current_row": 4071,
+      "id": "envyC8B",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "4072",
+      "current_row": 4072,
+      "id": "envyC8B",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "4077",
+      "current_row": 4077,
+      "id": "envyC8D",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "4078",
+      "current_row": 4078,
+      "id": "envyC8D",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "4221",
+      "current_row": 4221,
+      "id": "A15youBB",
+      "status": "same-before",
+      "en_changed": false
+    },
+    {
+      "proposal_row": "4280",
+      "current_row": 4280,
+      "id": "monsterEventH",
+      "status": "same-before",
+      "en_changed": false
+    }
+  ],
+  "conflicts": []
+}

@@ -3,3 +3,6 @@
 work/translation/current_ko_review.csv -text
 work/translation/untranslated_2026-12-18/static_repairs_review.csv -text
 work/translation/item_name_decisions_2026-12-18/baseline_* -text
+work/translation/speech_register_2026-12-21/*.csv -text
+work/translation/speech_register_2026-12-21/bundle_decisions.json -text
+work/translation/speech_register_2026-12-21/review_decisions.pass1.json -text

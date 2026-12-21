@@ -1,0 +1,23 @@
+{
+  "applied_to_game": true,
+  "applied_to_workbook": true,
+  "applied_to_patcher": true,
+  "date": "2026-12-21",
+  "patcher_version": "0.2.7",
+  "changed_fields": 155,
+  "bundle_sha256": "f0dbf65c227a0dd38f284d63e4cceda7891d6115fbdddd4038fdbc878bf846b6",
+  "first_pass_sha256": "b2a9f10fa0799ecf057288c2abb9a114eb972a7b2b48bb074ede817ebd6d99f6",
+  "bishop_rows_checked": 36,
+  "context_rows_checked": 304,
+  "reapply_changes": 0,
+  "game_sha256": {
+    "resources.assets": "1f588e1a06414e4a08d5a8acbc4bed02c41ae5ccd8ae13705d11c8627eee2595",
+    "sharedassets0.assets": "920c44110f8c57b4c6a8c90945b617efde7af810150b43afe442312fb4f3480d",
+    "sharedassets1.assets": "94a30ee15c2a0dc9d4775eeead7cda2304a04078da2d7363f1cbba26bed92f85",
+    "level0": "f74dd92a9163040b5ab5aad1c6049d0fcddeeef5b15100c65818e4742bd86fef",
+    "level1": "146526998db13edc6c336e8c73338c6e7d1c7518c137f21d3d3f23b79ca0f7fc",
+    "globalgamemanagers.assets": "e1ca4f892bc5ca12cf450dab42e2b108a3a3ef15dd9b76d210bc58e4853d50ca"
+  },
+  "patcher_sha256": "37b74d68787940ed9b631db08bf4d3d0c2c6c2e791fdd35957424b08421715e1",
+  "external_release_published": false
+}

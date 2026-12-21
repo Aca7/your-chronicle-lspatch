@@ -88,7 +88,7 @@ internal sealed class PatchData {
                 else foreach(var entry in matches)entry.Ko=row[6];
             }
         }
-        Version+=" / 아이템 명칭·미번역 보완 2026-12-18";
+        Version+=" / 아이템 명칭·미번역·대사 말투 검토 2026-12-21";
     }
     private void LoadRepairs(){
         using(Stream stream=Assembly.GetExecutingAssembly().GetManifestResourceStream("ja-repairs.csv"))

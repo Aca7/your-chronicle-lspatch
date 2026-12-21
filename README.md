@@ -1,5 +1,14 @@
 # Your Chronicle 한글 패치 프로젝트
 
+## Windows 한국어패치기 v0.2.7
+
+주교의 입니다·합니다체와 인물별 말투 판정을 반영해 대사 155필드를 수정했습니다. 직접 인용문과 화자 전환을 보존하고, 현행 게임 적용과 재적용 무변경을 검증했습니다.
+
+- [v0.2.7 다운로드](https://github.com/Aca7/your-chronicle-lspatch/releases/tag/korean-patcher-v0.2.7)
+- [사용법](repatcher/README.md) · [변경·검증 기록](work/translation/speech_register_2026-12-21/적용결과.md) · [대사 변경 전후](work/translation/speech_register_2026-12-21/applied_repairs.csv)
+
+아래는 이전 v0.2.6 아이템 명칭 통일·미번역 보완판의 기록입니다.
+
 ## Windows 한국어패치기 v0.2.6
 
 아이템 이름 53종을 사용자 확정 표기로 통일하고, 게임 2.8.3·2.8.4 패치 이력과 누락된 도움말을 번역했습니다. 번역표 165필드와 고정 UI 4곳을 수정했습니다.

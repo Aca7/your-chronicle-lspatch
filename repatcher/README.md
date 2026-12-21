@@ -1,6 +1,8 @@
 # Your Chronicle 한국어패치기
 
-현재 배포판은 **v0.2.6 아이템 명칭 통일·미번역 보완판**입니다. [패치기 다운로드](https://github.com/Aca7/your-chronicle-lspatch/releases/tag/korean-patcher-v0.2.6) · [변경·검증 기록](../docs/TRANSLATION_UPDATE_2026-12-18.md)
+현재 배포판은 **v0.2.7 대사 말투 검수판**입니다. [패치기 다운로드](https://github.com/Aca7/your-chronicle-lspatch/releases/tag/korean-patcher-v0.2.7) · [적용·검증 기록](../work/translation/speech_register_2026-12-21/적용결과.md)
+
+승인된 대사 155필드를 반영했습니다. 주교의 입니다·합니다체와 인물별 말투를 구분하고 직접 인용문·화자 전환을 보존했습니다. 현재 설치본에서 적용 및 재적용 무변경을 검증했습니다.
 
 사용자 확정 아이템 이름 53종과 2.8.3·2.8.4 패치 이력·누락 설명을 반영했습니다. 현재 설치본에서 번역표 165필드·고정 UI 4곳의 변경과 재적용 무변경을 검증했습니다. 이전 v0.2.5의 상·하위 버전 호환 기능도 포함합니다.
 
@@ -9,7 +11,7 @@ v0.2.5는 버전 번호와 과거 스크립트 ID를 고정하지 않습니다. 
 실제 Windows 2.8.4와 **2.8.3/2.8.5를 모의한 변경 자산**에서 검증했습니다. 두 모의 자산은 해당 Steam 버전의 실제 원본이 아닙니다. 자세한 범위는 [v0.2.5 검증 기록](../docs/RELEASE_0.2.5_VALIDATION.md)을 참고해 주세요.
 
 1. 게임과 Steam 업데이트가 끝난 뒤 게임을 완전히 종료합니다.
-2. [v0.2.5 ZIP](https://github.com/Aca7/your-chronicle-lspatch/releases/download/korean-patcher-v0.2.6/YourChronicle-KoreanPatcher-v0.2.6.zip)을 풀고 `한국어패치기.exe`를 실행합니다.
+2. [v0.2.7 ZIP](https://github.com/Aca7/your-chronicle-lspatch/releases/download/korean-patcher-v0.2.7/YourChronicle-KoreanPatcher-v0.2.7.zip)을 풀고 `한국어패치기.exe`를 실행합니다.
 3. 게임 폴더를 확인하고 **한국어패치 적용**을 누릅니다. 필요한 경우 관리자 권한을 허용합니다.
 4. 완료 후 게임을 직접 실행합니다.
 
