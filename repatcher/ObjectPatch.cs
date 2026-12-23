@@ -91,6 +91,7 @@ internal sealed partial class Engine {
             try{current=UiText(raw,out start,out end);}
             catch(InvalidDataException){result.Skip("검토 UI 필드 구조 변경: "+asset+" #"+info.PathId);continue;}
             catch(DecoderFallbackException){result.Skip("검토 UI 인코딩 변경: "+asset+" #"+info.PathId);continue;}
+            if(LanguageRules.IsUiControlSymbol(current))continue;
             string replacement;
             if(rules.TryGetValue(go+"\0"+current,out replacement)&&current!=replacement){
                 changes[info.PathId]=ReplaceScript(raw,start,end,replacement);result.UiChanged++;
@@ -214,6 +215,7 @@ internal sealed partial class Engine {
             if(!scripts.Matches(target,info,current,"TextMeshProUGUI"))continue;
             try{text=UiText(current,out start,out end);}catch(InvalidDataException){result.Skip("UI 필드 구조 변경: "+name+" #"+info.PathId);continue;}catch(DecoderFallbackException){result.Skip("UI 문자열 형식 변경: "+name+" #"+info.PathId);continue;}
             if(text.Length>4096)continue;
+            if(LanguageRules.IsUiControlSymbol(text))continue;
             string hash=Hash(Encoding.UTF8.GetBytes(text));List<UiRule> candidates;
             if(!sources.TryGetValue(hash,out candidates)){
                 UiRule known;if(byId.TryGetValue(info.PathId,out known)&&hash!=known.KoHash)result.Skip("UI 문구 변경·원문 유지: "+name+" #"+info.PathId);

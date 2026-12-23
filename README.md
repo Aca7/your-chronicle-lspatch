@@ -1,5 +1,14 @@
 # Your Chronicle 한글 패치 프로젝트
 
+## Windows 한국어패치기 v0.2.8
+
+일시정지 표시 6곳과 드래그 핸들 8곳이 비워지는 오류를 수정했습니다. 이전 버전의 번역 수정도 포함합니다. **이전 패치로 표시가 사라졌다면 Steam 게임 파일 무결성 검사로 원본을 복구한 뒤 v0.2.8을 적용해 주세요.**
+
+- [v0.2.8 다운로드](https://github.com/Aca7/your-chronicle-lspatch/releases/tag/korean-patcher-v0.2.8)
+- [사용법](repatcher/README.md) · [원인·검증 기록](docs/UI_CONTROL_SYMBOLS_2026-12-23.md)
+
+아래는 이전 v0.2.7 대사 말투 검수판의 기록입니다.
+
 ## Windows 한국어패치기 v0.2.7
 
 주교의 입니다·합니다체와 인물별 말투 판정을 반영해 대사 155필드를 수정했습니다. 직접 인용문과 화자 전환을 보존하고, 현행 게임 적용과 재적용 무변경을 검증했습니다.

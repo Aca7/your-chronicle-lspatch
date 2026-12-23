@@ -42,6 +42,9 @@ internal static class LanguageRules {
         return aliases.OrderByDescending(x=>x.Key.Length).ToList();
     }
     internal static string NormalizePlaces(string value){foreach(var rule in Places)value=value.Replace(rule.Key,rule.Value);return value;}
+    // These ASCII letters are drawn as pause bars and rotated drag handles.
+    // They are functional UI symbols, not untranslated placeholder text.
+    internal static bool IsUiControlSymbol(string value){return value=="ll"||value=="lll";}
     internal static string NormalizeUi(string value){return NormalizePlaces(value).Replace("화염구","파이어볼");}
 }
 }

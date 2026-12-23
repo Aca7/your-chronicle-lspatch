@@ -19,6 +19,8 @@ for node in tree.body:
 for row in csv.DictReader((repo/'work/translation/windows_2.8.1_static.csv').open(encoding='utf-8-sig',newline='')):
     add(row['en'],row['ko']);known[row['asset']].add(int(row['path_id']));per_object[(row['asset'],int(row['path_id']),row['ko'])].add(row['en'])
 for row in json.loads(args.repairs.read_text(encoding='utf-8-sig')):
+    if row['old'] in {'ll','lll'}:
+        continue  # Pause bars and drag handles must never become blank labels.
     add(row['old'],row['new']);known[row['asset']].add(row['path_id']);per_object[(row['asset'],row['path_id'],row['new'])].add(row['old'])
 for en,ko in [('PDEF','물·방'),('PATK','물·공'),('MATK','마·공'),('MDEF','마·방')]:add(en,ko)
 entries=[]

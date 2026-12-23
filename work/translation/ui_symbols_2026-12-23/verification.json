@@ -1,0 +1,139 @@
+{
+  "passed": true,
+  "pause_labels_preserved": 6,
+  "drag_handles_preserved": 8,
+  "controls": [
+    {
+      "asset": "sharedassets1.assets",
+      "path_id": 18378,
+      "object": "[TMPro]gripText",
+      "original": "lll",
+      "published": "",
+      "fixed": "lll"
+    },
+    {
+      "asset": "sharedassets1.assets",
+      "path_id": 18620,
+      "object": "[TMPro]gripText",
+      "original": "lll",
+      "published": "",
+      "fixed": "lll"
+    },
+    {
+      "asset": "sharedassets1.assets",
+      "path_id": 19005,
+      "object": "[TMPro]gripText",
+      "original": "lll",
+      "published": "",
+      "fixed": "lll"
+    },
+    {
+      "asset": "sharedassets1.assets",
+      "path_id": 19045,
+      "object": "[TMPro]gripText",
+      "original": "lll",
+      "published": "",
+      "fixed": "lll"
+    },
+    {
+      "asset": "sharedassets1.assets",
+      "path_id": 19596,
+      "object": "[TMPro]gripText",
+      "original": "lll",
+      "published": "",
+      "fixed": "lll"
+    },
+    {
+      "asset": "sharedassets1.assets",
+      "path_id": 19705,
+      "object": "[TMPro]gripText",
+      "original": "lll",
+      "published": "",
+      "fixed": "lll"
+    },
+    {
+      "asset": "sharedassets1.assets",
+      "path_id": 20555,
+      "object": "[TMPro]gripText",
+      "original": "lll",
+      "published": "",
+      "fixed": "lll"
+    },
+    {
+      "asset": "sharedassets1.assets",
+      "path_id": 21012,
+      "object": "[Text (TMP)]",
+      "original": "ll",
+      "published": "",
+      "fixed": "ll"
+    },
+    {
+      "asset": "sharedassets1.assets",
+      "path_id": 21095,
+      "object": "Text (TMP)",
+      "original": "ll",
+      "published": "",
+      "fixed": "ll"
+    },
+    {
+      "asset": "sharedassets1.assets",
+      "path_id": 21892,
+      "object": "[TMPro]gripText",
+      "original": "lll",
+      "published": "",
+      "fixed": "lll"
+    },
+    {
+      "asset": "level1",
+      "path_id": 9677,
+      "object": "Text (TMP)",
+      "original": "ll",
+      "published": "",
+      "fixed": "ll"
+    },
+    {
+      "asset": "level1",
+      "path_id": 9693,
+      "object": "[Text (TMP)]",
+      "original": "ll",
+      "published": "",
+      "fixed": "ll"
+    },
+    {
+      "asset": "level1",
+      "path_id": 10346,
+      "object": "[Text (TMP)]",
+      "original": "ll",
+      "published": "",
+      "fixed": "ll"
+    },
+    {
+      "asset": "level1",
+      "path_id": 10350,
+      "object": "Text (TMP)",
+      "original": "ll",
+      "published": "",
+      "fixed": "ll"
+    }
+  ],
+  "original_hashes": {
+    "resources.assets": "f975a70c8b7908099e66368ec3ffad4d1d4574ebdcc40d16d2501a08b21f2b95",
+    "sharedassets0.assets": "daf18a335a30b1b4656e6413ad2c3eb32f145c4a7d77080c367e583b7148b80a",
+    "sharedassets1.assets": "cb4884b63e2022236623c3365900919798393d609fffe4a3afa07529af13340d",
+    "level0": "869d2c087c42a3393536a554ae7e32463eaa8b2d386488c62829e9f6d677b2be",
+    "level1": "3d576c01f32dbdffb7218a4f942b72bebfd82a1e86072a44c945a475c8ba893e"
+  },
+  "fixed_hashes": {
+    "resources.assets": "1f588e1a06414e4a08d5a8acbc4bed02c41ae5ccd8ae13705d11c8627eee2595",
+    "sharedassets0.assets": "920c44110f8c57b4c6a8c90945b617efde7af810150b43afe442312fb4f3480d",
+    "sharedassets1.assets": "af7b79ba71b2fa9d808241a6203ce1d52f62553e59ae76c1b64ea24ac0398aac",
+    "level0": "f74dd92a9163040b5ab5aad1c6049d0fcddeeef5b15100c65818e4742bd86fef",
+    "level1": "2c9c3f99efb767fb8217cce4f2620e21ffbce7e5d79934a54b758ffb9524ab59"
+  },
+  "differences_from_v027": 14,
+  "other_objects_identical_to_v027": true,
+  "translated_tables_identical_to_v027": true,
+  "restored_originals_unchanged": true,
+  "control_text_style_font_references_unchanged": true,
+  "button_and_event_components_unchanged": true
+}

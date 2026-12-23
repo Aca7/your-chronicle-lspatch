@@ -79,3 +79,6 @@ work/tools/pc_scene_labels_assets_tools/obj/
 /work/translation/untranslated_2026-12-18/stage-final.txt
 /work/translation/untranslated_2026-12-18/self-test.txt
 /work/translation/speech_register_2026-12-21/current_entries.before.json
+/work/translation/ui_symbols_2026-12-23/*_font.json
+/work/translation/ui_symbols_2026-12-23/missing_original_ui_glyphs.json
+/work/translation/ui_symbols_2026-12-23/ui_text_comparison.json
